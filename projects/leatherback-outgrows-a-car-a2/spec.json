@@ -1,0 +1,235 @@
+{
+ "id": "leatherback-outgrows-a-car-a2",
+ "title": "This Turtle Outgrows a Small Car",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "format": "what_if",
+ "series_label": "WHAT IF",
+ "theme": "cool",
+ "look": "paper-cut",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "b1": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "b2": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "b3": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "b4": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "b5": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "outro": "https://www.britannica.com/animal/leatherback-sea-turtle",
+  "wiki": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "ref1": "https://www.britannica.com/animal/leatherback-sea-turtle",
+  "ref2": "https://www.sciencedaily.com/terms/sea_turtle.htm",
+  "ref3": "https://repository.library.noaa.gov/view/noaa/17002/noaa_17002_DS1.pdf",
+  "ref4": "https://www.fisheries.noaa.gov/podcast/saving-pacific-leatherback-sea-turtle",
+  "ref5": "https://www.nationalgeographic.com/related/62dbe5c9-4105-3c94-8f73-9877bccced37/leatherback-sea-turtle"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "leatherback sea turtle",
+   "prompt": "photoreal cinematic 9:16 shot of a huge leatherback sea turtle resting on dark wet sand at dusk, its leathery dark ridged shell catching faint natural light, no people, documentary nature photography",
+   "focal": [
+    0.5,
+    0.55
+   ],
+   "say": "What if the biggest turtle alive outgrew a small car? It nearly does.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "what if?",
+     "at": "What"
+    },
+    {
+     "t": "title",
+     "html": "The *Car-Sized* Turtle",
+     "at": "turtle"
+    }
+   ],
+   "sfx": [
+    [
+     "what",
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "leatherback turtle carapace",
+   "prompt": "photoreal cinematic 9:16 macro shot of the leathery ridged back of a leatherback sea turtle, seven pale stripes running down dark flexible skin, soft overcast light, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The leatherback is the largest turtle on Earth. No hard shell, just leathery skin.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "largest turtle alive",
+     "at": "largest"
+    },
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "No hard shell at all",
+      "keyword": "hard shell",
+      "note": "leathery skin instead",
+      "style": "circle"
+     },
+     "at": "shell",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "leatherback turtle swimming",
+   "prompt": "photoreal cinematic 9:16 underwater wide shot of a leatherback sea turtle gliding through deep blue open ocean, sun rays filtering from above, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Real ones reach 2.7 metres long and weigh 500 kilograms.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "2.7 m long",
+     "col": "cy",
+     "at": "2.7"
+    },
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 500,
+      "suffix": "kg"
+     },
+     "at": "500",
+     "dur": 2.5
+    }
+   ],
+   "footage": "leatherback turtle swimming"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Stretch it past a small car and it would still move like a shadow underwater.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Longer than a small car",
+      "accent": "blue"
+     },
+     "at": "Stretch",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "leatherback flippers",
+   "prompt": "photoreal cinematic 9:16 side view of a leatherback sea turtle with enormous front flippers extended, swimming in clear green ocean water, natural light, no people",
+   "focal": [
+    0.45,
+    0.5
+   ],
+   "say": "Its front flippers can span 8.9 feet, the largest of any sea turtle.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "8.9 ft flippers",
+     "col": "am",
+     "at": "8.9"
+    },
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Flippers like",
+      "options": "wings, oars, sails"
+     },
+     "at": "Flippers",
+     "dur": 2.5
+    }
+   ],
+   "footage": "sea turtle flippers underwater"
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "And its family has barely changed for 110 million years. It outlived the dinosaurs.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "older than dinosaurs",
+     "col": "ir",
+     "at": "dinosaurs"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.55
+   ],
+   "say": "So no giant turtle needed. The real one is already the closest thing to a swimming car. Follow for more.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "AGENT SHIFT",
+      "label": "follow for more"
+     },
+     "at": "Follow",
+     "dur": 2.5
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "what_if",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Sci-fi Hologram HUD",
+   "Isometric Infographic",
+   "Sports Telestrator"
+  ]
+ },
+ "_facts": {
+  "title": "Leatherback sea turtle",
+  "url": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+  "text": "The leatherback sea turtle (Dermochelys coriacea), sometimes called the lute turtle, leathery turtle or simply the luth, is a large species of sea turtle. The largest of all living turtles and the heaviest non-crocodilian reptile, it reaches lengths of up to 2.7 metres (8 ft 10 in) and weights of 500 kilograms (1,100 lb). It is the only living species in the genus Dermochelys and family Dermochelyidae. It can easily be differentiated from other modern sea turtles by its lack of a bony shell; instead, its carapace is covered by oily flesh and flexible, leather-like skin, for which it is named. Leatherback turtles have a global range, although there are multiple distinct subpopulations. The species as a whole is considered vulnerable, and some of its subpopulations are critically endangered. == Taxonomy and evolution ==\n\n\n=== Taxonomy ===\nDermochelys coriacea  is the only species in genus Dermochelys. The genus, in turn, contains the only extant member of the family Dermochelyidae. Domenico Agostino Vandelli named the species first in 1761 as Testudo coriacea after an animal captured at Ostia and donated to the University of Padua by Pope Clement XIII. In 1816, French zoologist Henri Blainville coined the term Dermochelys. The leatherback was then reclassified as Dermochelys coriacea. In 1843, the zoologist Leopold Fitzinger put the genus in its own family, Dermochelyidae. In 1884, the American naturalist Samuel Garman described the species as Sphargis coriacea schlegelii. The two were then united in D. coriacea, with each given subspecies status as D. c. coriacea and D. c. schlegelii. The subspecies were later labeled invalid synonyms of D. coriacea. Both the turtle's common and scientific names come from the leathery texture and appearance of its carapace (Dermochelys coriacea literally translates to \"Leathery Skin-turtle\"). Older names include \"leathery turtle\" and \"trunk turtle\". The common names incorporating \"lute\" and \"luth\" compare the seven ridges that run the length of the animal's back to the seven strings on the musical instrument of the same name, but are more likely derived from the lute's ribbed back which is in the form of a shell. === Evolution ===\nRelatives of modern leatherback turtles have existed in relatively the same form since the first true sea turtles evolved over 110 million years ago during the Cretaceous period. The dermochelyids are relatives of the family Cheloniidae, which contains the other six extant sea turtle species, and studies using fossil-calibrated genetic analyses have shown these families to have split approximately 49 to 70 million years ago. However, the sister taxon of Dermochelyidae is the extinct family Protostegidae that included other species that did not have a hard carapace. The only known fossil material of the extant leatherback sea turtle itself is a humerus reported from the Middle–Late Pleistocene strata from the bottom of the Taiwan Strait between Penghu Islands and Taiwan. == Anatomy and physiology ==\n\nLeatherback turtles have the most hydrodynamic body of any sea turtle, with a large, teardrop-shaped body. A large pair of front flippers powers the turtles through the water. Like other sea turtles, the leatherback has flattened forelimbs adapted for swimming in the open ocean. Claws are absent from both pairs of flippers. The leatherback's flippers are the largest in proportion to its body among extant sea turtles. Leatherback's front flippers can grow up to 2.7 m (8.9 ft) from tip to tip in large specimens, the largest flippers (even in comparison to its body) of any sea turtle. The leatherback has several characteristics that distinguish it from other sea turtles. Its most notable feature is the lack of a bony carapace. Instead of scutes, it has thick, leathery skin with embedded minuscule osteoderms. This scute-loss is only otherwise seen in the Trionychia, the superfamily containing Trionychidae (soft-shelled turtles) and Carettochelys insculpta (the pig-nosed turtle). The absence of scutes in Dermochelyidae does not, however, have any function for cutaneous respiration, as is seen in these other clades. Instead, researchers have hypothesized that the flexible skin on its carapace may allow it grow and shrink the fat deposits in its shell, depending on the availability of resources, in order to meet the insulation requirements of its deep dives and the energetic requirements of its long migrations.\n\nSOURCE britannica.com (https://www.britannica.com/animal/leatherback-sea-turtle):\nAsk the Chatbot Games & Quizzes History & Society Science & Tech Biographies Animals & Nature Geography & Travel Arts & Culture ProCon Money Videos Adding us as a **Preferred Source** tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. *verified*Cite While every effort has been made to follow citation style rules, there may be some discrepancies. Please refer to the appropriate style manual or other sources if you have any questions. Select Citation Style *print* Print Please select which sections you would like to print: Share Share to social media Facebook X URL <https://www.britannica.com/animal/leatherback-sea-turtle> Feedback Thank you for your feedback Our editors will review what you’ve submitted and determine whether to revise the article. External Websites * MarineBio Conservation Society - Leatherback Sea Turtles * National Park Service - Leatherback sea turtle * The Canadian Encyclopedia - Leatherback Sea Turtle * The National Wildlife Federation - Leatherback Sea Turtle * National Center for Biotechnology Information - PubMed Central - Behaviour of leatherback sea turtles, Dermochelys coriacea, during the migratory cycle * Alaska Department of Fish and Game - Leatherback Sea Turtle (Dermochelys coriacea) * Animal Diversity Web - Leatherback Sea Turtle * Texas Parks and Wildlife Department - Leatherback Sea Turtle * Mass.gov - Leatherback Sea Turtle * BMC - Marine Biodiversity Records - First documented record of the leatherback turtle (Dermochelys coriacea) from Djibouti waters * Hinterland Who's Who - Leatherback Seaturtle * NOAA Fisheries - Leatherback Turtle * A-Z Animals - Leatherback Sea Turtle * Washington Department of Fish and Wildlife - Leatherback sea turtle ![leatherback sea turtle (Dermochelys coriacea)](https://cdn.britannica.com/89/98189-050-BA565282/leatherback-sea-turtle-eggs-Trinidad-Grande-Riviere.jpg) leatherback sea turtle (*Dermochelys coriacea*) A leatherback sea turtle (*Dermochelys coriacea*) going ashore to lay eggs at Grande Riviere, Trinidad. # leatherback sea turtle reptile Also known as: Atlantic leatherback, Dermochelys coriacea, leatherback, leat\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/terms/sea_turtle.htm):\nReference Terms from Wikipedia, the free encyclopedia # Sea turtle Sea turtles are found in all the world's oceans with the exception of the Arctic Ocean, and some species travel between oceans. The Flatback turtle is found solely on the northern coast of Australia. The Leatherback Sea Turtle is the largest, measuring six or seven feet (2 m) in length at maturity, and three to five feet (1 to 1.5 m) in width, weighing up to 1300 pounds (600 kg). Sea turtles have an extraordinary sense of time and location. They are highly sensitive to the Earth's magnetic field and probably use it to navigate. Sea turtles of all species are endangered. Related Stories # 1 ## 2 ## Plants & Animals News November 26, 2026 Nov. 23, 2026  Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest that viruses may have hidden ... Nov. 22, 2026  At an astonishing 194 years old, Jonathan the giant tortoise is the world's oldest living land animal, and scientists may have finally uncovered the secrets behind his extraordinary lifespan. ... Nov. 19, 2026  A new study has uncovered a surprising concern hiding in popular plant-based foods and drinks. Researchers tested 212 vegan and vegetarian products sold in the UK, including meat alternatives, oat ... Nov. 16, 2026  Deep beneath the Pacific Ocean, scientists have discovered tiny hidden ecosystems inside metal-rich rocks that take millions of years to form. Researchers examined 244 nodules and found more than ... Nov. 14, 2026  A groundbreaking drone survey has revealed a startling split in the fate of New Zealand's endangered Erect-crested penguins. While one population has remained stable for decades, another has declined by more than 40%, apparently due to a combination ... Nov. 9, 2026  After more than 35 years of research, scientists have uncovered surprising clues about what really drives Lyme disease risk. Contrary to longstanding assumptions, deer populations appear less important than mice, which can fuel a 40% increase in ... Nov. 8, 2026  Scientists have discovered\n\nSOURCE repository.library.noaa.gov (https://repository.library.noaa.gov/view/noaa/17002/noaa_17002_DS1.pdf):\n##### Director, Office of Protected Res #### DEC 2 1 2017 **https://doi.org/10.7289/V57S7M1R** <u>Turtle Research Programmatic Biological Opinion FPR-2017-9230</u> ##### TABLE OF CONTENTS **1 Introduction......................................................................................................................... 11** 1.1 Background .................................................................................................................... 12 1.2 Consultation History ...................................................................................................... 13 **2 The Assessment Framework .............................................................................................. 15** **3 Description of the Proposed Action................................................................................... 17** 3.1 Overall Process for Issuing Sea Turtle Directed Take Permits...................................... 17 3.2 General Permit Terms and Conditions........................................................................... 20 3.3 Annual Permit Cycle ...................................................................................................... 26 3.4 Sea Turtle Research Activities and Associated Mitigation Measures............................ 27 3.4.1 Sea Turtle Parts....................................................................................................... 27 3.4.2 Remote Visual and Acoustic Surveys..................................................................... 28 3.4.3 Capture and Collection Methods ............................................................................ 30 3.4.4 Research Procedures on Captured Sea Turtles ....................................................... 35 3.4.5 New Sea Turtle Research Methods, Procedures, and Mitigation Measures........... 47 3.5 Authorizing Take Under the Sea Turtle Research Permitting Program......................... 48 3.5.1 Sea Turtle Take Levels Authorized ........................................................................ 48 3.5.2 Allocating Authorized Lethal Take Among Research Permits............................... 50 3.5.3 Monitoring Sea Tur\n\nSOURCE fisheries.noaa.gov (https://www.fisheries.noaa.gov/podcast/saving-pacific-leatherback-sea-turtle):\nTitle: Saving the Pacific Leatherback Sea Turtle | NOAA Fisheries # Saving the Pacific Leatherback Sea Turtle. The leatherback is a most unusual species of sea turtle. In the Pacific, it's also among the most endangered. Transcript: Saving the Pacific Leatherback Sea Turtle. Announcer: Welcome to On the Line, a NOAA Fisheries podcast. Rich Press: June 16 is World Sea Turtle Day. Maybe you’re a big sea turtle fan, and you’ve been anxiously awaiting this day all year, or maybe you’ve never heard of World Sea Turtle Day. Well, for us here at NOAA Fisheries, Sea Turtle Day is a big deal because we work to conserve and recover sea turtle populations all along our coasts and in many parts of the world. So today, in recognition of this very special day, we’re gonna talk about sea turtles, and not just any kind of sea turtles, but the largest and most unusual species among them, the leatherback sea turtle. And, in particular, we’re gonna talk about the leatherback sea turtles that live in the Pacific Ocean. They are, unfortunately, among the most endangered sea turtle populations out there. To talk to us about leatherback sea turtles, we’ve got Scott Benson on the line today. Scott is a research biologist at NOAA’s Southwest Fisheries Science Center, and he’s an expert on leatherback sea turtles. Rich Press: So, Scott, I wanted to talk to you because I want to learn about leatherbacks, and I heard you’re one of NOAA’s leatherback experts. But before we start getting into questions about their being endangered and what we can do to protect them and so on, I want to talk to you just a bit about how neat and unusual they are. So, there’s several species of sea turtles out there, but leatherbacks are kind of in a class all their own. Rich Press: I know that there’s a lot of concern among scientists about how leatherback sea turtle populations are doing. So let’s talk a bit about the threats that leatherbacks face, and in particular, I want to talk about the population that uses waters off the U.S. West Coast, and that’s in such rapid decline. So what are some of the threats that they face at their nesting beaches out there in the Western Pacific?\n\nSOURCE nationalgeographic.com (https://www.nationalgeographic.com/related/62dbe5c9-4105-3c94-8f73-9877bccced37/leatherback-sea-turtle):\nTitle: Leatherback Sea Turtle | National Geographic # Leatherback Sea Turtle. ## This dog can find rare sea turtle nests—shockingly successfully. ## Help save sea turtles in Trinidad and Tobago. ## How predators get past the trickiest of defenses. ## Magazine sneak peek. ## Moment of Yum: Animal Eats! ## Leatherback Sea Turtle. ## 5 Winners and Losers on New “Red List” of World’s Rarest Species. ## See Sea Turtles in Dominica. ## Sea Turtles Match Breathing to Dive Depths? ## Leatherback Sea Turtle. Copyright © 1996-2015 National Geographic SocietyCopyright © 2015-2026 National Geographic Partners, LLC.",
+  "extra_sources": [
+   "https://www.britannica.com/animal/leatherback-sea-turtle",
+   "https://www.sciencedaily.com/terms/sea_turtle.htm",
+   "https://repository.library.noaa.gov/view/noaa/17002/noaa_17002_DS1.pdf",
+   "https://www.fisheries.noaa.gov/podcast/saving-pacific-leatherback-sea-turtle",
+   "https://www.nationalgeographic.com/related/62dbe5c9-4105-3c94-8f73-9877bccced37/leatherback-sea-turtle"
+  ]
+ },
+ "_writer": "opencode"
+}
