@@ -1,5 +1,5 @@
 {
- "current": "shiveluch-hides-under-its-own-smoke-a3",
+ "current": "nasa-veggie-space-lettuce-story-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1288,6 +1288,25 @@
     "safe_zone": 10
    },
    "run_id": "46127482189"
+  },
+  "nasa-veggie-space-lettuce-story-a3": {
+   "title": "NASA Grew Lettuce in Space \u2014 And Astronauts Ate It",
+   "base": "nasa-veggie-space-lettuce-story-a3",
+   "status": "draft",
+   "scores": {
+    "hook": 5,
+    "visual_quality": 6,
+    "accuracy": 9,
+    "originality": 4,
+    "policy": 10,
+    "visual_variety": 5,
+    "polish": 5,
+    "hierarchy": 4,
+    "consistency": 2,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "46244299476"
   }
  }
 }

@@ -1,0 +1,295 @@
+{
+ "id": "nasa-veggie-space-lettuce-story-a3",
+ "title": "NASA Grew Lettuce in Space — And Astronauts Ate It",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "format": "story",
+ "series_label": "THE STORY",
+ "theme": "cool",
+ "look": "graphite-ui",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Space food — Wikipedia, https://en.wikipedia.org/wiki/Space_food",
+  "b1": "NASA plant researchers explore deep-space food crops, https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops",
+  "b2": "NASA plant researchers explore deep-space food crops, https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops",
+  "b3": "NASA plant researchers explore deep-space food crops, https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops",
+  "b4": "Space food — Wikipedia, https://en.wikipedia.org/wiki/Space_food",
+  "b5": "Space food — Wikipedia, https://en.wikipedia.org/wiki/Space_food",
+  "b6": "NASA NTRS 20160001418, https://ntrs.nasa.gov/api/citations/20160001418/downloads/20160001418.pdf",
+  "b7": "NASA plant researchers explore deep-space food crops, https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops",
+  "outro": "NASA plant researchers explore deep-space food crops, https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops",
+  "wiki": "https://en.wikipedia.org/wiki/Space_food",
+  "ref1": "https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops",
+  "ref2": "https://ntrs.nasa.gov/api/citations/20160001418/downloads/20160001418.pdf"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "ISS lettuce Veggie",
+   "footage": "lettuce growing timelapse",
+   "prompt": "Photoreal cinematic 9:16 documentary image: a small plant growth chamber aboard a space station, leafy red romaine lettuce plants glowing under soft purple-red grow lights inside a white padded module, dark equipment-filled background, natural practical light, no people, no text",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Astronauts grew red romaine lettuce in NASA's Veggie system — and ate it.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "story",
+     "at": "Astronauts"
+    },
+    {
+     "t": "title",
+     "html": "NASA's *Veggie* system",
+     "at": "Veggie"
+    },
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Astronauts grew *lettuce* in space",
+      "split": "word",
+      "accent": "green"
+     },
+     "at": "lettuce",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "lettuce",
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "Veggie plant growth chamber",
+   "prompt": "Photoreal cinematic 9:16 image: a compact white plant growth chamber with six lettuce plants under red and blue LED grow light, mounted among cables and panels on a space station wall, documentary look, practical light only, no people, no text",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Veggie's chamber came from Orbitec via a NASA small business program — low power, low mass.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "low power · low mass",
+     "col": "cy",
+     "at": "low"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Kennedy Space Center",
+   "prompt": "Photoreal cinematic 9:16 aerial image: the Kennedy Space Center campus in Florida at golden hour, flat green landscape, industrial buildings and distant launch facilities, documentary aerial look, natural light, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Plant scientist Ray Wheeler, at Kennedy since 1988, helped certify Veggie for orbit.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1988,
+      "prefix": "at Kennedy since",
+      "accent": "blue"
+     },
+     "at": "1988",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "footage": "greenhouse lettuce rows",
+   "img": "s3.jpg",
+   "prompt": "Photoreal cinematic 9:16 image: long rows of green lettuce growing in a modern greenhouse, soft diffused daylight through glass, shallow depth of field, documentary look, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Growing food off Earth takes the same basics: water, light, soil, and nutrients.",
+   "hud": [
+    {
+     "t": "list",
+     "items": [
+      [
+       "💧",
+       "water",
+       ""
+      ],
+      [
+       "💡",
+       "light",
+       ""
+      ],
+      [
+       "🌱",
+       "soil + nutrients",
+       ""
+      ]
+     ],
+     "at": "basics"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 1963 the plan was one formula diet, every nutrient packed in.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "In 1963 the plan was a",
+      "options": "full menu, pill meals, formula diet",
+      "accent": "violet"
+     },
+     "at": "1963",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s4.jpg",
+   "photo": "space food tortillas packets",
+   "prompt": "Photoreal cinematic 9:16 macro image: vacuum-sealed plastic food pouches and a stack of soft tortillas on a metal spacecraft galley tray, cool studio lighting, real materials, documentary look, no people, no text",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Space food is engineered: tortillas replace crumbly bread; some rolls last 18 months.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "18 months shelf life",
+     "col": "ok",
+     "at": "18"
+    }
+   ],
+   "sfx": [
+    [
+     "stamp",
+     "impact",
+     0.7
+    ]
+   ]
+  },
+  {
+   "key": "b6",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Food is a tiny slice of crew mass: 0.62 kilograms, 2.0 percent.",
+   "hud": [
+    {
+     "t": "bars",
+     "items": [
+      [
+       "Hygiene water",
+       26.0,
+       "ir"
+      ],
+      [
+       "Food",
+       0.62,
+       "cy"
+      ]
+     ],
+     "unit": "kg/day",
+     "stagger": true,
+     "at": "mass"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b7",
+   "footage": "Mars surface",
+   "img": "s5.jpg",
+   "prompt": "Photoreal cinematic 9:16 image: rust-red rocky Martian desert plain under a hazy butterscotch sky, scattered stones and distant ridges, documentary landscape look, natural light, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Now NASA studies potatoes, wheat and soybeans for deep-space missions.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "NASA studies crops for deep space",
+      "keyword": "crops",
+      "note": "potatoes · wheat · soybeans",
+      "style": "circle",
+      "accent": "green"
+     },
+     "at": "NASA",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "One harvest closed the loop: grow it, eat it, repeat. Follow for more.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "grow it · *eat it* · repeat",
+     "at": "grow"
+    },
+    {
+     "t": "sub",
+     "html": "Follow <b>AGENT SHIFT</b> for more stories",
+     "at": "Follow"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Space food",
+  "url": "https://en.wikipedia.org/wiki/Space_food",
+  "text": "Space food is a type of food product created and processed for consumption by astronauts during missions to outer space. Such food has specific requirements to provide a balanced diet and adequate nutrition for individuals working in space while being easy and safe to store, prepare and consume in the equipment-filled weightless environments of crewed spacecraft. Space food is commonly freeze-dried to minimize weight and ensure long shelf life. Before eating, it is rehydrated. Unmodified food, such as items of spirulina, fruit, and even a sandwich, have been brought into space. Packaging varies, including tubes, cans, and sealed plastic packages. In recent years, space food has been used by various nations engaging in space programs as a way to share and show off their cultural identity and facilitate intercultural communication. Although astronauts consume a wide variety of foods and beverages in space, the initial idea from The Man in Space Committee of the Space Science Board in 1963 was to supply astronauts with a formula diet that would provide all the needed vitamins and nutrients. == Types ==\n\nThere are several classifications of space food, as follows:\n\nBeverages (B)\nFreeze dried drink mixes (coffee or tea) or flavored drinks (lemonade or orange drink) are provided in vacuum-sealed beverage pouches. Coffee and tea may have powdered cream and/or sugar added depending on personal taste preferences. Empty beverage retort pouches are provided for drinking water. Fresh Foods (FF)\nFresh fruits, vegetables, and tortillas delivered by resupply missions. These foods spoil quickly and need to be eaten within the first two days of the package's arrival to the ISS to prevent spoilage. These foods are provided as psychological support for astronauts who may not return home for extended periods of time. Irradiated (I) Meat\nBeef steak that is sterilized with ionizing radiation to keep the food from spoiling. NASA has dispensation from the U.S. Food and Drug Administration (FDA) to use this type of food sterilization. Intermediate Moisture (IM)\nFoods that have some moisture but not enough to cause immediate spoilage. Examples include sausage and beef jerky. Natural Form (NF)\nCommercially available, shelf-stable foods, such as nuts, cookies, and granola bars, that are ready to eat. Rehydratable (R) Foods\nFoods that have been dehydrated by various technologies (such as drying with heat, osmotic drying, and freeze drying) and allowed to rehydrate in hot water prior to consumption. Reducing the water content reduces the ability of microorganisms to thrive. Thermostabilized (T)\nAlso known as the retort process, this process heats foods to destroy pathogens, microorganisms, and enzymes that may cause spoilage. Extended shelf-life bread products\nScones, waffles, and rolls specially formulated to have a shelf life of up to 18 months. More common staples and condiments do not have a classification and are known simply by the item name. == Processing ==\nDesigning food for consumption in space is an often difficult process. Foods must meet a number of criteria to be considered fit for space. Food must be physiologically appropriate, in that it must be nutritious, easily digestible, and palatable. Secondly, the food must be engineered for consumption in a zero-gravity environment. As such, the food must be light, well packaged, fast to serve, and require minimal cleaning up. Finally, foods require a minimum of energy expenditure throughout their use; they must store well, open easily, and leave little waste behind (foods that tend to leave crumbs, for example, are ill-suited for space). Tortillas are a practical alternative to bread in space because they do not create crumbs in microgravity. Carbonated drinks have been tried in space but are not favored due to changes in belching caused by microgravity. Without gravity to separate the liquid and gas in the stomach, burping results in a kind of vomiting called \"wet burping\". Coca-Cola and Pepsi were first carried on STS-51-F in 1985. Coca-Cola has flown on subsequent missions in a specially designed dispenser that utilizes BioServe Space Technologies hardware used for biochemical experiments. Space Station Mir carried cans of Pepsi in 1996. Beer has also been developed that counteracts the reduction of taste and smell reception in space and reduces the possibility of wet burps in microgravity. A parabolic flight experiment using Vostok, a specially-produced stout by Four Pines, validated that the reduced carbonation recipe met the criteria intended for space. Barley harvested from crops grown for several generations in space has also been brought back to Earth to produce beer.\n\nSOURCE nasa.gov (https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops):\nNASA plant physiologist Ray Wheeler, Ph.D., and fictional astronaut Mark Watney from the movie “The Martian” have something in common — they are both botanists. But that’s where the similarities end. While Watney is a movie character who gets stranded on Mars, Wheeler is the lead for Advanced Life Support Research activities in the Exploration Research and Technology Program at Kennedy Space Center, working on *real* plant research. *“The Martian* movie and book conveyed a lot of issues regarding growing food and surviving on a planet far from the Earth,” Wheeler said. “It’s brought plants back into the equation.” As NASA prepares the Space Launch System rocket and Orion spacecraft for Exploration Mission-1, it’s also turning its attention to exploring the possibilities of food crops grown in controlled environments for long-duration missions to deep-space destinations such as Mars. Wheeler and his colleagues, including plant scientists, have been studying ways to grow safe, fresh food crops efficiently off the Earth. Most recently, astronauts on the International Space Station harvested and ate a variety of red romaine lettuce that they activated and grew in a plant growth system called Veggie. Wheeler, who has worked at Kennedy since 1988, was among the plant scientists and collaborators who helped get the Veggie unit tested and certified for use on the space station. The plant chamber, developed by Orbitec through a NASA Small Business Innovative Research Program, passed safety reviews and met low power usage and low mass requirements for use on the space station. Aside from the chamber, the essentials needed for growing food crops, whether on the Earth or another planet, such as Mars, are water, light and soil, along with some kind of nutrients to help them grow. **Potato Crop Studies** What kind of crops could be grown in space or on another planet? Potatoes, sweet potatoes, wheat and soybeans would all be good according to Wheeler because they provide a lot of carbohydrates, and soybeans are a good source of protein. Also, potatoes are tubers, which means they store their edible biomass in underground structures. Wheeler said potatoes could produce twice t\n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/api/citations/20160001418/downloads/20160001418.pdf):\nSpace Agriculture: Role of NASA’s Kennedy Space Center Dr. Gary Stutte1, LaShelle Spencer1 and Dr. Raymond Wheeler2 1ESC/Sustainable Systems Group 2 NASA Surface Systems Office NASA’s John F. Kennedy Space Center Kennedy Space Center, Florida International Congress on Controlled Environment Agriculture Panama City, Panama 20-22 May, 2015 Biomass Production Chamber LED Technology Space Flight Results Future Developments Hanger L: Kennedy Space Center, FL CELSS Breadboard Project, Life Science Service Contract, Kennedy Space Center, Florida Motts Trading Card, 1950 Bioregenerative Life Support Human Life Support Requirements for Long Duration Space Missions Inputs Daily (% total Rqmt. mass) Oxygen 0.83 kg 2.7% Food 0.62 kg 2.0% Water 3.56 kg 11.4% (drink and food prep.) Water 26.0 kg 83.9% (hygiene, flush laundry, dishes) TOTAL 31.0 kg Outputs Daily (% total mass) Carbon 1.00 kg 3.2% dioxide Metabolic 0.11 kg 0.35% solids Water 29.95 kg 96.5% (metabolic / urine 12.3%) (hygiene / flush 24.7%) (laundry / dish 55.7%) (latent 3.6%) TOTAL 31.0 kg Source: NASA SPP 30262 Space Station ECLSS Architectural Control Document Food assumed to be dry except for chemically-bound water. Biomass Production Chamber (BPC) Breadboard Scale Ground Testing Cylindrical chamber (7.5 M x 3.7 M) with internal volume of ~113 m3. Four crop growing areas with ~ 5 M2 growing area (20 M2 total). Recycling of water between NDS and HCS. Leakage of ~ 5-10% per day allowed tracking of CO2, water, and VOC usage/accumulation. Four Vertically Stacked Shelves (5 m2 each) View Looking Down (Soybeans) View Looking Up (Wheat) Lettuce (Lactuca sativa) cv. Waldmann’s Green Typical Growth Cycle 28 days Exceeded all commercial yield models Tomato (Lycopersicon esculentum) cv. Riemann Philipp Typical Growth Cycle 90-100 days Achieved over 50% harvest index on dry mass basis Potato (Solanum tuberosum) cvs. Norland and Denali Typical Growing Cycle 90 – 105 days 2X world record field yields in 2/3 the time Sustainable potato production over 418 days: Gas exchange 0 5 10 15 20 25 30 35 40 45 50 0 70 140 210 280 350 420 Day after Planting Anet (umol m-2 s-1) Calculated Observed 25% harvested every 26 Days Summary o",
+  "extra_sources": [
+   "https://www.nasa.gov/science-research/nasa-plant-researchers-explore-question-of-deep-space-food-crops",
+   "https://ntrs.nasa.gov/api/citations/20160001418/downloads/20160001418.pdf"
+  ]
+ },
+ "_writer": "opencode"
+}
