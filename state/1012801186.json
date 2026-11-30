@@ -1,5 +1,5 @@
 {
- "current": "narwhal-tusk-timeline-a2",
+ "current": "dragon-ball-deep-sea-worm-scale-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1345,6 +1345,25 @@
     "safe_zone": 10
    },
    "run_id": "46420405356"
+  },
+  "dragon-ball-deep-sea-worm-scale-a3": {
+   "title": "The 'Dragon Ball' Inside a Deep-Sea Worm",
+   "base": "dragon-ball-deep-sea-worm-scale-a3",
+   "status": "approved",
+   "scores": {
+    "hook": 7,
+    "visual_quality": 7,
+    "accuracy": 9,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 5,
+    "polish": 6,
+    "hierarchy": 7,
+    "consistency": 8,
+    "payoff": 7,
+    "safe_zone": 10
+   },
+   "run_id": "46451609108"
   }
  }
 }

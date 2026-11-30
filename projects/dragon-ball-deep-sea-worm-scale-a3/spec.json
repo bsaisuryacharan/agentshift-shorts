@@ -1,0 +1,307 @@
+{
+ "id": "dragon-ball-deep-sea-worm-scale-a3",
+ "title": "The 'Dragon Ball' Inside a Deep-Sea Worm",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "format": "scale",
+ "series_label": "SCALE",
+ "theme": "cool",
+ "look": "graphite-ui",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Osedax - Wikipedia, https://en.wikipedia.org/wiki/Osedax",
+  "b1": "Osedax - Wikipedia, https://en.wikipedia.org/wiki/Osedax",
+  "b2": "Osedax - Wikipedia, https://en.wikipedia.org/wiki/Osedax",
+  "b3": "Osedax - Wikipedia, https://en.wikipedia.org/wiki/Osedax",
+  "b4": "Osedax - Wikipedia, https://en.wikipedia.org/wiki/Osedax",
+  "b5": "Osedax - Wikipedia, https://en.wikipedia.org/wiki/Osedax",
+  "b6": "The Giant Squid: Dragon of the Deep - Smithsonian Magazine, https://www.smithsonianmag.com/science-nature/the-giant-squid-dragon-of-the-deep-18784038",
+  "outro": "Osedax - Wikipedia, https://en.wikipedia.org/wiki/Osedax",
+  "wiki": "https://en.wikipedia.org/wiki/Osedax",
+  "ref1": "https://www.smithsonianmag.com/science-nature/the-giant-squid-dragon-of-the-deep-18784038",
+  "ref2": "https://sanctuaries.noaa.gov/media/mag/5/creatures-of-a-whale-fall-poster-noaa-onms.pdf",
+  "ref3": "https://www.livescience.com/weirdest-sea-creature-discovered",
+  "ref4": "https://repository.library.noaa.gov/view/noaa/52349/noaa_52349_DS1.pdf",
+  "ref5": "https://www.nature.com/articles/ismej2013201"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "osedax worm",
+   "prompt": "Photoreal cinematic 9:16 documentary macro of a deep-sea bone-eating worm with feathery red plumes rooted in a pale whale bone on the dark seafloor, cold blue ROV lighting, marine snow drifting, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A worm 2,893 meters down eats whale bones — and her mate is microscopic.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how big?",
+     "at": "worm"
+    },
+    {
+     "t": "title",
+     "html": "*2,893 m* down, bone eater",
+     "at": "bones"
+    },
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "She eats *whale bones*",
+      "split": "word",
+      "accent": "green"
+     },
+     "at": "eats",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "down",
+     "impact",
+     0.7
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "The scale: a female Osedax is more than 20,000 times larger than a male.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 20000,
+      "suffix": "x larger",
+      "accent": "green",
+      "glow": true
+     },
+     "at": "20,000",
+     "dur": 2.5
+    },
+    {
+     "t": "label",
+     "text": "female vs male",
+     "at": "female"
+    }
+   ],
+   "sfx": [
+    [
+     "20,000",
+     "pop",
+     0.6
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Males stay microscopic and live inside her trunk — up to 600 at once, feeding on stored yolk.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "600 males",
+     "col": "am",
+     "count": true,
+     "at": "600"
+    },
+    {
+     "t": "chip",
+     "text": "inside her trunk",
+     "col": "cy",
+     "at": "trunk"
+    }
+   ],
+   "sfx": [
+    [
+     "600",
+     "ding",
+     0.5
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "whale fall",
+   "prompt": "Photoreal cinematic 9:16 wide documentary shot of a whale skeleton resting on the dark deep-sea floor, pale bones half-buried in sediment, faint cold submersible light, drifting particles, no people, no text",
+   "focal": [
+    0.5,
+    0.55
+   ],
+   "say": "No mouth, no gut, no anus. Her roots secrete acid that dissolves bone for symbiotic bacteria.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Her roots secrete acid",
+      "keyword": "acid",
+      "note": "no teeth",
+      "style": "underline",
+      "accent": "green"
+     },
+     "at": "acid",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "ROV Tiburon",
+   "prompt": "Photoreal cinematic 9:16 documentary shot of a deep-sea robotic submersible vehicle descending through dark blue water above a canyon wall, cold work lights, tether cable visible, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "MBARI found them in February 2002 on a gray whale in Monterey Canyon, using ROV Tiburon.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "2002",
+     "col": "cy",
+     "at": "2002"
+    },
+    {
+     "t": "tape",
+     "text": "Monterey Canyon",
+     "col": "am",
+     "at": "Monterey"
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Her borings make the bone more complex — so other tiny animals can move in.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "acid borings",
+       "new habitat"
+      ],
+      [
+       "new habitat",
+       "more life"
+      ]
+     ],
+     "at": "complex"
+    },
+    {
+     "t": "kinetic",
+     "text": "a *neighborhood* in bone",
+     "at": "animals"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "photo": "giant squid",
+   "prompt": "Photoreal cinematic 9:16 archival-style documentary image of a giant squid specimen displayed in a museum hall behind glass, dim natural light, deep blue grading, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "For 150 years, the deep meant monsters. The real wonder is a bone-eating worm.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Sailors saw",
+      "options": "sea serpents, dragons, monsters",
+      "accent": "violet"
+     },
+     "at": "monsters",
+     "dur": 2.5
+    },
+    {
+     "t": "chip",
+     "text": "150 years of myth",
+     "col": "ir",
+     "at": "150"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That's the dragon ball: one female, 600 males inside, 2,893 meters down. Follow for more scale.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "600 males inside",
+     "col": "am",
+     "at": "600"
+    },
+    {
+     "t": "toast",
+     "title": "FOLLOW",
+     "sub": "for more scale",
+     "icon": "arrow",
+     "at": "Follow"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "whoosh",
+     0.5
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Osedax",
+  "url": "https://en.wikipedia.org/wiki/Osedax",
+  "text": "Osedax is a genus of siboglinid polychaetes, commonly called snot worms, bone-eating worms, or zombie worms. Osedax is Latin for 'bone devourer', derived from the worms' unique ecological niche of bone-boring. Osedax settle on a bone, then secrete an acid through specialized root tissues to dissolve the bone's external layers in order to access the lipids within. Osedax act as ecosystem engineers, enhancing the biodiversity of bones they inhabit by increasing their structural complexity, allowing microfauna to inhabit otherwise inaccessible regions of the internal bone. Scientists from the Monterey Bay Aquarium Research Institute using the submarine ROV Tiburon first discovered the genus in Monterey Bay, California, in February 2002. The worms were found living on the bones of a decaying gray whale in the Monterey Canyon, at a depth of 2,893 m (9,491 ft). == Anatomy and physiology ==\nLike other siboglinids, Osedax lacks a mouth, gut, or anus, and instead depends on colonies of endosymbiont microbes housed inside a trophosome for nutrition. Unlike other siboglinids, however, this trophosome takes the form of a vascularized root system which penetrates bone. These microbes, of the order Oceanospirillales, produce enzymes which hydrolyze collagen from bones, yielding nutrition to the worms. Osedax exhibit very drastic sexual dimorphism, with females being >20,000 times larger than males. Males are paedomorphic and microscopic, inhabiting a section of the females' trunk where they produce sperm from yolk reserves. === Digestive system ===\nOsedax rely on symbiotic species of bacteria that aid in the digestion of whale proteins and lipids and release nutrients that the worms can absorb. Osedax have colorful feathery plumes that also act as gills and unusual root-like structures that absorb nutrients. The Osedax secrete acid (rather than rely on teeth) to bore into bone to access the nutrients. High concentrations of carbonic anhydrase are found in the roots of Osedax. This serves as evidence of a common bioerosion mechanism in which secreted acid is produced by aerobic respiration. This process works with a demineralization mechanism in which oxygen is carried from seawater to the roots and HCO−3  is secreted into the seawater. The epidermis also plays key roles in bone deterioration and nutrient uptake. This process of bone deterioration occurs through a symbiotic relationship with an endosymbiotic bacteria. The cells in the epidermis of the Osedax root region are responsible for the secretion of digestive enzymes. The epidermis also has an expanded microvillus border which increases the surface area. Through the use of X-ray CT technology, scans showed that borings made by Osedax mucofloris were hemi-ellipsoidal in shape. Boring depths varied depending on which bone was colonized by the O. mucofloris. Deeper borings were found in radius bone compared to the ulna and vertebrae. Osedax roots are covered by a mucus sheath that helps protect the worm's trunk. Some studies support the theory that this sheath plays a role in dissolving the bone. This sheath could also play an important role in reducing the damage to Osedax skin by absorbing harmful acid. Another potential function of the mucus sheath is that it could inhibit the breakdown of the worm's bone matrix. This is significant because the bone matrix is integral in maintaining the worm's position while in direct contact with a bone. === Symbiosis ===\nSymbionts are the primary providers of nutrition for Osedax. However, these symbionts also possess genes, secretion systems, and toxins that disrupt the Osedax membrane and facilitate recurrent infections of adult Osedax through the root tips. There is ongoing debate in the literature over whether the symbiosis in Osedax roots is commensal or mutualistic. The symbiotic relationship between Osedax and its accompanying bacteria may be transferred either via vertical or horizontal transmission. Osedax species use collagen, which is the primary organic component in bone. Collagen is degraded using a family of endopeptidases called matrix metalloproteinases (MMPs), which facilitates nutrient absorption by the Osedax. The roots of the Osedax express high amounts of V-ATPase and carbonic anhydrase enzymes, which allows the Osedax to dissolve and absorb collagen and lipids. Once dissolved, the nutrients are either used by the Osedax, or transported to the symbionts for further catabolism. As the endosymbionts lack secreted M9 peptidase, they rely on the Osedax worm to source extracellular collagen. The symbionts in the Oceanospirillales order have then been observed to further process the collagen using collagenolytic enzymes.\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/science-nature/the-giant-squid-dragon-of-the-deep-18784038):\n# The Giant Squid: Dragon of the Deep Skip to main content ![Image 1: Smithsonian Magazine white logo](https://www.smithsonianmag.com/) SearchShopNewslettersRenewGive a GiftSubscribeMembership i SubscribeGive a GiftRenew Sections * Smart News * History * Science * Innovation * Arts & Culture * Travel * At the Smithsonian More from Smithsonian magazine * Newsletters * Photo Contest * Podcast * Videos Our Partners * Smithsonian Store * Smithsonian Journeys Subscribe to Smithsonian magazine and get a FREE tote. # The Giant Squid: Dragon of the Deep ## After over 150 years since it was first sighted by the HMS Daedalus, the mysterious creature still eludes scientists /https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/accounts/headshot/RileyBlack.png) Riley Black | Science Correspondent June 21, 2011 Share Copy linkEmailSMSFacebookXRedditLinkedInBlueskyPrint Add as preferred source _Architeuthis dux_, better known as the giant squid, is likely the inspiration for the legendary kraken. The Granger Collection, New York There are few monsters left in the world. As our species has explored and settled the planet, the far-flung areas marked “Here Be Dragons” have been charted, and toothy terrors once thought to populate the globe have turned out to be imaginary or merely unfamiliar animals. Yet some elusive creatures have retained their monstrous reputation. Foremost among them is _Architeuthis dux_—the giant squid. The creature—likely the inspiration for the legendary kraken—has been said to have terrorized sailors since antiquity, but its existence has been widely accepted for only about 150 years. Before that, giant squid were identified as sea monsters or viewed as a fanciful part of maritime lore, as in the case of a strange encounter shortly before scientists realized just what was swimming through the ocean deep. At about 5:00 in the afternoon on August 6, 1848, Capt. Peter M’Quhae was guiding the HMS _Daedalus_ through the waters between the Cape of Good Hope and the island of St. Helena off the African coast when the crew spotted what they described as a gigantic sea serpent. The beast was unlike anything the sailors had seen before. News of the encounter hi\n\nSOURCE sanctuaries.noaa.gov (https://sanctuaries.noaa.gov/media/mag/5/creatures-of-a-whale-fall-poster-noaa-onms.pdf):\nHagfish Scientific Name: Eptatretus spp. & Myxini spp. Depth Range: ....................... 52–3,937 feet Hagfish are jawless, but have two rows of pointed teeth that are used to bore a tunnel through flesh, allowing them to consume their meal from the inside out. Hagfish also have an excellent sense of smell and touch via whiskers, or barbels, around their mouth. FUN FACT: Hagfish have slime glands on the sides of their bodies, which secrete a mucous used to deter predators. Ampharetid Worms Family:............................Ampharetidae Distribution:........................ Worldwide Ampharetid worms are a type of polychaete worm, a segmented worm with spines, or bristles, along their sides. These segmented worms live in a tube-like structure and can be found widespread in the sediments surrounding a whale fall. FUN FACT: The tubes the worms live in are commonly made of sand grains and are open on both ends. Giant Isopod Scientific Name: ............. Bathynomus giganteus Size:............................. 7.5-14.2 inches Depth Range: ...............550-7,020 feet Giant isopods are relatives of crabs and lobsters. They have two sets of antennae, one for chemical sensing (food) and one for tactile sensing. They have a slow metabolism and don’t move much unless they detect a meal or predator nearby. FUN FACT: Their large size, called gigantism, may be an adaptation to extreme pressure in the deep ocean. Osedax worm Scientific Name: ............ Osedax spp. Range: .............................. Worldwide Bone-eating Osedax worms are a translucent pink or white. The female worms secrete an acid that dissolves the bones and metabolize the lipids of the whale. Male Osedax worms are much smaller ­ — up to 600 male worms can live within the gelatinous tubes surrounding a females’ trunk. FUN FACT: Osedax worms do not have a digestive system, and instead use symbiotic bacteria to aid in digesting the whale bones. Sea Pig Scientific Name: . Scotoplanes globosa Size:.....................................3-8 inches Depth Range: ...... 3,300–19,500 feet Sea pigs, also known as sea cucumbers, are common offshore in Monterey Bay. These animals crawl slowly along the seafloor \n\nSOURCE livescience.com (https://www.livescience.com/weirdest-sea-creature-discovered):\n# What's the weirdest sea creature ever discovered? In coral reefs and at deep-sea vents; at midocean ridges and in the dark, cold depths, animals have evolved some truly bizarre bodies and habits in order to survive. **Related:** **10 weird creatures found in the deep sea in 2021**. ## Coral reef creatures. Coral itself is pretty weird; after all, reefs are built by coral polyps, relatives of jellyfish that extract calcium carbonate from the water to construct protective homes shaped like brains, fans and plants. Even weirder, most coral polyps wouldn't survive without a symbiotic relationship with an alga called zooxanthella, which lives inside polyps and provides energy via photosynthesis in return for shelter and carbon dioxide. The animal-built habitat of a reef, in turn, shelters other strange creatures. Take the rose-veiled fairy wrasse (*Cirrhilabrus finifenmaa*), which lives in deep, poorly lit reefs called \"twilight reefs.\" These fish look like something a 6-year-old with access to the 64-crayon Crayola box might dream up: Their bodies are a rainbow of pink, orange, purple and blue. Sacoglossan translates to \"sap-sucking,\" said Jeanette Davis, a marine microbiologist, science communicator and author of the children's book \"Jada's Journey Under the Sea\" (Mynd Matters Publishing, 2022). Sacoglossans are more often known as \"solar-powered sea slugs,\" Davis told Live Science. \"People struggle to understand siphonophores at all,\" said Steven Haddock, a marine biologist at the Monterey Bay Aquarium Research Institute who studies these oddities as well as other gelatinous creatures. Haddock told Live Science that his personal favorite siphonophore is *Erenna sirena*, which uses red bioluminescent lures to attract prey. \"Its main distinguishing feature is a face carved into its cephalothorax [fused head and body] that resembles the image of an underworld being,\" Sellanes López told Live Science. Lisa Levin, a biological oceanographer at the Scripps Institution of Oceanography in California, nominated xenophyophores as one of her favorite strange deep-sea creatures. They're found below about 1,300 feet (400 m) well into deep-ocean channels such as the Mariana T\n\nSOURCE repository.library.noaa.gov (https://repository.library.noaa.gov/view/noaa/52349/noaa_52349_DS1.pdf):\n### | Host-Microbial Interactions | Research Article ## A dynamic epibiont community associated with the bone-eating polychaete genusOsedax **Shana K. Goffredi,¹ Balig Panossian,² Camille Brzechffa,¹ Naomi Field,¹ Chad King,³ Giacomo Moggioli,² Greg W. Rouse,⁴ José M.** **Martín-Durán,² Lee M. Henry²** **AUTHOR AFFILIATIONS** See affiliation list on p. 15. **ABSTRACT** *Osedax,* the deep-sea annelid found at sunken whalefalls, is known to host Oceanospirillales bacterial endosymbionts intracellularly in specialized roots, which help it feed exclusively on vertebrate bones. Past studies, however, have also made mention of external bacteria on their trunks. During a 14-yr study, we reveal a dynamic, yet persistent, shift of Campylobacterales integrated into the epidermis of *Osedax*, which change over time as the whale carcass degrades on the sea floor. The Campylobacterales associated with seven species of *Osedax*, which comprise 67% of the bacterial commun ity on the trunk, appear initially dominated by the genus *Arcobacter* (at early time points <24 mo), the *Sulfurospirillum* at intermediate stages (~50 mo), and the *Sulfurimonas* at later stages (>140 mo) of whale carcass decomposition. Metagenome analysis of the epibiont metabolic capabilities suggests potential for a transition from heterotrophy to autotrophy and differences in their capacity to metabolize oxygen, carbon, nitrogen, and sulfur. Compared to free-living relatives, the *Osedax* epibiont genomes were enriched in transposable elements, implicating genetic exchange on the host surface, and contained numerous secretions systems with eukaryotic-like protein (ELP) domains, suggesting a long evolutionary history with these enigmatic, yet widely distributed deep-sea worms. **IMPORTANCE** Symbiotic associations are widespread in nature and we can expect to find them in every type of ecological niche. In the last twenty years, the myriad of functions, interactions and species comprising microbe-host associations has fueled a surge of interest and appreciation for symbiosis. During this 14-year study, we reveal a dynamic population of bacterial epibionts, integrated into the epidermis of 7 species of a \n\nSOURCE nature.com (https://www.nature.com/articles/ismej2013201):\n## Abstract An unusual symbiosis, first observed at ∼3000 m depth in the Monterey Submarine Canyon, involves gutless marine polychaetes of the genus *Osedax* and intracellular endosymbionts belonging to the order Oceanospirillales. Ecologically, these worms and their microbial symbionts have a substantial role in the cycling of carbon from deep-sea whale fall carcasses. Microheterogeneity exists among the *Osedax* symbionts examined so far, and in the present study the genomes of the two dominant symbionts, Rs1 and Rs2, were sequenced. The genomes revealed heterotrophic versatility in carbon, phosphate and iron uptake, strategies for intracellular survival, evidence for an independent existence, and numerous potential virulence capabilities. The presence of specific permeases and peptidases (of glycine, proline and hydroxyproline), and numerous peptide transporters, suggests the use of degraded proteins, likely originating from collagenous bone matter, by the *Osedax* symbionts. 13C tracer experiments confirmed the assimilation of glycine/proline, as well as monosaccharides, by *Osedax*. The Rs1 and Rs2 symbionts are genomically distinct in carbon and sulfur metabolism, respiration, and cell wall composition, among others. Differences between Rs1 and Rs2 and phylogenetic analysis of chemotaxis-related genes within individuals of symbiont Rs1 revealed the influence of the relative age of the whale fall environment and support possible local niche adaptation of ‘free-living’ lifestages. Future genomic examinations of other horizontally-propogated intracellular symbionts will likely enhance our understanding of the contribution of intraspecific symbiont diversity to the ecological diversification of the intact association, as well as the maintenance of host diversity. ### Similar content being viewed by others ## Log in or create a free account to read this content Gain free access to this article, as well as selected content from this journal and more on nature.com or ## References - Actis LA, Fish W, Crosa JH, Kellerman K, Ellenberger SR, Hauser FM *et al* (1986). Characterization of anguibactin, a novel siderophore from *Vibrio anguillarum* 775(pJM1). *J Bacteri",
+  "extra_sources": [
+   "https://www.smithsonianmag.com/science-nature/the-giant-squid-dragon-of-the-deep-18784038",
+   "https://sanctuaries.noaa.gov/media/mag/5/creatures-of-a-whale-fall-poster-noaa-onms.pdf",
+   "https://www.livescience.com/weirdest-sea-creature-discovered",
+   "https://repository.library.noaa.gov/view/noaa/52349/noaa_52349_DS1.pdf",
+   "https://www.nature.com/articles/ismej2013201"
+  ]
+ },
+ "_writer": "opencode"
+}
