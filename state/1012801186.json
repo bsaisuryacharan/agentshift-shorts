@@ -1,5 +1,5 @@
 {
- "current": "leatherback-outgrows-a-car-a2",
+ "current": "narwhal-tusk-timeline-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1326,6 +1326,25 @@
     "safe_zone": 10
    },
    "run_id": "46308653572"
+  },
+  "narwhal-tusk-timeline-a2": {
+   "title": "The Narwhal Tusk: Tooth to 'Unicorn Horn'",
+   "base": "narwhal-tusk-timeline-a2",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 6,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 4,
+    "polish": 6,
+    "hierarchy": 7,
+    "consistency": 6,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "46420405356"
   }
  }
 }
