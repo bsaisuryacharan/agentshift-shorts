@@ -1,5 +1,5 @@
 {
- "current": "dragon-ball-deep-sea-worm-scale-a3",
+ "current": "what-if-moon-looks-14-bigger-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1364,6 +1364,25 @@
     "safe_zone": 10
    },
    "run_id": "46451609108"
+  },
+  "what-if-moon-looks-14-bigger-a2": {
+   "title": "What If the Moon Looked 14% Bigger Tonight?",
+   "base": "what-if-moon-looks-14-bigger-a2",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 6,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 10,
+    "safe_zone": 10
+   },
+   "run_id": "46565201491"
   }
  }
 }

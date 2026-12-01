@@ -1,0 +1,251 @@
+{
+ "id": "what-if-moon-looks-14-bigger-a2",
+ "title": "What If the Moon Looked 14% Bigger Tonight?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "WHAT IF",
+ "format": "what_if",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "b1": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "b2": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "b3": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "b4": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "b5": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "b6": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "outro": "Supermoon - Wikipedia, https://en.wikipedia.org/wiki/Supermoon",
+  "wiki": "https://en.wikipedia.org/wiki/Supermoon",
+  "ref1": "https://www.space.com/supermoon-what-is-it-2026",
+  "ref2": "https://www.livescience.com/space/the-moon/beaver-supermoon-the-biggest-brightest-full-moon-of-the-year-is-about-to-rise",
+  "ref3": "https://science.nasa.gov/moon/supermoons",
+  "ref4": "https://www.bbc.com/weather/articles/cj97v84gyw0o"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "supermoon moonrise",
+   "footage": "supermoon moonrise",
+   "prompt": "Photoreal cinematic 9:16 vertical night wide shot: a huge crisp full Moon rising over a dark calm ocean horizon, faint cloud wisps crossing the lunar disk, moonlight reflecting on gentle waves, cool blue midnight grade, documentary astrophotography, no people, no text",
+   "focal": [
+    0.5,
+    0.35
+   ],
+   "say": "Tonight, the Moon appears 14% bigger. What happens next?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "what if?",
+     "at": "Tonight"
+    },
+    {
+     "t": "title",
+     "html": "Moon *Looks 14% Bigger*",
+     "at": "bigger"
+    }
+   ],
+   "sfx": [
+    [
+     "bigger",
+     "impact",
+     0.8
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "full moon",
+   "footage": "full moon timelapse",
+   "prompt": "Photoreal cinematic 9:16 vertical telephoto shot: a detailed full Moon filling the frame against a pure black night sky, sharp craters and dark maria clearly resolved, cool blue-grey grade, high-detail documentary astrophotography, no people, no text",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "This is a supermoon: a full Moon at perigee, the closest point of its orbit.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "A full Moon at perigee",
+      "keyword": "perigee",
+      "note": "closest point to Earth",
+      "style": "circle"
+     },
+     "at": "perigee",
+     "dur": 2.5,
+     "accent": "blue"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "say": "That close, it appears 14% larger in diameter than at apogee.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 14,
+      "suffix": "%"
+     },
+     "at": "appears",
+     "dur": 2.5,
+     "accent": "blue"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s2.jpg",
+   "photo": "supermoon 2016",
+   "prompt": "Photoreal cinematic 9:16 vertical shot: an oversized full Moon hanging low above a dark city skyline silhouette, telephoto compression making the Moon look huge, deep blue night grade, documentary astrophotography, no people, no text",
+   "focal": [
+    0.5,
+    0.3
+   ],
+   "say": "November 2016 delivered the closest full supermoon since 1948. The next record? 2034.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Closest full supermoon since 1948"
+     },
+     "at": "closest",
+     "dur": 2.5,
+     "accent": "blue"
+    }
+   ],
+   "sfx": [
+    [
+     "1948",
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "king tide waves",
+   "footage": "ocean waves night",
+   "prompt": "Photoreal cinematic 9:16 vertical shot: dark ocean waves rolling onto a sandy beach at night under bright moonlight, lines of white foam, wet sand reflecting the sky, cool blue documentary grade, no people, no text",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "Tides feel it: perigean spring tides run somewhat stronger, and erosion during high waves can be more severe.",
+   "hud": [
+    {
+     "t": "tape",
+     "text": "PERIGEAN SPRING TIDES",
+     "col": "cy",
+     "at": "tides"
+    }
+   ],
+   "sfx": [
+    [
+     "stronger",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "say": "Claims that supermoons trigger earthquakes or eruptions? Refuted by scientists.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Supermoon disasters:",
+      "options": "claimed, tested, refuted"
+     },
+     "at": "Refuted",
+     "dur": 2.5,
+     "accent": "violet"
+    }
+   ],
+   "sfx": [
+    [
+     "Refuted",
+     "impact",
+     0.8
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "graphic": true,
+   "say": "And the name itself? Coined by an astrologer in 1979. Scientists prefer perigee syzygy.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "COINED BY AN ASTROLOGER",
+     "col": "am",
+     "at": "astrologer"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "photo": "supermoon moonrise",
+   "focal": [
+    0.5,
+    0.35
+   ],
+   "say": "So look up tonight: a real supermoon, not a disaster movie. Follow for more.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "Look up *tonight*",
+     "at": "tonight"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "pop",
+     0.6
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "what_if",
+  "why": "topic fit",
+  "lemo_style": [
+   "Sci-fi Hologram HUD",
+   "Isometric Infographic",
+   "Sports Telestrator"
+  ]
+ },
+ "_facts": {
+  "title": "Supermoon",
+  "url": "https://en.wikipedia.org/wiki/Supermoon",
+  "text": "A supermoon is a full moon or a new moon that nearly coincides with perigee—the closest that the Moon comes to the Earth in its orbit—resulting in a slightly larger-than-usual apparent size of the lunar disk as viewed from Earth.‍ The technical name is a perigee syzygy (of the Earth–Moon–Sun system) or a full (or new) Moon around perigee.‍ Because the term supermoon is astrological in origin, it has no precise astronomical definition.‍\nThe association of the Moon with both oceanic and crustal tides has led to claims that the supermoon phenomenon may be associated with increased risk of events like earthquakes and volcanic eruptions, but no such link has been found.‍\nThe opposite phenomenon, an apogee syzygy or a full (or new) Moon around apogee, has been called a micromoon.‍\n\n\n== Definitions ==\nThe name supermoon was coined by astrologer Richard Nolle in 1979, in Dell Horoscope magazine arbitrarily defined as:\n\n... a new or full moon which occurs with the Moon at or near (within 90% of) its closest approach to Earth in a given orbit (perigee). In short, Earth, Moon and Sun are all in a line, with Moon in its nearest approach to Earth. He came up with the name while reading Strategic Role Of Perigean Spring Tides in Nautical History and Coastal Flooding, published in 1976 by Fergus Wood, a hydrologist with NOAA.‍‍ Nolle explained in 2011 that he based calculations on 90% of the difference in lunar apsis extremes for the solar year. In other words, a full or new moon is considered a supermoon if  lds≤ldp+0.1∗(lda−ldp), where lds is the lunar distance at syzygy, lda is the lunar distance at the greatest apogee of the year, and ldp is the lunar distance at the smallest perigee of the year.‍‍\nIn practice, there is no official or even consistent definition of how near perigee the full Moon must occur to receive the supermoon label, and new moons rarely receive a supermoon label. Different sources give different definitions.‍‍\nThe term perigee-syzygy or perigee full/new moon is preferred in the scientific community.‍ Perigee is the point at which the Moon is closest in its orbit to the Earth, and syzygy is when the Earth, the Moon and the Sun are aligned, which happens at every full or new moon. Astro­physicist Fred Espenak uses Nolle's definition but preferring the label of full Moon at perigee, and using the apogee and perigee nearest in time rather than the greatest and least of the year.‍ Wood used the definition of a full or new moon occurring within 24 hours of perigee and also used the label perigee-syzygy.‍\nWood also coined the less-used term proxigee where perigee and the full or new moon are separated by 10 hours or less.‍\nNolle has also added the concept of extreme supermoon in 2000 describing the concept as any new or full moons that are at \"100% or greater of the mean perigee\".‍\n\n\n== Occurrence ==\nOf the possible 12 or 13 full (or new) moons each year, usually three or four may be classified as supermoons, as commonly defined. The full moon occurred Thursday December 4, 2025 at 3:14 PST, following an occurrence on November 5, 2025. Due to the event occurring in December it is usually called the \"cold moon\". The full moon rises on the 4th and 5th of December, Thursday and Friday Evening. The supermoon of November 14, 2016, was the closest full occurrence since January 26, 1948, and will not be surpassed until November 25, 2034.‍\nThe closest full supermoon of the 21st century will occur on December 6, 2052.‍\n\nThe oscillating nature of the distance to the full or new moon is due to the difference between the synodic month‍ and anomalistic months.‍‍ The period of this oscillation is about 14 synodic months, which is close to 15 anomalistic months. Thus every 14 lunations there is a full moon nearest to perigee. Occasionally, a supermoon coincides with a total lunar eclipse. The most recent occurrence of this by any definition was in May 2022, and the next occurrence will be in October 2033.‍\nIn the Islamic calendar (a lunar calendar), the occurrence of full supermoons follows a seven-year cycle. In the first year, the full moon is near perigee in month 1 or 2, the next year in month 3 or 4, and so on. In the seventh year of the cycle the full moons are never very near to perigee. Approximately every 20 years the occurrences move to one month earlier. As of Gregorian year 2025 such a transition is occurring, so full supermoons occur twice in succession. For example in Hijri year 1446, they occur both in month 3 (Rabīʿ al-ʾAwwal, on September 18, 2024) and in month 4 (Rabīʿ ath-Thānī, on October 17, 2024). == Appearance ==\n\nA full moon at perigee appears roughly 14% larger in diameter than at apogee.‍ Many observers insist that the Moon looks bigger to them. This is likely due to observations shortly after sunset when the Moon appears near the horizon and the Moon illusion is at its most apparent.‍\nWhile the Moon's surface luminance remains the same, because it is closer to the Earth the illuminance is about 30% brighter than at its farthest point, or apogee. This is due to the inverse square law of light, which changes the amount of light received on Earth in inverse proportion to the distance from the Moon. But, the perceived brightness will be the same; the Moon will just be smaller in one's field of view. That change in size is exactly proportional to the change in the amount of light.‍ A supermoon directly overhead could provide up to 0.36 lux.‍\n\n\n== Effects on Earth ==\nClaims that supermoons can cause natural disasters, and the claim of Nolle that supermoons cause \"geophysical stress\", have been refuted by scientists.‍‍‍‍\nDespite lack of scientific evidence, there has been media speculation that natural disasters, such as the 2011 Tōhoku earthquake and tsunami and the 2004 Indian Ocean earthquake and tsunami, are causally linked with the 1–2-week period surrounding a supermoon.‍ The 7.5 magnitude 2016 Kaikōura earthquake in New Zealand also coincided with a supermoon.‍‍\nTehran earthquake on May 8, 2020, also coincided with a supermoon. Scientists have confirmed that the combined effect of the Sun and Moon on the Earth's oceans, the tide,‍ is greatest when the Moon is either new or full.‍ and that during lunar perigee, the tidal force is somewhat stronger,‍ resulting in perigean spring tides. While this increased tidal force is relatively weak‍‍‍ in a global geophysical context, it can induce measurable local effects. For example, research based on 25 years of daily observations on a sandy beach has shown that the larger tidal ranges produced by supermoons, known as king tides, make beach erosion in the upper swash zone more likely.‍ These long-term data indicate that beach morphology fluctuates in cycles related to the supermoon, and that erosion during high waves can be more severe when coincident with a supermoon. == Super Blood Moon ==\n\nTotal lunar eclipses which fall on supermoon and micromoon days are relatively rare. In the 21st century, there are 87 total lunar eclipses, of which 28 are supermoons and 6 are micromoons. Almost all total lunar eclipses in Lunar Saros 129 are micromoon eclipses. The Super Blood Moon is an astronomical event that combines two phenomena: a supermoon and a total lunar eclipse, resulting in a larger, brighter, and reddish-colored Moon. A total lunar eclipse takes place when the Earth aligns between the Sun and the Moon, causing Earth's shadow to fall on the Moon. As the shadow covers the Moon, sunlight passing through Earth's atmosphere scatters, filtering out most blue light and casting a reddish hue on the Moon. This phenomenon is often called a blood moon because of its striking red or orange color. When these two events coincide, the Moon appears both larger and redder than usual, leading to the term Super Blood Moon. This alignment creates a sight that has inspired folklore and intrigue for centuries. Super Blood Moons are relatively infrequent, occurring about once every few years, making them a notable event for astronomers and skywatchers alike. == Annular solar eclipses ==\nAnnular solar eclipses occur when the Moon's apparent diameter is smaller than the Sun's. Almost all annular solar eclipses between 1880 and 2060 in Solar Saros 144 and almost all annular solar eclipses between 1940 and 2120 in Solar Saros 128 are micromoon annular solar eclipses.‍\n\n\n== See also ==\nApsis – Either of two extreme points in a celestial object's orbit\nMoon illusion – Perceived variation in the Moon's size\nSyzygy (astronomy) – Alignment of celestial bodies\nWet moon – Horizontal (bowl appearance) crescent\n\n\n== Notes ==\n\n\n== References ==\n\n\n== External links ==\n\nLunar Apogee/Perigee Calculator at Fourmilab\nRichard Nolle's definition\nRichard Nolle's list of supermoons in the 21st century\nFull Moon at Perigee (Super Moon): 2001 to 2100 by Fred Espenak\nSuper Blue Blood Moon 2018 | Check123 1 Minute Video at the Wayback Machine (archived 2022-03-20)\nSupermoons and Micromoons\nNext Supermoons\n\nSOURCE space.com (https://www.space.com/supermoon-what-is-it-2026):\nJoin - Join our community Expert insights In-depth guides and features Curated newsletters Handpicked inspiration Early Access Preview new releases first Earn badges as you explore Join the conversation Comment and connect Tailored for you Personalised recommendations Get Space+ Access Quick For the quickest way to join, enter your email below. We’ll send a confirmation email and sign you up to Space.com newsletters with the latest inspiration, expert advice and exclusive offers. By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over. FIND OUT ABOUT OUR MAGAZINE Want to subscribe to the magazine? Click the button below to find out more information. Find out more Get Space+ Access Quick Join The Club for quick access. Enter your email below and we'll send confirmation, and sign you up to our newsletter. By submitting your information, you confirm you are aged 16 or over, have read our Privacy Policy and agree to the Terms & Conditions. Geographical rules apply. Welcome to Space+ ! Hi , Your membership journey starts here. Keep exploring and earning more as a member. MY ACCOUNT --- Earn your first badge Start reading to unlock your first badge Keep earning badges Explore ways to get more involved as a member. Space Exploration Latest space missions, discoveries and exploration updates. Explore Astronomy Stargazing tips, cosmic events and expert insights on the universe Explore --- Your membership perks Start exploring exclusive deals, expert advice and more Explore now Never Miss a Discovery Space news, cosmic updates and expert insights straight to your inbox. Choose your newsletters --- Sign Out Jump To: * Supermoon 2026 dates * What causes a supermoon? * Supermoon Q&A with an expert * Astrological origins * Additional information Get the Space.com Newsletter Breaking space news, the latest updates on rocket launches, skywatching events and more! --- By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over. You are now subscribed Your newsletter sign-up was successful --- Want to add more newsletters? --- Join the club Get full access to premium articles, \n\nSOURCE livescience.com (https://www.livescience.com/space/the-moon/beaver-supermoon-the-biggest-brightest-full-moon-of-the-year-is-about-to-rise):\n- Welcome to Live Science club! Hi , Your membership journey starts here. Keep exploring and earning more as a member. MY ACCOUNT --- Earn your first badge Complete any activity to unlock your first badge. Keep earning badges Explore ways to get more involved as a member. Live Science Quizzes Play quick, fun science games Explore Animal facts Learn about the natural world Explore Latest space news Read about discoveries from beyond Earth Explore --- See what you’ve unlocked. Explore your membership benefits. Explore Go beyond the headlines Cancel anytime Start Browsing --- Sign Out - Hi , Keep exploring with your premium access. START BROWSING --- Content * ![Science Spotlight Science Spotlight](https://www.livescience.com/tag/science-spotlight) * ![Book Excerpts Book Excerpts](https://www.livescience.com/tag/book-excerpts) * ![Interviews Interviews](https://www.livescience.com/interviews) * ![Analysis Analysis](https://www.livescience.com/tag/news-analyses) * ![Opinion Opinion](https://www.livescience.com/opinion) --- * ![My Account My Account](https://www.livescience.com/my-account) --- Sign Out ## Choose your Live Science experience ### Live Science plus Read more news stories for free, receive our daily newsletter, post comments, play games and earn badges. JOIN FREE ### Live Science pro Unlimited access to our exclusive features, expert analysis and in-depth interviews, all ad-free. Unlimited, ad-free reading Exclusive, original reporting Scientist interviews and videos Members-only features See what’s in pro ## Go beyond the headlines with Live Science Pro Go beyond the headlines with Live Science Pro Rigorously fact-checked science, expert commentary and an ad-free experience built for those who want to go beyond the headlines See what’s in Pro Not ready for Pro? Join Live Science Plus ### Unlimited, ad-free reading No ads on any Live Science articles. No pop-ups. Full access to everything. ### Exclusive content Trusted, in-depth, pro-science features that are available only to Pro members. ### Scientist interviews and video The latest science direct from the most respected people in their fields. ### Members-only features Exclusive newsletter. Members-on\n\nSOURCE science.nasa.gov (https://science.nasa.gov/moon/supermoons):\n## What Is a Supermoon? The path the Moon takes as it orbits our planet is not quite a perfect circle. Sometimes the Moon is a little closer to Earth, and appears slightly larger, than average. Sometimes it's a little farther away, and appears slightly smaller. A “supermoon” occurs when a full Moon coincides with the Moon’s closest approach to Earth in its elliptical orbit, a point known as **perigee**. During every 27-day orbit around Earth, the Moon reaches both its perigee, about 226,000 miles (363,300 km) from Earth, and its farthest point, or apogee, about 251,000 miles (405,500 km) from Earth. **NASA/JPL-Caltech** Because the Moon’s orbit wobbles and differs depending on where the Sun and Earth are in their orbits, the exact distance of these closest and furthest points varies, and some supermoons are closer or farther than others. “Supermoon\" isn’t an official astronomical term, but typically it’s used to describe a full Moon that comes within at least 90 percent of perigee. Supermoons only happen three to four times a year, and always appear consecutively. Throughout most of Earth's orbit around the sun, perigee and the full Moon do not overlap. Before and After ## Not-So-Super Moon vs. Supermoon NASA’s Scientific Visualization Studio ### Downloads Micromoon Supermoon At its closest point, the full Moon can appear up to 14 percent bigger and 30 percent brighter than the faintest Moon of the year, which occurs when it’s farthest from Earth in its orbit. Even though 14 percent doesn’t make a big difference in detectable size, a full supermoon is a bit brighter than other moons throughout the year. It might be hard to detect a supermoon visually, but it does have an effect on Earth. Because the Moon is in its closest approach to Earth, it can cause higher tides than usual. ## Upcoming Supermoons - November 24, 2026 (14:54 UTC) - December 24, 2026 (01:28 UTC) Full image and caption ### FAQ ## Super Blue Moons: Your Questions Answered Sometimes a supermoon can also be a blue moon. But what does that mean? Supermoons and blue moons are both related to the Moon's orbit around Earth. Find out what these terms really mean and what happens when they coincide. Lear\n\nSOURCE bbc.com (https://www.bbc.com/weather/articles/cj97v84gyw0o):\n# Bonfire Night's Beaver supermoon to be biggest and brightest of 2025 - Published **Fireworks won't be the only spectacular sight in the night sky tonight.** The largest and brightest Moon of the year - the full Beaver supermoon - will also be shining. Rising at 15:55 GMT on Wednesday evening this supermoon is the second of three this year. However, you probably have more of a guarantee of seeing the fireworks than the Moon due to the large amount of cloud which is forecast across the United Kingdom. ## Why is this Moon a 'supermoon'? At its 'perigee' the Moon is 30,000 miles closer to Earth than at its 'apogee' The Moon does not orbit the earth in a perfect circle but has more of an egg-shaped, elliptical orbit. Therefore it is not always the same distance from the Earth. At its closest point - or perigee - the Moon is about 220,000 miles away from Earth, whereas at its furthest point - or apogee - it is around 250,000 miles away. If the Moon is full at its closest point to Earth, or within 90% of its perigee, it can be referred to as a 'supermoon'. The term was first coined in 1979 by astrologer Richard Nolle to describe full Moons that appear noticeably larger and brighter as they coincide with the perigee. They can seem to be up to 14% bigger and 30% brighter than other full Moons, external. This month's Beaver Moon will be the closest full Moon to Earth this year, therefore it will be the brightest and will appear to be the largest. Last month's Harvest supermoon - pictured here with a passenger plane flying above London - was the first of the year ## Why is it a called a Beaver Moon? After centuries of absence, beavers are starting to roam wild again in parts of England and Scotland Each month's full Moon has a nickname reflecting what is happening in nature and the weather at that time of year. Many of these names date back centuries and some are more obvious than others such as February's 'Snow Moon' or June's 'Strawberry Moon'. But what about November's Beaver Moon? It is thought that the term may have been used in a range of cultures from certain Native American tribes to early European settlers. It is the time of year beavers become particularly acti",
+  "extra_sources": [
+   "https://www.space.com/supermoon-what-is-it-2026",
+   "https://www.livescience.com/space/the-moon/beaver-supermoon-the-biggest-brightest-full-moon-of-the-year-is-about-to-rise",
+   "https://science.nasa.gov/moon/supermoons",
+   "https://www.bbc.com/weather/articles/cj97v84gyw0o"
+  ]
+ },
+ "_writer": "opencode"
+}
