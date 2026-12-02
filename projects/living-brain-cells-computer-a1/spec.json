@@ -1,0 +1,285 @@
+{
+ "id": "living-brain-cells-computer-a1",
+ "title": "A Computer Made of Living Brain Cells",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "format": "what_if",
+ "series_label": "WHAT IF",
+ "theme": "warm",
+ "look": "risograph",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Cortical Labs - https://en.wikipedia.org/wiki/Cortical_Labs",
+  "b1": "Cortical Labs - https://en.wikipedia.org/wiki/Cortical_Labs",
+  "b2": "DishBrain paper, Neuron 2022 - https://en.wikipedia.org/wiki/Cortical_Labs",
+  "b3": "Cortical Labs - https://en.wikipedia.org/wiki/Cortical_Labs",
+  "b4": "New Scientist - https://www.newscientist.com/article/2517389-human-brain-cells-on-a-chip-learned-to-play-doom-in-a-week",
+  "b5": "Cortical Labs - https://en.wikipedia.org/wiki/Cortical_Labs",
+  "b6": "Cortical Labs - https://en.wikipedia.org/wiki/Cortical_Labs",
+  "outro": "Cortical Labs - https://en.wikipedia.org/wiki/Cortical_Labs",
+  "wiki": "https://en.wikipedia.org/wiki/Cortical_Labs",
+  "ref1": "https://www.newscientist.com/article/2517389-human-brain-cells-on-a-chip-learned-to-play-doom-in-a-week",
+  "ref2": "https://spectrum.ieee.org/biological-computer-for-sale",
+  "ref3": "https://www.smithsonianmag.com/smart-news/a-clump-of-human-brain-cells-on-a-computer-chip-learned-to-play-the-nostalgic-video-game-doom-180988447",
+  "ref4": "https://www.scientificamerican.com/article/how-human-neurons-on-a-chip-learned-to-play-doom",
+  "ref5": "https://www.livescience.com/technology/computing/new-data-center-will-be-partially-powered-by-human-brain-cells-for-the-first-time"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "DishBrain neurons",
+   "footage": "neurons microscope",
+   "prompt": "photoreal cinematic 9:16 macro shot of living human neurons on a microelectrode chip, glowing faintly under laboratory light, dark blue-grey palette, shallow depth of field, documentary science photography, no text, no people",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "This computer is alive. 800,000 human brain cells just learned to play Pong.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "what if?",
+     "at": "alive",
+     "fx": "shine"
+    },
+    {
+     "t": "title",
+     "html": "A *living* computer",
+     "at": "computer"
+    }
+   ],
+   "sfx": [
+    [
+     "alive",
+     "impact",
+     0.8
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "petri dish neurons",
+   "prompt": "photoreal cinematic 9:16 top-down shot of a petri dish with a web of living neurons in nutrient fluid, cool clinical laboratory lighting, dark background, documentary science photography, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Since 2019, Cortical Labs in Melbourne has grown neurons from stem cells onto electrodes.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "grown from stem cells",
+      "accent": "blue"
+     },
+     "at": "stem",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Training was simple. Miss, get static. Hit, get order. The cells learned.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "the cells",
+      "options": "guess, flail, *learn*",
+      "accent": "green"
+     },
+     "at": "learned",
+     "dur": 2.5
+    },
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "miss",
+       "static"
+      ],
+      [
+       "hit",
+       "order"
+      ]
+     ],
+     "at": "static"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s2.jpg",
+   "photo": "Cortical Labs CL1",
+   "prompt": "photoreal cinematic 9:16 wide shot of a sleek biological computer unit on a laboratory bench, dark machine housing with subtle indicator lights, cool blue-grey grading, documentary product photography, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 2025 they shipped the CL1: 800,000 neurons, 59 electrodes, programmable in Python, for $35,000.",
+   "hud": [
+    {
+     "t": "rows",
+     "items": [
+      [
+       "Neurons",
+       "800,000",
+       "",
+       "cy"
+      ],
+      [
+       "Electrodes",
+       "59",
+       "",
+       "am"
+      ],
+      [
+       "Price",
+       "$35,000",
+       "",
+       "ok"
+      ]
+     ],
+     "stagger": 0.4,
+     "at": "shipped"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "neuron culture microscope",
+   "prompt": "photoreal cinematic 9:16 macro shot through a microscope of cortical neurons firing, faint electrical glow along cell branches, dark field, cool tones, documentary science photography, no text, no people",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Then a researcher with no biology training taught 200,000 cells to play Doom in one week.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "brain cells learned Doom in a week",
+      "keyword": "Doom",
+      "note": "no biology training",
+      "style": "circle",
+      "accent": "violet"
+     },
+     "at": "Doom",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "Doom",
+     "pop",
+     0.7
+    ]
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The energy twist: a rack of 30 units draws 850 to 1000 watts.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1000,
+      "prefix": "",
+      "suffix": "watts",
+      "accent": "green"
+     },
+     "at": "watts",
+     "dur": 2.5
+    },
+    {
+     "t": "big",
+     "text": "30 units",
+     "col": "cy",
+     "at": "rack"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The limit: could these cells suffer? Bioethicists keep watch.",
+   "hud": [
+    {
+     "t": "tape",
+     "text": "ETHICS WATCH",
+     "col": "ir",
+     "at": "suffer"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s4.jpg",
+   "photo": "neuron cells culture",
+   "prompt": "photoreal cinematic 9:16 silhouette shot of a biological computer rack in a dark server room, cool rim light on the machine edges, deep blue grading, documentary photography, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Not a mind. But a living computer you can code. Follow for more what ifs.",
+   "hud": [
+    {
+     "t": "sub",
+     "html": "not a mind <b>yet</b>",
+     "at": "mind",
+     "fx": "shine"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "history_event",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "1920s Newsreel",
+   "Archive Light Table",
+   "Transit Map"
+  ]
+ },
+ "_facts": {
+  "title": "Cortical Labs",
+  "url": "https://en.wikipedia.org/wiki/Cortical_Labs",
+  "text": "Cortical Labs is an Australian biological computing company (also referred to as \"wetware\") founded in 2019 by Hon Weng Chong, Andy Kitchen, and Brett J. Kagan based in Melbourne. The company gained recognition in 2022 with the release of an academic paper describing \"DishBrain\", a collection of human neurons that were taught to play Pong. The company later released their first commercial product the CL1, a biological computer, in 2025. The company hopes that their technology can be a competitor to traditional AI due to the lower energy costs their systems require. They also can be used in the medical field for drug testing, tailoring drugs to individuals, and researching neurological conditions. == Funding ==\nAfter the company's founding in 2019 Cortical Labs raised a combined $1.56 million from investors such as Blackbird Ventures and January Capital. In April 2025 they raised $10 million in a funding round led by Horizons Ventures with Blackbird Ventures and In-Q-Tel (which is associated with the CIA) also participating. They also received a grant of $245 thousand in 2026 through Australia's Industry Growth Program in order to prepare the CL1 and Cortical Cloud service for commercial release. == Technology ==\n\n\n=== DishBrain ===\nIn 2022 a research team, including Kagan and Kitchen, funded by Cortical Labs published a paper in Neuron describing the development \"DishBrain\", a collection of neurons grown in vitro that interacts with various electrodes in order to play Pong. DishBrain was made up of roughly 800,000 human neurons grown from stem cells. These neurons were then attached to electrodes, which relayed information about the position of the paddles and ball in the game. The neuron cultures were trained in accordance with the free energy principle, a theory that suggests the brain seeks to reduce uncertainty. Thus to train Dishbrain mistakes (missing the ball) caused random stimulus and successes (hitting the ball) caused ordered stimulus. Along with cultures of human neurons The research also grew mouse neurons and compared results between the two species. It was shown that the human cells achieved longer rally lengths in the same amount of training time compared to the mouse cells. === CL1 ===\nThe CL1 (Cortical Lab's first commercial product) was announced in March 2025 at a price of $35,000. The CL1 was shipped out in the summer of the same year. The CL1 is the \"world's first code-deployable biological computer\" with buyers being able to deploy code directly to the neurons. Similar to DishBrain the CL1 is made up of roughly 800,000 human neurons placed on a grid of 59 electrodes serving as inputs, along with life support systems to provide the cells with nutrients. The neurons are derived from pluripotent stem cells created from skin or blood cells donated by volunteers (including Chong himself). These neurons were advertised as lasting \"up to 6 months\" however Kagan claims that some cells were successfully maintained for up to a year. A 30-unit rack consumes 850 to 1000 watts, far less than traditional AI data centres. The CL1 also cut latency to less than a millisecond compared to the 5 millisecond latency of DishBrain. Along with the CL1 the Cortical Cloud was released as a cloud-based \"wetware as a service\" model that allowed scientists access to in house cultures for a price of $300 a week. The cells can be programmed using python. The API was used by independent researcher Sean Cole to teach roughly 200,000 cortical cells to play \"Freedoom\" (a copyright free game produced in the Doom engine) in a week with no previous experience working with neurons. In August 2026 DayOne launched a biological data center prototype in Singapore made up of 20 CL1 units in partnership with Cortical Labs and the NUS Yong Loo Lin School of Medicine. == Ethics ==\nCortical labs has faced many ethical questions regarding whether the organoid brains are, or will become, conscious. While DishBrain is described as sentient in the original paper, this only refers to the way it can react to its environment, not its capability for feelings or sensations as the term is commonly used. However some have stated that its ability to react to its environment may mean that it is capable of suffering and therefore moral limits on how they can be used should be put in place. Both Chong and Kagan state that Cortical Labs is working closely with bioethicists in order to ensure the organoids will not become conscious. Labs purchasing the CL1 are also required to meet ethical standards, including having ethical approval for generating cell lines. == References ==\n\nSOURCE newscientist.com (https://www.newscientist.com/article/2517389-human-brain-cells-on-a-chip-learned-to-play-doom-in-a-week):\nAdvertisement ### Explore by section ### Explore by subject ### Explore our products and services #### Manage your subscription Check your subscription status, update your details and more. Activate your subscription #### Technology # Human brain cells on a chip learned to play Doom in a week A clump of human brain cells can play the classic computer game *Doom*. While its performance is not up to par with humans, experts say it brings biological computers a step closer to useful real-world applications, like controlling robot arms. In 2021, the Australian company Cortical Labs used its neuron-powered computer chips to play *Pong*. The chips consisted of clumps of more than 800,000 living brain cells grown on top of microelectrode arrays that can both send and receive electrical signals. Researchers had to carefully train the chips to control the paddles on either side of the screen. Shock discovery tears up the rules of time and space inside a computer Now, Cortical Labs has developed an interface that makes it easier to program these chips using the popular programming language Python. An independent developer, Sean Cole, then used Python to teach the chips to play *Doom**,* which he did in around a week. Advertisement “Unlike the *Pong* work that we did a few years ago, which represented years of painstaking scientific effort, this demonstration has been done in a matter of days by someone who previously had relatively little expertise working directly with biology,” says Brett Kagan of Cortical Labs. “It’s this accessibility and this flexibility that makes it truly exciting.” The neuronal computer chip, which used about a quarter as many neurons as the *Pong* demonstration, played *Doom* better than a randomly firing player, but far below the performance of the best human players. However, it learnt much faster than traditional, silicon-based machine learning systems and should be able to improve its performance with newer learning algorithms, says Kagan. However, it’s not useful to compare the chips with human brains, he says. “Yes, it’s alive, and yes, it’s biological, but really what it is being used as is a material that can process information in very s\n\nSOURCE spectrum.ieee.org (https://spectrum.ieee.org/biological-computer-for-sale):\nIn a development straight out of science fiction, Australian startup Cortical Labs has released what it calls the world’s first code-deployable biological computer. The CL1, which debuted in March, fuses human brain cells on a silicon chip to process information via sub-millisecond electrical feedback loops. Designed as a tool for neuroscience and biotech research, the CL1 offers a new way to study how brain cells process and react to stimuli. Unlike conventional silicon-based systems, the hybrid platform uses live human neurons capable of adapting, learning, and responding to external inputs in real time. “On one view, \\[the CL1] could be regarded as the first commercially available biomimetic computer, the ultimate in neuromorphic computing that uses real neurons,” says theoretical neuroscientist Karl Friston of University College London. “However, the real gift of this technology is not to computer science. Rather, it’s an enabling technology that allows scientists to perform experiments on a little synthetic brain.” The first 115 units will begin shipping this summer at $35,000 each, or $20,000 when purchased in 30-unit server racks. Cortical Labs also offers a cloud-based “wetware-as-a-service” at $300 weekly per unit, unlocking remote access to its in-house cell cultures. Each CL1 contains 800,000 lab-grown human neurons, reprogrammed from the skin or blood samples of real adult donors. The cells remain viable for up to six months, fed by a life-support system that supplies nutrients, controls temperature, filters waste, and maintains fluid balance. Meanwhile, the neurons are firing and interpreting signals, adapting from each interaction. The CL1’s compact energy and hardware footprint could make it attractive for extended experiments. A rack of CL1 units consumes 850-1,000 watts, notably lower than the tens of kilowatts required by a data center setup running AI workloads. “Brain cells generate small electrical pulses to communicate to a broader network,” says Cortical Labs Chief Scientific Officer Brett Kagan. “We can do something similar by inputting small electrical pulses representing bits of information, and then reading their responses. The CL1 doe\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/a-clump-of-human-brain-cells-on-a-computer-chip-learned-to-play-the-nostalgic-video-game-doom-180988447):\n![Smithsonian Magazine white logo](/) Search Shop Newsletters Renew Give a Gift Subscribe Membership Subscribe to Smithsonian magazine and get a FREE tote. # A Clump of Human Brain Cells on a Computer Chip Learned to Play the Nostalgic Video Game ‘Doom’ ## The technology could one day help researchers develop drugs and tailor treatments to individual patients /https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/accounts/headshot/Sara_-_Headshot_thumbnail.png) Sara Hashemi | Daily Correspondent Share EmailSMSFacebookXRedditLinkedInBlueskyPrint Add as preferred source /https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f8/17/f817b98b-8998-4fcb-ba06-6aba5eab7dc0/screenshot_2026-03-27_at_122545pm.png) While the cells can play the game, they’re not very good at it. Cortical Labs via YouTube No, this isn’t science fiction. Real-life researchers taught a dish of roughly 200,000 living human brain cells to play the classic 1990s computer game “Doom.” Experts at Cortical Labs, an Australian biotech company, completed the feat as part of developing the “world’s first code deployable biological computer,” which runs on nerve cells, or neurons, grown on a silicon chip. The team announced that a clump of cells could play the first-person shooter game—although not very well—in a video posted in February. Living Human Brain Cells Play DOOM on a CL1 Watch on ![YouTube Logo](https://www.youtube.com/watch?v=yRV8fSw6HaE) A few years ago, Cortical Labs announced that it had trained about 800,000 cells cultured on a computer chip to play “Pong,” a simulated table tennis game from the 1970s. Immediately after, comments all making a certain request came flooding in. “The Internet always asks, ‘Can it play ‘Doom’?’” Alon Loeffler, a synthetic biological intelligence scientist at Cortical Labs, tells *Nature*’s Rachel Fieldhouse. The neurons used in the project largely come from the company’s CEO, Hon Weng Chong, although not from his brain, reports Rich Pelley at the *Guardian*. He previously donated some of his blood to the cause. Researchers extracted white blood cells from the sample and reprogrammed them into stem cells. These special cells can continue making c\n\nSOURCE scientificamerican.com (https://www.scientificamerican.com/article/how-human-neurons-on-a-chip-learned-to-play-doom):\nScientific American SubscribeSign In Read the November Issue: Social Media Addiction March 28, 2026 4min read ![Google Logo Add Us On GoogleAdd SciAm](https://www.google.com/preferences/source?q=scientificamerican.com) Human neurons on a chip learned to play Doom Cortical Labs says the stunt points toward a new kind of low-power computing—and perhaps a new way to study neurological drugs By Deni Ellis Béchard edited by Eric Sullivan The classic video game Doom at OXO Video Game Museum in Madrid, Spain. Eduardo Parra/Europa Press via Getty Images The Australian biotech company Cortical Labs recently posted a video in which 200,000 living human neurons grown on a silicon chip played the 1993 first-person shooter Doom. The neuron-controlled main character wandered corridors, encountered enemies and fired weapons—clumsily, and it died often. But the neurons were playing nonetheless. The demo could mark a genuine inflection point. The neurons appeared to exhibit what Cortical Labs’s chief scientific officer, Brett Kagan, calls “adaptive, real-time goal-directed learning.” The stakes extend well beyond gaming, in part because AI’s appetite for electricity has been rapidly growing. Though neurons are unlikely to replace microchips, they can perform some calculations far more efficiently, and studying them could offer new approaches to computing—and, perhaps, to testing neurological drugs. To be clear, Cortical Labs’s neural cells aren’t extracted from brains. “You can essentially take a small bit of blood or skin,” Kagan explains, “isolate certain types of cells, turn them into stem cells and then, from those stem cells, generate an indefinite supply of neural cells.” Each of its computing units can house about 800,000 neurons in a self-contained life-support system that can keep them alive for up to six months. The interface relies on electricity—“the shared language between biology and silicon,” as he puts it. When brain cells are active, they generate small electrical pulses, and the system can deliver small pulses back to them. --- ## On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism bysubscribing. By\n\nSOURCE livescience.com (https://www.livescience.com/technology/computing/new-data-center-will-be-partially-powered-by-human-brain-cells-for-the-first-time):\n- Welcome to Live Science club! Hi , Your membership journey starts here. Keep exploring and earning more as a member. MY ACCOUNT --- Earn your first badge Complete any activity to unlock your first badge. Keep earning badges Explore ways to get more involved as a member. Live Science Quizzes Play quick, fun science games Explore Animal facts Learn about the natural world Explore Latest space news Read about discoveries from beyond Earth Explore --- See what you’ve unlocked. Explore your membership benefits. Go beyond the headlines Cancel anytime Start Browsing --- Sign Out - Hi , Keep exploring with your premium access. START BROWSING --- Content * ![Science Spotlight Science Spotlight](https://www.livescience.com/tag/science-spotlight) * ![Book Excerpts Book Excerpts](https://www.livescience.com/tag/book-excerpts) * ![Interviews Interviews](https://www.livescience.com/interviews) * ![Analysis Analysis](https://www.livescience.com/tag/news-analyses) * ![Opinion Opinion](https://www.livescience.com/opinion) --- * ![My Account My Account](https://www.livescience.com/my-account) --- Sign Out ## Choose your Live Science experience ### Live Science plus Read more news stories for free, receive our daily newsletter, post comments, play games and earn badges. JOIN FREE ### Live Science pro Unlimited access to our exclusive features, expert analysis and in-depth interviews, all ad-free. Unlimited, ad-free reading Exclusive, original reporting Scientist interviews and videos Members-only features See what’s in pro ## Go beyond the headlines with Live Science Pro Go beyond the headlines with Live Science Pro Rigorously fact-checked science, expert commentary and an ad-free experience built for those who want to go beyond the headlines See what’s in Pro Not ready for Pro? Join Live Science Plus ### Unlimited, ad-free reading No ads on any Live Science articles. No pop-ups. Full access to everything. ### Exclusive content Trusted, in-depth, pro-science features that are available only to Pro members. ### Scientist interviews and video The latest science direct from the most respected people in their fields. ### Members-only features Exclusive newsletter. Members-only area.",
+  "extra_sources": [
+   "https://www.newscientist.com/article/2517389-human-brain-cells-on-a-chip-learned-to-play-doom-in-a-week",
+   "https://spectrum.ieee.org/biological-computer-for-sale",
+   "https://www.smithsonianmag.com/smart-news/a-clump-of-human-brain-cells-on-a-computer-chip-learned-to-play-the-nostalgic-video-game-doom-180988447",
+   "https://www.scientificamerican.com/article/how-human-neurons-on-a-chip-learned-to-play-doom",
+   "https://www.livescience.com/technology/computing/new-data-center-will-be-partially-powered-by-human-brain-cells-for-the-first-time"
+  ]
+ },
+ "_writer": "opencode"
+}

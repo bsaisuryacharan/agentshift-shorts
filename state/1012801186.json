@@ -1,5 +1,5 @@
 {
- "current": "what-if-moon-looks-14-bigger-a2",
+ "current": "living-brain-cells-computer-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1383,6 +1383,25 @@
     "safe_zone": 10
    },
    "run_id": "46565201491"
+  },
+  "living-brain-cells-computer-a1": {
+   "title": "A Computer Made of Living Brain Cells",
+   "base": "living-brain-cells-computer-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 9,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "46844658584"
   }
  }
 }

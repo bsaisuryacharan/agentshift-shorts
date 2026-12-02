@@ -346,3 +346,5 @@
 {"date": "2026-12-02", "topic": "How It Works: The Storm Named for the Wind", "wiki": "Nor'easter", "outcome": "parked", "score": null, "format": null}
 {"date": "2026-12-02", "topic": "The Truth About the Milky Way's Famous Photo", "wiki": "Milky Way", "outcome": "started", "score": null, "format": "myth_vs_fact"}
 {"date": "2026-12-02", "topic": "The Truth About the Milky Way's Famous Photo", "wiki": "Milky Way", "outcome": "parked", "score": null, "format": null}
+{"date": "2026-12-02", "topic": "What If a Computer Could Learn From Living Brain Cells?", "wiki": "Cortical Labs", "outcome": "started", "score": null, "format": "what_if"}
+{"date": "2026-12-02", "topic": "What If a Computer Could Learn From Living Brain Cells?", "wiki": "Cortical Labs", "outcome": "delivered", "score": 8.5, "format": null}
