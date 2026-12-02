@@ -1,0 +1,258 @@
+{
+ "id": "peregrine-vs-cheetah-a2",
+ "title": "The *Fastest* Animal Isn't the Cat",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "format": "versus",
+ "series_label": "VERSUS",
+ "theme": "warm",
+ "look": "time-travel",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Peregrine falcon - Wikipedia, https://en.wikipedia.org/wiki/Peregrine_falcon",
+  "b1": "Peregrine falcon - Britannica, https://www.britannica.com/animal/peregrine-falcon",
+  "b2": "Peregrine falcon - Britannica, https://www.britannica.com/animal/peregrine-falcon",
+  "b3": "Peregrine falcon - Wikipedia, https://en.wikipedia.org/wiki/Peregrine_falcon",
+  "b4": "Peregrine falcon - Wikipedia, https://en.wikipedia.org/wiki/Peregrine_falcon",
+  "b5": "Peregrine falcon - Wikipedia, https://en.wikipedia.org/wiki/Peregrine_falcon",
+  "b6": "Peregrine falcon - Wikipedia, https://en.wikipedia.org/wiki/Peregrine_falcon",
+  "wiki": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+  "ref1": "https://www.britannica.com/animal/peregrine-falcon",
+  "ref2": "https://kids.britannica.com/scholars/article/peregrine-falcon/59209",
+  "ref3": "http://kids.nationalgeographic.com/animals/peregrine-falcon",
+  "ref4": "https://www.nationalgeographic.com/related/d5221958-0a55-35db-aff5-b51c984bcb03/peregrine-falcon"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "peregrine falcon flying",
+   "footage": "falcon flight",
+   "prompt": "Photoreal cinematic 9:16 wildlife documentary shot: a peregrine falcon in mid-flight against a cold blue-grey sky, wings folded back, sharp grey and white barred plumage, natural overcast light, crisp feather detail, no people, no text",
+   "focal": [
+    0.5,
+    0.42
+   ],
+   "say": "The fastest animal on Earth is not the cat. It's a bird.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "vs",
+     "at": "Earth",
+     "fx": "shine"
+    },
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Not the cat",
+      "accent": "blue"
+     },
+     "at": "bird",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "whoosh",
+     0.7
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "peregrine falcon diving",
+   "prompt": "Photoreal cinematic 9:16 wildlife shot: a peregrine falcon in a steep hunting stoop, wings pulled tight against its body, streaking downward past rocky cliffs, cold blue-grey grade, natural daylight, motion-blurred background, no people, no text",
+   "focal": [
+    0.5,
+    0.35
+   ],
+   "say": "The peregrine falcon folds its wings into a dive and hits over 300 kilometres per hour.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 300,
+      "suffix": "km/h",
+      "accent": "blue",
+      "glow": true
+     },
+     "at": "hour",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "dive",
+     "whoosh",
+     0.8
+    ]
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "cheetah running",
+   "footage": "cheetah running",
+   "prompt": "Photoreal cinematic 9:16 wildlife shot: a cheetah at full sprint across dry golden savanna grass, body stretched low, dust kicked up behind, warm natural afternoon light, shallow depth of field, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The cheetah is the fastest land animal, a sprinter that can only hold its pace for seconds.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "built to *sprint*",
+     "at": "sprinter"
+    },
+    {
+     "t": "tape",
+     "text": "FASTEST ON LAND",
+     "col": "am",
+     "at": "land"
+    }
+   ],
+   "sfx": [
+    [
+     "paws",
+     "impact",
+     0.6
+    ]
+   ]
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Verdict: the falcon wins by a margin no cat can touch.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "The winner is the",
+      "options": "cheetah, cat, falcon",
+      "accent": "blue"
+     },
+     "at": "wins",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "peregrine falcon perched",
+   "prompt": "Photoreal cinematic 9:16 wildlife close-up: a peregrine falcon perched on a weathered cliff ledge, slate grey back, barred white chest, black moustache marking, yellow cere and feet, overcast natural light, macro detail on feathers, no people, no text",
+   "focal": [
+    0.45,
+    0.5
+   ],
+   "say": "The catch: that speed works only in a dive. In level flight, it's just a fast bird.",
+   "hud": [
+    {
+     "t": "tape",
+     "text": "DIVE ONLY",
+     "col": "ir",
+     "at": "dive"
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "img": "s4.jpg",
+   "photo": "peregrine falcon city",
+   "prompt": "Photoreal cinematic 9:16 documentary shot: a peregrine falcon perched high on a stone skyscraper ledge against a grey city skyline at dusk, cold blue urban grade, natural practical window light, wide establishing angle, no people, no text",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "It lives on every continent except Antarctica, hunting pigeons between skyscrapers.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "every continent except Antarctica",
+      "keyword": "Antarctica",
+      "note": "too cold, even for this bird",
+      "style": "circle",
+      "accent": "blue"
+     },
+     "at": "Antarctica",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s5.jpg",
+   "photo": "peregrine falcon nest",
+   "prompt": "Photoreal cinematic 9:16 wildlife shot: a peregrine falcon chick resting in a scrape nest on a high cliff edge, soft downy feathers, pale eggshells nearby, gentle natural morning light, top-down angle, no people, no text",
+   "focal": [
+    0.5,
+    0.55
+   ],
+   "say": "Pesticides nearly wiped them out. After the DDT ban in the 1970s, populations recovered worldwide.",
+   "hud": [
+    {
+     "t": "toast",
+     "title": "DDT BANNED",
+     "sub": "populations recovered",
+     "icon": "up",
+     "at": "recovered"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "photo": "peregrine falcon flying",
+   "focal": [
+    0.5,
+    0.42
+   ],
+   "say": "Sky beats ground. Follow for more versus battles.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "sky beats *ground*",
+     "at": "ground"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "history_event",
+  "why": "topic fit",
+  "lemo_style": [
+   "1920s Newsreel",
+   "Archive Light Table",
+   "Transit Map"
+  ]
+ },
+ "_facts": {
+  "title": "Peregrine falcon",
+  "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+  "text": "The peregrine falcon (Falco peregrinus), sometimes referred to simply as the peregrine, is a bird of prey (raptor) in the family Falconidae known for its speed. A large, crow-sized falcon, it has a blue-grey back, barred white underparts and a black head. As is typical for bird-eating (avivore) raptors, peregrine falcons are sexually dimorphic, with females being considerably larger than males. Historically, the bird has also been known as the \"black-cheeked falcon\" in Australia and the \"duck hawk\" in North America. The breeding range includes land regions from the Arctic tundra to the tropics. It can be found nearly everywhere on Earth, except extreme polar regions, very high mountains, and most tropical rainforests. The only major ice-free landmasses from which it is entirely absent are the islands of New Zealand, making it the world's most widespread raptor and one of the most widely found wild bird species. In fact, the only land-based bird species found over a larger geographic area, domestic and feral pigeons, owe their success to human-led introduction. Both are domesticated forms of the rock dove, and are a major prey species for peregrine populations. Due to their greater abundance in cities than most other birds, feral pigeons support many peregrine populations as a staple food source, especially in urban settings. The peregrine is a highly successful example of urban wildlife in much of its range, taking advantage of tall buildings as nest sites, and an abundance of prey such as pigeons and ducks. Both the English and scientific names of the species mean \"wandering falcon\", referring to the migratory habits of many northern populations. A total of 18 or 19 regional subspecies are accepted, which vary in appearance. Disagreement existed in the past over whether the distinctive Barbary falcon was represented by two subspecies of Falco peregrinus or was a separate species, F. pelegrinoides, and several of the other subspecies were originally described as species. However, the difference in their appearance is very small, as is their genetic difference, being only about 0.6–0.8% genetically differentiated. That indicates the divergence is relatively recent, occurring during the Last Ice Age, and all major ornithological authorities now treat the Barbary falcon as a subspecies. Although its diet consists almost exclusively of medium-sized birds, the peregrine will sometimes hunt small mammals, small reptiles, or even insects. Reaching sexual maturity at one year, it mates for life and nests in a scrape, normally on cliff edges or, in recent times, on tall human-made structures. The peregrine falcon became an endangered species in many areas because of the widespread use of various pesticides, especially DDT. Since the ban on DDT from the early 1970s, populations have recovered, supported by large-scale protection of nesting places and releases to the wild. The peregrine falcon is a well-respected falconry bird due to its strong hunting ability, high trainability, versatility, and availability via captive breeding. It is effective on most game bird species, from small to large. It has also been used as a religious, royal, or national symbol across many eras and civilizations. == Description ==\n\nThe peregrine falcon has a body length of 34 to 58 cm (13–23 in) and a wingspan from 74 to 120 cm (29–47 in). The male and female have similar markings and plumage but, as with many birds of prey, the peregrine falcon displays marked sexual dimorphism in size, with the female measuring up to 30% larger than the male. Males weigh 330 to 1,000 g (12–35 oz) and the noticeably larger females weigh 700 to 1,500 g (25–53 oz). In most subspecies, males weigh less than 700 g (25 oz) and females weigh more than 800 g (28 oz), and cases of females weighing about 50% more than their male breeding mates are not uncommon. The standard linear measurements of peregrines are: the wing chord measures 26.5 to 39 cm (10.4–15.4 in), the tail measures 13 to 19 cm (5.1–7.5 in) and the tarsus measures 4.5 to 5.6 cm (1.8–2.2 in). The back and the long pointed wings of the adult are usually bluish black to slate grey with indistinct darker barring (see \"Subspecies\" below); the wingtips are black. The white to rusty underparts are barred with thin clean bands of dark brown or black. The tail, coloured like the back but with thin clean bars, is long, narrow, and rounded at the end with a black tip and a white band at the very end. The top of the head and a \"moustache\" along the cheeks are black, contrasting sharply with the pale sides of the neck and white throat. The cere is yellow, as are the feet, and the beak and claws are black. The upper beak is notched near the tip, an adaptation which enables falcons to kill prey by severing the spinal column at the neck. An immature bird is much browner, with streaked, rather than barred, underparts, and has a pale bluish cere and orbital ring. The patch of black feathers below the falcon's eyes is called the malar stripe. A 2021 study of photos from around the world showed that the malar stripe is larger in areas that receive more sunlight, and concluded that the stripe serves to improve the falcon's vision by reducing glare. == Taxonomy and systematics ==\n\nFalco peregrinus was first described under its current binomial name by English ornithologist Marmaduke Tunstall in his 1771 work Ornithologia Britannica. The scientific name Falco peregrinus is a Medieval Latin phrase that was used by Albertus Magnus in 1225.\n\nSOURCE britannica.com (https://www.britannica.com/animal/peregrine-falcon):\nAlso called: duck hawk Related Topics: Falco American peregrine falcon **Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. *verified*Cite # Peregrine falcon ## News • World’s fastest animal may gain habitat by 2080• Nov. 26, 2026, 12:00 AM ET (Popular Science) Search is on for missing peregrine falcon in Peterborough• Nov. 25, 2026, 1:11 AM ET (BBC) - What is a peregrine falcon? The peregrine falcon (*Falco peregrinus*) is a widely distributed bird of prey with breeding populations on every continent except Antarctica and many oceanic islands. Sixteen subspecies are recognized. Adult peregrines are strong, fast fliers, ranging from about 36 to 49 cm (14.2 to 19.3 inches) in length. They are bluish gray above, with black bars on their white to yellowish-white underparts. They are known to reach speeds of over 300 km (186 miles) per hour while diving, making them the world’s fastest animal. They strike their prey with clenched talons and kill on impact. Peregrine falcons eat around 70–154 grams (2.5–5.4 ounces) daily, which is about 10 percent of their body weight. They hunt ducks, songbirds, shorebirds, bats, fish, large insects, and small mammals in open, rocky areas near water. 2 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - Where can peregrine falcons be found in the world? The peregrine falcon is the world's most widely distributed bird of prey. Breeding populations exist on every continent except Antarctica, as well as on many oceanic islands. The peregrine falcon is known for its diving speed, which can reach over 300 km (186 miles) per hour, making it the world’s fastest animal. Peregrines inhabit open, rocky areas near water where birds are abundant. They typically nest on cliffside ledges, but some populations nest on city skyscrapers or in tree nests built by other bird species. 2 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - What do peregrine falcons eat?Peregrine falcons are known for their incredible diving sp\n\nSOURCE kids.britannica.com (https://kids.britannica.com/scholars/article/peregrine-falcon/59209):\n# peregrine falcon. peregrine falcon, (*Falco peregrinus*), also called duck hawk, the most widely distributed species of bird of prey, with breeding populations on every continent except Antarctica and many oceanic islands. The peregrine falcon is best known for its diving speed during flight—which can reach more than 300 km (186 miles) per hour—making it not only the world’s fastest bird but also the world’s fastest animal. Adult peregrines range from about 36 to 49 cm (14.2 to 19.3 inches) in length. Peregrines inhabit rocky open country near water where birds are plentiful. The usual nest is a mere scrape on a ledge high on a cliff, but a few populations use city skyscrapers or tree nests built by other bird species. Captive peregrine falcons have long been used in the sport of falconry. After World War II the peregrine falcon suffered a precipitous population decline throughout most of its global range. In most regions, including North America, the chief cause of the decline was traced to the pesticide DDT, which the birds had obtained from their avian prey. Following the banning or great reduction in the use of most organochlorine pesticides, populations have rebounded in virtually every part of the world and now exceed historical levels in many regions. The American peregrine falcon (*F. After Canada had banned DDT use by 1969 and the United States by 1972, vigorous captive breeding and reintroduction programs were initiated in both countries. North American populations recovered completely, and since 1999 the peregrine has not been listed as endangered. The peregrine has been listed as a species of least concern by the International Union for Conservation of Nature (IUCN) since 2015. ## It’s here: the NEW Britannica Kids website! We’ve been busy, working hard to bring you new features and an updated design. We hope you and your family enjoy the **NEW** Britannica Kids. * A new, third level of content, designed specially to meet the advanced needs of the sophisticated scholar. **After translating an article, all tools except font up/font down will be disabled. To re-enable the tools or to convert back to English, click \"view original\" on the Google Transl\n\nSOURCE kids.nationalgeographic.com (http://kids.nationalgeographic.com/animals/peregrine-falcon):\n# Peregrine Falcon Swoosh! A peregrine falcon can dive up to 200 miles (323 kilometers) an hour to capture prey in flight, striking in midair with its outstretched talons, or claws. Peregrines usually hunt with either a swift chase or a fast dive. Starlings, pigeons, and doves are among their favorite meals. Common Name: Peregrine Falcon Scientific Name: Falco peregrinus Type: Birds Diet: Carnivore Average Life Span In The Wild: Up to 17 years Size: Body: 14 to 19 inches; wingspan: 3.3 to 3.6 feet Weight: 18.8 to 56.5 ounces A common bird of prey (a group of hunting birds that includes such birds as hawks and eagles), the peregrine is an adaptable falcon that can be found in almost any habitat. Peregrines live from cold tundra to hot deserts, from sea level to high in the mountains. Their adaptability even allows them to thrive in cities. They live in a greater variety of habitats than almost any other bird of prey. Some peregrine falcons migrate in the winter from their nesting grounds in the Arctic all the way to South America—a round-trip distance of up to 15,500 miles (24,945 kilometers). They make the return trip north when it's time to mate and lay eggs. Peregrines don't build nests. They usually just find a shallow dip in some rocks or scrape a depression in the soil on the ledge of a cliff, or even use the ledge of a building. Female peregrines lay two to four eggs at a time. Parents incubate the eggs for about a month until the eggs hatch. Peregrine chicks stay in the nest for up to six weeks, by which time they've learned to fly. Peregrine falcons in the United States were listed as an endangered species after their numbers dropped dangerously low between the 1950s and the 1970s. Certain pesticides used by farmers—including DDT—harmed the peregrines by causing their eggshells to be dangerously thin—so fragile that they broke when the parents tried to incubate them. Laws were enacted to ban DDT and, fortunately the ban, along with other conservation efforts, led to the recovery of the species. In fact, scientists think there now may be more peregrines in some parts of their range than there ever used to be!\n\nSOURCE nationalgeographic.com (https://www.nationalgeographic.com/related/d5221958-0a55-35db-aff5-b51c984bcb03/peregrine-falcon):\nPeregrine Falcon In a warming climate, we need to rethink how we conserve nature Why raptor killings soared after the U.K. shutdown This ‘SmartBird’ Is the Next Thing in Drone Tech A Park Ranger's Guide to Guadalupe Mountains National Park Peregrine Falcon Peregrine Falcon Animal Record Breakers Shenandoah National Park Photos Legal Terms of Use Privacy Policy Your US State Privacy Rights Children's Online Privacy Policy Interest-Based Ads About Nielsen Measurement Do Not Sell or Share My Personal Information Our Sites Nat Geo Home Attend a Live Event Book a Trip Buy Maps Inspire Your Kids Shop Nat Geo Visit the D.C. Museum Watch TV Learn About Our Impact Support Our Mission Masthead Press Room Advertise With Us Join Us Subscribe Customer Service Renew Subscription Manage Your Subscription Work at Nat Geo Sign Up for Our Newsletters Contribute to Protect the Planet Follow us National Geographic Instagram National Geographic Facebook National Geographic Twitter National Geographic Youtube National Geographic Linkedin National Geographic Tiktok National Geographic Reddit United States (Change) © 1996–2015 National Geographic Society © 2015–2026 National Geographic Partners, LLC",
+  "extra_sources": [
+   "https://www.britannica.com/animal/peregrine-falcon",
+   "https://kids.britannica.com/scholars/article/peregrine-falcon/59209",
+   "http://kids.nationalgeographic.com/animals/peregrine-falcon",
+   "https://www.nationalgeographic.com/related/d5221958-0a55-35db-aff5-b51c984bcb03/peregrine-falcon"
+  ]
+ },
+ "_writer": "opencode"
+}
