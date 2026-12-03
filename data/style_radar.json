@@ -1,111 +1,111 @@
 {
- "generated_at": "2026-11-25T13:13:08.948953+00:00",
+ "generated_at": "2026-12-03T02:41:39.208781+00:00",
  "status": "ok",
  "takeaways": [
-  "Cut clips to 2‑3 s beats and sync each cut to a percussive sound cue",
-  "Layer a CSS‑based parallax background that pans 5‑10 % while foreground stays static",
-  "Animate key phrases with kinetic type: slide‑in, scale‑bounce, then fade‑out using ease‑out cubic",
-  "Use duotone or limited‑palette colour grading on all assets for instant visual cohesion",
-  "Display stats or facts in pop‑up cards that slide from the side and pulse on entry",
-  "Add on‑screen captions that appear word‑by‑word timed to narration, using a clean sans‑serif",
-  "Employ quick “pin‑drop” markers on maps or images that scale‑up and jitter for emphasis",
-  "Loop a subtle background effect (glow, grain, or light streak) that runs continuously under the main clip"
+  "Use CSS‑keyframe Ken Burns zoom/pan on free‑licence photos (2‑3 s per clip) to keep stills lively.",
+  "Layer map or scene elements with CSS transform translateZ for a parallax scroll that follows a narrated path.",
+  "Animate kinetic typography with staggered slide‑in/out and scale pulses synced to a 2‑3 beat audio cue.",
+  "Insert 9:16 stat‑card panels (border, drop‑shadow) that fade‑in then slide‑up in <0.8 s, displaying one fact per card.",
+  "Apply a desaturation filter to the background and use a bright accent color (e.g., #FF6B6B) on the focal object via CSS filter hue‑rotate.",
+  "Split‑screen using CSS grid (50/50) to contrast “before/after” or “option A vs. B” with synchronized side‑by‑side zooms.",
+  "Create hand‑drawn line reveals with SVG path‑animation (stroke‑dasharray/offset) to mimic sketch‑over effects.",
+  "Add subtle glitch or text‑mask reveals using CSS clip‑path and opacity keyframes for a tech‑savvy punch."
  ],
  "avoid": [
-  "Full‑screen fade‑to‑black transitions between every segment",
-  "Static title screens that linger more than 1 s",
-  "Overly busy stock music that masks narration",
-  "Excessive zoom‑ins that cause motion sickness"
+  "Long static fades >1 s that stall momentum.",
+  "Full‑screen stock footage without any overlay motion.",
+  "Overused spin or bounce transitions on every cut.",
+  "Background music loops that repeat without variation."
  ],
  "styles_to_watch": [
-  "Map‑Reveal + Pin‑Drop: animated map with zoom‑pan and bouncing markers",
-  "Dynamic Duotone Kinetic Type: bold duotone visuals paired with bounce‑in text",
-  "Stat Card Pop‑Up: slide‑in data cards with pulse on key numbers",
-  "Pattern Loop Overlay: repeating cultural pattern (e.g., rangoli) animated as a subtle background loop"
+  "Map‑Trace Zoom‑Pan – smooth camera glide over illustrated maps using CSS translate.",
+  "Kinetic Type Pulse – rapid, beat‑synced type bursts with scale and color pops.",
+  "Hand‑Drawn Stroke Reveal – SVG sketch lines that draw themselves in real time.",
+  "Stat‑Card Pop‑Up – compact info panels that slide up with a shadow and accent border."
  ],
  "signals": [
   {
+   "title": "Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts",
+   "url": "https://www.youtube.com/watch?v=4W_MROLd1pw",
+   "views": 25267932,
+   "views_hour": 11886,
+   "query": "map animation shorts"
+  },
+  {
    "title": "D&D Animated: Where Are We? 😢🤣 #dnd #ttrpg #dnd5e",
    "url": "https://www.youtube.com/watch?v=T24c6-6-sbY",
-   "views": 13007933,
-   "views_hour": 12648,
+   "views": 13308805,
+   "views_hour": 11000,
    "query": "map animation shorts"
   },
   {
    "title": "Do Not Steal An Egg (Roblox Animation) #shorts",
    "url": "https://www.youtube.com/watch?v=rPr8jNzV_T0",
-   "views": 20821485,
-   "views_hour": 11470,
+   "views": 20835513,
+   "views_hour": 10434,
    "query": "map animation shorts"
+  },
+  {
+   "title": "Handwritten Animation",
+   "url": "https://www.youtube.com/watch?v=_73TP_Fych8",
+   "views": 10988937,
+   "views_hour": 8230,
+   "query": "kinetic typography shorts"
   },
   {
    "title": "Every part of this chicken is a real country 🐔",
    "url": "https://www.youtube.com/watch?v=3ZUCGEAptFI",
-   "views": 7409236,
-   "views_hour": 6832,
+   "views": 7848381,
+   "views_hour": 6200,
    "query": "map animation shorts"
   },
   {
-   "title": "Diwali special rangoli design 😍🪔✨ #shorts #youtubeshorts #diwali #rangoli #festival #youtube #art",
-   "url": "https://www.youtube.com/watch?v=YzH7MTzjp_0",
-   "views": 2531454,
-   "views_hour": 6055,
-   "query": "motion graphics youtube shorts"
-  },
-  {
-   "title": "fruit fly simulator for @coldones #shorts #comedy #gaming #funny #memes #animation",
-   "url": "https://www.youtube.com/watch?v=HF6WQ7A5PCM",
-   "views": 7433652,
-   "views_hour": 4629,
+   "title": "Russian Civil War! #shorts #history #russia #edit",
+   "url": "https://www.youtube.com/watch?v=pYiJspOt6As",
+   "views": 13050611,
+   "views_hour": 5613,
    "query": "map animation shorts"
   },
   {
    "title": "🤦🏻‍♂️ You’re Using CANVA Wrong… Here’s Why! #canvatricks #canvatutorial",
    "url": "https://www.youtube.com/watch?v=Hz9KIPpM4jA",
-   "views": 10337626,
-   "views_hour": 4306,
+   "views": 10783112,
+   "views_hour": 4175,
    "query": "motion graphics youtube shorts"
   },
   {
    "title": "Slideshow | Blender Animation",
    "url": "https://www.youtube.com/watch?v=p3BVgW0XQls",
-   "views": 3595240,
-   "views_hour": 3945,
+   "views": 3875243,
+   "views_hour": 3546,
    "query": "motion graphics youtube shorts"
   },
   {
-   "title": "नेपाल में ऐसी तबाही क्यों आई? 😱 Glacier टूटते ही आया खतरनाक Flash Flood! #shorts #fyp #ai",
-   "url": "https://www.youtube.com/watch?v=ig4Xtg96hUA",
-   "views": 5967178,
-   "views_hour": 2824,
-   "query": "map animation shorts"
+   "title": "Astra - Recreating Craig Federighi as a 3D Character in Blender! #shorts #blender #apple",
+   "url": "https://www.youtube.com/watch?v=DRkoNLDzLhc",
+   "views": 3612024,
+   "views_hour": 1703,
+   "query": "motion graphics youtube shorts"
   },
   {
    "title": "Ha Mujhe Parwaah Hai | Tony & Peter | #shorts #youtubeshorts #shortvideo",
    "url": "https://www.youtube.com/watch?v=GyhjuFc2S8g",
-   "views": 4440173,
-   "views_hour": 1710,
+   "views": 4443320,
+   "views_hour": 1600,
    "query": "motion graphics youtube shorts"
   },
   {
    "title": "How to Create Ghibli Style AI Videos | AI Video Kaise Banaye | AI Se Cartoon Video Kaise Banaye",
    "url": "https://www.youtube.com/watch?v=g3VnWOVFaaM",
-   "views": 1921551,
-   "views_hour": 1052,
+   "views": 2138178,
+   "views_hour": 1065,
    "query": "faceless youtube shorts editing style"
-  },
-  {
-   "title": "وش تختار ؟ 🤔 #whiteboardanimation #شورتس",
-   "url": "https://www.youtube.com/watch?v=BpWSUULS3BU",
-   "views": 198455,
-   "views_hour": 975,
-   "query": "whiteboard animation shorts"
   },
   {
    "title": "Pixel PinkiePie animation🩷✨ #pinkiepie #mlp #mylittlepony #shorts #youtubeshorts #alightmotion #art",
    "url": "https://www.youtube.com/watch?v=NxAAQlVbBQs",
-   "views": 1543727,
-   "views_hour": 864,
+   "views": 1571624,
+   "views_hour": 799,
    "query": "motion graphics youtube shorts"
   }
  ]

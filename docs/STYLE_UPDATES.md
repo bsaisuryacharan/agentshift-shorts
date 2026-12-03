@@ -1,3 +1,38 @@
+## 2026-12-03 — faceless-Short style radar
+
+- **[apply]** Use CSS‑keyframe Ken Burns zoom/pan on free‑licence photos (2‑3 s per clip) to keep stills lively.
+- **[apply]** Layer map or scene elements with CSS transform translateZ for a parallax scroll that follows a narrated path.
+- **[apply]** Animate kinetic typography with staggered slide‑in/out and scale pulses synced to a 2‑3 beat audio cue.
+- **[apply]** Insert 9:16 stat‑card panels (border, drop‑shadow) that fade‑in then slide‑up in <0.8 s, displaying one fact per card.
+- **[apply]** Apply a desaturation filter to the background and use a bright accent color (e.g., #FF6B6B) on the focal object via CSS filter hue‑rotate.
+- **[apply]** Split‑screen using CSS grid (50/50) to contrast “before/after” or “option A vs. B” with synchronized side‑by‑side zooms.
+- **[apply]** Create hand‑drawn line reveals with SVG path‑animation (stroke‑dasharray/offset) to mimic sketch‑over effects.
+- **[apply]** Add subtle glitch or text‑mask reveals using CSS clip‑path and opacity keyframes for a tech‑savvy punch.
+
+Dial down (overused right now):
+- Long static fades >1 s that stall momentum.
+- Full‑screen stock footage without any overlay motion.
+- Overused spin or bounce transitions on every cut.
+- Background music loops that repeat without variation.
+
+Styles to watch:
+- Map‑Trace Zoom‑Pan – smooth camera glide over illustrated maps using CSS translate.
+- Kinetic Type Pulse – rapid, beat‑synced type bursts with scale and color pops.
+- Hand‑Drawn Stroke Reveal – SVG sketch lines that draw themselves in real time.
+- Stat‑Card Pop‑Up – compact info panels that slide up with a shadow and accent border.
+
+Signals watched (views/hour):
+- [Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts](https://www.youtube.com/watch?v=4W_MROLd1pw) — 25,267,932 views (map animation shorts)
+- [D&D Animated: Where Are We? 😢🤣 #dnd #ttrpg #dnd5e](https://www.youtube.com/watch?v=T24c6-6-sbY) — 13,308,805 views (map animation shorts)
+- [Do Not Steal An Egg (Roblox Animation) #shorts](https://www.youtube.com/watch?v=rPr8jNzV_T0) — 20,835,513 views (map animation shorts)
+- [Handwritten Animation](https://www.youtube.com/watch?v=_73TP_Fych8) — 10,988,937 views (kinetic typography shorts)
+- [Every part of this chicken is a real country 🐔](https://www.youtube.com/watch?v=3ZUCGEAptFI) — 7,848,381 views (map animation shorts)
+- [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 13,050,611 views (map animation shorts)
+- [🤦🏻‍♂️ You’re Using CANVA Wrong… Here’s Why! #canvatricks #canvatutorial](https://www.youtube.com/watch?v=Hz9KIPpM4jA) — 10,783,112 views (motion graphics youtube shorts)
+- [Slideshow | Blender Animation](https://www.youtube.com/watch?v=p3BVgW0XQls) — 3,875,243 views (motion graphics youtube shorts)
+
+---
+
 ## 2026-11-25 — faceless-Short style radar
 
 - **[apply]** Cut clips to 2‑3 s beats and sync each cut to a percussive sound cue
@@ -134,6 +169,7 @@ Signals watched (views/hour):
 - [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 8,622,322 views (map animation shorts)
 - [Introducing Claude Dashboards and Claude Motion](https://www.youtube.com/watch?v=en0GuyhieQk) — 1,400,691 views (motion graphics youtube shorts)
 - [Ha Mujhe Parwaah Hai | Tony & Peter | #shorts #youtubeshorts #shortvideo](https://www.youtube.com/watch?v=GyhjuFc2S8g) — 4,416,769 views (motion graphics youtube shorts)
+
 
 
 

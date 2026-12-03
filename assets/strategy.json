@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:34+00:00",
+ "updated": "2026-12-03T02:41+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 15232,
-  "gained": 9451,
+  "channel_views": 15236,
+  "gained": 9455,
   "pct": 0.95,
-  "pace_per_day": 16,
-  "needed_per_day": 990549,
-  "projected": 9451,
+  "pace_per_day": 13,
+  "needed_per_day": 990545,
+  "projected": 9455,
   "on_track": false,
   "subs": 18
  },
@@ -114,7 +114,7 @@
   "myth_vs_fact": {
    "n": 3,
    "mean_log_views": 2.67,
-   "boost": 0.57
+   "boost": 0.58
   },
   "unsolved": {
    "n": 1,
@@ -160,7 +160,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 9451
+   "now": 9455
   }
  ],
  "focus_words": [
