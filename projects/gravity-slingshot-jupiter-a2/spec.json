@@ -1,0 +1,240 @@
+{
+ "id": "gravity-slingshot-jupiter-a2",
+ "title": "The Slingshot That Flings a Spacecraft to Jupiter",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "format": "how_it_works",
+ "series_label": "HOW IT WORKS",
+ "theme": "cool",
+ "look": "editorial-paper",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "b1": "Gravity assist - Wikipedia, https://en.wikipedia.org/wiki/Gravity_assist",
+  "b2": "Gravity assist - Wikipedia, https://en.wikipedia.org/wiki/Gravity_assist",
+  "b4": "Gravity assist - Wikipedia, https://en.wikipedia.org/wiki/Gravity_assist",
+  "b5": "Gravity assist - Wikipedia, https://en.wikipedia.org/wiki/Gravity_assist",
+  "b6": "Gravity assist - Wikipedia, https://en.wikipedia.org/wiki/Gravity_assist",
+  "b7": "Gravity assist - Wikipedia, https://en.wikipedia.org/wiki/Gravity_assist",
+  "wiki": "https://en.wikipedia.org/wiki/Gravity_assist",
+  "ref1": "https://oig.nasa.gov/wp-content/uploads/2024/02/ig-19-019.pdf?emrc=6ad8bceba502b",
+  "ref2": "https://science.nasa.gov/learn/basics-of-space-flight/primer",
+  "ref3": "https://www.britannica.com/science/spaceflight",
+  "ref4": "https://www.nasa.gov/solar-system/parker-solar-probe-changed-the-game-before-it-even-launched",
+  "ref5": "https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "jupiter planet",
+   "prompt": "Photoreal cinematic 9:16 view of the planet Jupiter seen from deep space, banded clouds and the Great Red Spot clearly visible, black starfield behind, natural sunlight from the left, documentary NASA look, no text, no logos, no people.",
+   "focal": [
+    0.5,
+    0.42
+   ],
+   "say": "A spacecraft reaches Jupiter carrying almost no fuel. How?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "How"
+    },
+    {
+     "t": "title",
+     "html": "Jupiter on *almost no fuel*",
+     "at": "Jupiter"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "say": "The trick is a gravity assist. A planet pulls you in and flings you out faster.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "planet pulls",
+       "you in"
+      ],
+      [
+       "you in",
+       "flung out"
+      ]
+     ],
+     "at": "pulls"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "say": "A ball thrown at 30 km/h at a train moving 50 bounces back at 130.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 130,
+      "suffix": "km/h",
+      "accent": "blue"
+     },
+     "at": "130",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "say": "The planet is that train. You leave at the same speed, but pointed a new way.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "same speed",
+       "new direction"
+      ]
+     ],
+     "at": "leave"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "say": "Aim the exit right and the planet's motion adds speed. A 90 degree turn gains 0.6 of it.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "the planet adds speed",
+      "keyword": "adds",
+      "note": "for free",
+      "style": "circle",
+      "accent": "blue"
+     },
+     "at": "adds",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s0.jpg",
+   "photo": "jupiter planet",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "The energy comes from the planet. Jupiter is so heavy it never notices.",
+   "hud": [
+    {
+     "t": "delta",
+     "text": "planet pays",
+     "dir": "down",
+     "col": "ir",
+     "at": "heavy"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s1.jpg",
+   "photo": "luna 3 probe",
+   "prompt": "Photoreal cinematic 9:16 image of a small spherical vintage space probe with a rounded metal body and antenna, silhouetted against the grey cratered far side of the Moon, harsh natural sunlight, documentary archival look, no text, no logos, no people.",
+   "focal": [
+    0.45,
+    0.5
+   ],
+   "say": "First used in 1959, when Luna 3 photographed the Moon's far side.",
+   "hud": [
+    {
+     "t": "tape",
+     "text": "1959 first use",
+     "col": "cy",
+     "at": "1959"
+    }
+   ]
+  },
+  {
+   "key": "b7",
+   "img": "s2.jpg",
+   "photo": "voyager jupiter",
+   "prompt": "Photoreal cinematic 9:16 image of a slender robotic space probe with a large dish antenna drifting above the banded clouds of Jupiter, natural sunlight, deep black space background, documentary look, no text, no logos, no people.",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Voyager rode it past Jupiter and Saturn. Mariner 10 used it to brake.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Mariner 10 used it to",
+      "options": "brake, slow down, arrive",
+      "accent": "blue"
+     },
+     "at": "brake",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "photo": "jupiter planet",
+   "focal": [
+    0.5,
+    0.42
+   ],
+   "say": "One curve, and the planets pay your fuel bill. Follow for more.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "planets pay your *fuel bill*",
+      "accent": "green"
+     },
+     "at": "curve",
+     "dur": 2.5
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "awe_scale",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Data Storytelling",
+   "Satellite Briefing",
+   "Time-lapse Symphony"
+  ]
+ },
+ "_facts": {
+  "title": "Gravity assist",
+  "url": "https://en.wikipedia.org/wiki/Gravity_assist",
+  "text": "A gravity assist, gravity assist maneuver, swing-by, or generally a gravitational slingshot in orbital mechanics, is a type of spaceflight flyby which makes use of the relative movement (e.g. orbit around the Sun) and gravity of a planet or other astronomical object to alter the path and speed of a spacecraft, typically to save propellant and reduce expense. Gravity assistance can be used to accelerate a spacecraft, that is, to increase or decrease its speed or redirect its path. The \"assist\" is provided by the motion of the gravitating body as it pulls on the spacecraft. Any gain or loss of kinetic energy and linear momentum by a passing spacecraft is correspondingly lost or gained by the gravitational body, in accordance with Newton's Third Law. The gravity assist maneuver was first used in 1959 when the Soviet probe Luna 3 photographed the far side of Earth's Moon, and it was used by interplanetary probes from Mariner 10 onward, including the two Voyager probes' notable flybys of Jupiter and Saturn. == Explanation ==\n\nA gravity assist around a planet changes a spacecraft's velocity (relative to the Sun) by entering and leaving the gravitational sphere of influence of a planet. The sum of the kinetic energies of both bodies remains constant (see elastic collision). A slingshot maneuver can therefore be used to change the spaceship's trajectory and speed relative to the Sun. A close terrestrial analogy is provided by a tennis ball bouncing off the front of a moving train. Imagine standing on a train platform, and throwing a ball at 30 km/h toward a train approaching at 50 km/h. The driver of the train sees the ball approaching at 80 km/h and then departing at 80 km/h after the ball bounces elastically off the front of the train. Because of the train's motion, however, that departure is at 130 km/h relative to the train platform; the ball has added twice the train's velocity to its own. Translating this analogy into space: in the planet reference frame, the spaceship has a vertical velocity of v relative to the planet. After the slingshot occurs the spaceship is leaving on a course 90 degrees to that which it arrived on. It will still have a velocity of v, but in the horizontal direction. In the Sun reference frame, the planet has a horizontal velocity of v, and by using the Pythagorean Theorem, the spaceship initially has a total velocity of √2v. After the spaceship leaves the planet, it will have a velocity of v + v = 2v, gaining approximately 0.6v. This oversimplified example cannot be refined without additional details regarding the orbit, but if the spaceship travels in a path which forms a hyperbola, it can leave the planet in the opposite direction without firing its engine. This example is one of many trajectories and gains of speed the spaceship can experience. This explanation might seem to violate the conservation of energy and momentum, apparently adding velocity to the spacecraft out of nothing, but the spacecraft's effects on the planet must also be taken into consideration to provide a complete picture of the mechanics involved. The linear momentum gained by the spaceship is equal in magnitude to that lost by the planet, so the spacecraft gains velocity and the planet loses velocity. However, the planet's enormous mass compared to the spacecraft makes the resulting change in its speed negligibly small even when compared to the orbital perturbations planets undergo due to interactions with other celestial bodies on astronomically short timescales. For example, one metric ton is a typical mass for an interplanetary space probe whereas Jupiter has a mass of almost 2 × 1024 metric tons. Therefore, a one-ton spacecraft passing Jupiter will theoretically cause the planet to lose approximately 5 × 10−25 km/s (1.6 x 10−8 μm/year) of orbital velocity for every km/s of velocity relative to the Sun gained by the spacecraft. For all practical purposes the effects on the planet can be ignored in the calculation. Realistic portrayals of encounters in space require the consideration of three dimensions. The same principles apply as above except adding the planet's velocity to that of the spacecraft requires vector addition as shown below. Due to the reversibility of orbits, gravitational slingshots can also be used to reduce the speed of a spacecraft. Both Mariner 10 and MESSENGER performed this maneuver to reach Mercury. If more speed is needed than available from gravity assist alone, a rocket burn near the periapsis (closest planetary approach) uses the least fuel. A given rocket burn always provides the same change in velocity (Δv), but the change in kinetic energy is proportional to the vehicle's velocity at the time of the burn. Therefore the maximum  kinetic energy is obtained when the burn occurs at the vehicle's maximum velocity (periapsis). The Oberth effect describes this technique in more detail. == Historical origins ==\nIn his paper \"To Those Who Will Be Reading in Order to Build\" (\"Тем, кто будет читать, чтобы строить\"), published in 1938 but dated 1918–1919, Yuri Kondratyuk suggested that a spacecraft traveling between two planets could be accelerated at the beginning and end of its trajectory by using the gravity of the two planets' moons. The portion of his manuscript considering gravity-assists received no later development and was not published until the 1960s. In his 1925 paper \"Problems of Flight by Jet Propulsion: Interplanetary Flights\" (\"Проблема полета при помощи реактивных аппаратов: межпланетные полеты\"), Friedrich Zander showed a deep understanding of the physics behind the concept of gravity assist and its potential for the interplanetary exploration of the Solar System. Italian engineer Gaetano Crocco was first to calculate an interplanetary journey considering multiple gravity-assists in 1956. The gravity assist maneuver was first used in 1959 when the Soviet probe Luna 3 photographed the far side of the Moon. The maneuver relied on research performed under the direction of Mstislav Keldysh at the Keldysh Institute of Applied Mathematics.\n\nSOURCE oig.nasa.gov (https://oig.nasa.gov/wp-content/uploads/2024/02/ig-19-019.pdf?emrc=6ad8bceba502b):\n# NASA #### Office of Inspector General National Aeronautics and Space Administration **Office of Audits** ### MANAGEMENT OF NASA’S EUROPA MISSION #### May 29, 2019 ##### Report No. IG-19-019 #### Office of Inspector General To report, fraud, waste, abuse, or mismanagement, contact the NASA OIG Hotline at 800-424-9183 or 800-535-8134 (TDD) or visit <u>https://oig.nasa.gov/hotline.html</u>. You can also write to NASA Inspector General, P.O. Box 23089, L’Enfant Plaza Station, Washington, D.C. 20026. The identity of each writer and caller can be kept confidential, upon request, to the extent permitted by law. To suggest ideas or request future audits, contact the Assistant Inspector General for Audits at <u>https://oig.nasa.gov/aboutAll.html</u>. ## RESULTS IN BRIEF ##### Management of NASA’s Europa Mission **NASA Office of Inspector General** **Office of Audits May 29, 2019 IG-19-019 (A-18-014-00)** ##### <u>WHY WE PERFORMED THIS AUDIT</u> Scientists believe that Europa, one of Jupiter’s 79 known moons, may have a large liquid ocean below its icy surface suitable to sustain life. The National Research Council (NRC)—which publishes a decadal survey of recommended priorities that NASA uses to help plan its science exploration missions—determined in 2011 that an orbiter mission to Europa should be NASA’s second highest priority large-scale planetary science mission after the Mars 2020 mission. Congress has taken a strong interest in the project and since fiscal year (FY) 2013 has appropriated about $2.04 billion to NASA for a Europa mission—$1.26 billion more than the Agency requested. The former Chairman of the House subcommittee that funds the Agency, a long-time advocate for NASA and the Europa mission in particular, was largely responsible for these substantial appropriations. Congress also directed NASA to plan two separate missions— a flyby orbiter known as Europa Clipper and a Lander mission to place scientific instruments on the moon’s surface. In FYs 2017 and 2018, Congress directed NASA to use the Space Launch System (SLS), the Agency’s heavy-lift rocket currently under development, as the launch vehicle for both missions and specified launch dates of no la\n\nSOURCE science.nasa.gov (https://science.nasa.gov/learn/basics-of-space-flight/primer):\n# Basics of Spaceflight: A Gravity Assist Primer ### A Gravity Assist Primer The \"gravity assist\" concept has proven fundamental to exploring our \"back yard\" — the solar system. The technique has even been employed at least once to rescue an Earth-orbiting communications satellite whose launch vehicle failed to place it in its intended geosynchronous orbit. ### Some History Several robotic spacecraft have used the \"gravity assist\" technique to achieve their targets \"high up\" in the Sun's gravity well. **Voyager 2** launched in August 1977 and flew by Jupiter for reconnaissance, and for a trajectory boost to Saturn. Voyager 1 launched the following month and did the same (reaching Jupiter before Voyager 2 did). Voyager 2 then obtained an assist from Saturn and another one later from Uranus, climbing all the way to Neptune and beyond. **Galileo** took one kick from Venus and two from Earth, while orbiting the Sun en route to its destination, Jupiter. **Cassini** took two boosts from Venus, one from Earth, and another from Jupiter to gain enough momentum to reach Saturn. If you find any terms here you don't understand, see the Glossary on Basics of Space Flight, where you can look them up. Here's Chapter 4, where Gravity Assist, and other trajectories are covered in a little more detail and broader perspective. The \"gravity assist\" flyby technique can add or subtract momentum to increase or decrease the energy of a spacecraft's orbit. Generally it has been used in solar orbit, to increase a spacecraft's velocity and propel it outward in the solar system, much farther away from the Sun than its launch vehicle would have been capable of doing. Since a flyby can also **decrease** a spacecraft's orbital momentum, the Galileo spacecraft decreased its energy, relative to Jupiter, with a gravity assist flyby in front of the Jovian moon Io. In this way, it was possible to decrease the mass of rocket propellant needed for Jupiter orbit insertion. Comets and other bodies in solar orbit naturally experience changes in their orbits once in a while, as they happen to pass close by a planet or a moon. The two Voyager spacecraft provide a classic example. They were launched aboar\n\nSOURCE britannica.com (https://www.britannica.com/science/spaceflight):\n**Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. # spaceflight - What is spaceflight? Spaceflight is flight beyond Earth's atmosphere, requiring overcoming Earth’s gravitational pull using rocket power to reach the necessary altitude and velocity. Spacecraft, launched vertically, must then orient to achieve orbit, balancing centrifugal acceleration with Earth's gravity. These vehicles vary widely in size, shape, and purpose, performing scientific or utilitarian tasks such as telecommunications, Earth observation, and military reconnaissance. Spacecraft subsystems include power supply, propulsion, communication, attitude control, environmental control, guidance, data processing, structure, and health monitoring. Space exploration has been spurred by scientific curiosity, competition between nations, and commercial prospects, with a long-term vision of humans living beyond Earth. 4 Britannica SourcesCreated from Britannica articles using AI. AI can make mistakes, so verify using Britannica articles. - How do spacecraft leave Earth's atmosphere? To leave Earth's atmosphere, a spacecraft needs sufficient velocity and thrust to overcome gravity. Rockets generate thrust through the high pressure exerted within the rocket engine. Most spacecraft launch vertically before tilting to achieve Earth orbit. To achieve orbit, the spacecraft must reach a speed where its centrifugal acceleration balances Earth's gravitational pull at its altitude. At an altitude of 200 km, this orbital velocity is about 29,000 km/h. To escape Earth's gravity completely, a spacecraft requires a launch velocity of approximately 40,000 km/h. 4 Britannica SourcesCreated from Britannica articles using AI. AI can make mistakes, so verify using Britannica articles. - What are rockets and how are they used in spaceflight? Rockets are jet-propelled missiles that deliver explosive warheads to targets. Unlike air-breathing engines, rockets carry their own fuel and oxidizer, enabling them to operate in space. Rockets work by ejecting mass at high velocity, creating thrust. Thrust is affected by the mass discha\n\nSOURCE nasa.gov (https://www.nasa.gov/solar-system/parker-solar-probe-changed-the-game-before-it-even-launched):\nOn Oct. 3, 2018, Parker Solar Probe performed the first significant celestial maneuver of its seven-year mission. As the orbits of the spacecraft and Venus converged toward the same point, Parker Solar Probe slipped in front of the planet, allowing Venus’ gravity — relatively small by celestial standards — to twist its path and change its speed. This maneuver, called a gravity assist, reduced Parker’s speed relative to the Sun by 10 percent — amounting to 7,000 miles per hour — drawing the closest point of its orbit, called perihelion, nearer to the star by 4 million miles. Performed six more times over the course of the seven-year mission, these gravity assists will eventually bring Parker Solar Probe’s closest approach to a record 3.83 million miles from the Sun’s surface — about a seventh the distance of the current record-holder, Helios 2, which achieved a pass of 27 million miles from the Sun in 1976. Even before its closest approach, Parker Solar Probe is expected to overtake this record and become the closest human-made object to the Sun in late October 2018. ### A long-held dream A solar probe has been on the minds of scientists and engineers for decades, since the late ’50s, when a new theory and the first satellite measurements of the Sun’s constant outflow of material, called the solar wind, pointed towards previously unsuspected complexity. But if you’d asked anyone before 2007 — well after serious planning for such a mission began — Venus would not have come up as the key to the mission puzzle. For the three-plus decades that various committees and teams worked on different concepts for the solar probe mission, it was widely agreed that the only way to dive into the solar atmosphere required sending the spacecraft to Jupiter first. “No one believed using Venus gravity assists would be possible, because the gravity assist a planetary body can provide is proportional to the body’s mass, and Venus’ mass is so much smaller — only 0.3 percent of Jupiter’s,” said Yanping Guo, mission design and navigation manager for the Parker Solar Probe mission at the Johns Hopkins University Applied Physics Lab in Laurel, Maryland. ” You compare the gravity assist Ven\n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf):\nDEDICATION This book is dedicated to all the citizens of the United States of America who have made this pro-gram of interplanetary exploration possible and who, along with all mankind, will benefit from the increased awareness of the universe and how the Earth and its peoples relate to it. NASA SP-396 N??-::?.8055 PIONEER ODYSSEY RICHARD O. FIMMEL Pioneer Project Ames Research Center WILLIAM SWINDELL Optical Sciences Laboratory University of Arizona ERIC BURGESS Science Writer Prepared at Ames Research Center Scientific and Technical lnf onnation Office 1977 NATIONAL AERONAUTICS AND SPACE ADMINISTRATION Washington, D. C Contents Foreword vi Introduction viii Acknowledgements x 1 - Jupiter, Giant of the Solar System 2 - The Pioneer Jupiter Mission . . 25 3 - The Pioneer Jupiter Spacecraft . 39 4 - Pioneer Science at New Frontiers 47 5 - First Into the Outer Solar System 6 I 6 - Results at the New Frontiers 95 7 - How Pictures Came from Jupiter . I 23 8 - Encounter with the Giant . I 39 9 - The Giant Revisited . . . . I 6 I Epilog - Interstellar Cave Painting . I 83 Appendix I - The Imaging Photopolarimeter . . I 87 Appendix 2 - Technical Details of Jupiter Images . I 89 Appendix 3 - The Pioneer Jupiter Team. . . . . I 97 Appendix 4 - The I 974 Pioneer IO Award Recipients . 207 Suggestions for Further Reading . 209 Index . . . . . . . . . . . 214 V Foreword THERE ARE CERTAIN human enterprises that seem, from the very beginning, to be touched with a certain elan that distinguishes them from others. Those of us who have had the pleasure to be associated with the Pioneer project have long felt that it belongs in this group. There is about Pioneer IO and 11 a simplicity in concept and an elegance in design and execution that clearly tran-scends the ordinary. These Pioneer spacecraft are unique: Pioneer I 0 is the first spacecraft to fly beyond the orbit of Mars and through the Asteroid belt, it made the first series of \"in situ\" measurements of Jupiter's environment, it provided the first close-up pictures of the giant planet and finally, Pioneer IO is the first man-made object to leave the solar system. Pioneer 11 is the first spacecraft to fly to the ringed planet ",
+  "extra_sources": [
+   "https://oig.nasa.gov/wp-content/uploads/2024/02/ig-19-019.pdf?emrc=6ad8bceba502b",
+   "https://science.nasa.gov/learn/basics-of-space-flight/primer",
+   "https://www.britannica.com/science/spaceflight",
+   "https://www.nasa.gov/solar-system/parker-solar-probe-changed-the-game-before-it-even-launched",
+   "https://ntrs.nasa.gov/api/citations/19770021111/downloads/19770021111_Update.pdf"
+  ]
+ },
+ "_writer": "opencode"
+}

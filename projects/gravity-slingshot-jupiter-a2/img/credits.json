@@ -1,0 +1,20 @@
+{
+ "s0.jpg": {
+  "file": "File:Portrait of Jupiter from Cassini.jpg",
+  "license": "Public domain",
+  "artist": "NASA/JPL/Space Science Institute",
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jupiter_from_Cassini.jpg"
+ },
+ "s1.jpg": {
+  "file": "File:Luna 3 moon.jpg",
+  "license": "Public domain",
+  "artist": "OKB-1",
+  "url": "https://commons.wikimedia.org/wiki/File:Luna_3_moon.jpg"
+ },
+ "s2.jpg": {
+  "file": "File:Jupiter from Voyager 1.jpg",
+  "license": "Public domain",
+  "artist": "NASA, Caltech/JPL",
+  "url": "https://commons.wikimedia.org/wiki/File:Jupiter_from_Voyager_1.jpg"
+ }
+}

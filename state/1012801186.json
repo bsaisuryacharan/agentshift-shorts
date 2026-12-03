@@ -1,5 +1,5 @@
 {
- "current": "etna-timeline-volcano-above-clouds-a3",
+ "current": "gravity-slingshot-jupiter-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1440,6 +1440,25 @@
     "safe_zone": 10
    },
    "run_id": "47031059746"
+  },
+  "gravity-slingshot-jupiter-a2": {
+   "title": "The Slingshot That Flings a Spacecraft to Jupiter",
+   "base": "gravity-slingshot-jupiter-a2",
+   "status": "draft",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 5,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 3,
+    "polish": 4,
+    "hierarchy": 5,
+    "consistency": 6,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "47034192953"
   }
  }
 }
