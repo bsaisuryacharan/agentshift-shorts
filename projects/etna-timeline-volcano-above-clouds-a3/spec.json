@@ -1,0 +1,280 @@
+{
+ "id": "etna-timeline-volcano-above-clouds-a3",
+ "title": "Etna: A Volcano Above the Clouds, Year by Year",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "TIMELINE",
+ "format": "timeline",
+ "theme": "earth",
+ "look": "risograph",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "b1": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "b2": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "b3": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "b4": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "b5": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "b6": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "outro": "Smithsonian GVP, https://volcano.si.edu/volcano.cfm?vn=211060",
+  "wiki": "https://en.wikipedia.org/wiki/Stratovolcano",
+  "ref1": "https://volcano.si.edu/volcano.cfm?vn=211060",
+  "ref2": "https://www.livescience.com/planet-earth/volcanos/an-iranian-volcano-appears-to-have-woken-up-700-000-years-after-its-last-eruption"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Mount Etna eruption",
+   "prompt": "Photoreal cinematic 9:16 view of a tall conical volcano rising above a thick cloud deck at dusk, ash plume drifting from the summit craters, cool blue-grey tones, natural light, no people, no text",
+   "focal": [
+    0.5,
+    0.35
+   ],
+   "say": "Mount Etna stands 3,357 metres tall — and its eruptions have been recorded since 1500 BCE.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "when?",
+     "at": "Etna"
+    },
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 3357,
+      "suffix": "m"
+     },
+     "at": "metres",
+     "dur": 2.5,
+     "accent": "green"
+    },
+    {
+     "t": "title",
+     "html": "ETNA: *YEAR BY YEAR*",
+     "at": "recorded"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The timeline starts around 1500 BCE, when people first wrote down its eruptions.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "1500 BCE",
+       "first records"
+      ]
+     ],
+     "at": "1500"
+    },
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "eruptions *recorded* since 1500 BCE"
+     },
+     "at": "timeline",
+     "dur": 2.5,
+     "accent": "green"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Fast-forward to 1978: a brand-new crater opens on the southeast summit.",
+   "hud": [
+    {
+     "t": "tape",
+     "text": "1978 NEW CRATER",
+     "col": "am",
+     "at": "1978"
+    },
+    {
+     "t": "label",
+     "text": "Southeast Crater",
+     "at": "crater"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 2011 a second eruptive site opens beside it — the New Southeast Crater.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "1978",
+       "2011"
+      ]
+     ],
+     "at": "2011"
+    },
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "one crater becomes",
+      "options": "two, three, four vents"
+     },
+     "at": "second",
+     "dur": 2.5,
+     "accent": "green"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "By 2017, yet another cone forms between them — the saddle cone.",
+   "hud": [
+    {
+     "t": "tape",
+     "text": "2017 SADDLE CONE",
+     "col": "am",
+     "at": "2017"
+    },
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "the summit keeps splitting open",
+      "keyword": "splitting",
+      "note": "new vents, 2017",
+      "style": "circle"
+     },
+     "at": "cone",
+     "dur": 2.5,
+     "accent": "green"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s1.jpg",
+   "photo": "Etna lava flow",
+   "prompt": "Photoreal cinematic 9:16 aerial view of glowing lava flowing down the dark flanks of a volcano at night, real molten rock texture, documentary look, no people, no text",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "In 2022 a new eruption period begins, with fresh vents and lava flows.",
+   "hud": [
+    {
+     "t": "tape",
+     "text": "2022 ERUPTION PERIOD",
+     "col": "ir",
+     "at": "2022"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s2.jpg",
+   "photo": "Etna ash plume",
+   "prompt": "Photoreal cinematic 9:16 wide shot of a volcanic ash plume rising above a cloud layer, grey ash against pale sky, natural documentary light, no people, no text",
+   "focal": [
+    0.5,
+    0.3
+   ],
+   "say": "Through 2024 it throws Strombolian explosions, lava fountains and ash plumes from four active summit craters.",
+   "hud": [
+    {
+     "t": "list",
+     "items": [
+      [
+       "💥",
+       "explosions",
+       "lava fountains"
+      ],
+      [
+       "🌋",
+       "lava flows",
+       "ash plumes"
+      ]
+     ],
+     "at": "explosions"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s3.jpg",
+   "photo": "Etna Sicily",
+   "prompt": "Photoreal cinematic 9:16 silhouette of a stratovolcano summit above clouds at sunrise, calm natural light, documentary look, no people, no text",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Its last known eruption is listed up to 2026 — it is still going. Follow for more timelines.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "ACTIVE 2026",
+     "col": "ir",
+     "at": "2026"
+    },
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "AGENT SHIFT",
+      "label": "more timelines"
+     },
+     "at": "Follow",
+     "dur": 2.5,
+     "accent": "green"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "earth_hazard",
+  "why": "topic fit",
+  "lemo_style": [
+   "Satellite Briefing",
+   "Risograph Print",
+   "Chinese Ink Wash"
+  ]
+ },
+ "_facts": {
+  "title": "Stratovolcano",
+  "url": "https://en.wikipedia.org/wiki/Stratovolcano",
+  "text": "A stratovolcano, also known as a composite volcano, is a typically conical volcano built up by many alternating layers (strata) of hardened lava and tephra. Unlike shield volcanoes, stratovolcanoes are characterized by a steep profile with a summit crater and explosive eruptions. Some have collapsed summit craters called calderas. The lava flowing from stratovolcanoes typically cools and solidifies before spreading far, due to high viscosity. The magma forming this lava is often felsic, having high to intermediate levels of silica (as in rhyolite, dacite, or andesite), with lesser amounts of less viscous mafic magma. Extensive felsic lava flows are uncommon, but can travel as far as 8 kilometres (5 miles). The term composite volcano is used because strata are usually mixed and uneven instead of neat layers. They are among the most common types of volcanoes; more than 700 stratovolcanoes have erupted lava during the Holocene Epoch (the last 11,700 years), and many older, now extinct, stratovolcanoes erupted lava as far back as Archean times. Stratovolcanoes are typically found in subduction zones but they also occur in other geological settings. Two examples of stratovolcanoes famous for catastrophic eruptions are Krakatoa in Indonesia (which erupted in 1883 claiming 36,000 lives) and Mount Vesuvius in Italy (which erupted in 79 A.D killing an estimated 2,000 people). In modern times, Mount St. Helens (1980) in Washington State, US, and Mount Pinatubo (1991) in the Philippines have erupted catastrophically, but with fewer deaths. The existence of stratovolcanoes on other bodies of the Solar System has not been conclusively demonstrated. Zephyria Tholus is one of two mountains in the Aeolis region of Mars that have been proposed as possible stratovolcanoes. == Distribution ==\n\nStratovolcanoes are common at subduction zones, forming chains and clusters along plate tectonic boundaries where an oceanic crust plate is drawn under a continental crust plate (continental arc volcanism, e.g. Cascade Range, Andes, Campania) or another oceanic crust plate (island arc volcanism, e.g. Japan, Philippines, Aleutian Islands). Stratovolcanoes also occur in some other geological settings, for example as a result of intraplate volcanism on oceanic islands far from plate boundaries. Examples are Teide in the Canary Islands, and Pico do Fogo in Cape Verde. Stratovolcanoes have formed in continental rifts. Examples in the East African Rift are Ol Doinyo Lengai in Tanzania, and Longonot in Kenya. == Formation ==\nSubduction zone volcanoes form when hydrous minerals are pulled down into the mantle on the slab. These hydrous minerals, such as chlorite and serpentine, release their water into the mantle which decreases its melting point by 60 to 100 °C (110 to 180 °F). The release of water from hydrated minerals is termed \"dewatering\", and occurs at specific pressures and temperatures for each mineral, as the plate descends to greater depths. This allows the mantle to partially melt and generate magma. This is called flux melting. The magma then rises through the crust, incorporating silica-rich crustal rock, leading to a final intermediate composition. When the magma nears the top surface, it pools in a magma chamber within the crust below the stratovolcano. The processes that trigger the final eruption remain a question for further research. Possible mechanisms include:\n\nMagma differentiation, in which the lightest, most silica-rich magma and volatiles such as water, halogens, and sulfur dioxide accumulate in the uppermost part of the magma chamber. This can dramatically increase pressures. Fractional crystallization of the magma. When anhydrous minerals such as feldspar crystallize out of the magma, this concentrates volatiles in the remaining liquid, which can lead to a second boiling that causes a gas phase (carbon dioxide or water) to separate from the liquid magma and raise magma chamber pressures. Injection of fresh magma into the magma chamber, which mixes and heats the cooler magma already present. This could force volatiles out of solution and lower the density of the cooler magma, both of which increase pressure. There is considerable evidence for magma mixing just before many eruptions, including magnesium-rich olivine crystals in freshly erupted silicic lava that show no reaction rim. This is possible only if the lava erupted immediately after mixing since olivine rapidly reacts with silicic magma to form a rim of pyroxene. Progressive melting of the surrounding country rock. These internal triggers may be modified by external triggers such as sector collapse, earthquakes, or interactions with groundwater. Some of these triggers operate only under limited conditions.\n\nSOURCE volcano.si.edu (https://volcano.si.edu/volcano.cfm?vn=211060):\n| | | |---|---| | Country | Italy | | Volcanic Region | Sicily Volcanic Province | | Landform \\| Volc Type | Composite \\| Stratovolcano(es) | | Last Known Eruption | 2026 CE | | Coordinates | 37.748°N, 14.999°E | | Elevation | 3,357 m (11,014 ft) | | Volcano Number | 211060 | | | | | Cite Volcano Profile | | The Sezione di Catania - Osservatorio Etneo (INGV) reported that eruptive activity at Etna’s summit craters during 19-25 October was characterized by gas emissions at the summit craters and periodic minor ash emissions at Northeast Crater (NEC). Adverse weather conditions often prevented visual observations. The volcano Alert Level remained at Yellow (the second lowest level on a four-level scale) according to the Dipartimento della Protezione Civile. Sources: Sezione di Catania - Osservatorio Etneo (INGV), Dipartimento della Protezione Civile Explosions, lava fountaining, lava flows, and ash plumes during March-August 2024 Etna, located on the Italian island of Sicily, contains several active summit craters at the that are characterized by Strombolian activity, lava flows, and ash plumes. Recorded eruptions date back to 1500 BCE. The currently active craters are Northeast Crater (NEC), Voragine (VOR), and Bocca Nuova (BN), and the Southeast Crater (SEC); VOR and BN were previously referred to as the “Central Crater”. The original SEC formed in 1978 and was later accompanied by a second eruptive site that opened on its SE flank in 2011, named the New Southeast Crater (NSEC). In early 2017 another eruptive site formed between the SEC and NSEC, referred to as the \"cono della sella\" (saddle cone). The eruption period began in November 2022 and has been characterized by the formation of new vents and lava flows (BGVN 48:03). This report covers activity during March through August 2024, which includes Strombolian explosions, ash and gas-and-steam emissions, lava flows, and lava fountaining. Information is based on weekly, monthly, and special reports by the Osservatorio Etneo (OE), part of the Catania Branch of Italy's Istituo Nazionale di Geofisica e Vulcanologica (INGV) and satellite data. Throughout the reporting period, all active summit craters (BN, VOR, NEC\n\nSOURCE livescience.com (https://www.livescience.com/planet-earth/volcanos/an-iranian-volcano-appears-to-have-woken-up-700-000-years-after-its-last-eruption):\n- Welcome to Live Science club! Hi , Your membership journey starts here. Keep exploring and earning more as a member. MY ACCOUNT --- Earn your first badge Complete any activity to unlock your first badge. Keep earning badges Explore ways to get more involved as a member. Live Science Quizzes Play quick, fun science games Explore Animal facts Learn about the natural world Explore Latest space news Read about discoveries from beyond Earth Explore --- See what you’ve unlocked. Explore your membership benefits. Explore Go beyond the headlines Cancel anytime Start Browsing --- Sign Out - Hi , Keep exploring with your premium access. START BROWSING --- Content * ![Science Spotlight Science Spotlight](https://www.livescience.com/tag/science-spotlight) * ![Book Excerpts Book Excerpts](https://www.livescience.com/tag/book-excerpts) * ![Interviews Interviews](https://www.livescience.com/interviews) * ![Analysis Analysis](https://www.livescience.com/tag/news-analyses) * ![Opinion Opinion](https://www.livescience.com/opinion) --- * ![My Account My Account](https://www.livescience.com/my-account) --- Sign Out ## Choose your Live Science experience ### Live Science plus Read more news stories for free, receive our daily newsletter, post comments, play games and earn badges. JOIN FREE ### Live Science pro Unlimited access to our exclusive features, expert analysis and in-depth interviews, all ad-free. Unlimited, ad-free reading Exclusive, original reporting Scientist interviews and videos Members-only features See what’s in pro ## Go beyond the headlines with Live Science Pro Go beyond the headlines with Live Science Pro Rigorously fact-checked science, expert commentary and an ad-free experience built for those who want to go beyond the headlines See what’s in Pro Not ready for Pro? Join Live Science Plus ### Unlimited, ad-free reading No ads on any Live Science articles. No pop-ups. Full access to everything. ### Exclusive content Trusted, in-depth, pro-science features that are available only to Pro members. ### Scientist interviews and video The latest science direct from the most respected people in their fields. ### Members-only features Exclusive newsletter. Members-on",
+  "extra_sources": [
+   "https://volcano.si.edu/volcano.cfm?vn=211060",
+   "https://www.livescience.com/planet-earth/volcanos/an-iranian-volcano-appears-to-have-woken-up-700-000-years-after-its-last-eruption"
+  ]
+ },
+ "_writer": "opencode"
+}

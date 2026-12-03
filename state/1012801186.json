@@ -1,5 +1,5 @@
 {
- "current": "peregrine-vs-cheetah-a2",
+ "current": "etna-timeline-volcano-above-clouds-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1421,6 +1421,25 @@
     "safe_zone": 10
    },
    "run_id": "46869188090"
+  },
+  "etna-timeline-volcano-above-clouds-a3": {
+   "title": "Etna: A Volcano Above the Clouds, Year by Year",
+   "base": "etna-timeline-volcano-above-clouds-a3",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 5,
+    "polish": 7,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "47031059746"
   }
  }
 }
