@@ -1,5 +1,5 @@
 {
- "current": "gravity-slingshot-jupiter-a2",
+ "current": "europa-hidden-ocean-scale-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1459,6 +1459,25 @@
     "safe_zone": 10
    },
    "run_id": "47034192953"
+  },
+  "europa-hidden-ocean-scale-a2": {
+   "title": "How Big Is Europa's Hidden Ocean?",
+   "base": "europa-hidden-ocean-scale-a2",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "47069811754"
   }
  }
 }

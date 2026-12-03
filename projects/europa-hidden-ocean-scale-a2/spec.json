@@ -1,0 +1,271 @@
+{
+ "id": "europa-hidden-ocean-scale-a2",
+ "title": "How Big Is Europa's Hidden Ocean?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+28%",
+ "brand": "AGENT SHIFT",
+ "format": "scale",
+ "series_label": "SCALE",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close",
+  "b1": "https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close",
+  "b3": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+  "b4": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+  "b5": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+  "b6": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+  "b7": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+  "outro": "https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close",
+  "wiki": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+  "ref1": "https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close",
+  "ref2": "https://www.jpl.nasa.gov/edu/resources/teachable-moment/exploring-the-next-frontier-in-our-search-for-life-with-europa-clipper",
+  "ref3": "https://ntrs.nasa.gov/citations/20030010291"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "Photoreal cinematic 9:16 view of Jupiter's moon Europa from orbit, pale cracked icy surface with tan streaks, deep black space and dim sunlight, documentary look, natural light, no text, no people",
+   "photo": "Europa moon",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Jupiter has 95 known moons. One of them hides an ocean.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how big?",
+     "at": "moons"
+    },
+    {
+     "t": "title",
+     "html": "Europa's *hidden ocean*",
+     "at": "ocean"
+    },
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 95,
+      "prefix": "",
+      "suffix": "moons"
+     },
+     "accent": "blue",
+     "at": "moons",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "ocean",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "Photoreal macro shot of fractured blue-white ice crust with deep cracks and ridges, cold polar documentary light, no text, no people",
+   "photo": "Europa surface",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "On top sits a shell of ice about 62 miles thick. Below it: liquid water.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "62 miles of ice",
+     "col": "cy",
+     "at": "ice"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That ocean could hold more water than every ocean on Earth combined.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "more water than *Earth* combined",
+      "split": "word"
+     },
+     "accent": "blue",
+     "at": "water",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s2.jpg",
+   "prompt": "Photoreal wide shot of Europa's smooth pale icy surface with faint light tan cracks, seen from low orbit, cold even light, documentary look, no text, no people",
+   "photo": "Europa surface",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The ocean keeps the surface moving, making Europa the smoothest known solid object in the Solar System.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "the smoothest known solid object",
+      "keyword": "smoothest",
+      "note": "no mountains, no craters",
+      "style": "circle"
+     },
+     "accent": "blue",
+     "at": "smoothest",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "And the moon itself is only slightly smaller than our Moon. Small world, huge ocean.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "small world, *huge* ocean",
+     "at": "huge"
+    },
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "a moon",
+      "options": "tiny, frozen, oceanic",
+      "suffix": "world"
+     },
+     "accent": "green",
+     "at": "moon",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s3.jpg",
+   "prompt": "Photoreal view of a faint water vapor plume erupting from the icy limb of Europa against black space, backlit by dim sunlight, documentary look, no text, no people",
+   "photo": "Europa plume",
+   "focal": [
+    0.4,
+    0.4
+   ],
+   "say": "In 2018, astronomers found evidence of water plumes erupting from that ice, straight from the ocean below.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "2018 evidence",
+     "col": "cy",
+     "at": "2018"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s4.jpg",
+   "prompt": "Photoreal wide shot of the Juno spacecraft silhouette in deep space above the pale cracked disk of Europa, dim sunlight, documentary look, no text, no people",
+   "photo": "Juno spacecraft",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "In 2022, the Juno spacecraft flew within around 320 kilometers of it for a close-up look.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "320 km flyby",
+     "col": "am",
+     "at": "320"
+    }
+   ]
+  },
+  {
+   "key": "b7",
+   "img": "s5.jpg",
+   "prompt": "Photoreal view of the Europa Clipper spacecraft with large solar panels gliding above Jupiter's moon Europa, cold sunlight on metal and ice, documentary look, no text, no people",
+   "photo": "Europa Clipper",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Now Europa Clipper, launched in 2024, is on its way to measure that ocean for signs of habitability.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "launched 2024",
+     "col": "ok",
+     "at": "2024"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "prompt": "Photoreal wide shot of Europa as a pale icy crescent against black space with Jupiter's cloud bands far behind, cold natural light, documentary look, no text, no people",
+   "photo": "Jupiter Europa",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "An ocean world, hidden under ice, closer than you think. Follow for more scale.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "AGENT SHIFT",
+      "label": "follow for more"
+     },
+     "accent": "blue",
+     "at": "Follow",
+     "dur": 2.5
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "awe_scale",
+  "why": "topic fit",
+  "lemo_style": [
+   "Data Storytelling",
+   "Satellite Briefing",
+   "Time-lapse Symphony"
+  ]
+ },
+ "_facts": {
+  "title": "Europa (moon)",
+  "url": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+  "text": "Europa ( ) is the smallest and least massive of Jupiter's four Galilean moons. It is observable from Earth with common binoculars and is a planetary-mass moon, slightly smaller and less massive than Earth's Moon. Europa is an icy moon, and, of the three icy Galilean moons, the closest orbiting Jupiter. As a result, it exhibits a relatively young surface shaped by tidal heating. Europa consists mainly of silicate rock, and potentially has an iron-nickel core. It has a very thin atmosphere composed primarily of oxygen. Europa has a pale, geologically young surface striated by light tan cracks and streaks; the surface lacks large-scale features such as mountains or craters, making the moon the smoothest known solid object in the Solar System. The apparent youth and smoothness of the surface is due to a water ocean beneath the surface, which could conceivably harbor extraterrestrial life. The predominant model suggests that heat from tidal flexing causes the ocean to remain liquid and drives ice movement similar to plate tectonics, absorbing chemicals from the surface into the ocean below. Sea salt from a subsurface ocean may be coating some geological features on Europa, suggesting that the ocean is interacting with the sea floor. This may be important in determining whether Europa could be habitable. In addition, the Hubble Space Telescope detected water vapor plumes similar to those observed on Saturn's moon Enceladus, which are thought to be caused by erupting cryogeysers. In May 2018, astronomers provided supporting evidence of water plume activity on Europa, based on an updated analysis of data obtained from the Galileo space probe, which orbited Jupiter from 1995 to 2003. Such plume activity could help researchers in a search for life from the subsurface Europan ocean without having to land on the moon. In March 2024, astronomers reported that the surface of Europa may have much less oxygen than previously inferred. Europa was discovered independently by Simon Marius and Galileo Galilei. Marius later named it after Europa, the Phoenician mother of King Minos of Crete and lover of Zeus (the Greek equivalent of the Roman Jupiter). In addition to Earth-bound telescope observations, Europa has been examined by a succession of space-probe flybys, the first occurring in the early 1970s. The Galileo mission, launched in 1989, provides the bulk of current data on Europa. No spacecraft has yet landed on Europa, although there have been several proposed exploration missions. In September 2022, the Juno spacecraft flew within around 320km (200 miles) of Europa for a more recent close-up view. The European Space Agency's Jupiter Icy Moons Explorer (Juice) is a mission to Ganymede launched on 14 April 2023, that will include two flybys of Europa. NASA's Europa Clipper was launched on 14 October 2024. == Discovery and naming ==\nEuropa, along with Jupiter's three other large moons, Io, Ganymede, and Callisto, was discovered by Galileo Galilei on 8 January 1610, and possibly independently by Simon Marius. On 7 January, Galileo had observed Io and Europa together using a 20×-magnification refracting telescope at the University of Padua, but the low resolution could not separate the two objects. The following night, he saw Io and Europa for the first time as separate bodies. The moon is the namesake of Europa, in Greek mythology the daughter of the Phoenician king of Tyre. Like all the Galilean satellites, Europa is named after a lover of Zeus, the Greek counterpart of Jupiter. Europa was courted by Zeus and became the queen of Crete. The naming scheme was suggested by Simon Marius, who attributed the proposal to Johannes Kepler:\n\nJupiter is much blamed by the poets on account of his irregular loves. Three maidens are especially mentioned as having been clandestinely courted by Jupiter with success. Io, daughter of the River Inachus, Callisto of Lycaon, Europa of Agenor. Then there was Ganymede, the handsome son of King Tros, whom Jupiter, having taken the form of an eagle, transported to heaven on his back, as poets fabulously tell... I think, therefore, that I shall not have done amiss if the First is called by me Io, the Second Europa, the Third, on account of its majesty of light, Ganymede, the Fourth Callisto... The names fell out of favor for a considerable time and were not revived in general use until the mid-20th century. In much of the earlier astronomical literature, Europa is simply referred to by its Roman numeral designation as Jupiter II (a system also introduced by Galileo) or as the \"second satellite of Jupiter\". In 1892, the discovery of Amalthea, whose orbit lay closer to Jupiter than those of the Galilean moons, pushed Europa to the third position. The Voyager probes discovered three more inner satellites in 1979, so Europa is now counted as Jupiter's sixth satellite, though it is still referred to as Jupiter II. The adjectival form has stabilized as Europan. Planetary moons other than Earth's were never given symbols in the astronomical literature.\n\nSOURCE science.nasa.gov (https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close):\n- ### Evidence of an Ocean Jupiter's moon Europa shows strong evidence for an ocean of liquid water beneath its icy crust. In fact, it could have all the ingredients needed for life as we know it. An artist's concept of Europa Clipper flying above Europa's icy surface.NASA - ### Europa Clipper Will Make Multiple Flybys Europa Clipper spacecraft will perform dozens of close flybys of Europa. Europa Clipper’s main science goal is to determine whether there are places below the surface that could support life. The mission’s detailed exploration of Europa will help scientists better understand the astrobiological potential for habitable worlds beyond our planet. To accomplish this, an intricate array of instruments will work together to gather measurements of the internal ocean, map the surface composition and geology, and hunt for plumes of water that may be venting from the icy crust.The Europa Clipper spacecraft, the largest NASA has ever built for a mission to the outer solar system.NASA/JPL-Caltech - ### Magnetosphere One of the most important measurements made by the Galileo mission, which previously explored Europa, showed how Jupiter's magnetic field was disrupted in the space around Europa. The measurement strongly implied that a special type of magnetic field is created (induced) within Europa by a deep layer of some electrically conductive fluid (like saltwater) beneath the surface, which interacts with Jupiter's strong magnetic field. Europa Clipper will study this induced magnetic field. An artist’s concept of Jupiter and Europa (in the foreground) with the Galileo spacecraft after its pass through a plume erupting from Europa’s surface.NASA/JPL-Caltech/Univ. of Michigan ## Atmosphere Europa has an extremely thin oxygen atmosphere, with barely 100 billionth of Earth’s atmospheric pressure. Despite this, there is a lot of activity in Europa’s thin atmosphere. Researchers using the Hubble Space Telescope and other observatories found evidence that Europa might be actively venting water into space, which would mean the moon is geologically active today. Other gases might also be leaking out of the subsurface, and dust particles are blasted off of Europa by\n\nSOURCE jpl.nasa.gov (https://www.jpl.nasa.gov/edu/resources/teachable-moment/exploring-the-next-frontier-in-our-search-for-life-with-europa-clipper):\nIllustration of the Europa Clipper satellite orbiting Europa. Teachable Moment . .8 min read # Exploring the Next Frontier in Our Search for Life With Europa Clipper On Oct. 14, 2024, NASA's Europa Clipper launched on a journey to investigate one of the next frontiers in our search for life beyond Earth. Its destination: Jupiter's moon Europa. Beneath its icy crust, the small moon is thought to contain a saltwater ocean with more water than all of Earth’s oceans combined. By studying the moon up close with a suite of scientific instruments, Europa Clipper aims to improve our understanding of the conditions on Europa and explore whether the moon could be suitable for life. Read on to learn why scientists are so interested in this tiny ocean world and get to know the science behind the Europa Clipper mission. Then, follow along with the mission in the classroom using STEM teaching and learning resources. ## Why Explore Europa? In recent years, scientists have discovered likely water worlds throughout our solar system that might harbor conditions suitable for life. But scientists are especially intrigued by Jupiter's moon Europa because it hosts several components that make it one of the most promising for harboring a habitable environment. Slightly smaller in size than Earth's Moon, Europa is one of Jupiter’s 95 officially recognized moons. Europa was discovered along with Jupiter's three other largest moons more than 400 years ago by astronomer Galileo Galilei, and named by astronomer Simon Marius, who discovered Europa around the same time. This artist's concept shows a simulated view from the surface of Jupiter's moon Europa. Scientific observations of Europa by previous spacecraft, including the Galileo mission to Jupiter, point to the existence of a subsurface salty ocean. These observations included spectroscopic measurements indicating the surface is mostly water ice; gravitational and moment-of-inertia measurements indicating a layered internal structure, including a water and ice layer near the surface that is 62 miles (100 kilometers) thick; and magnetic field measurements indicating a conductive layer near the surface. A salty ocean would explain these \n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/citations/20030010291):\nNTRS NTRS - NASA Technical Reports Server Search more\\_vert Collections About News Help Login Press Enter or click the Search button to begin your search. Back to Results Oceans, Ice Shells, and Life on Europa The four large satellites of Jupiter are famous for their planet-like diversity and complexity, but none more so than ice-covered Europa. Since the provocative Voyager images of Europa in 1979, evidence has been mounting that a vast liquid water ocean may lurk beneath the moon's icy surface. Europa has since been the target of increasing and sometimes reckless speculation regarding the possibility that giant squid and other creatures may be swimming its purported cold, dark ocean. No wonder Europa tops everyone's list for future exploration in the outer solar system (after the very first reconnaissance of Pluto and the Kuiper belt, of course). Europa may be the smallest of the Galilean moons (so-called because they were discovered by Galileo Galilei in the early 17th century) but more than makes up for its diminutive size with a crazed, alien landscape. The surface is covered with ridges hundreds of meters high, domes tens of kilometers across, and large areas of broken and disrupted crust called chaos. Some of the geologic features seen on Europa resemble ice rafts floating in polar seas here on Earth-reinforcing the idea that an ice shell is floating over an ocean on this Moon-size satellite. However, such features do not prove that an ocean exists or ever did. Warm ice is unusually soft and will flow under its own weight. If the ice shell is thick enough, the warm bottom of the shell will flow, as do terrestrial glaciers. This could produce all the observed surface features on Europa through a variety of processes, the most important of which is convection. (Convection is the vertical overturn of a layer due to heating or density differences-think of porridge or sauce boiling on the stove.) Rising blobs from the base of the crust would then create the oval domes dotting Europa's surface. The strongest evidence for a hidden ocean beneath Europa's surface comes from the Galileo spacecraft's onboard magnetometer, which detected fluctuations in Jupiter's ma",
+  "extra_sources": [
+   "https://science.nasa.gov/mission/europa-clipper/why-europa-europa-up-close",
+   "https://www.jpl.nasa.gov/edu/resources/teachable-moment/exploring-the-next-frontier-in-our-search-for-life-with-europa-clipper",
+   "https://ntrs.nasa.gov/citations/20030010291"
+  ]
+ },
+ "_writer": "opencode"
+}
