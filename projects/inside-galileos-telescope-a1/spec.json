@@ -1,0 +1,242 @@
+{
+ "id": "inside-galileos-telescope-a1",
+ "title": "Inside Galileo's Telescope",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "ANATOMY",
+ "format": "anatomy",
+ "theme": "cool",
+ "look": "explainer-diagram",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Wikipedia, Refracting telescope — https://en.wikipedia.org/wiki/Refracting_telescope",
+  "b1": "Wikipedia, Refracting telescope — https://en.wikipedia.org/wiki/Refracting_telescope",
+  "b2": "Britannica, Galilean telescope — https://www.britannica.com/science/Galilean-telescope",
+  "b3": "Wikipedia, Refracting telescope — https://en.wikipedia.org/wiki/Refracting_telescope",
+  "b4": "Britannica, Galilean telescope — https://www.britannica.com/science/Galilean-telescope",
+  "b5": "Wikipedia, Refracting telescope — https://en.wikipedia.org/wiki/Refracting_telescope",
+  "b6": "Wikipedia, Refracting telescope — https://en.wikipedia.org/wiki/Refracting_telescope",
+  "outro": "Britannica, Galilean telescope — https://www.britannica.com/science/Galilean-telescope",
+  "wiki": "https://en.wikipedia.org/wiki/Refracting_telescope",
+  "ref1": "https://www.britannica.com/science/Galilean-telescope",
+  "ref2": "https://kids.britannica.com/students/article/telescope/277291",
+  "ref3": "https://arxiv.org/html/1805.06941v2",
+  "ref4": "https://airandspace.si.edu/explore/stories/evolution-how-we-have-studied-our-universe",
+  "ref5": "https://www.space.com/21950-who-invented-the-telescope.html"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Galileo telescope",
+   "prompt": "Photoreal cinematic 9:16 close view of an antique 17th century brass and leather refracting telescope on a dark wooden table, warm candlelight from one side, aged metal and wood grain visible, documentary still-life, no people, no text",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Everyone knows Galileo's telescope. Today we take it apart, piece by piece.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "inside?",
+     "at": "telescope"
+    },
+    {
+     "t": "title",
+     "html": "Inside *Galileo's* Telescope",
+     "at": "apart"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "refracting telescope",
+   "prompt": "Photoreal cinematic 9:16 wide shot of a long antique refracting telescope tube on a simple wooden mount, pointed at a dusk sky, cool blue documentary grading, real materials, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The idea appeared in the Netherlands in 1608. Galileo built his own version in 1609.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "1608 the first telescope",
+      "split": "word",
+      "accent": "blue"
+     },
+     "at": "1608",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "objective lens",
+   "prompt": "Photoreal cinematic 9:16 macro shot of a hand-ground antique convex glass lens catching window light on a workbench, visible grinding marks and edge imperfections, cool documentary grading, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Part one: the objective lens. It bends incoming light and forms the image.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "the objective bends light",
+      "keyword": "bends",
+      "note": "refraction",
+      "style": "circle",
+      "accent": "blue"
+     },
+     "at": "bends",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "Galileo telescope",
+   "prompt": "Photoreal cinematic 9:16 top-down view of a long slender antique telescope tube laid open on parchment and wood, brass fittings and leather covering, cool archival grading, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Part two: the tube. Galileo's most powerful telescope was 980 millimeters long, about 39 inches.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 980,
+      "suffix": "mm",
+      "accent": "blue"
+     },
+     "at": "980",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "telescope eyepiece",
+   "prompt": "Photoreal cinematic 9:16 extreme macro of a small concave eyepiece lens in a brass ring, light refracting through the glass, deep shadows, cool documentary grading, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Part three: the eyepiece, a concave lens placed before the focus. It keeps the image upright.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "the image stays",
+      "options": "flipped,blurred,upright",
+      "accent": "blue"
+     },
+     "at": "upright",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "say": "Part four: the aperture stop. It shrinks the lens opening to cut the blur.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "stop",
+       "smaller"
+      ],
+      [
+       "smaller",
+       "sharper"
+      ]
+     ],
+     "at": "stop"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "img": "s5.jpg",
+   "photo": "Jupiter moons",
+   "prompt": "Photoreal cinematic 9:16 night-sky view of Jupiter as a bright disc with four tiny moon points of light in a line beside it, long-exposure documentary astrophotography look, no people, no text",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Running together, they magnify about 30 times. Good enough to spot Jupiter's moons.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "30 times",
+     "col": "cy",
+     "at": "30"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "opera glasses",
+   "prompt": "Photoreal cinematic 9:16 still life of antique opera glasses resting on velvet in a dark theatre box, soft practical light, cool archival grading, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That same design still lives in opera glasses. Follow for more machines, taken apart.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "AGENT SHIFT",
+      "label": "ANATOMY",
+      "rule": "show",
+      "accent": "blue"
+     },
+     "at": "Follow",
+     "dur": 2.5
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Refracting telescope",
+  "url": "https://en.wikipedia.org/wiki/Refracting_telescope",
+  "text": "A refracting telescope (also called a refractor or dioptric telescope) is a type of optical telescope that uses a lens as its objective to form an image. The refracting telescope design was originally used in spyglasses and astronomical telescopes but is also used for long-focus camera lenses. Although large refracting telescopes were very popular in the second half of the 19th century, for most research purposes, the refracting telescope has been superseded by the reflecting telescope, which allows larger apertures. A refractor's magnification is calculated by dividing the focal length of the objective lens by that of the eyepiece. Refracting telescopes typically have a lens at the front, then a long tube, then an eyepiece or instrumentation at the rear, where the telescope view comes to focus. Originally, telescopes had an objective of one element, but a century later, two and even three element lenses were made. Refracting telescopes use technology that has often been applied to other optical devices, such as binoculars and zoom lenses/telephoto lens/long-focus lens. == Invention ==\n\nRefractors were the earliest type of optical telescope. The first record of a refracting telescope appeared in the Netherlands about 1608, when a spectacle maker from Middelburg named Hans Lippershey unsuccessfully tried to patent one. News of the patent spread fast and Galileo Galilei, happening to be in Venice in the month of May 1609, heard of the invention, constructed a version of his own, and applied it to making astronomical discoveries. == Refracting telescope designs ==\n\nAll refracting telescopes use the same principles. The combination of an objective lens 1 and some type of eyepiece 2 is used to gather more light than the human eye is able to collect on its own, focus it 5, and present the viewer with a brighter, clearer, and magnified virtual image 6. The objective in a refracting telescope refracts or bends light. This refraction causes parallel light rays to converge at a focal point; while those not parallel converge upon a focal plane. The telescope converts a bundle of parallel rays to make an angle α, with the optical axis to a second parallel bundle with angle β. The ratio β/α is called the angular magnification. It equals the ratio between the retinal image sizes obtained with and without the telescope. Refracting telescopes can come in many different configurations to correct for image orientation and types of aberration. Because the image was formed by the bending of light, or refraction, these telescopes are called refracting telescopes or refractors.]\n\n\n=== Galilean telescope ===\n\nThe design Galileo Galilei used c. 1609 is commonly called a Galilean telescope. It used a convergent (plano-convex) objective lens and a divergent (plano-concave) eyepiece lens (Galileo, 1610). A Galilean telescope, because the design has no intermediary focus, results in a non-inverted (i.e., upright) image. Galileo's most powerful telescope, with a total length of 980 millimeters (39 in), magnified objects about 30 times. Galileo had to work with the poor lens technology of the time, and found he had to use aperture stops to reduce the diameter of the objective lens (increase its focal ratio) to limit aberrations, so his telescope produced blurry and distorted images with a narrow field of view. Despite these flaws, the telescope was still good enough for Galileo to explore the sky. He used it to view craters on the Moon, the four largest moons of Jupiter, and the phases of Venus. Parallel rays of light from a distant object (y) would be brought to a focus in the focal plane of the objective lens (F′ L1 / y′). The (diverging) eyepiece (L2) lens intercepts these rays and renders them parallel once more. Non-parallel rays of light from the object traveling at an angle α1 to the optical axis travel at a larger angle (α2 > α1) after they passed through the eyepiece. This leads to an increase in the apparent angular size and is responsible for the perceived magnification. The final image (y″) is a virtual image, located at infinity and is the same way up (i.e., non-inverted or upright) as the object. === Keplerian telescope ===\n\nThe Keplerian telescope, invented by Johannes Kepler in 1611, is an improvement on Galileo's design. It uses a convex lens as the eyepiece instead of Galileo's concave one. The advantage of this arrangement is that the rays of light emerging from the eyepiece are converging. This allows for a much wider field of view and greater eye relief, but the image for the viewer is inverted. Considerably higher magnifications can be reached with this design, but, like the Galilean telescope, it still uses a simple single element objective lens so it needs to have a very high focal ratio to reduce aberrations (Johannes Hevelius built an unwieldy f/225 telescope with a 200-millimetre (8 in) objective and a 46-metre (150 ft) focal length, and even longer tubeless \"aerial telescopes\" were constructed). The design also allows for use of a micrometer at the focal plane (to determine the angular size and/or distance between objects observed). Huygens built an aerial telescope for Royal Society of London with a 19 cm (7.5″) single-element lens. === Achromatic refractors ===\n\nThe next major step in the evolution of refracting telescopes was the invention of the achromatic lens, a lens with multiple elements that helped solve problems with chromatic aberration and allowed shorter focal lengths. It was invented in 1733 by an English barrister named Chester Moore Hall, although it was independently invented and patented by John Dollond around 1758.\n\nSOURCE britannica.com (https://www.britannica.com/science/Galilean-telescope):\nAdding us as a **Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. *verified*Cite While every effort has been made to follow citation style rules, there may be some discrepancies. Please refer to the appropriate style manual or other sources if you have any questions. Select Citation Style # Galilean telescope **Galilean telescope**, instrument for viewing distant objects, named after the great Italian scientist Galileo Galilei (1564–1642), who first constructed one in 1609. With it, he discovered Jupiter’s four largest satellites, spots on the Sun, phases of Venus, and hills and valleys on the Moon. It consists of a convergent lens as objective (*i.e.,* the lens that forms the image); and its eyepiece (or ocular), placed in front of the focus, is a divergent lens. An upright image is produced. This simple refracting telescope is still used in modern opera glasses, which are low-powered binoculars.\n\nSOURCE kids.britannica.com (https://kids.britannica.com/students/article/telescope/277291):\n# telescope View article for: * Kids * Students * Scholars Subscriber features Subscriber features *Print (Subscriber Feature)* *Email (Subscriber Feature)* *Cite (Subscriber Feature)* *Translate (Subscriber Feature)* *Listen (Subscriber Feature)* Did You Know? The largest refracting telescope in the world is at Yerkes Observatory in southeastern Wisconsin. ###### **Related resources for this article** * Articles * Primary Sources & E-Books * Websites View search results for: ## Introduction ![Kitt Peak National Observatory © Bill Florence/Shutterstock.com This image also in: * StudentsArizona](/students/article/telescope/277291/media?assemblyId=180354 \"Kitt Peak National Observatory\") © Bill Florence/Shutterstock.com ![Nancy Grace Roman Space Telescope2:30 Encyclopædia Britannica, Inc. This video also in: * StudentsNancy Grace Roman](/students/article/telescope/277291/media?assemblyId=368992 \"Nancy Grace Roman Space Telescope\") Encyclopædia Britannica, Inc. A telescope is essentially a device for extending the sense of sight. More generally, the word has come to include just about any device for collecting electromagnetic or other radiation from distant sources for analysis. The first and most familiar type, however, is the optical telescope, which provides a detailed, magnified image using light in the visible part of the spectrum. Telescopes, sometimes used in pairs called binoculars, are commonly used to observe birds, ships, or other objects here on Earth. Their use for viewing celestial objects is crucial to modern astronomy and has dramatically expanded knowledge of the universe. The word *telescope* is derived from the Greek words *tele*, meaning “far off,” and *skopos*, “viewer.” Even a simple homemade telescope can clearly show Saturn’s rings, Jupiter’s bands and red spot, stars, nebulae, and nearby galaxies not visible to the unaided eye. The ability to study the distant planets and other structures in the universe with these powerful yet simple instruments has revolutionized humankind’s understanding of the natural world. All telescopes gather radiation from distant objects over a large area and focus it, thereby increasing the intensity of the radia\n\nSOURCE arxiv.org (https://arxiv.org/html/1805.06941v2):\n# Scientific Discovery with the James Webb Space Telescope ###### Abstract For the past 400 years, astronomers have sought to observe and interpret the Universe by building more powerful telescopes. These incredible instruments extend the capabilities of one of our most important senses, sight, towards new limits such as increased sensitivity and resolution, new dimensions such as exploration of wavelengths across the full electromagnetic spectrum, new information content such as analysis through spectroscopy, and new cadences such as rapid time-series views of the variable sky. The results from these investments, from small to large telescopes on the ground and in space, have completely transformed our understanding of the Universe; including the discovery that Earth is not the center of the Universe, that the Milky Way is one among many galaxies in the Universe, that relic cosmic background radiation fills all space in the early Universe, that that the expansion rate of the Universe is accelerating, that exoplanets are common around stars, that gravitational waves exist, and much more. For modern astronomical research, the next wave of breakthroughs in fields ranging over planetary, stellar, galactic, and extragalactic science motivate a general-purpose observatory that is optimized at near- and mid-infrared wavelengths, and that has much greater sensitivity, resolution, and spectroscopic multiplexing than all previous telescopes. This scientific vision, from measuring the composition of rocky worlds in the nearby Milky Way galaxy to finding the first sources of light in the Universe to other topics at the forefront of modern astrophysics, motivates the state-of-the-art James Webb Space Telescope (Webb). In this review paper, I summarize the design and technical capabilities of Webb and the scientific opportunities that it enables. ###### keywords Webb; JWST; James Webb Space Telescope; science; astronomy; technology; telescopes; solar system; planets; exoplanets; stars; Milky Way; galaxies † †affiliation: aSpace Telescope Science Institute (STScI), 3700 San Martin Drive, Baltimore MD, USA, 21218 † †affiliation: bCenter for Astrophysical Sciences, 3400 N. Char\n\nSOURCE airandspace.si.edu (https://airandspace.si.edu/explore/stories/evolution-how-we-have-studied-our-universe):\n# The Evolution of How We Have Studied Our Universe The night sky has long been a source of awe and wonder. To answer our ever-evolving questions about the cosmos, people have developed increasingly precise tools. With each new tool and discovery, our understanding of the universe has changed and expanded. **How Do We Study the Universe?** ![A graphic that shows the progression of technology used to study the universe. From left to right there are simple illustrations of a person using a telescope, people using a telescope inside of an observatory, people using satellite dishes, people working at computers, and many people together underneath the james webb telescope, representing the international collaboration of today's astrnomers.](/multimedia-gallery/image/discovering-out-universe-graphic-sjpg) 1. Astronomers once worked alone—first using just their eyes, and then with small telescopes. 2. As telescopes grew in size, they required more people to operate. 3. Astronomers designed new types of telescopes to see different kinds of light. 4. Computers, spectrographs, and other tools help astronomers analyze their observations. 5. Today, international teams use large telescopes on Earth and in space. **Jump to a Section:** * Before Telescopes * Simple Telescopes * Large Telescopes & Spectrographs * Space Telescopes, Computers, and Other Tools ## What is the Universe? The universe is everything. It’s hard for us to imagine just how massive it is. It contains galaxies, stars, planets, and many other objects—and much of it is still a mystery. **Here on Earth, we live in the Milky Way galaxy.** ### How many stars? Galaxies contain billions of stars. Planets orbit many of those stars, just as Earth orbits our Sun. ### How many galaxies? The Milky Way, where Earth is, is just one of billions of galaxies in the universe. ### What’s in the center of the Milky Way? Like many other galaxies, the center of the Milky Way is home to a supermassive black hole. ### What else is there? The universe is both bound together and pushed apart by invisible phenomena called dark matter and dark energy. ## Before the Telescope Before the invention of the telescope, people only had their\n\nSOURCE space.com (https://www.space.com/21950-who-invented-the-telescope.html):\nJoin - Join our community Expert insights In-depth guides and features Curated newsletters Handpicked inspiration Early Access Preview new releases first Earn badges as you explore Join the conversation Comment and connect Tailored for you Personalised recommendations Get Space+ Access Quick For the quickest way to join, enter your email below. We’ll send a confirmation email and sign you up to Space.com newsletters with the latest inspiration, expert advice and exclusive offers. By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over. FIND OUT ABOUT OUR MAGAZINE Want to subscribe to the magazine? Click the button below to find out more information. Find out more Get Space+ Access Quick Join The Club for quick access. Enter your email below and we'll send confirmation, and sign you up to our newsletter. By submitting your information, you confirm you are aged 16 or over, have read our Privacy Policy and agree to the Terms & Conditions. Geographical rules apply. Welcome to Space+ ! Hi , Your membership journey starts here. Keep exploring and earning more as a member. MY ACCOUNT --- Earn your first badge Start reading to unlock your first badge Keep earning badges Explore ways to get more involved as a member. Space Exploration Latest space missions, discoveries and exploration updates. Explore Astronomy Stargazing tips, cosmic events and expert insights on the universe Explore --- Your membership perks Start exploring exclusive deals, expert advice and more Explore now Never Miss a Discovery Space news, cosmic updates and expert insights straight to your inbox. Choose your newsletters --- Sign Out Jump To: * Galileo’s telescope * Exploring the cosmos * Famous telescopes * Additional resources Get the Space.com Newsletter Breaking space news, the latest updates on rocket launches, skywatching events and more! --- By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over. You are now subscribed Your newsletter sign-up was successful --- Want to add more newsletters? --- Join the club Get full access to premium articles, exclusive features and a growing list of ",
+  "extra_sources": [
+   "https://www.britannica.com/science/Galilean-telescope",
+   "https://kids.britannica.com/students/article/telescope/277291",
+   "https://arxiv.org/html/1805.06941v2",
+   "https://airandspace.si.edu/explore/stories/evolution-how-we-have-studied-our-universe",
+   "https://www.space.com/21950-who-invented-the-telescope.html"
+  ]
+ },
+ "_writer": "opencode"
+}
