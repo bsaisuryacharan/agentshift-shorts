@@ -1,0 +1,264 @@
+{
+ "id": "el-nino-kelvin-wave-myth-a2",
+ "title": "El Niño Doesn't Start Where You Think",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+28%",
+ "brand": "AGENT SHIFT",
+ "series_label": "MYTH VS FACT",
+ "format": "myth_vs_fact",
+ "theme": "mono",
+ "look": "swiss-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Kelvin wave - Wikipedia, https://en.wikipedia.org/wiki/Kelvin_wave",
+  "b3": "NOAA Ocean Service, Kelvin Waves, https://oceanservice.noaa.gov/facts/kelvin-waves.html",
+  "b4": "Kelvin wave - Wikipedia, https://en.wikipedia.org/wiki/Kelvin_wave",
+  "b5": "NOAA Ocean Service, Kelvin Waves, https://oceanservice.noaa.gov/facts/kelvin-waves.html",
+  "b6": "Kelvin wave - Wikipedia, https://en.wikipedia.org/wiki/Kelvin_wave",
+  "wiki": "https://en.wikipedia.org/wiki/Kelvin_wave",
+  "ref1": "https://oceanservice.noaa.gov/facts/kelvin-waves.html",
+  "ref2": "https://prod-01-asg-www-climate.woc.noaa.gov/comment/233",
+  "ref3": "https://www.livescience.com/planet-earth/weather/these-are-striking-forecasts-super-el-nino-keeps-getting-even-more-likely-and-it-could-bring-a-humanitarian-crisis",
+  "ref4": "https://www.bbc.com/future/article/20260828-two-giant-warming-patterns-are-brewing-in-the-pacific-and-warping-us-weather"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "Photoreal cinematic 9:16 aerial view of the vast equatorial Pacific Ocean at dawn, wide flat swell stretching to the horizon, muted teal and slate water, soft natural overcast light, documentary satellite-era mood, no people, no text",
+   "photo": "Kelvin wave Pacific",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Everyone says El Niño starts when trade winds weaken. Half right — it actually starts underwater.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "true?",
+     "at": "Everyone"
+    },
+    {
+     "t": "title",
+     "html": "MYTH: El Niño *starts in the sky*",
+     "at": "Niño"
+    },
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "It starts underwater",
+      "accent": "green"
+     },
+     "at": "underwater",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Warm water piles up at the surface, so the sky seems like the trigger.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "The trigger is",
+      "options": "the winds, the waves, hidden heat",
+      "accent": "green"
+     },
+     "at": "surface",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "Photoreal cinematic 9:16 aerial shot of a calm open Pacific seascape, extremely wide flat swell with no breaking crests, layered blue-green water, natural daylight, documentary look, no people, no text",
+   "photo": "Pacific Ocean aerial",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "But you'd never spot the real one. Kelvin waves are flat, thousands of miles wide, and never break.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "never breaks",
+     "col": "cy",
+     "at": "flat"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "Photoreal cinematic 9:16 view of the Pacific coast of Peru seen from the air, long shoreline and pale blue ocean, warm low sun, natural documentary light, no people, no text",
+   "photo": "Peru coast ocean",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Satellites can. In 2026, sea levels near Peru rose more than 15 centimetres above average.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 15,
+      "prefix": "+",
+      "suffix": "cm",
+      "accent": "green"
+     },
+     "at": "15",
+     "dur": 2.5
+    },
+    {
+     "t": "stamp",
+     "text": "2026",
+     "col": "am",
+     "at": "2026"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "prompt": "Photoreal cinematic 9:16 underwater scene in the open Pacific, a deep layer of warmer water sliding above a colder dense layer, subtle density boundary in blue water, shafts of natural light from above, documentary look, no people, no text",
+   "footage": "underwater ocean waves",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The engine is a Kelvin wave — a warm pulse sliding east along the equator, pushing the thermocline down 20 metres.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "A warm pulse slides east along the equator",
+      "keyword": "warm pulse",
+      "note": "the real trigger",
+      "style": "underline",
+      "accent": "green"
+     },
+     "at": "warm",
+     "dur": 2.5
+    },
+    {
+     "t": "big",
+     "text": "20 m",
+     "col": "am",
+     "at": "thermocline"
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "It crawls at 1 to 3 metres per second — walking pace — for months.",
+   "hud": [
+    {
+     "t": "bars",
+     "items": [
+      [
+       "surface",
+       200,
+       "cy"
+      ],
+      [
+       "internal",
+       3,
+       "am"
+      ]
+     ],
+     "unit": "m/s",
+     "at": "crawls"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "prompt": "Photoreal cinematic 9:16 still-life of a Victorian physics study desk with an old brass instrument, aged paper and ink pen, warm lamplight, shallow depth of field, documentary look, no people, no faces, no readable text",
+   "photo": "Lord Kelvin physicist",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Lord Kelvin described these waves in 1879, long before anyone linked them to El Niño.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Lord Kelvin, 1879",
+     "at": "1879"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "So the next El Niño begins as a slow, invisible wave. Now you know where to look. Follow for more.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "MYTH BUSTED",
+     "col": "ok",
+     "at": "begins"
+    },
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "AGENT SHIFT",
+      "label": "MYTH VS FACT",
+      "accent": "green"
+     },
+     "at": "Follow",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "Kelvin wave",
+  "url": "https://en.wikipedia.org/wiki/Kelvin_wave",
+  "text": "A Kelvin wave is a low-frequency gravity wave whose motion is concentrated near a vertical boundary (e.g., a shore) or the equator. It occurs in the ocean and the atmosphere, as well as in large lakes. Waves along a coast are called coastal Kelvin waves; those along the equator are equatorial Kelvin waves. In a coastal Kelvin wave, a pressure gradient across the flow balances the Earth's Coriolis force, while the fluid moves along the boundary. Kelvin wave retains its shape as it moves (being, in the shallow water model, non-dispersive), and therefore does not curl over. The direction of the wave is fixed: the coastal wave moves towards the poles along the eastern coasts (like California) and towards the equator along the western coasts (like Japan and Australia). Around a closed basin, coastal Kelvin waves travel counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere. Equatorial Kelvin waves always travel eastward. Kelvin waves are regular events. Both equatorial and coastal waves are observed multiple times per year. Observations of the equatorial Kelvin wave are important for predictions about El Niño–Southern Oscillation (ENSO), thus the phenomenon attracts attention of the mainstream media. Coastal Kelvin waves are an important component of tide waves. The Kelvin waves have planetary scale, sometimes thousands of miles long. The equatorial waves move large amounts of heat and are known to temporarily reverse some currents in the upper ocean. At the same time, the height of the equatorial wave (observed changes in the ocean level) is very small: in the Pacific, downwelling Kelvin waves raise sea level by just a few centimetres. During the meteorological or oceanographical analysis, it can be assumed that one velocity component of a Kelvin wave vanishes (for example, for an equatorial wave there is no flow in the north–south direction), thus making the momentum and continuity equations much simpler). This wave is named after its discoverer, Lord Kelvin (1879). == Surface and internal waves ==\n\nThe Kelvin waves can occur as surface waves (also referred to as barotropic) manifesting themselves as a change in ocean level, and internal (baroclinic) waves, where the interface of a wave is a subsurface change of the water density caused, for example, by a temperature gradient (thermocline). The surface and internal waves travel in the same direction, but at different speeds:\n\nthe surface waves are fast: in the deep ocean, about 200 m/sec (similar to a tsunami or passenger jet), much slower in the shallow water;\nthe internal ocean waves carrying the heat have speed of 1–3 m/sec (similar to a walking or running human). For example, the equatorial internal waves cross the Pacific ocean in about two months. Internal Kelvin waves can produce thermocline displacements with (underwater) amplitudes of approximately 20 metres in the central equatorial Pacific. The Rossby radius for the coastal barotropic waves is about 3000 kilometers in the deep ocean, 200 kilometers on the continental shelf. The wave height increases as the wave moves into shallower water. == Ubiquity and special events ==\nKelvin waves occur multiple times per year, but they typically cause very small changes in the sea surface height (SSH) and are \"difficult to observe\". For example, Kessler et al. note routine occurrence of two to four cases of downwelling equatorial Kelvin waves annually in the Pacific, both in and outside of El Niño. Rao et. al report a cycle of two upwelling and two downwelling equatorial Kelvin waves per year in the Indian Ocean that frequently trigger the coastal Kelvin waves. Flores-Morales et al., after studying 16 years of data, note semiannual pattern of Kelvin wave \"signal\" originating in the equatorial Pacific and propagating northward along the coast of the tropical Pacific. Coastal Kelvin waves can temporarily raise sea level. During the 1997–1998 El Niño, Ryan and Noble reported sea-level fluctuations at San Francisco with amplitudes above 10 cm and periods longer than 30 days. They attributed much of this signal to coastally trapped waves originating near the equator, with winds also affecting the observed sea level. In the 2026 El Niño event, satellite observations detected a series of Kelvin waves crossing the Pacific Ocean. By May, sea surface heights near Peru exceeded their long-term average by more than 15 cm. In October, NOAA reported a coastal Kelvin wave propagating northward along the North American West Coast, with additional waves following across the tropical Pacific. == Relationship with tides ==\nTidal motion along coastal boundaries can take the form of Kelvin waves. In the idealized description, these waves travel along the coast with their greatest amplitude at the boundary and decreasing amplitude offshore. They propagate with the coast on their right in the Northern Hemisphere and on their left in the Southern Hemisphere. Incoming Kelvin waves and their reflections explain amphidromic systems, in which the tidal wave appear to move around a central point where its amplitude is zero. In the North Sea, tidal waves enter from the Atlantic, and their propagation and reflection are modified by the shape and depth of the basin and by bottom friction.\n\nSOURCE oceanservice.noaa.gov (https://oceanservice.noaa.gov/facts/kelvin-waves.html):\n*Kelvin waves are difficult to see with the naked eye as they are large in scale, slow moving and don't break onshore like typical ocean waves. In this graphic, satellite radar altimetry measurements reveal the sea surface signature of Kelvin waves where the ocean surface is higher or lower than its long-term average. The yellow color represents elevated sea surface heights at ranges of 0 to 0.25 meters (0 to 10 inches). The red/orange color represents elevated sea surface heights at ranges of 0.25 to at least 1 meter (10 inches to at least 40 inches). Data: NOAA/NESDIS Center for Satellite Applications and Research; visualization: NOAA CoastWatch, Oct 7, 2026.* Kelvin waves are slow-moving, relatively flat, warm water waves that stretch thousands of miles across the Pacific Ocean. These waves affect the upper surface of the equatorial ocean — between the surface and the deeper thermocline (the transition layer below the surface where temperatures get colder) at depths between 660 and 3,300 feet. Kelvin waves move slowly — at about five to ten miles per hour — and can take about two to three months to cross the Pacific Ocean before reaching the South American coast. Due to their wide and flat structure, they do not break on shore like other waves. Kelvin waves can form along the equator in the western Pacific Ocean and travel west to east in response to the weakening of the trade winds, as a result of El Niño. As the water flows eastward in the northern hemisphere, the coriolis force (due to the rotation of the Earth) pushes water to the right (towards the equator); and in the southern hemisphere, pushes water to the left (also towards the equator). When they reach the South American coast along the equator, the wave splits: about half of the wave heads south toward the pole and the other half heads north along the west coast of the Americas. Kelvin waves that travel alongside the coastline are called “coastally trapped” as they are held against the coast due to the Coriolis effect. During an El Niño event, there can be several Kelvin waves that form, often as a series of successive waves that occur over the span of many months. Kelvin waves can make surface wat\n\nSOURCE prod-01-asg-www-climate.woc.noaa.gov (https://prod-01-asg-www-climate.woc.noaa.gov/comment/233):\n# El Niño: Fizzle or Sizzle? July was a rough month for the potential development of El Niño. Waiting for El Niño is starting to feel like *Waiting for Godot*. As Emily discussed in her post and as the CPC also described in the August 7th ENSO discussion, the trends were in the opposite direction of El Niño, particularly with respect to the ocean. Below-average temperatures emerged at the surface in the eastern equatorial Pacific and were widespread below the surface. The appearance of seemingly unfavorable conditions has led to some comparisons with 2012, when an emerging El Niño instead collapsed. Are we in 2012 territory again? Is this El Niño again a bust? In 2012, sea surface temperatures were certainly above their normal average, but the atmosphere remained fickle. In fact, certain atmospheric features across the tropical Pacific remained more suggestive of La Niña, the opposite condition of El Niño. Namely, rainfall was above average near the Maritime Continent (north of Australia), which is a common feature associated with La Niña. Outgoing Longwave Radiation (OLR) anomalies (departures from average) for early July - early October 2012 and for early May - early August 2014 (up to present). Blue shading indicates regions of increased rainfall, while yellow/orange shading show regions of decreased rainfall. NOAA OLR data (Liebmann and Smith, 1996) using a 1981-2010 base period. Map by Michelle L'Heureux, Climate Prediction Center. In 2014, we have again struggled to see clear atmosphere-ocean coupling (i.e. interaction). For several months, the Niño-3.4 index (which tracks sea surface temperature anomalies in the east-central equatorial Pacific) increased, but then we saw that index lose ground in July. While the weakening is likely due to the lack of an atmospheric response, the atmosphere has not looked as La Niña-like as it did in 2012: for example, the enhanced rainfall near the Maritime Continent in 2012 is absent in 2014. In other words, while the atmosphere isn’t yet acting like El Niño, at least it’s not acting like La Niña. Also, this sort of summertime lull in warming in the east central equatorial Pacific is not unique when you look back at the \n\nSOURCE livescience.com (https://www.livescience.com/planet-earth/weather/these-are-striking-forecasts-super-el-nino-keeps-getting-even-more-likely-and-it-could-bring-a-humanitarian-crisis):\n# 'These are striking forecasts': Super El Niño keeps getting even more likely, and it could bring a humanitarian crisis Forecasts point to the ongoing El Niño rapidly strengthening to a likely all-time record in the coming months, fueling temperature rises and extreme weather. Patrick Pester News Follow us This year's El Niño will almost certainly become the strongest ever recorded, an analysis by a prominent climate researcher has warned. Though other scientists have cautioned that it's still too early to say what it will unleash. Dynamical models now assign a 90% chance of the 2026-2027 El Niño being an all-time record event, sending temperatures in the Pacific Ocean up to around 3.6 degrees Celsius (6.5 degrees Fahrenheit) above average, according to an analysis by Zeke Hausfather, a research scientist at Berkeley Earth and an author of the Intergovernmental Panel on Climate Change's Seventh Assessment Report. As the warm phase of a multiyear natural climate pattern, the El Niño could bring unprecedented temperature extremes to an already-warming world. The natural climate pattern is infamous for boosting global temperatures and fueling disruptive weather events such as floods and droughts. A strong El Niño doesn't guarantee more severe weather impacts. The current El Niño models are also imperfect predictions of what's to come, and we won't know the true nature of this El Niño event until it peaks, likely later this year. However, forecasters have been warning of potentially supercharged El Niño conditions for months, and as more data emerges, there are more reasons to prepare. According to projections by the World Meteorological Organization, the current El Niño — officially declared on June 11 — is on track to rapidly develop into a \"strong\" event between July and September. The National Oceanic and Atmospheric Administration's (NOAA) Climate Prediction Center now predicts a more than 80% likelihood of very strong El Niño conditions taking hold by the end of the year, ranking this El Niño event among the largest in the historical record. \"These are striking forecasts,\" Emily Black, a professor of terrestrial processes and climate at the University of Read\n\nSOURCE bbc.com (https://www.bbc.com/future/article/20260828-two-giant-warming-patterns-are-brewing-in-the-pacific-and-warping-us-weather):\n# Two giant warming patterns are brewing in the Pacific and warping US weather Getty Images **A rare but powerful combination of an immense Pacific Ocean heatwave and a \"super El Niño\" are set to have profound effects on US weather and marine life this autumn. Here are five changes to expect.** In the north-east Pacific Ocean, an immense and persistent heatwave is wreaking havoc on marine life and weather patterns. \"It's a really bright red eyeball in the Pacific,\" says Andrew Leising, a research oceanographer at the US National Oceanic and Atmospheric Administration (Noaa). \"It's huge, it stretches across the whole \\[ocean].\" The Pacific heatwave, which formed in May 2025, is already bringing surface temperatures 3-4C (5.4-7.2F) above average for this time of year, according to Leising. Add to that: a massive warming pattern known as El Niño is brewing further south. El Niño is a weather phenomenon that pushes up global temperatures, and it is also supercharging Pacific Ocean warming. It is expected to intensify this autumn to become the strongest El Niño in living memory. This combination of a massive marine heatwave and a \"super El Niño\" is rarely seen. Here are five impacts we can expect to see – and where they will happen. ## **1. California: More storm surges, intense floods** California, which has been in the grips of a marine heatwave since December, is bracing for more storm surges and flooding over the autumn and winter due to warmer coastal waters. Coastal water levels are already 15cm (5.9in) above mean sea level, says Patrick Barnard, research director of the Center for Coastal Climate Resilience at the University of California, Santa Cruz. During this El Niño, that already high sea level will soar further still: to at least 15-30cm (5.9-11.8in) higher than normal, says Barnard. \"Every 5-10cm \\[1.9-3.9in] of mean sea level rise doubles the flooding frequency for most coastal communities along the US West Coast, so with all these expected sea level increases peaking this winter, we will have historically high flood risk,\" he says. Warmer ocean surfaces also evaporate more heat and moisture into the air, which can cause heavier rainfall, says Leising.",
+  "extra_sources": [
+   "https://oceanservice.noaa.gov/facts/kelvin-waves.html",
+   "https://prod-01-asg-www-climate.woc.noaa.gov/comment/233",
+   "https://www.livescience.com/planet-earth/weather/these-are-striking-forecasts-super-el-nino-keeps-getting-even-more-likely-and-it-could-bring-a-humanitarian-crisis",
+   "https://www.bbc.com/future/article/20260828-two-giant-warming-patterns-are-brewing-in-the-pacific-and-warping-us-weather"
+  ]
+ },
+ "_writer": "opencode"
+}

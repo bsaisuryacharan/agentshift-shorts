@@ -1,5 +1,5 @@
 {
- "current": "europa-hidden-ocean-scale-a2",
+ "current": "el-nino-kelvin-wave-myth-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1478,6 +1478,25 @@
     "safe_zone": 10
    },
    "run_id": "47069811754"
+  },
+  "el-nino-kelvin-wave-myth-a2": {
+   "title": "El Ni\u00f1o Doesn't Start Where You Think",
+   "base": "el-nino-kelvin-wave-myth-a2",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "47265538663"
   }
  }
 }
