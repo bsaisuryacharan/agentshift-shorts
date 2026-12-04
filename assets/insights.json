@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T02:41:39+00:00",
+ "generated_at": "2026-12-04T04:34:40+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,22 +11,27 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
+  "These Animals Did Something Nobody Expected",
   "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
+  "When the camera captures the most unexpected animal encounters",
   "The Wildest Animal Encounters Caught on Camera",
   "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY",
-  "These Animals Did Something Nobody Expected",
-  "Strange Animal Facts Most People Don't Know!🙄",
   "The Wildest Animal Encounters Ever Recorded",
-  "When Animals Do the Most Extraordinary Things",
+  "Strange Animal Facts Most People Don't Know!🙄",
   "The Secret Engineering Behind Hydroelectric Dams 😳⚡",
-  "How Does the Kamehameha Actually Work?",
+  "When Animals Do the Most Extraordinary Things",
+  "My favorite piece of tech lifts my legs for me…",
   "WHEN PHYSICS MEETS MATHEMATICS! 🌌",
-  "Kya Gobar se Rukegi Radiations Science VS Pakhand",
-  "Scientists grow potatoes in simulated Moon soil with remarkable results"
+  "What If We Launched All Earth's Trash Into Space? 🚀🌍😳"
  ],
  "learned": {
-  "shorts_scored": 46,
+  "shorts_scored": 49,
   "best": [
+   {
+    "title": "El Niño Doesn't Start Where You Think",
+    "avg": 8.8,
+    "weakest": "visual_quality"
+   },
    {
     "title": "The Sun's Worst Storms, Ranked",
     "avg": 8.7,
@@ -36,11 +41,6 @@
     "title": "How Big Is the Mangrove Comeback?",
     "avg": 8.7,
     "weakest": "originality"
-   },
-   {
-    "title": "What If the Moon Looked 14% Bigger Tonight?",
-    "avg": 8.7,
-    "weakest": "visual_variety"
    }
   ],
   "worst": [
@@ -61,76 +61,76 @@
    }
   ],
   "weakest_dimensions": [
+   "visual_quality",
    "visual_variety",
-   "originality",
-   "visual_quality"
+   "originality"
   ]
  },
  "stage_averages": {
-  "hook": 7.6,
-  "story": 6.9,
-  "visuals": 6.5,
-  "polish": 6.3,
-  "policy": 8.5
+  "hook": 7.9,
+  "story": 7.3,
+  "visuals": 6.7,
+  "polish": 6.5,
+  "policy": 8.9
  },
  "weakest_stage": "polish",
  "region": "IN",
- "trend_signals_total": 62,
- "trend_signals_on_niche": 38,
+ "trend_signals_total": 44,
+ "trend_signals_on_niche": 28,
  "niche_winners": [
   {
    "title": "These Animals Did Something Nobody Expected",
-   "views": 5276510,
+   "views": 28464908,
    "url": "https://www.youtube.com/watch?v=4ZViICD945E"
   },
   {
    "title": "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
-   "views": 25490650,
+   "views": 25738463,
    "url": "https://www.youtube.com/watch?v=EV6Z6aEHdWM"
   },
   {
+   "title": "When the camera captures the most unexpected animal encounters",
+   "views": 17881272,
+   "url": "https://www.youtube.com/watch?v=7UekPIdjdvw"
+  },
+  {
    "title": "The Wildest Animal Encounters Ever Recorded",
-   "views": 4759807,
+   "views": 5530849,
    "url": "https://www.youtube.com/watch?v=KDSQa6HayPU"
   },
   {
    "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
-   "views": 8551690,
+   "views": 8569186,
    "url": "https://www.youtube.com/watch?v=nVRrtW7EsqY"
   },
   {
    "title": "The Wildest Animal Encounters Caught on Camera",
-   "views": 8902057,
+   "views": 9369340,
    "url": "https://www.youtube.com/watch?v=77yTZXiBlmo"
   },
   {
    "title": "Strange Animal Facts Most People Don't Know!🙄#city #facts #new #tending #shorts #vairal #a",
-   "views": 4916140,
+   "views": 5143713,
    "url": "https://www.youtube.com/watch?v=08WPV1wAYGk"
   },
   {
    "title": "The Secret Engineering Behind Hydroelectric Dams 😳⚡ #shorts",
-   "views": 3807864,
+   "views": 4784198,
    "url": "https://www.youtube.com/watch?v=JPFd2Gncig0"
-  },
-  {
-   "title": "When Animals Do the Most Extraordinary Things",
-   "views": 3965757,
-   "url": "https://www.youtube.com/watch?v=rS7hqar1glE"
   }
  ],
  "news": [
   "Scientists grow potatoes in simulated Moon soil with remarkable results",
+  "Astronomers discover a triple-star system that should not exist just 28 light-years away",
   "A star exploded nearly 850 years ago but somehow survived",
   "600 years of collective happiness research points to one surprisingly simple secret",
   "This bullet-stopping metal foam could make cars dramatically safer",
+  "Galileo may have built a remarkable telescope that history forgot",
   "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-  "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-  "NASA captures a restless Russian volcano rising above a sea of clouds",
-  "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-  "Approach Above Africa",
-  "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-  "NASA Town Hall Schedule at AGU Fall Meeting",
-  "APOD: 2026 December 2 – The Curious Case of Abell 35"
+  "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+  "Does Behavior Emerge From Beyond the Physical World?",
+  "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
+  "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+  "Network Researchers Nail Down Theory of ‘Perfect Resilience’"
  ]
 }

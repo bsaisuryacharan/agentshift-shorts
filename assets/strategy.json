@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:41+00:00",
+ "updated": "2026-12-04T04:34+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 15236,
-  "gained": 9455,
+  "channel_views": 15247,
+  "gained": 9466,
   "pct": 0.95,
-  "pace_per_day": 13,
-  "needed_per_day": 990545,
-  "projected": 9455,
+  "pace_per_day": 9,
+  "needed_per_day": 990534,
+  "projected": 9466,
   "on_track": false,
   "subs": 18
  },
@@ -160,20 +160,18 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 9455
+   "now": 9466
   }
  ],
  "focus_words": [
-  "breaks",
+  "brain",
   "earth",
   "inside",
   "jupiter",
   "scale",
+  "space",
   "submarine",
-  "systems",
-  "torpedo",
-  "touching",
-  "warship"
+  "systems"
  ],
  "avoid_words": [
   "from",
@@ -193,12 +191,12 @@
    "views": 508
   },
   {
-   "title": "How a Torpedo Breaks a Warship Without Touching It #shorts",
-   "views": 296
-  },
-  {
    "title": "Inside a Submarine: 5 Systems",
    "views": 1125
+  },
+  {
+   "title": "Space Is Too Big For Your Brain 🤯 #shorts",
+   "views": 1692
   }
  ],
  "flops": [
@@ -223,7 +221,7 @@
  "actions": [
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
   "Topic classes on the channel's own results: more of inside_machine, awe_scale, myth_fact; less of jargon_science, general, ai_tips.",
-  "Double down on what already wins on this channel: 'Earth, Jupiter, and the Sun to Scale' (508 views); 'How a Torpedo Breaks a Warship Without Touching It' (296 views); 'Inside a Submarine: 5 Systems' (1,125 views).",
+  "Double down on what already wins on this channel: 'Earth, Jupiter, and the Sun to Scale' (508 views); 'Inside a Submarine: 5 Systems' (1,125 views); 'Space Is Too Big For Your Brain 🤯 #shorts' (1,692 views).",
   "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'What If the Moon Vanished Tonight? #shor' (9).",
   "Prefer the formats the judge scores best: myth_vs_fact, versus.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",
