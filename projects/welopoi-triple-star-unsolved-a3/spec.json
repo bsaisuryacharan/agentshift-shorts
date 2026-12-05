@@ -1,0 +1,245 @@
+{
+ "id": "welopoi-triple-star-unsolved-a3",
+ "title": "A Star System 28 Light-Years Away Shouldn't Exist",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "format": "unsolved",
+ "series_label": "UNSOLVED",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "Smithsonian Magazine — https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+  "b1": "Smithsonian Magazine — https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+  "b2": "Smithsonian Magazine — https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+  "b3": "Wikipedia — https://en.wikipedia.org/wiki/Star_system",
+  "b4": "Smithsonian Magazine — https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+  "b5": "Smithsonian Magazine — https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+  "b6": "Smithsonian Magazine — https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+  "outro": "Wikipedia — https://en.wikipedia.org/wiki/Star_system",
+  "wiki": "https://en.wikipedia.org/wiki/Star_system",
+  "ref1": "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936",
+  "ref2": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+  "ref3": "https://www.space.com/astronomy/exoplanets/a-cold-earth-exoplanet-just-146-light-years-away-might-be-in-its-stars-habitable-zone-if-it-exists",
+  "ref4": "https://www.sciencenews.org/article/space-exoplanet-century-astronomy-earth-universe"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "red dwarf star",
+   "prompt": "photoreal cinematic 9:16, a dim reddish-orange star glowing faintly in the black of deep space, faint surrounding starfield, documentary astrophotography look, natural light, no text, no people",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Just 28 light-years away, a star system that shouldn't exist.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "why?",
+     "at": "star"
+    },
+    {
+     "t": "title",
+     "html": "28 light-years, *3 stars*",
+     "at": "system"
+    }
+   ],
+   "sfx": [
+    [
+     "exist",
+     "impact",
+     0.7
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "Canada-France-Hawaii Telescope",
+   "prompt": "photoreal cinematic 9:16, a large white observatory dome on a dark volcanic summit at night under a starfield, documentary look, practical dome lights, no text, no people",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Astronomers hunting for planets found it by accident. The telescope was pointed at a nearby red dwarf.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "found by *accident*"
+     },
+     "at": "accident",
+     "dur": 2.5,
+     "accent": "green"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "star field night sky",
+   "prompt": "photoreal cinematic 9:16, wide deep-sky starfield with one faint reddish point of light standing out, long-exposure astrophotography, documentary look, no text, no people",
+   "focal": [
+    0.55,
+    0.5
+   ],
+   "say": "The system, Welopō'ai, holds three stars: one red dwarf and two white dwarfs.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 28,
+      "suffix": "light-years"
+     },
+     "at": "Welopō'ai",
+     "dur": 2.5,
+     "accent": "blue"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "planetary nebula",
+   "prompt": "photoreal cinematic 9:16, a faint expanding shell of gas around a dying star in deep space, muted teal and grey tones, documentary astrophotography, no text, no people",
+   "focal": [
+    0.5,
+    0.42
+   ],
+   "say": "White dwarfs are dead stellar cores, leftovers of stars that already died.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "dead star core",
+     "col": "cy",
+     "at": "cores"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "One white dwarf sits extremely close to the red dwarf. The dying star should have engulfed it.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "the dying star should have engulfed it",
+      "keyword": "engulfed",
+      "note": "it didn't"
+     },
+     "at": "engulfed",
+     "dur": 2.5,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    [
+     "engulfed",
+     "impact",
+     0.6
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s4.jpg",
+   "photo": "Mauna Kea observatory",
+   "prompt": "photoreal cinematic 9:16, aerial view of several observatory domes on a high volcanic ridge at dusk, cool blue tones, documentary look, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow-up observations in 2023 and 2024 confirmed it, measuring a shift of nearly 16 kilometers per second.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "2023 and 2024",
+     "col": "cy",
+     "at": "observations"
+    },
+    {
+     "t": "big",
+     "text": "16 km/s",
+     "col": "am",
+     "at": "16"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "How it survived remains open. Our models of stellar systems may be missing something.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "how did it",
+      "options": "survive, escape, endure",
+      "suffix": "?"
+     },
+     "at": "survived",
+     "dur": 2.5,
+     "accent": "blue"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "One freak system, 28 light-years away, and no answer yet. Follow for more unsolved space.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "UNSOLVED",
+     "at": "answer"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Star system",
+  "url": "https://en.wikipedia.org/wiki/Star_system",
+  "text": "A star system or stellar system is a small number of stars that orbit each other, bound by gravitational attraction. It may sometimes be used to refer to a single star. A large group of stars bound by gravitation is generally called a star cluster or galaxy, although, broadly speaking, they are also star systems. Star systems are not to be confused with planetary systems, which include planets and similar bodies (such as comets). == Terminology ==\nA star system of two stars is known as a binary star, binary star system or physical double star. Systems with four or more components are rare, and are much less commonly found than those with 2 or 3. Multiple-star systems are called ternary if they contain three stars, quaternary if they contain four, etc. These systems are smaller than open star clusters, which have more complex dynamics and typically have from 100 to 1,000 stars. == Optical doubles and multiples ==\nBinary and multiple star systems are also known as physical multiple stars, to distinguish them from optical multiple stars, which merely look close together when viewed from Earth. Multiple stars may refer to either optical or physical, but optical multiples do not form a star system. Triple stars that are not all gravitationally bound (and thus do not form a triple star system) might comprise a physical binary and an optical companion (such as Beta Cephei) or, in rare cases, a purely optical triple star (such as Gamma Serpentis). == Abundance ==\nResearch on binary and multiple stars estimates they make up about a third of the star systems in the Milky Way galaxy, with two-thirds of stars being single. Binary stars are the most common non-single stars. With multiple star systems, the number of known systems decreases exponentially with multiplicity. For example, in the 1999 revision of Tokovinin's catalog of physical multiple stars, 551 out of the 728 systems described are triple. However, because of suspected selection effects, the ability to interpret these statistics is very limited. == Detection ==\nThere are various methods to detect star systems and distinguish them from optical binaries multiples. These include:\n\nMake observations six months apart and look for differences caused by parallaxes. (Not feasible for distant stars.)\nDirectly observe the stars orbiting each other or an apparently empty space (such as a dim star or neutron star). (Not feasible for distant stars or those with long orbital periods.)\nObserve a varying Doppler shift. Observe fluctuations in brightness that result from eclipses. (Relies on the Earth being in the orbital plane.)\nObserve fluctuations in brightness that result from stars reflecting each other's light or gravitationally deforming each other. == Orbital characteristics ==\nIn systems that satisfy the assumptions of the two-body problem – including having negligible tidal effects, perturbations (from the gravity of other bodies), and transfer of mass between stars – the two stars will trace out a stable elliptical orbit around the barycenter of the system. Examples of binary systems are Sirius, Procyon and Cygnus X-1, the latter of which consists of a star and a black hole. Multiple-star systems can be divided into two main dynamical classes:\n\nHierarchical systems are stable and consist of nested orbits that do not interact much. Each level of the hierarchy can be treated as a two-body problem. Trapezia have unstable, strongly interacting orbits and are modelled as an n-body problem, exhibiting chaotic behavior. They can have 2, 3, or 4 stars. === Hierarchical systems ===\n\nMost multiple-star systems are organized in what is called a hierarchical system: the stars in the system can be divided into two smaller groups, each of which traverses a larger orbit around the system's center of mass. Each of these smaller groups must also be hierarchical, which means that they must be divided into smaller subgroups which themselves are hierarchical, and so on. Each level of the hierarchy can be treated as a two-body problem by considering close pairs as if they were a single star. In these systems there is little interaction between the orbits and the stars' motion will continue to approximate stable Keplerian orbits around the system's center of mass. For example, stable trinary systems consist of two stars in a close binary system, with a third orbiting this pair at a distance much larger than that of the binary orbit. If the inner and outer orbits are comparable in size, the system may become dynamically unstable, leading to a star being ejected from the system. EZ Aquarii is an example of a physical hierarchical triple system, which has an outer star orbiting an inner binary composed of two more red dwarf stars. ==== Mobile diagrams ====\n\nHierarchical arrangements can be organized by what Evans (1968) called mobile diagrams, which look similar to ornamental mobiles hung from the ceiling. Each level of the mobile illustrates the decomposition of the system into two or more systems with smaller size. Evans calls a diagram multiplex if there is a node with more than two children, i.e. if the decomposition of some subsystem involves two or more orbits with comparable size. Because multiplexes may be unstable, multiple stars are expected to be simplex, meaning that at each level there are exactly two children.\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936):\n# Astronomers Accidentally Find a Rare Triple-Star System That They Say Shouldn’t Exist. It’s Located Just 28 Light-Years From Earth ## The system, called Welopō’ai, includes a red dwarf and two white dwarfs. One of the white dwarfs—a dense stellar leftover—is extremely close to the reddish-orange star, and scientists say the progenitor star that died should have engulfed the red dwarf Astronomers searching for exoplanets—worlds beyond our solar system—accidentally uncovered something much stranger. The team stumbled upon an odd triple-star system located merely 28 light-years from Earth. The findings, described November 19 in the journal *Astronomy & Astrophysics*, challenge scientists’ understanding of how stellar systems work, since this weird one shouldn’t be possible based on our current knowledge. “It’s a freak thing. It was an annoying object,” lead author Étienne Artigau, an astrophysicist at the University of Montreal in Canada, tells CBC News’ Nicole Mortillaro. “It’s not what we were looking for.” Artigau and colleagues had been hunting for faraway planets with a special instrument on the Canada-France-Hawaii Telescope on Mauna Kea, a volcano on Hawaii’s Big Island. It helps researchers identify distant worlds by measuring minuscule changes in a star’s velocity, which can be caused by orbiting planets. But when the instrument turned toward a neighboring red dwarf, a small, cool, orange-ish type of star, the scientists found that its velocity variations were much greater than expected—more than 1,000-fold. “Typically, we measure fluctuations in a star’s velocity of just a few meters per second. In this case, however, we detected a shift of nearly 16 kilometers per second,” study co-author Atanas Stefanov, an astrophysicist at the University of Geneva in Switzerland, says in a statement. “That was when we realized that what we had encountered was not an ordinary planet, but a much more massive companion.” Analyses suggested the mysterious satellite must contain more than half the mass of our sun. This high mass and low brightness pointed toward a dead star. So, the researchers conducted follow-up observations in 2023 and 2024 using an instrument on the \n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2026/11/261130075004.htm):\n# Astronomers discover a triple-star system that should not exist just 28 light-years away Date: December 3, 2026 Source: University of Montreal Summary: Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution. Share: Astronomers have discovered an extraordinary stellar system just 28 light-years from Earth that challenges our understanding of how stars live, die and interact as they evolve. Given the name Welopōʻai, this unusual triple-star system was discovered by an international team of scientists led by the Trottier Institute for Research on Exoplanets (IREx) at Université de Montréal. They detail their discovery in a study published in *Astronomy & Astrophysics*. The system contains two white dwarfs, the extremely dense remnants of Sun-like stars that have exhausted their fuel, and a red dwarf, a star much dimmer than the Sun. The scientists stumbled upon this remarkable configuration, unlike anything else known in the Sun’s neighborhood, while searching for planets around the red dwarf. “We were actually looking for planets,” explained IREx researcher Étienne Artigau, the study’s lead author. “Instead, we found something much more surprising.” **Variations in velocity detected** The discovery began with the SPectropolarimètre InfraROUge (SPIRou) instrument at the Canada-France-Hawaii Telescope on Maunakea, Hawaiʻi. SPIRou is designed to detect exoplanets by measuring the tiny changes in a star’s velocity caused by orbiting planets. But one nearby red dwarf behaved differently: the scientists detected velocity variations of nearly 16 kilometers per second, more than a thousand times larger than expected. After several years of follow-up observations, the team established that the unseen companion had a mass greater than half that of the Sun. “The unusual combination of high mass and very low brightness left only one plausible explanation: it was the remn\n\nSOURCE space.com (https://www.space.com/astronomy/exoplanets/a-cold-earth-exoplanet-just-146-light-years-away-might-be-in-its-stars-habitable-zone-if-it-exists):\nJoin - Join our community Expert insights In-depth guides and features Curated newsletters Handpicked inspiration Early Access Preview new releases first Earn badges as you explore Join the conversation Comment and connect Tailored for you Personalised recommendations Get Space+ Access Quick For the quickest way to join, enter your email below. We’ll send a confirmation email and sign you up to Space.com newsletters with the latest inspiration, expert advice and exclusive offers. By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over. FIND OUT ABOUT OUR MAGAZINE Want to subscribe to the magazine? Click the button below to find out more information. Find out more Get Space+ Access Quick Join The Club for quick access. Enter your email below and we'll send confirmation, and sign you up to our newsletter. By submitting your information, you confirm you are aged 16 or over, have read our Privacy Policy and agree to the Terms & Conditions. Geographical rules apply. Welcome to Space+ ! Hi , Your membership journey starts here. Keep exploring and earning more as a member. MY ACCOUNT --- Earn your first badge Start reading to unlock your first badge Keep earning badges Explore ways to get more involved as a member. Space Exploration Latest space missions, discoveries and exploration updates. Explore Astronomy Stargazing tips, cosmic events and expert insights on the universe Explore --- Your membership perks Start exploring exclusive deals, expert advice and more Explore now Never Miss a Discovery Space news, cosmic updates and expert insights straight to your inbox. Choose your newsletters --- Sign Out Get the Space.com Newsletter Breaking space news, the latest updates on rocket launches, skywatching events and more! --- By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over. You are now subscribed Your newsletter sign-up was successful --- Want to add more newsletters? --- Join the club Get full access to premium articles, exclusive features and a growing list of member rewards. --- An account already exists for this email address, please log in. 1. Astronomy\n\nSOURCE sciencenews.org (https://www.sciencenews.org/article/space-exoplanet-century-astronomy-earth-universe):\n# A century of astronomy revealed Earth’s place in the universe A series of revolutions in astronomy have bumped us from the center of things Clusters of stars like this one helped show that the Milky Way is enormous and just one of many galaxies. The glittering young stars in this Hubble Space Telescope image are about 20,000 light-years away in the constellation Carina. NASA, ESA, The Hubble Heritage Team/STSCI and AURA, A. Nota/ESA and STSCI, and the Westerlund 2 Science Team A century ago, the Milky Way galaxy was the entirety of the known universe. We had no idea what made the stars shine, and only one star — our own sun — was known to harbor any planets. Of those planets, humans had explored only one: Earth. “The stellar universe, as we know it … is a flattened, watch-shaped organization of stars and nebulae,” astronomer Harlow Shapley wrote in *Science News Bulletin*, the earliest version of *Science News*, in August 1921 (*SN: 8/8/1921, p. 3*). That sparkling pocket watch was the Milky Way, and at the time Shapley wrote this, astronomers were just beginning to conceive that anything at all might lie beyond it. Today, spacecraft have flown by every one of the solar system’s planets, taking close-ups of their wildly alien faces. The solar system, it turns out, contains a cornucopia of small rocky and icy bodies that have challenged the very definition of a planet. Thousands of planets have been spotted orbiting other stars, some of which may have the right conditions for life to thrive. And the Milky Way, we now know, is just one of billions of galaxies. This article is from a series celebrating some of the biggest advances in science over the last century. For an expanded version, visit Century of Science: Other worlds. The last 100 years have brought a series of revolutions in astronomy, each one kicking Earth a bit farther from the center of things. Along the way, people have not exactly been receptive to these blows to our home planet’s centrality. In 1920, the question of whether there could be other “island universes” — galaxies — was the subject of the Great Debate between two astronomers. In the 1970s, when Mars was shown to have a pink sky, not bl",
+  "extra_sources": [
+   "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936",
+   "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+   "https://www.space.com/astronomy/exoplanets/a-cold-earth-exoplanet-just-146-light-years-away-might-be-in-its-stars-habitable-zone-if-it-exists",
+   "https://www.sciencenews.org/article/space-exoplanet-century-astronomy-earth-universe"
+  ]
+ },
+ "_writer": "opencode"
+}
