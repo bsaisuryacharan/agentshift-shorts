@@ -1,5 +1,5 @@
 {
- "current": "welopoi-triple-star-unsolved-a3",
+ "current": "mercury-year-shorter-than-day-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1535,6 +1535,25 @@
     "safe_zone": 10
    },
    "run_id": "47477892206"
+  },
+  "mercury-year-shorter-than-day-a1": {
+   "title": "Mercury's Year Is Shorter Than Its Day",
+   "base": "mercury-year-shorter-than-day-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 7,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 6,
+    "hierarchy": 6,
+    "consistency": 7,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "47520633918"
   }
  }
 }

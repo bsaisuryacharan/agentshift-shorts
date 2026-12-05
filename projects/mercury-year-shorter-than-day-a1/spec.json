@@ -1,0 +1,246 @@
+{
+ "id": "mercury-year-shorter-than-day-a1",
+ "title": "Mercury's Year Is Shorter Than Its Day",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "SCALE",
+ "format": "scale",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "b1": "Wikipedia, Mercury (planet) — https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "b2": "Wikipedia, Mercury (planet) — https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "b3": "Wikipedia, Mercury (planet) — https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "b4": "NOAA Science On a Sphere, Mercury — https://sos.noaa.gov/catalog/datasets/mercury",
+  "b5": "Wikipedia, Mercury (planet) — https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "b6": "Wikipedia, Mercury (planet) — https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "wiki": "https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "ref1": "https://sos.noaa.gov/catalog/datasets/mercury",
+  "ref2": "https://airandspace.si.edu/explore/stories/mercury",
+  "ref3": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-planet-mercury",
+  "ref4": "https://spaceplace.nasa.gov/all-about-mercury",
+  "ref5": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/meet-mercury"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Mercury planet",
+   "footage": "Mercury planet rotating",
+   "motion": "lens-flare",
+   "prompt": "Photoreal cinematic 9:16 view of the planet Mercury in deep space, cratered grey rocky surface lit by harsh sunlight from one side, black starless void, documentary telescope look, natural light, no text, no people.",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "Mercury's year is 88 days. Its day? Longer than its year.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how big?",
+     "at": "days",
+     "fx": "shine"
+    },
+    {
+     "t": "title",
+     "html": "Mercury's *year* is 88 days",
+     "at": "year"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "Mercury MESSENGER",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Mercury circles the Sun in just 88 Earth days — the shortest year in the Solar System.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 88,
+      "suffix": "Earth days",
+      "accent": "blue"
+     },
+     "at": "days",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Mercury MESSENGER, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "say": "One spin on its axis takes 58.65 Earth days. Already over half its year.",
+   "hud": [
+    {
+     "t": "bars",
+     "items": [
+      [
+       "Year",
+       88,
+       "cy"
+      ],
+      [
+       "Spin",
+       58.65,
+       "am"
+      ]
+     ],
+     "unit": "Earth days",
+     "at": "spin"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "say": "Sunrise to sunrise takes 176 Earth days. Two Mercury years pass between sunrises.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Two years between sunrises",
+      "accent": "blue"
+     },
+     "at": "sunrises",
+     "dur": 2.5
+    },
+    {
+     "t": "big",
+     "text": "176 Earth days",
+     "col": "cy",
+     "count": 176,
+     "at": "176"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "say": "That slow spin is why temperatures swing from −170 °C at night to 420 °C in sunlight.",
+   "hud": [
+    {
+     "t": "rows",
+     "items": [
+      [
+       "Night",
+       "−170",
+       "°C",
+       "ir"
+      ],
+      [
+       "Sunlight",
+       "420",
+       "°C",
+       "am"
+      ]
+     ],
+     "stagger": 0.4,
+     "at": "temperatures"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s2.jpg",
+   "photo": "Mercury surface craters",
+   "footage": "Mercury surface craters",
+   "motion": "frost-sequence-camera-orbit",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Now the size. Mercury spans just 4,880 km — the smallest planet of all.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "4,880 km wide",
+     "col": "cy",
+     "at": "km",
+     "fx": "shine"
+    }
+   ],
+   "prompt": "documentary photograph of Mercury surface craters, natural light, no text, no people"
+  },
+  {
+   "key": "b6",
+   "img": "s3.jpg",
+   "photo": "Caloris Planitia",
+   "footage": "Caloris basin Mercury",
+   "motion": "swirl",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Its largest crater, Caloris Planitia, stretches 1,550 km — one third of the entire planet.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Caloris Planitia is 1,550 km wide",
+      "keyword": "1,550",
+      "note": "one third of Mercury",
+      "style": "circle",
+      "accent": "blue"
+     },
+     "at": "1,550",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Caloris Planitia, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.45
+   ],
+   "say": "A year shorter than its day. Follow for more scale.",
+   "hud": [
+    {
+     "t": "sub",
+     "html": "A *year* shorter than its day",
+     "at": "day"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Mercury (planet)",
+  "url": "https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+  "text": "Mercury is the first planet from the Sun and the smallest in the Solar System. It is a rocky planet with a trace atmosphere and a surface gravity slightly lower than that of Mars. The surface of Mercury is similar to Earth's Moon, being cratered, with an expansive rupes system generated from thrust faults, and bright ray systems, formed by ejecta. Its largest crater, Caloris Planitia, has a diameter of 1,550 km (960 mi), which is about one-third the diameter of the planet (4,880 km or 3,030 mi). Being the most interior orbiting planet, it always appears close to the Sun in Earth's sky, as either a \"morning star\" or an \"evening star\". It is the planet with the highest delta-v required for travel from Earth, as well as to and from the other planets in the Solar System. Mercury's sidereal year (88.0 Earth days) and sidereal day (58.65 Earth days) are in a 3:2 ratio, in a spin–orbit resonance. Consequently, one solar day (sunrise to sunrise) on Mercury lasts for around 176 Earth days, or twice Mercury's sidereal year. This means that one side of Mercury will remain in sunlight for one Mercurian year of 88 Earth days; while during the next orbit, that side will be in darkness all the time until the next sunrise after another 88 Earth days. Above the planet's surface is an extremely tenuous exosphere and a faint magnetic field just strong enough to deflect the solar wind. Combined with its high orbital eccentricity, the planet's surface has widely varying sunlight intensity and temperature, with the equatorial regions ranging from −170 °C (−270 °F) at night to 420 °C (790 °F) during sunlight. Despite being the closest planet to the Sun, it is only the second hottest, after Venus, because it lacks an atmosphere that traps heat. Due to its very small axial tilt, the planet's poles are permanently shadowed. This strongly suggests that water ice could be present in the craters. Like the other planets in the Solar System, Mercury formed approximately 4.5 billion years ago. There are  competing hypotheses about Mercury's origins and development, some of which incorporate collision with planetesimals and rock vaporization; as of the early 2020s, many broad details of Mercury's geological history are still under investigation or pending data from space probes. Its mantle is chemically heterogeneous, which suggests that Mercury had a magma ocean early in its history, like the Moon. According to current models, Mercury may have a solid silicate crust and mantle overlaying a solid outer core, a deeper liquid core layer, and a solid inner core. Mercury is expected to be destroyed, along with Venus, and possibly the Earth and the Moon, when the Sun becomes a red giant in approximately seven or eight billion years. Mercury is a classical planet that has been observed and recognized throughout history as a planet (or wandering star). In English, it is named after the ancient Roman god Mercurius (Mercury), god of commerce and communication, and the messenger of the gods. The first successful flyby of Mercury was conducted by Mariner 10 in 1974, and it has since been visited and explored by the MESSENGER and BepiColombo orbiters. == Nomenclature ==\nHistorically, humans knew Mercury by different names depending on whether it was seen as an evening star or a morning star. By about 350 BC, the ancient Greeks had realized the two \"stars\" were the same. They knew the planet as Στίλβων Stilbōn, meaning \"twinkling\", and Ἑρμής Hermēs, for its fleeting motion, a name that is retained in modern Greek (Ερμής Ermis). The Romans named the planet after the swift-footed Roman messenger god, Mercury (Latin Mercurius), whom they equated with the Greek Hermes, because it moves across the sky faster than any other planet, though some associated the planet with Apollo instead, as detailed by Pliny the Elder. The astronomical symbol for Mercury is a stylized version of Hermes' caduceus; a Christian cross was added in the 16th century: ☿. == Physical characteristics ==\nMercury is one of four terrestrial planets in the Solar System, which means it is a rocky body like Earth. It is the smallest planet in the Solar System, with an equatorial radius of 2,439.7 kilometres (1,516.0 mi). Mercury is also smaller—albeit more massive—than the largest natural satellites in the Solar System, Ganymede and Titan. Mercury consists of approximately 70% metallic and 30% silicate material. === Internal structure ===\n\nMercury appears to have a solid silicate crust and mantle overlying a solid, metallic outer core layer, a deeper liquid core layer, and a solid inner core. The composition of the iron-rich core remains uncertain, but it likely contains nickel, silicon and perhaps sulfur and carbon, plus trace amounts of other elements. The planet's density is the second highest in the Solar System at 5.427 g/cm3, only slightly less than Earth's density of 5.515 g/cm3. If the effect of gravitational compression were to be factored out from both planets, the materials of which Mercury is made would be denser than those of Earth, with an uncompressed density of 5.3 g/cm3 versus Earth's 4.4 g/cm3. Mercury's density can be used to infer details of its inner structure. Although Earth's high density results appreciably from gravitational compression, particularly at the core, Mercury is much smaller and its inner regions are not as compressed. Therefore, for it to have such a high density, its core must be large and rich in iron. The radius of Mercury's core is estimated to be 2,020 ± 30 km (1,255 ± 19 mi), based on interior models constrained to be consistent with a moment of inertia factor of 0.346±0.014. Hence, Mercury's core occupies about 57% of its volume; for Earth this proportion is 17%.\n\nSOURCE sos.noaa.gov (https://sos.noaa.gov/catalog/datasets/mercury):\n## Details Permalink to Details Added to the Catalog Available for SOS Explorer Categories **Space:** Planets and Exoplanets Keywords Astronomy Exploration Mercury Planet Space ## Description Permalink to Description Temperatures vary drastically on Mercury, the closest planet to the sun. On the side that faces the sun, temperatures can reach up to 801°F, while on the other side, temperatures can drop down to -279°F, allowing for Mercury to have the most extreme temperature variations in the solar system. One reason for these temperature variations is the lack of atmosphere over Mercury to trap heat. The smallest planet in the solar system, Mercury is rocky and cratered with almost no atmosphere to serve as protection. Caloris Basin, with a diameter of over 800 miles, is Mercury’s most notable feature and is thought to have been caused by an impact early in the history of the planet. Mercury has not only the longest day, approximately 1407.5 hours (58.65 Earth days), but also the fastest orbit velocity at an amazing 107,088 miles per hour. Another solar system record held by Mercury is the shortest year at only 87.97 Earth days. The combination of the longest day with the shortest year means that for every two orbits that Mercury completes around the sun, it only rotates on its axis three times. The orbit of Mercury is not circular, but highly elliptical with the distance from the sun varying from 28.58 million miles at perihelion (position closest to sun) to 43.38 million miles at aphelion (position farthest from sun). This dataset was created using data from the MESSENGER mission. It is a global mosaic that covers 99.9% of Mercury's surface, and image details are available here. ## Next Generation Science Standards Permalink to Next Generation Science Standards ### Cross-cutting Concepts Permalink to Cross-cutting Concepts ### Grades K–2 **C1 Patterns**. Children recognize that patterns in the natural and human designed world can be observed, used to describe phenomena, and used as evidence **C2 Cause and Effect**. Students learn that events have causes that generate observable patterns. They design simple tests to gather evidence to support or refute their ow\n\nSOURCE airandspace.si.edu (https://airandspace.si.edu/explore/stories/mercury):\n# Mercury The Swift Planet **Mercury is the closest planet to the Sun. It is known as the Swift Planet because of how fast it travels through space—a whopping 29 miles per second (47 kilometers per second). Because it is the fastest planet in our Solar System, and the closest to the Sun—and therefore the shortest orbital path—it also has the shortest year of any planet in our Solar System at just 88 days.** ## A Rocky Planet The planets closest to the Sun—Mars, Earth, Venus, and Mercury—are made mostly of rock. The rocky planets all formed in our inner solar system. Their geological history is preserved on their surfaces. Their landscapes reveal the processes that shaped them: impacts, crustal movements, volcanic activity, and erosion. Gravity, temperature, air, and water all play leading roles in their geological stories. Read about how the rocky planets got their shapes ## Mercury By the Numbers **Breaking Down Astronomical Lingo** *What is an astronomical unit (AU)?* One astronomical unit is the distance from the center of the Earth to the center of the Sun, or about 93 million miles (150 million kilometers). *What is a natural satellite?* A natural satellite is a naturally occurring object that is in orbit around an object in space of a larger size. Earth's natural satellite is the Moon, but many objects in our Solar System have multiple natural satellites. Humans have also created artificial satellites—human-made machines and spacecraft in orbit around our Earth or other objects in our galaxy. ### 88 Earth days to orbit the Sun ### 58.65 Earth days to complete one rotation ### 0.3871 AU from the Sun ### 0 natural satellites ## Characteristics of Mercury ## Impact Planets and moons across our solar system bear the scars of collisions. Impact craters form on their surfaces when a dust particle, rock, asteroid, or comet smashes into them. Impact craters come in all sizes and shapes, depending on the impacting object size, impact angle, and surface into which the object crashes. Hokusai crater on Mercury is a typical complex impact crater. The center of a complex crater often rebounds after impact, creating a central peak. In an impact basin, the central peak s\n\nSOURCE nasa.gov (https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-planet-mercury):\n*This article is for students*. Mercury is the smallest and fastest planet in the solar system. It is also the closest planet to the sun. It is named after the Roman messenger god Mercury, the fastest Roman god. The planet Mercury was known by ancient people thousands of years ago. It has no moons. ## How Big Is Mercury? Mercury is the smallest of the eight planets in our solar system. It is only a little bigger than Earth’s moon. It would take more than 18 Mercurys to be as big as Earth. If you could weigh Mercury and the moon, Mercury would weigh much more. Mercury has a rocky surface, but deep inside is a heavier material, probably iron. ## Where Is Mercury? Mercury is the closest planet to the sun. On average, it is a little more than one-third the distance from the sun than Earth is. Or, put another way, Earth is almost three times farther from the sun than Mercury. Mercury orbits the sun once every 88 Earth days. So one year on Mercury is 88 Earth days. But a day on Mercury is longer than an Earth day. One Mercury day lasts for 59 Earth days. ## What Is Mercury Like? The surface of Mercury looks much like Earth’s moon. It has a lot of impact craters. Mercury has almost no atmosphere. Because it is so close to the sun, it can be very hot. On its sunny side, Mercury can reach a scorching 800 degrees Fahrenheit! (But Mercury is not the hottest planet in the solar system. The hottest planet is Venus.) On its dark side, Mercury gets very cold because it has almost no atmosphere to hold in heat and keep the surface warm. The temperature can drop down to minus 300 degrees Fahrenheit. Sunlight never reaches into the bottoms of some craters near Mercury’s poles. That could mean that ice may be inside those craters, because they always stay cold. ## How Has NASA Studied Mercury? Because it is so close to the sun, Mercury is hard to study from Earth. No people have ever gone to Mercury, but the first robotic spacecraft to visit Mercury was Mariner 10. It flew by Mercury in 1974 and 1975. Mariner 10 was able to take pictures of less than half of Mercury’s surface. No spacecraft visited Mercury for more than 30 years. Then NASA’s MESSENGER flew by Mercury in 2008 and 2\n\nSOURCE spaceplace.nasa.gov (https://spaceplace.nasa.gov/all-about-mercury):\n![Link to nasa.gov](https://www.nasa.gov) ![Link to science.nasa.gov.](https://science.nasa.gov) ![Image that reads Space Place and links to spaceplace.nasa.gov.](/) Vea en Español # All About Mercury Any vacation on Mercury would be ruined by extreme temperatures. During the daytime, the Sun would appear three times larger and about seven times brighter than it does here on Earth. During the day, temperatures would be as high as 800 degrees F, and at night temperatures could sink to -300 degrees F. Brr! Credit: NASA/JPL-Caltech Mercury is the smallest planet in our solar system. It’s just a little bigger than Earth’s Moon. Mercury itself, though, doesn’t have any moons. It is the closest planet to the Sun, but it’s actually not the hottest. Venus is hotter. Along with Venus, Earth, and Mars, Mercury is one of the rocky planets. It has a solid surface that is covered with craters. Instead of an atmosphere, Mercury possesses a thin exosphere made up of atoms blasted off the surface by the solar wind and striking meteoroids. Mercury’s exosphere contains sodium, potassium, calcium, magnesium, hydrogen, helium, and other elements. Explore Mercury! Click and drag to rotate the planet. Scroll or pinch to zoom in and out. Credit: NASA Visualization Technology Applications and Development (VTAD) Mariner 10's first image of Mercury taken on March 24, 1974. Credit: NASA/JPL/USGS Mercury spins much more slowly than Earth. It takes 59 Earth days for Mercury to spin around once. But because Mercury is the closest planet to the Sun, it doesn’t take long to go all the way around it. A year on Mercury is only 88 Earth days long. If you lived on Mercury, you’d have a birthday about every three months. What’s more, Mercury’s spin and orbit are in a special arrangement that means there are only three Mercury days every two Mercury years. On Earth we have a sunrise every 24 hours. On Mercury, you would only see one sunrise every 176 Earth days. Isn’t that wild? Credit: NASA/JPL-Caltech ## Structure and Surface * Mercury is the smallest planet in our solar system. * Mercury is a terrestrial planet. It is small and rocky. * Mercury has a thin exosphere. * Mercury’s surface can be as \n\nSOURCE esa.int (https://www.esa.int/articles/about-us/directorates/science/bepicolombo/meet-mercury):\nAmong the four inner Solar System planets, Mercury is the smallest and very dense, its vast iron core dominating its internal structure. As the closest planet to the Sun it experiences extreme temperature variations at its surface, from about +430ºC, down to –180ºC. It has permanently shadowed regions at its poles that never see sunlight and thus enables ice to exist on its floor. Mercury’s ancient, cratered surface shows signs of past volcanic and tectonic activity, and is heavily weathered by the harsh space environment. ## Media modal ## Media modal ### Facts about planet Mercury **Diameter:** 4879 km (0.38 Earths, or 1.40 Moons) **Surface area:** 74.8 million square km (0.147 Earths) **Gravity:** 3.7 m/s2 (38% of Earth’s gravity) **Mass:** 3.3 × 1023 kg (0.055 Earths) **Density:** 5430 kg/m3 (Earth: 5515 kg/m3) **Distance from Sun:** 46 001 200 – 69 816 900 km (Earth: 149 597 900 km) **Solar irradiance:** 6272 – 14 448 W/m² (Earth: 1366 W/m²) **Day:** 58 Earth days to turn once on its axis (Mercury rotation period); 176 days for the Sun to return to the same spot in the sky, as seen from a fixed point on the surface (Mercury solar day) **Year:** 88 Earth days to orbit the Sun (Mercury orbital period) **Obliquity to orbit (axial tilt):** 0.01° (i.e. the equator of Mercury nearly coincides with the orbital plane of the planet) **Surface temperature:** –180ºC (night) to 450ºC (day) **Atmosphere:** Very thin (&lt;10–14 bar), including oxygen (42%), sodium (29%), hydrogen (22%), helium (6%) and trace gases **Moons:** None ### All in a spin A year on Mercury – one orbit around the Sun – takes just 88 Earth days. On the other hand, the planet takes a whopping 58 Earth days to complete one spin on its own axis. In other words, this unique planet spins three times about its own axis for every two orbits around the Sun. Seen from the surface of Mercury, it takes almost half an Earth year (176 days) for the Sun to return to the same spot in the sky. Seasons on Mercury are also different to those on Earth. Earth-like seasons are dictated by the planet's axial tilt with respect to the plane it orbits in around the Sun. But Mercury's axis has the smallest tilt of any in t",
+  "extra_sources": [
+   "https://sos.noaa.gov/catalog/datasets/mercury",
+   "https://airandspace.si.edu/explore/stories/mercury",
+   "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-planet-mercury",
+   "https://spaceplace.nasa.gov/all-about-mercury",
+   "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/meet-mercury"
+  ]
+ },
+ "_writer": "opencode"
+}
