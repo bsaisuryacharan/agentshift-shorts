@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:16+00:00",
+ "updated": "2026-12-06T12:13+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 15263,
-  "gained": 9482,
+  "channel_views": 15272,
+  "gained": 9491,
   "pct": 0.95,
   "pace_per_day": 9,
-  "needed_per_day": 990518,
-  "projected": 9482,
+  "needed_per_day": 990509,
+  "projected": 9491,
   "on_track": false,
   "subs": 18
  },
@@ -160,7 +160,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 9482
+   "now": 9491
   }
  ],
  "focus_words": [
@@ -191,12 +191,12 @@
    "views": 508
   },
   {
-   "title": "Inside a Submarine: 5 Systems",
-   "views": 1125
-  },
-  {
    "title": "Space Is Too Big For Your Brain 🤯 #shorts",
    "views": 1692
+  },
+  {
+   "title": "Inside a Submarine: 5 Systems",
+   "views": 1125
   }
  ],
  "flops": [
@@ -221,7 +221,7 @@
  "actions": [
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
   "Topic classes on the channel's own results: more of inside_machine, awe_scale, myth_fact; less of jargon_science, general, ai_tips.",
-  "Double down on what already wins on this channel: 'Earth, Jupiter, and the Sun to Scale' (508 views); 'Inside a Submarine: 5 Systems' (1,125 views); 'Space Is Too Big For Your Brain 🤯 #shorts' (1,692 views).",
+  "Double down on what already wins on this channel: 'Earth, Jupiter, and the Sun to Scale' (508 views); 'Space Is Too Big For Your Brain 🤯 #shorts' (1,692 views); 'Inside a Submarine: 5 Systems' (1,125 views).",
   "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'What If the Moon Vanished Tonight? #shor' (9).",
   "Prefer the formats the judge scores best: myth_vs_fact, versus.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",
