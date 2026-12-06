@@ -1,0 +1,197 @@
+{
+ "id": "moon-potatoes-timeline-a1",
+ "title": "How Potatoes Grew in Moon Soil",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "TIMELINE",
+ "format": "timeline",
+ "theme": "warm",
+ "look": "time-travel",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Space_farming",
+  "b1": "https://en.wikipedia.org/wiki/Space_farming",
+  "b2": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "b3": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "b4": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "b5": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "outro": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "wiki": "https://en.wikipedia.org/wiki/Space_farming",
+  "ref1": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "ref2": "https://www.nature.com/articles/s41526-026-00668-z",
+  "ref3": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177493",
+  "ref4": "https://ntrs.nasa.gov/api/citations/19950005536/downloads/19950005536.pdf",
+  "ref5": "https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "lunar regolith soil sample",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Growing crops on celestial bodies started with a simple idea back in 1933.",
+   "hud": [
+    {
+     "t": "bubble",
+     "at": "started",
+     "text": "when?"
+    },
+    {
+     "t": "title",
+     "at": "1933",
+     "text": "Lunar *Farming*"
+    }
+   ],
+   "prompt": "documentary photograph of lunar regolith soil sample, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of a scientific growth chamber with green sprouts, no text, no logos, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Space pioneers described growing plants in orbital stations as early as 1933.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1933",
+      "kicker": "Milestone"
+     },
+     "at": "1933",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "laboratory microscope soil sample",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "By 2014, studies suggested plants could survive periods on simulant soils.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Survival on simulant soils"
+     },
+     "at": "survive",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of laboratory microscope soil sample, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "potato plant leaves macro",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Then in 2026, researchers made a breakthrough with simulated lunar regolith.",
+   "hud": [
+    {
+     "t": "stamp",
+     "at": "2026",
+     "text": "2026",
+     "col": "am"
+    }
+   ],
+   "prompt": "documentary photograph of potato plant leaves macro, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "vermicompost organic matter soil",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The turning point was adding 30% vermicompost to the simulant soil.",
+   "hud": [
+    {
+     "t": "ring",
+     "at": "30%",
+     "pct": 30,
+     "label": "Veru compost",
+     "col": "ok"
+    }
+   ],
+   "prompt": "documentary photograph of vermicompost organic matter soil, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "photo": "potato harvest agriculture",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Today, potatoes complete their entire life cycle in these enriched soils.",
+   "hud": [
+    {
+     "t": "chip",
+     "at": "Today",
+     "text": "Current Status",
+     "col": "cy"
+    }
+   ],
+   "prompt": "documentary photograph of potato harvest agriculture, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "astronomy laboratory interior",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow for more science milestones.",
+   "hud": [
+    {
+     "t": "sub",
+     "at": "Follow",
+     "text": "Follow for more"
+    }
+   ],
+   "prompt": "documentary photograph of astronomy laboratory interior, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "history_event",
+  "why": "topic fit",
+  "lemo_style": [
+   "1920s Newsreel",
+   "Archive Light Table",
+   "Transit Map"
+  ]
+ },
+ "_facts": {
+  "title": "Space farming",
+  "url": "https://en.wikipedia.org/wiki/Space_farming",
+  "text": "Space farming refers to the cultivation of crops for food and other materials in space or on off-Earth celestial objects – equivalent to agriculture on Earth. Farming on celestial bodies, such as the Moon or Mars, shares many similarities with farming on a space station or space colony. However, farming on celestial bodies may lack the complexity of microgravity, depending on the size of the body. Each environment would have differences in the availability of inputs to the space agriculture process: inorganic material needed for plant growth, soil media, insolation, relative availability of carbon dioxide, nitrogen and oxygen, and so forth. == History ==\n\nKonstantin Tsiolkovsky space pioneer described growing plants in orbital stations by 1933. == Introduction ==\n\nThe supply of food to space stations and other long duration missions is expensive. One astronaut on the International Space Station requires approximately \"1.8 kilograms of food and packaging per day\". For a long-term mission, such as a four-man crew, three year Martian mission, this number can grow to as much as 24,000 lb (11,000 kg). Due to the cost of resupply and the impracticality of resupplying interplanetary missions, the prospect of growing food inflight is incredibly appealing. The existence of a space farm would aid the creation of a sustainable environment, as plants can be used to recycle wastewater, generate oxygen, continuously purify the air, and recycle feces on the space station or spaceship. Just 10 m2 of crops produces 25% of the daily requirements of 1 person, or about 180-210 grams of oxygen. Essentially, the space farm turns the spaceship into an artificial ecosystem with a hydrological cycle and nutrient recycling. In addition to maintaining a shelf-life and reducing total mass, the ability to grow food in space would help reduce the vitamin gap in astronaut's diets and provide fresh food with improved taste and texture. Currently, much of the food supplied to astronauts is heat treated or freeze dried. Both of these methods, for the most part, retain the properties of the food pre-treatment. However, vitamin degradation during storage can occur. A 2009 study noted significant decreases in vitamins A, C and K, as well as folic acid and thiamin can occur in as little as one year of storage. A mission to Mars could require food storage for as long as five years; thus, a new source of these vitamins would be required. Supply of foodstuffs to others is likely to be a major part of early off-Earth settlements. Food production is a non-trivial task and is likely to be one of the most labor-intensive and vital tasks of early colonists. Among others, NASA is researching how to accomplish space farming. === Technical challenges ===\n\nA variety of technical challenges will face colonists who attempt to do off-Earth agriculture. These include the effect of reduced gravity, lighting, and pressure, as well as increased radiation. Though greenhouses may solve many of the problems presented by space, their construction would come with their own set of technical challenges. Plants grown inflight experience a microgravity environment, and plants grown on the surface of Mars experience approximately 1/3 the gravity that Earth plants do. However, plants experience normal growth given that directional light is provided. Normal growth is classified as opposite root and shoot growth direction. This being said, many plants grown in a space flight environment have been significantly smaller than those grown on Earth's surface and grew at a slower rate. In addition to the varying effects of gravity, plants grown on the surface of Mars will be exposed to much higher levels of radiation than on Earth unless protected. Exposure to high levels of radiation can damage plant DNA, which occurs as highly reactive hydroxyl radicals target DNA. DNA degradation has a direct effect on plant germination, growth and reproduction. Ionizing radiation also has an effect on PSII function and may cause a loss of function and generation of radicals responsible for photo-oxidation. The intensity of these effects vary from species to species. The low-pressure environment of the surface of Mars has also been a cause for concern. Hypobaric conditions can affect net photosynthesis and evapotranspiration rates. However, a 2006 study suggests maintaining elevated CO2 concentrations can mitigate the effects of hypobaric conditions as low as 10 kPa to achieve normal plant growth. Martian soil contains a majority of the minerals needed for plant growth except reactive nitrogen, which is a product of mineralization of organic matter. Since the Martian surface is deficient in organic matter, reactive nitrogen is lacking. Reactive nitrogen is a required constituent of soil used for plant growth, and it is possible that nitrogen fixing species, such as bacteria, could aide in supplying reactive nitrogen. However, a 2014 study suggested that plants were able to germinate and survive a period of 50 days on a Martian and lunar soil by using simulant soils.\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2026/12/261201005903.htm):\n# Scientists grow potatoes in simulated Moon soil with remarkable results Date: December 1, 2026 Source: Oregon State University Summary: Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins. Share: Potatoes could become an important food source for future astronauts living on the Moon. Researchers at Oregon State University have demonstrated that potatoes grown in simulated lunar soil enriched with organic matter are safe to eat and can match the growth and yields of potatoes cultivated in Earth soil. \"We found that potatoes can complete their entire life cycle in simulated lunar soil when supplemented with organic matter,\" said Aymeric Goyer of Oregon State University's Department of Botany and Plant Pathology. \"That's an important step toward developing reliable food production systems that could support long-term human exploration of the Moon.\" The discovery could help advance NASA's Artemis program, which aims to establish a sustained human presence on the Moon. Supporting astronauts over extended periods will require reliable ways to produce food locally, reducing dependence on expensive resupply missions from Earth. **Turning Moon Dust Into Farmland** One of the biggest obstacles to lunar agriculture is the material covering most of the Moon's surface. Known as lunar regolith, this loose mixture of dust and rock contains very little organic matter, making it a challenging environment for growing crops. In a NASA-funded study published in *npj Microgravity*, Goyer and his colleagues at Oregon State investigated whether adding different amounts of vermicompost to simulated lunar soil could support potato production. Vermicompost is a nutrient-rich material created when earthworms break down organic waste. Future astronauts might only need to transport a small initial supply of organic material, such as vermicom\n\nSOURCE nature.com (https://www.nature.com/articles/s41526-026-00668-z):\n## Abstract Long-duration lunar exploration will depend on bioregenerative life support systems capable of producing food on-site, making the viability of crop production in lunar regolith a critical research priority. We evaluated potato (*Solanum tuberosum* L.) as a candidate food crop by growing plants in five lunar regolith simulants (LRSs), with varying levels of vermicompost amendment, under controlled greenhouse conditions. Growth in unamended simulant severely restricted biomass, while addition of organic matter to LRS progressively restored yield. At low amendment levels, all LRS types reduced canopy size and tuber yield relative to a terrestrial soil control, with responses varying by simulant type. Whole-transcriptome profiling of leaves revealed that each simulant elicited a distinct pattern of gene expression changes, indicating that the type and intensity of regolith-induced stress is substrate-dependent. In contrast, tuber metabolite composition showed minimal deviation from control plants. Heavy metals, including Cu, Zn, and Al, were modestly elevated in tubers from certain LRS treatments, warranting continued monitoring in future studies. Collectively, our results indicate that potato can complete its life cycle and produce nutritionally acceptable tubers in LRS when supplemented with organic matter, while underscoring the need to better understand substrate-specific phytotoxicity to optimize crop production in early-stage lunar agriculture. ### Similar content being viewed by others ## Introduction Establishing a permanent human presence on the Moon in the 2030s is the goal of NASA’s Artemis missions1. This will require on-site sustainable and affordable food production to reduce resupply costs and increase mission success probabilities2. Regolith-based agriculture has been proposed as an in-situ method of supporting crops for food production. However, whether surface lunar regolith can be used as plant growth support needs to be verified to ensure adequate food production and food safety. Lunar regolith falls into two categories: lunar mare and lunar highlands. The primary component in lunar mare regolith is basalt formed by lava flows during \n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC12177493):\n# Exploring plant responses to altered gravity for advancing space agriculture Haozhen Nie, Wuyu Zhou, Zhenying Zheng, Yayun Deng, Wenbo Zhang, Mengzhou Zhang, Zehui Jiang, Huiqiong Zheng, Ling Yuan, Jun Yang, Hongxia Wang Plant Communications · 2025-05-09 · 6(6):101370 · DOI: 10.1016/j.xplc.2025.101370 · PMID: 40349110 · PMCID: PMC12177493 ## Abstract Plants are vital to human space exploration, providing oxygen, food, and psychological benefits to astronauts while contributing to water regeneration by recycling organic waste. However, microgravity, or reduced gravity, in space presents a considerable environmental challenge to plant growth. Understanding plant biology under both gravity and microgravity conditions is critical for advancing space exploration. In recent years, substantial progress has been made in understanding how gravity affects plants and its implications for future space agriculture, although a more comprehensive review is still needed. This review provides an overview of technological platforms used to simulate and study microgravity effects, detailing their historical background and key characteristics. It also summarizes recent advances in understanding plant gravitropism, including critical steps such as gravity sensing, signal transduction, and curvature response. The impacts of microgravity on plants are examined at phenotypic, cellular, and molecular levels. Studies on plant biology in microgravity have greatly expanded our knowledge, laying the foundation for the future of space agriculture and exploration. Additionally, we discuss agricultural systems designed for space, focusing on bioregenerative life-support systems, selection and breeding of plants suited for space environments, and their potential applications. Finally, we highlight the challenges and future research directions in plant biology and space agricultural systems. ## Keywords microgravity platforms, gravitropism, space agriculture ## Introduction Growing plants in space has been a key topic since the early days of human space exploration. Space agriculture research formally began with studies by Jack Myers and colleagues, who investigated the use of algae for oxygen\n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/api/citations/19950005536/downloads/19950005536.pdf):\nNASA Contractor Report 177646 Growth of Potatoes for CELSS T. W. Tibbitts, W. Cao, and R. M. Wheeler University of Wisconsin-Madison Department of Horticulture Madison, Wl 53706 Prepared for Ames Research Center CONTRACT NCC2-301 August 1994 National Aeronautics and Space Administration Ames Research Center Moffett Field, California 94035-1000 SUMMARY The white potato (Solanum tuberosum L.) is one of eight plant species that has been proposed for inclusion in bioregenerative life support systems for space bases. The potato has several desirable characteristics for life support in space. The crop has a high productivity of digestible food per unit area per unit time, and a high ratio (0.80) of edible to inedible biomass (harvest index). The edible portions of potatoes, the tubers, are nutritious, consisting primarily of carbohydrates (82%), with a significant amount of protein (11%). These proteins have a reasonable balance of all required amino acids and are high in methionine and lysine. Potatoes require no special processing and can be prepared in a number of culinary forms which are palatable and acceptable to most people. Also, they can be stored for periods up to 6 months as fresh tubers or for longer periods as a frozen or dried product. This report summarizes research on the utilization of potatoes for space life support systems undertaken at the University of Wisconsin-Madison over the period of 1984 to 1993 under Cooperative Agreement NCC 2-301. An extensive series of studies was conducted, first to establish cultural conditions guaranteeing consistently high yields in controlled environments, then to determine environmental conditions insuring both adequate and optimum growth of the crop, and finally to study growing procedures that would have usefulness in life support systems in space. Potatoes for these research studies were propagated from stem cuttings maintained under sterile culture. This provided homogenous, disease-free, and insect-free plants. Similar pest-free plants could easily be maintained in space through use of small tubers. Plants could be easily started from small tubers (0.5-1.0 cm) initially taken into space and then additional sma\n\nSOURCE nasa.gov (https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space):\n![NASA Logo](https://www.nasa.gov/) ![NASA Logo](https://www.nasa.gov/) ## Suggested Searches * Artemis * ISS * Roman * Webb * Quesst * Moon Base * View All Topics A-Z * Home * Missions * Humans in Space * Earth * The Solar System * The Universe * Science * Aeronautics * Technology * Learning Resources * About NASA * Español --- * News & Events * Multimedia * NASA+ ### Featured ![NASA’s Hubble Uncovers Case of Missing Oxygen in Nearby Dwarf Galaxies 5 min read ### NASA’s Hubble Uncovers Case of Missing Oxygen in Nearby Dwarf Galaxies article3 days ago](https://science.nasa.gov/missions/hubble/nasas-hubble-uncovers-case-of-missing-oxygen-in-nearby-dwarf-galaxies/)![A rose-colored rock on a white background. 5 min read ### NASA-funded Study Details One of Oldest Mars Meteorites Ever Found article7 days ago](https://www.nasa.gov/solar-system/planets/mars/nasa-funded-study-details-one-of-oldest-mars-meteorites-ever-found/)![What’s Up: November 2026 Skywatching Tips from NASA 4 min read ### What’s Up: November 2026 Skywatching Tips from NASA article3 days ago](https://science.nasa.gov/solar-system/skywatching/whats-up-november-2026-skywatching-tips-from-nasa/) ### Missions * Search All NASA Missions * A to Z List of Missions * Upcoming Launches and Landings * Spaceships and Rockets * Communicating with Missions * Artemis * James Webb Space Telescope * Hubble Space Telescope * International Space Station * OSIRIS-Rex ### Humans in Space * Why Go to Space * Astronauts * Commercial Space * Destinations * Spaceships and Rockets * Living in Space ### Earth * Explore Earth Science * Climate Change * Earth, Our Planet * Earth Science in Action * Earth Multimedia * Earth Data * Earth Science Researchers ### The Solar System * The Sun * Mercury * Venus * Earth * The Moon * Mars * Jupiter * Saturn * Uranus * Neptune * Pluto & Dwarf Planets * Asteroids, Comets & Meteors * The Kuiper Belt * The Oort Cloud * Skywatching ### The Universe * Exoplanets * The Search for Life in the Universe * Stars * Galaxies * Black Holes * The Big Bang * Dark Energy * Dark Matter ### Science * Earth Science * Planetary Science * Astrophysics & Space Science * The Sun & Heliophysics * Biological & P",
+  "extra_sources": [
+   "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+   "https://www.nature.com/articles/s41526-026-00668-z",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177493",
+   "https://ntrs.nasa.gov/api/citations/19950005536/downloads/19950005536.pdf",
+   "https://www.nasa.gov/exploration-research-and-technology/growing-plants-in-space"
+  ]
+ },
+ "_writer": "gemini"
+}
