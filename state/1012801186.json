@@ -1,5 +1,5 @@
 {
- "current": "mercury-year-shorter-than-day-a1",
+ "current": "how-it-works-curiosity-camera-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1554,6 +1554,25 @@
     "safe_zone": 10
    },
    "run_id": "47520633918"
+  },
+  "how-it-works-curiosity-camera-a1": {
+   "title": "How it works: The camera that survived Mars",
+   "base": "how-it-works-curiosity-camera-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 8,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "47607511000"
   }
  }
 }

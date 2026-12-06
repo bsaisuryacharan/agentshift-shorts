@@ -1,0 +1,223 @@
+{
+ "id": "how-it-works-curiosity-camera-a1",
+ "title": "How it works: The camera that survived Mars",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "look": "blueprint",
+ "theme": "cool",
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "b1": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "b2": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "b3": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "b4": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "b5": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "b6": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "outro": "https://mars.nasa.gov/msl/mission/mars-rover-curiosity-mission-updates",
+  "wiki": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "ref1": "https://mars.nasa.gov/msl/mission/mars-rover-curiosity-mission-updates?mu=sols-2320-2323-onwards-to-midland-valley",
+  "ref2": "https://phys.org/news/2013-01-mars-rover-curiosity-arm-camera.html",
+  "ref3": "https://www.space.com/22233-nasa-mars-rover-curiosity-first-year.html"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Curiosity rover Mastcam instrument",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "How did this rover camera capture Gale crater for 15 years on Mars?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "How"
+    },
+    {
+     "t": "title",
+     "text": "*Mars* camera",
+     "at": "rover"
+    }
+   ],
+   "sfx": [
+    [
+     "How",
+     "pop",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of Curiosity rover Mastcam instrument, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "NASA Curiosity rover chassis",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Launched in 2011, the spacecraft faced harsh conditions.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Launched in 2011",
+      "accent": "blue"
+     },
+     "at": "2011"
+    }
+   ],
+   "prompt": "documentary photograph of NASA Curiosity rover chassis, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Curiosity rover Mastcam hardware",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The camera system needed higher resolution than previous missions.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "MASTCAM",
+      "label": "OPTICS",
+      "rule": "show"
+     },
+     "at": "camera"
+    }
+   ],
+   "prompt": "documentary photograph of Curiosity rover Mastcam hardware, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "say": "The Mastcam-100 achieved 3.67 times higher spatial resolution.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 3.67,
+      "prefix": "FACTOR",
+      "glow": true
+     },
+     "at": "3.67"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "Curiosity rover deck equipment",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Power comes from a radioisotope thermoelectric generator utilizing plutonium.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Power from decay",
+      "keyword": "Power",
+      "note": "RTG system"
+     },
+     "at": "Power"
+    }
+   ],
+   "prompt": "documentary photograph of Curiosity rover deck equipment, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s4.jpg",
+   "photo": "Mars surface Gale crater",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "Waste heat is piped to warm internal systems during cold nights.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "SYSTEM",
+      "options": "HEAT, WARM, PIPE",
+      "suffix": "FLOW"
+     },
+     "at": "heat"
+    }
+   ],
+   "prompt": "documentary photograph of Mars surface Gale crater, natural light, no text, no people"
+  },
+  {
+   "key": "b6",
+   "graphic": true,
+   "say": "Life-cycle cost reached 3.2 billion dollars for the mission.",
+   "hud": [],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s5.jpg",
+   "photo": "Mount Sharp Mars landscape",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "It continues operating today. Follow for more space engineering.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "ACTIVE",
+     "col": "ok",
+     "at": "today."
+    }
+   ],
+   "sfx": [
+    [
+     "today.",
+     "ding",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of Mount Sharp Mars landscape, natural light, no text, no people"
+  }
+ ],
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Curiosity (rover)",
+  "url": "https://en.wikipedia.org/wiki/Curiosity_%28rover%29",
+  "text": "Curiosity is a Mars rover that is exploring Gale crater and Mount Sharp on Mars as part of NASA's Mars Science Laboratory (MSL) mission. Launched in 2011 and landed the following year, the car-sized rover continues to operate more than a decade after its original two-year mission. Curiosity was launched from Cape Canaveral, Florida, on November 26, 2011, at 15:02:00 UTC and landed on Aeolis Palus inside Gale crater on Mars on August 6, 2012, 05:17:57 UTC. The Bradbury Landing site was less than 2.4 km (1.5 mi) from the center of the rover's touchdown target after a 560 million km (350 million mi) journey. Mission goals include an investigation of the Martian climate and geology, an assessment of whether the selected field site inside Gale has ever offered environmental conditions favorable for microbial life (including investigation of the role of water), and planetary habitability studies in preparation for human exploration. In December 2012, Curiosity's two-year mission was extended indefinitely. On August 6, 2022, a detailed overview of accomplishments by the Curiosity rover for the last ten years was reported. The rover is still operational 15 years since its launch, and as of December 3, 2026, Curiosity has been active on Mars for 5093 sols (5232 total days; 14 years, 119 days) since its landing (see current status). The NASA/JPL Mars Science Laboratory/Curiosity Project Team was awarded the 2012 Robert J. Collier Trophy by the National Aeronautic Association \"In recognition of the extraordinary achievements of successfully landing Curiosity on Mars, advancing the nation's technological and engineering capabilities, and significantly improving humanity's understanding of ancient Martian habitable environments.\" Curiosity's rover design served as the basis for NASA's 2021 Perseverance mission, which carries different scientific instruments. == Mission ==\n\n\n=== Goals and objectives ===\n\nAs established by the Mars Exploration Program, the main scientific goals of the MSL mission are to help determine whether Mars could ever have supported life, as well as determining the role of water, and to study the climate and geology of Mars. The mission results will also help prepare for human exploration. To contribute to these goals, MSL has eight main scientific objectives:\n\nBiological\n\nGeological and geochemical\n\nPlanetary process\n\nSurface radiation\n\nAbout one year into the surface mission, and having assessed that ancient Mars could have been hospitable to microbial life, the MSL mission objectives evolved to developing predictive models for the preservation process of organic compounds and biomolecules; a branch of paleontology called taphonomy. The region it is set to explore has been compared to the Four Corners region of the North American west. === Name ===\nA NASA panel selected the name Curiosity following a nationwide student contest that attracted more than 9,000 proposals via the Internet and mail. Twelve-year-old Clara Ma from Sunflower Elementary School in Lenexa, Kansas submitted the winning entry. As her prize, Ma won a trip to NASA's Jet Propulsion Laboratory (JPL) in Pasadena, California, where she signed her name directly onto the rover as it was being assembled. Ma wrote in her winning essay:\n\nCuriosity is an everlasting flame that burns in everyone's mind. It makes me get out of bed in the morning and wonder what surprises life will throw at me that day. Curiosity is such a powerful force. Without it, we wouldn't be who we are today. Curiosity is the passion that drives us through our everyday lives. We have become explorers and scientists with our need to ask questions and to wonder. === Cost ===\nAdjusted for inflation, Curiosity has a life-cycle cost of US$3.2 billion in 2020. By comparison, the 2021 Perseverance rover has a life-cycle cost of US$2.9 billion. == Rover and lander specifications ==\n\nCuriosity is 2.9 m (9 ft 6 in) long by 2.7 m (8 ft 10 in) wide by 2.2 m (7 ft 3 in) high, larger than Mars Exploration Rovers, which are 1.5 m (4 ft 11 in) long and have a mass of 174 kg (384 lb) including 6.8 kg (15 lb) of scientific instruments. In comparison to Pancam on the Mars Exploration Rovers, the MastCam-34 has 1.25× higher spatial resolution and the MastCam-100 has 3.67× higher spatial resolution. Curiosity has an advanced payload of scientific equipment on Mars. It is the fourth NASA robotic rover sent to Mars since 1996. Previous successful Mars rovers are Sojourner from the Mars Pathfinder mission (1997), and Spirit (2004–2010) and Opportunity (2004–2018) rovers from the Mars Exploration Rover mission. Curiosity comprised 23% of the mass of the 3,893 kg (8,583 lb) spacecraft at launch. The remaining mass was discarded in the process of transport and landing. Dimensions: Curiosity has a mass of 899 kg (1,982 lb) including 80 kg (180 lb) of scientific instruments. The rover is 2.9 m (9 ft 6 in) long by 2.7 m (8 ft 10 in) wide by 2.2 m (7 ft 3 in) in height. The main box-like chassis forms the Warm Electronics Box (WEB). Power source: Curiosity is powered by a radioisotope thermoelectric generator (RTG), like the successful Viking 1 and Viking 2 Mars landers in 1976. Radioisotope power systems (RPSs) are generators that produce electricity from the decay of radioactive isotopes, such as plutonium-238, which is a non-fissile isotope of plutonium. Heat given off by the decay of this isotope generates electrical power using thermocouples, providing consistent power during all seasons and through the day and night. Waste heat is also used via pipes to warm systems, freeing electrical power for the operation of the vehicle and instruments. Curiosity's RTG is fueled by 4.8 kg (11 lb) of plutonium-238 dioxide supplied by the U.S.\n\nSOURCE mars.nasa.gov (https://mars.nasa.gov/msl/mission/mars-rover-curiosity-mission-updates?mu=sols-2320-2323-onwards-to-midland-valley):\n# Mars Science Laboratory: Curiosity Rover Part of NASA's Mars Science Laboratory mission, at the time of launch Curiosity was the largest and most capable rover ever sent to Mars. ## Curiosity Reaches 1-Kilometer Elevation Gain NASA’s Curiosity Mars rover reached the pinnacle — so far — of its 14-year-old mission on Aug. 26, 2026, when it marked an elevation gain of 1 kilometer in its journey from Gale Crater on Mars up the slope of Mount Sharp. Read More About Curiosity's Journey ## NASA’s Curiosity Finds Organic Molecules Never Seen Before on Mars After years of lab work, the results are in: A rock that NASA’s Curiosity Mars rover drilled and analyzed in… Read the Story ## ‘Non-Biologic Processes Don’t Fully Explain Mars Organics’ In a new study, researchers say that non-biological sources they considered could not fully account for the abundance of organic compounds in a sample collected on Mars by NASA’s Curiosity rover. A Feb. 4 report in the journal Astrobiology analyzed the discovery — the largest organic compounds found on Mars, hypothesized to possibly be fragments of fatty acids preserved in the ancient mudstone in Gale Crater. Learn More ## NASA’s Curiosity Rover Sees Martian ‘Spiderwebs’ Up Close For about six months, NASA’s Curiosity Mars rover has been exploring a region full of geologic formations called boxwork, low… Read the Story ## meet curiosity ### FEATURE IMAGE ## Curiosity’s 42 Drill Holes NASA's Curiosity Mars rover has collected 42 powderized rock samples with the drill on the end of its robotic arm. This grid shows all 42 holes made by the drill when collecting the samples. View Image Details ### FEATURE IMAGE ## Curiosity’s 42 Drill Holes ### Landing Site: Gale Crater Curiosity explores Gale Crater and acquires rock, soil, and air samples for onboard analysis. The car-size rover is about as tall as a basketball player and uses a 7 foot-long arm to place tools close to rocks selected for study. Curiosity's large size allows it to carry an advanced kit of 10 science instruments. It has tools including 17 cameras, a laser to vaporize and study small pinpoint spots of rocks at a distance, and a drill to collect powdered rock samples. It h\n\nSOURCE phys.org (https://phys.org/news/2013-01-mars-rover-curiosity-arm-camera.html):\nTitle: Mars rover Curiosity uses arm camera at night Mars rover Curiosity uses arm camera at night is part of the first set of nighttime images taken by the Mars Hand Lens Imager (MAHLI) camera at the end of the robotic arm of NASA's Mars rover Curiosity. MAHLI took the images on Jan. 22, 2012 (PST), after dark on the 165th Martian day, or sol, of the rover's work on Mars. This rock target in the \\\"Yellowknife Bay\\\" area of Mars' Gale Crater is called \\\"Sayunei.\\\" The image covers an area about 1.3 inches by 1 inch (3.4 by 2.5 centimeters). The illumination came from one of MAHLI's two groups of white LED pairs. (Phys.org)—NASA's Mars rover Curiosity has for the first time used the camera on its arm to take photos at night, illuminated by white lights and ultraviolet lights on the instrument. Scientists used the rover's Mars Hand Lens Imager (MAHLI) instrument for a close-up nighttime look at a rock target called \"Sayunei,\" in an area where Curiosity's front-left wheel had scuffed the rock to provide fresh, dust-free materials to examine. The site is near where the rover team plans to begin using Curiosity to drill into a rock in coming weeks. The images of the rock Sayunei and of MAHLI's calibration target were taken on Jan. 22 (PST) and received on Earth Jan. 23. This rock target in the \\\"Yellowknife Bay\\\" area of Mars' Gale Crater is called \\\"Sayunei.\\\" It is in an area that Curiosity's front left wheel scuffed to provide fresh, dust-free materials to examine. The illumination came from MAHLI's two ultraviolet LEDs, which emit light in a waveband centered at a wavelength of 365 nanometers. The purpose of acquiring observations under ultraviolet illumination was to look for fluorescent minerals. \"The purpose of acquiring observations under ultraviolet illumination was to look for fluorescent minerals,\" said MAHLI Principal Investigator Ken Edgett of Malin Space Science Systems, San Diego. NASA's Mars Science Laboratory project is using Curiosity to investigate whether the study area within Gale Crater has offered environmental conditions favorable for microbial life. JPL, a division of the California Institute of Technology in Pasadena, manages the Mars Scienc\n\nSOURCE space.com (https://www.space.com/22233-nasa-mars-rover-curiosity-first-year.html):\nFollow us One year ago today (Aug. 5), NASA's Curiosity rover survived its harrowing and unprecedented Red Planet landing, setting off celebrations around the country. The 1-ton robot has achieved a great deal in its 12 months on Mars, discovering an ancient streambed and gathering enough evidence for mission scientists to declare that the planet could have supported microbial life billions of years ago. And more big finds could be in the offing, as Curiosity is now trekking toward its ultimate science destination: the foothills of a huge and mysterious mountain that preserves, in its many layers, a history of Mars' changing environmental conditions. \\[Curiosity's First Year on Mars in Two Minutes (Video)] \"The time has gone by quickly, but we're amazed at how much we were able to accomplish,\" said Curiosity chief scientist John Grotzinger, a geologist at the California Institute of Technology in Pasadena. \"The whole thing has just been the experience of a lifetime.\" **Seven minutes of terror** Curiosity was too big to land cushioned inside giant airbags, as its smaller cousins Spirit and Opportunity did back in 2004, so mission engineers devised an entirely new touchdown system for the car-size rover — one that had seemingly been pulled from the pages of a sci-fi novel. On the night of Aug. 5, 2012 U.S. Pacific time (early morning Aug. 6 EDT and GMT), a rocket-powered sky crane lowered Curiosity to the Martian surface on cables, then flew off and crash-landed intentionally a safe distance away. The Curiosity rover team erupted in cheers at mission control at NASA's Jet Propulsion Laboratory in Pasadena when it became clear that the six-wheeled robot had survived its \"seven minutes of terror\" plunge through the Martian atmosphere. The celebration was echoed in New York City's Times Square and many other places, where people had gathered to watch the action live. \"We're on Mars again,\" NASA chief Charles Bolden said just minutes after Curiosity touched down inside the 96-mile-wide (154 kilometers) Gale Crater, kicking off a planned two-year surface mission to determine if the Red Planet has ever been capable of supporting microbial life. \"It doesn't get any bette",
+  "extra_sources": [
+   "https://mars.nasa.gov/msl/mission/mars-rover-curiosity-mission-updates?mu=sols-2320-2323-onwards-to-midland-valley",
+   "https://phys.org/news/2013-01-mars-rover-curiosity-arm-camera.html",
+   "https://www.space.com/22233-nasa-mars-rover-curiosity-first-year.html"
+  ]
+ },
+ "_writer": "gemini"
+}
