@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:13:56+00:00",
+ "generated_at": "2026-12-07T13:51:54+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -15,17 +15,17 @@
   "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
   "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS",
   "Strange Animal Facts Most People Don't Know!🙄",
-  "When Animals Do the Most Extraordinary Things",
   "The Secret Engineering Behind Hydroelectric Dams 😳⚡",
+  "8 Strangest Animals moments Ever Caught on Camera",
   "Everyone Thinks This Bird Gives Humans Its Feathers",
   "The Most Unbelievable Animal Encounters Ever Caught on Camera",
-  "How fast does Jupiter spin? 🪐",
-  "Display Ports Explained",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-  "What Would Earth Look Like Without Humans?"
+  "How Silkworms Make Silk! 🐛 The Amazing Silk Cocoon Process",
+  "Display Ports Explained",
+  "How fast does Jupiter spin? 🪐"
  ],
  "learned": {
-  "shorts_scored": 54,
+  "shorts_scored": 56,
   "best": [
    {
     "title": "A Star System 28 Light-Years Away Shouldn't Exist",
@@ -33,12 +33,12 @@
     "weakest": "visual_quality"
    },
    {
-    "title": "El Niño Doesn't Start Where You Think",
-    "avg": 8.8,
-    "weakest": "visual_quality"
+    "title": "Inside Toba Catastrophe Theory",
+    "avg": 8.9,
+    "weakest": "hook"
    },
    {
-    "title": "How it works: The camera that survived Mars",
+    "title": "El Niño Doesn't Start Where You Think",
     "avg": 8.8,
     "weakest": "visual_quality"
    }
@@ -69,68 +69,68 @@
  "stage_averages": {
   "hook": 7.9,
   "story": 7.5,
-  "visuals": 6.8,
-  "polish": 6.6,
-  "policy": 9.2
+  "visuals": 6.9,
+  "polish": 6.7,
+  "policy": 9.3
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 62,
- "trend_signals_on_niche": 36,
+ "trend_signals_on_niche": 34,
  "niche_winners": [
   {
    "title": "These Animals Did Something Nobody Expected",
-   "views": 28700860,
+   "views": 28726713,
    "url": "https://www.youtube.com/watch?v=4ZViICD945E"
   },
   {
    "title": "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
-   "views": 26431788,
+   "views": 26696461,
    "url": "https://www.youtube.com/watch?v=EV6Z6aEHdWM"
   },
   {
-   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-   "views": 1519547,
-   "url": "https://www.youtube.com/watch?v=kLsDD3MvOWY"
-  },
-  {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 1279318,
+   "views": 2053425,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   },
   {
-   "title": "GTA 6 Hidden Facts",
-   "views": 14910546,
-   "url": "https://www.youtube.com/watch?v=6kL_SHjZ6YI"
-  },
-  {
-   "title": "Display Ports Explained",
-   "views": 1429562,
-   "url": "https://www.youtube.com/watch?v=8KrRpYH5Wg8"
+   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
+   "views": 1592505,
+   "url": "https://www.youtube.com/watch?v=kLsDD3MvOWY"
   },
   {
    "title": "The Most Unbelievable Animal Encounters Ever Caught on Camera",
-   "views": 2297749,
+   "views": 2729413,
    "url": "https://www.youtube.com/watch?v=php5_We3Rxo"
   },
   {
+   "title": "Display Ports Explained",
+   "views": 1656821,
+   "url": "https://www.youtube.com/watch?v=8KrRpYH5Wg8"
+  },
+  {
    "title": "Strange Animal Facts Most People Don't Know!🙄#city #facts #new #tending #shorts #vairal #a",
-   "views": 5701448,
+   "views": 5915953,
    "url": "https://www.youtube.com/watch?v=08WPV1wAYGk"
+  },
+  {
+   "title": "The Secret Engineering Behind Hydroelectric Dams 😳⚡ #shorts",
+   "views": 5382715,
+   "url": "https://www.youtube.com/watch?v=JPFd2Gncig0"
   }
  ],
  "news": [
+  "Popular sleep supplement linked to a 90% higher risk of heart failure",
+  "Stretching diamonds unlocks a hidden quantum power",
+  "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
   "Eagles hunting human-sized baboons could rewrite the story of our evolution",
   "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-  "An extinct human species survived where scientists thought it couldn’t",
-  "Scientists discover fish from the 1800s still swimming in an American river",
-  "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
-  "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+  "A natural antibiotic disarms a deadly fungus without killing it",
+  "APOD: 2026 December 7 – Deep Andromeda",
+  "A Greener Anatahan",
   "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
   "APOD: 2026 December 5 – MESSENGER’s First Day",
   "Sols 5091-5096: The Little Camera That Could",
-  "Artemis III Crew Inspects Orion",
-  "NASA, Italy to Provide Update on Moon Base Plans",
-  "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
+  "Artemis III Crew Inspects Orion"
  ]
 }

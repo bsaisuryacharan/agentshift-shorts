@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:13+00:00",
+ "updated": "2026-12-07T13:51+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 15272,
-  "gained": 9491,
+  "channel_views": 15286,
+  "gained": 9505,
   "pct": 0.95,
-  "pace_per_day": 9,
-  "needed_per_day": 990509,
-  "projected": 9491,
+  "pace_per_day": 11,
+  "needed_per_day": 990495,
+  "projected": 9505,
   "on_track": false,
   "subs": 18
  },
@@ -160,7 +160,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 9491
+   "now": 9505
   }
  ],
  "focus_words": [
@@ -174,16 +174,16 @@
   "systems"
  ],
  "avoid_words": [
+  "clocks",
+  "einstein",
   "from",
+  "keep",
   "keeps",
   "make",
-  "moon",
   "moving",
+  "need",
   "seawater",
-  "stops",
-  "submarines",
-  "tonight",
-  "vanished"
+  "stops"
  ],
  "winners": [
   {
@@ -209,8 +209,8 @@
    "views": 4
   },
   {
-   "title": "What If the Moon Vanished Tonight? #shorts",
-   "views": 9
+   "title": "GPS Clocks Need Einstein to Keep You on the Map #shorts",
+   "views": 6
   }
  ],
  "best_formats": [
@@ -222,7 +222,7 @@
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
   "Topic classes on the channel's own results: more of inside_machine, awe_scale, myth_fact; less of jargon_science, general, ai_tips.",
   "Double down on what already wins on this channel: 'Earth, Jupiter, and the Sun to Scale' (508 views); 'Space Is Too Big For Your Brain 🤯 #shorts' (1,692 views); 'Inside a Submarine: 5 Systems' (1,125 views).",
-  "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'What If the Moon Vanished Tonight? #shor' (9).",
+  "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'GPS Clocks Need Einstein to Keep You on ' (6).",
   "Prefer the formats the judge scores best: myth_vs_fact, versus.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",
   "When a big science or tech story breaks this week, explain it while it is hot (news hooks get pushed to new viewers)."
