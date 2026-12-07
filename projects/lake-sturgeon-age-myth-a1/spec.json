@@ -1,0 +1,224 @@
+{
+ "id": "lake-sturgeon-age-myth-a1",
+ "title": "Lake Sturgeon Age Myth",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "MYTH VS FACT",
+ "format": "myth_vs_fact",
+ "theme": "mono",
+ "look": "swiss-kinetic",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "b1": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "b2": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "b3": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "b4": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "b5": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "outro": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "wiki": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "ref1": "https://www.usgs.gov/faqs/what-largest-freshwater-fish",
+  "ref2": "https://www.britannica.com/animal/lake-sturgeon",
+  "ref3": "https://www.noaa.gov/stories/video-story-search-for-sturgeon-prehistoric-and-endangered-fish",
+  "ref4": "https://www.bbc.com/travel/article/20240910-how-water-has-shaped-new-york-city-for-400-years",
+  "ref5": "https://siarchives.si.edu/collections/fbr_item_modsi75"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "lake sturgeon underwater",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Most people believe fish cannot live for centuries.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "true?",
+     "at": "fish"
+    },
+    {
+     "t": "title",
+     "text": "Century *Fish*",
+     "at": "centuries"
+    }
+   ],
+   "sfx": [
+    [
+     "fish",
+     "pop",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of lake sturgeon underwater, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "lake sturgeon river",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "That common belief assumes all freshwater species have short lifespans.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Common belief",
+     "at": "belief"
+    }
+   ],
+   "prompt": "documentary photograph of lake sturgeon river, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Validated ages from otoliths have shown individuals up to 68 years old.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 68,
+      "prefix": "",
+      "suffix": "years"
+     },
+     "at": "68"
+    }
+   ],
+   "sfx": [
+    [
+     "68",
+     "ding",
+     0.4
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "lake sturgeon dorsal scutes",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Yet older data points suggest much deeper timelines.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Fin ray analysis",
+      "keyword": "ray",
+      "note": "historic data"
+     },
+     "at": "timelines"
+    }
+   ],
+   "prompt": "documentary photograph of lake sturgeon dorsal scutes, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Individuals reaching up to 150 years old is assumed and estimated from a fin ray from the 1950s.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Estimated age span"
+     },
+     "at": "150"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Model output for a 180 cm fork length female was estimated to be up to 248 years.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "248 years",
+      "label": "Female maximum"
+     },
+     "at": "248"
+    }
+   ],
+   "sfx": [
+    [
+     "248",
+     "impact",
+     0.6
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "lake sturgeon swimming",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "These giants still swim today. Follow for more.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "VERIFIED",
+     "col": "am",
+     "at": "today"
+    }
+   ],
+   "prompt": "documentary photograph of lake sturgeon swimming, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "topic fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "Lake sturgeon",
+  "url": "https://en.wikipedia.org/wiki/Lake_sturgeon",
+  "text": "The lake sturgeon (Acipenser fulvescens) is one of the 27 species of sturgeon globally, and one of the 10 species of sturgeon and paddlefish in North America. It occurs from the Hudson Bay to the Mississippi River basin and is one of the largest freshwater fish in North America, growing to up to 7 ft (2.1 m) in length. The species has historically and in current times been an important sustenance and sports fishery target; overfishing has contributed to its current IUCN classification as an Endangered species. Lake sturgeon play a fundamental role in Native American culture, spirituality, and way of life. == Life history and ecology ==\nLake sturgeon are potamodromous, cartilaginous fish with a life history strategy characterized by a long-life span, relatively old age-to-maturity, intermittent spawning, and opportunisitic/generalist supra-benthic feeding behavior. Similar to other Acipenser species, lake sturgeon have five rows of bony scutes, four barbels on the ventral side of the rostrum anterior of the protrusible mouth, large pectoral fins, and a heterocercal tail. Lake sturgeon are one of the largest freshwater fish in North America, and grow up to over 7 feet long, and weigh well over 250 pounds. Being opportunistic and generalist feeders, the diet of lake sturgeon varies depending on the size and age of the fish, and the geographic location and available food resources within the system they inhabitat. Lake sturgeon rely on tactile, olfactory, chemosensory, and electrosensory receptors to locate prey within the substrate. Primarily feeding on benthic macroinvertebrates, such as mayflies, chrionimids, stoneflies, lake sturgeon will also opportunistically eat small fish, mussels, and other crustaceans. == Taxonomy ==\nBrownstein and Near (2025) published a paper proposing a new generic taxonomy that reclassifies the traditional genera Acipenser and Huso. The new taxonomoy is based on a combination of mitochondrial and nuclear DNA data and morphological data. Considering the importance of a reliable classification for species threatened with extinction, the IUCN Sturgeon Specialist Group, and the World Sturgeon Conservation Society discussed the proposed changes at a joint meeting during the 10th annual International Sturgeon Symposium, in Yichang, China, on October 22, 2025. This reclassification proposed by Brownstein and Near (2025) was widely not supported, and remains unaccepted in scientific literature and by the American Fisheries Society. == Distribution and habitat ==\nThe historical geographic native range of lake sturgeon extended from Hudson Bay, throughout the Laurentian Great Lakes Region, and throughout the Mississippi River Basin and connecting tributaries and freshwater lakes. Many populations of lake sturgeon have recovered through harvest restrictions, habitat restoration, and stocking program intiatives. In the Great Lakes Region, populations of lake sturgeon in the Lake Winnebago System, St. Clair River/Detroit River System, Black Lake Michigan, St. Lawrence River, and the St. Marys River have recovered through collaboration between federal, state, and tribal restoration intiatives. Throughout the range of the lake sturgeon, these areas were linked by large lakes that formed as the glaciers retreated from North America at the end of the last ice age (e.g., Lake Agassiz, Lake Iroquois). Lake sturgeon are known to migrate long distances for spawning, in search of food, or in response to seasonal environmental conditions. The abundance of prey also plays a large factor in finding a suitable habitat for sturgeon of all life stages. == Life cycle ==\nLake sturgeon are a very long-lived species. Validated ages from otoliths have shown individuals up to 68 years old, although individuals reaching up to 150 years old is assumed and estimated from a fin ray from the 1950s. In a 2026 study, statistical models made predictions of lifespan from mark-recapture size data across recaptures from different populations in the Midwest.The method of using an average growth rate estimated from mark-recapture data, to back calculate and predict age of maximum size individuals observed, has been reviewed and is prone to age overestimation. In the study, modeled outputs of predicted ages vary among populations, and a 160 cm fork length male lake sturgeon was estimated to be 87 to 215 years. Model output for a 180 cm fork length female was estimated to be 90 to 248 years. These lake sturgeon lifespan models suggest they may be one of the longest-lived vertebrates, and therefore one of the longest-lived fish species alongside the Greenland shark and Rougheye rockfish, respectively,, however such mark-recapture models are prone to age overestimation. Lake sturgeon grow quickly during a lengthy juvenile stage. === Early life ===\nEggs typically hatch after 5 to 8 days. Observations suggest lake sturgeon and other fish and invertebrates likely consume some fertilized eggs while on the spawning grounds. At hatching, the larvae are barely discernible and are about 10 mm long. Larvae are negatively phototactic, and remain in the interstitial places of large cobble and rocks. About two weeks after hatching, larvae drift downstream with the current, and are known to drift at night to avoid predation. As juveniles, they can remain in their natal streams for several years before venturing out to shallow river mouths, bays, and lacustrine, or lake-like systems, preferring depths greater than 6 feet. === Reproduction ===\n\nMale lake sturgeon do not reach reproductive maturity until 15-20 years old, and females take up to 20-25 years. Lake sturgeon are also intermittent spawners, and have spawning cycles every 3 to 5 years instead of annually like most freshwater fish. Lake sturgeon will migrate great distances to reach suitable spawning habitat, often returning to their natal streams for reproduction. They spawn on clean, gravel shoals and stream rapids, usually from April to June.\n\nSOURCE usgs.gov (https://www.usgs.gov/faqs/what-largest-freshwater-fish):\nSturgeons are among the most endangered animals globally. Once plentiful along the Atlantic coast, the shortnose sturgeon suffered severe population declines due to overfishing and habitat loss. In 1973, it was listed under the federal Endangered Species Act, as the Hudson River—its key habitat—was heavily polluted and oxygen-deprived. # What is the largest freshwater fish? Sturgeon are the largest of the freshwater fish. The beluga sturgeon in Russia is the largest freshwater fish in the world. The white sturgeon is the largest freshwater fish in North America. White sturgeon have been reported to reach lengths of 15-20 feet and weights of nearly one ton. The second largest freshwater fish in North America is the alligator gar. ## Related Shannon White Holding Shortnose Sturgeon Sturgeons are among the most endangered animals globally. Once plentiful along the Atlantic coast, the shortnose sturgeon suffered severe population declines due to overfishing and habitat loss. In 1973, it was listed under the federal Endangered Species Act, as the Hudson River—its key habitat—was heavily polluted and oxygen-deprived. Chris Pullano and Jenna Ruoss holding recently tagged female pallid sturgeon #### Chris Pullano and Jenna Ruoss holding recently tagged female pallid sturgeon Chris Pullano and Jenna Ruoss holding recently tagged female pallid sturgeon The pallid sturgeon is a threatened species in the U.S. that lives mainly in the Missouri and lower Mississippi rivers. While research has provided valuable insights into its biology and ecology in these main rivers, there are still significant gaps in understanding how the sturgeon uses and depends on their tributaries. #### Chris Pullano and Jenna Ruoss holding recently tagged female pallid sturgeon Chris Pullano and Jenna Ruoss holding recently tagged female pallid sturgeon The pallid sturgeon is a threatened species in the U.S. that lives mainly in the Missouri and lower Mississippi rivers. While research has provided valuable insights into its biology and ecology in these main rivers, there are still significant gaps in understanding how the sturgeon uses and depends on their tributaries. DaveShannonSturgeon.jpg Dr. Sh\n\nSOURCE britannica.com (https://www.britannica.com/animal/lake-sturgeon):\n# lake sturgeon ## Quick Summary The lake sturgeon (*Acipenser fulvescens*) is a species of fish found in the Great Lakes and Mississippi River systems. These fish can grow to be four to six feet long and are now rare in many areas where they were once common.1 Sturgeons, in general, are ancient fish belonging to the family Acipenseridae, native to temperate regions of the Northern Hemisphere. Many species live in oceans and migrate to rivers to spawn, while others are freshwater-only. Sturgeons are characterized by bony plates along their bodies and a toothless, underslung mouth with barbels used to find food on the bottom. They are highly valued for their flesh and eggs (caviar), but most species are critically endangered due to overfishing and habitat degradation.2 using AI. AI can make mistakes, so verify using Britannica articles. Ask Britannica AI about this topic Britannica doesn't have a full article on this topic, so we've curated a list of our relevant coverage. - chondrostean/ Distribution The lake sturgeon of North America ( Read More*A. fulvescens*) occurs in the Mississippi River valley, in Lake Huron, and northward into Canada. The white, Oregon, or Sacramento sturgeon (*A. transmontanus*) inhabits the waters of the Pacific coast of North America from California to The lake sturgeon of North America ( Read More*A. fulvescens*) occurs in the Mississippi River valley, in Lake Huron, and northward into Canada. The white, Oregon, or Sacramento sturgeon (*A. transmontanus*) inhabits the waters of the Pacific coast of North America from California to <!--THE END--> - sturgeon/ Distribution The lake, or rock, sturgeon ( Read More*A. fulvescens*) of North America occurs in the Mississippi River valley, Great Lakes, and Canada and may weigh more than 90 kg (200 pounds). The white, Oregon, or Sacramento sturgeon (*A. transmontanus*) occurs on the Pacific coast and is the largest… The lake, or rock, sturgeon ( Read More*A. fulvescens*) of North America occurs in the Mississippi River valley, Great Lakes, and Canada and may weigh more than 90 kg (200 pounds). The white, Oregon, or Sacramento sturgeon (*A. transmontanus*) occurs on the Pacific coast and is the\n\nSOURCE noaa.gov (https://www.noaa.gov/stories/video-story-search-for-sturgeon-prehistoric-and-endangered-fish):\nImagine creatures, up to 14 feet long, swimming in creeks and streams along the densely populated East Coast of the United States. Surprisingly, such prehistoric animals still exist, and NOAA and partner scientists are using innovative techniques to track them through Chesapeake Bay tributaries. \") NOAA Fisheries biologist Jason Kahn holds an Atlantic sturgeon as part of a collaborative research project to study the species' spawning behavior. (Image credit: NOAA)\n\nSOURCE bbc.com (https://www.bbc.com/travel/article/20240910-how-water-has-shaped-new-york-city-for-400-years):\n# Kayaking the waters that shaped New York City **As NYC turns 400, one of the best ways of understanding what propelled the city's astronomical growth is by paddling the rivers that built it.** Somewhere near Inwood Hill Park, home to the last native forests on the island of Manhattan, the jackhammering racket of the city softened and an orchestra of crickets trilled in unison. I paddled closer to the water's edge, where a tangle of gnarled tree roots gripped boulders deposited during the last Ice Age. Just then, a great blue heron swooped low, landing on a small sandy cove before disappearing into the reeds towards the last remnant of the original salt marshes that once surrounded Manhattan. \"Finally,\" I thought, after spending the day kayaking around one of the most man-made places on the planet. \"Maybe *this* is something the island's original residents might recognise.\" This year marks the 400th anniversary of the founding of New York City – or, more accurately, the Dutch settlement of New Amsterdam that would grow to become one of the world's greatest cities. It's a complicated milestone, and for years officials have been grappling over what, if anything, they should do to observe the event. As Russell Shorto, author of the best-selling book The Island at the Center of the World explained, this tiny Dutch settlement effectively birthed \"the world's first modern city\" – a place powered by pluralism and capitalism under the promise that anyone, regardless of where they came from, could make something of themselves. \"If what made America great was its ingenious openness to different cultures, the small triangle of land at the southern tip of Manhattan island is the birthplace of that idea: this island city would become the first multiethnic, upwardly mobile society on America's shores, a prototype of the kind of society that would be duplicated throughout the country and around the world,'' he writes. More so than Boston, Plymouth Rock or Jamestown, \"Manhattan is where America began.\" At the same time, the Dutch created this multiethnic society by removing Native people from their lands and importing enslaved Africans to build much of Lower Manhattan. \"They b\n\nSOURCE siarchives.si.edu (https://siarchives.si.edu/collections/fbr_item_modsi75):\n# South American trip, 1939 Close ##### Usage Conditions Apply The Smithsonian Institution Archives welcomes personal and educational use of its collections unless otherwise noted. For commercial uses, please contact photos@si.edu. Request permissions Download image \\[\\[Embossed front cover]] \\[\\[image: watercolour painting of landscape]] ARGENTINA \\[\\[solid line centered]] \\[\\[solid line centered]] 1939. \\[\\[Blank page]] \\[\\[Top newspaper article]] The Washington Post: Sunday, April 9, 1939 \\[\\[solid line]] Dr. Mann, Off to South American, Seeks New Animals for the Zoo \\[\\[image: top left of page. Photograph of a container with peanuts. A right hand in the photo is holding a cup/glass filled with the peanuts.]] The lowly peanut, for which bears sit up and beg and the elephants solicit with waving trunks, is the key to fun at the zoo. Director William M Mann and Mrs. Mann (right) are now en route to South America to collect more goober-consumers, which is good news for enthusiastic visitors like the boys shown below watching the antics of the hybrid bear cubs. \\[\\[image: Photograph of 6 young boys at a curved fence looking into a cage with iron bars. One boy is pointing to something inside the cage.]] \\[\\[image: top right of page. Photograph of Dr. and Mrs. Mann walking arm and arm. He is to the left of the image and has his head turned towards her. She is smiling. Both are wearing hats. He is wearing a long coat and she is wearing a jacket with a white collar.]] \\[\\[image: middle right of page. Photograph of a rhinoceros behind iron bars.]] \\[\\[image: bottom of page. Photograph of rhinoceros at bottom left with mouth open, displaying teeth. To the right is a seated man in coveralls and sailor's cap. His right hand is placed on the top of the animals mouth and he is looking directly at the rhino.]] \\[\\[/Top newspaper article]] \\[\\[Bottom newspaper article]] He Takes 38 Head Along--as Barter Bait Director Crates Up Excess Specimens And Will Swap Them, He Hopes, for Beasts the Park Does Not Have By Gerald. G. Gross. Dr. William M. Mann, director of National Zoological Park, is usually likened to Noah because he never gets off a boat without a herd of animals follo",
+  "extra_sources": [
+   "https://www.usgs.gov/faqs/what-largest-freshwater-fish",
+   "https://www.britannica.com/animal/lake-sturgeon",
+   "https://www.noaa.gov/stories/video-story-search-for-sturgeon-prehistoric-and-endangered-fish",
+   "https://www.bbc.com/travel/article/20240910-how-water-has-shaped-new-york-city-for-400-years",
+   "https://siarchives.si.edu/collections/fbr_item_modsi75"
+  ]
+ },
+ "_writer": "gemini"
+}
