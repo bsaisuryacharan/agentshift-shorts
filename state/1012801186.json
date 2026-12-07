@@ -1,5 +1,5 @@
 {
- "current": "moon-potatoes-timeline-a1",
+ "current": "toba-catastrophe-anatomy-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1592,6 +1592,25 @@
     "safe_zone": 10
    },
    "run_id": "47629730757"
+  },
+  "toba-catastrophe-anatomy-a1": {
+   "title": "Inside Toba Catastrophe Theory",
+   "base": "toba-catastrophe-anatomy-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "47748281776"
   }
  }
 }
