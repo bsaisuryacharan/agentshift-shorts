@@ -1,0 +1,192 @@
+{
+ "id": "nif-vs-lightning-a1",
+ "title": "National Ignition Facility vs Lightning",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series__label": "VERSUS",
+ "series_label": "VERSUS",
+ "format": "versus",
+ "theme": "cool",
+ "look": "explainer-diagram",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "b1": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "b2": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "b3": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "b4": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "b5": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "outro": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "wiki": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "ref1": "https://pubmed.ncbi.nlm.nih.gov/23629059",
+  "ref2": "https://spectrum.ieee.org/national-ignition-facility-achieves-record-energies",
+  "ref3": "https://www.britannica.com/topic/National-Ignition-Facility",
+  "ref4": "https://sciencedaily.com/releases/2022/12/221213102033.htm"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "National Ignition Facility laser bay",
+   "prompt": "photoreal cinematic 9:16 interior of a massive laser fusion facility, giant metal tubes, symmetrical optical amplifiers, blue and steel tones, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Can human machines match nature's raw power? Let us compare the National Ignition Facility and a strike of lightning.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "vs",
+     "at": "nature's"
+    },
+    {
+     "t": "title",
+     "html": "Power *Clash*",
+     "at": "compare"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Construction on the facility began in 1997, building the largest laser fusion system ever made.",
+   "graphic": true,
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "NIF",
+      "kicker": "ESTABLISHED",
+      "label": "1997"
+     },
+     "at": "1997"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "National Ignition Facility target chamber sphere",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "By March 31, 2009, construction was certified complete by the Department of Energy.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 2009,
+      "prefix": "YEAR"
+     },
+     "at": "2009"
+    }
+   ],
+   "prompt": "documentary photograph of National Ignition Facility target chamber sphere, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "footage": "laser beam optics laboratory",
+   "motion": "lens-flare",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In experiments held up to December 5, 2022, scientists pushed fusion to record energy levels.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Record energy gain",
+      "keyword": "2022",
+      "note": "December 5"
+     },
+     "at": "2022"
+    }
+   ],
+   "prompt": "documentary photograph of laser beam optics laboratory, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The implosion reaches a peak speed of 350 km per second, squeezing tiny fuel pellets.",
+   "graphic": true,
+   "hud": [],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "footage": "lightning strike storm dark sky",
+   "motion": "plasma",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "While lightning delivers raw atmospheric voltage, the laser pulse took 300 MJ to produce.",
+   "hud": [],
+   "prompt": "documentary photograph of lightning strike storm dark sky, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "National Ignition Facility exterior building",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A February 2024 shot exceeded 5 MJ. Follow for more science discoveries.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Yield:",
+      "options": "5 MJ"
+     },
+     "at": "2024"
+    }
+   ],
+   "prompt": "documentary photograph of National Ignition Facility exterior building, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "National Ignition Facility",
+  "url": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+  "text": "The National Ignition Facility (NIF) is a laser-based inertial confinement fusion (ICF) research facility, located at Lawrence Livermore National Laboratory in Livermore, California, United States. NIF's mission is to achieve fusion ignition with high energy gain. It achieved the first instance of scientific breakeven controlled fusion in an experiment on December 5, 2022, with an energy gain factor of 1.5. It supports nuclear weapon maintenance and design by studying the behavior of matter under the conditions found within nuclear explosions. NIF is the largest and most powerful ICF device built to date. The basic ICF concept is to squeeze a small amount of fuel to reach the pressure and temperature necessary for fusion. NIF hosts the world's most energetic laser, which indirectly heats the outer layer of a small sphere. The energy is so intense that it causes the sphere to implode, squeezing the fuel inside. The implosion reaches a peak speed of 350 km/s (0.35 mm/ns), raising the fuel density from about that of water to about 100 times that of lead. The delivery of energy and the adiabatic process during implosion raises the temperature of the fuel to hundreds of millions of degrees. At these temperatures, fusion processes occur in the tiny interval before the fuel explodes outward. Construction on the NIF began in 1997. NIF was completed five years behind schedule and cost almost four times its original budget. Construction was certified complete on March 31, 2009, by the U.S. Department of Energy. The first large-scale experiments were performed in June 2009 and the first \"integrated ignition experiments\" (which tested the laser's power) were declared completed in October 2010. From 2009 to 2012 experiments were conducted under the National Ignition Campaign, with the goal of reaching ignition just after the laser reached full power, some time in the second half of 2012. The campaign officially ended in September 2012, at about 1⁄10 the conditions needed for ignition. Thereafter NIF has been used primarily for materials science and weapons research. In 2021, after improvements in fuel target design, a NIF experiment produced 70% of the energy of the laser, beating the energy gain record set in 1997 by the JET reactor at 67% and achieving the first ignited plasma in a laboratory. On December 5, 2022, after further technical improvements, NIF reached scientific breakeven for the first time, producing 154% of the energy of the laser. While this was scientifically a success, the experiment produced less than 1% of the energy the facility used to create it: while 3.15 MJ of energy was yielded from 2.05 MJ input, the 2.05 MJ laser pulse took about 300 MJ to produce. Subsequent shots have seen continued increases in yield; a February 2024 shot exceeded 5 MJ. == Inertial confinement fusion basics ==\n\nInertial confinement fusion (ICF) devices use intense energy to rapidly heat the outer layers of a target in order to compress it. Nuclear fission provides the energy source for thermonuclear warheads, while sources such as laser beams and particle beams are used in non-weapon devices. The target is a small spherical pellet containing a few milligrams of fusion fuel, typically a mix of deuterium (D) and tritium (T), as this composition has the lowest ignition temperature. The lasers can either heat the surface of the fuel pellet directly – known as direct drive – or heat the inner surface of a hollow metal cylinder around the pellet – known as indirect drive. In the indirect drive case, the cylinder, called a hohlraum (German for 'hollow room' or 'cavity'), becomes hot enough to re-emit the energy as even higher frequency X-rays. These X-rays, which are more symmetrically distributed than the original laser light, heat the surface of pellet. In either case, the material on the outside of the pellet is turned into a plasma, which explodes away from the surface. The rest of the pellet is driven inward on all sides, into a small volume of extremely high density. The surface explosion creates shock waves that travel inward. At the center of the fuel, a small volume is further heated and compressed. When the temperature and density are high enough, fusion reactions occur. The energy must be delivered quickly and spread extremely evenly across the target's outer surface in order to compress the fuel symmetrically. The reactions release high-energy particles, some of which, primarily alpha particles, collide with unfused fuel and heat it further, potentially triggering additional fusion. At the same time, the fuel is also losing heat through x-ray losses and hot electrons leaving the fuel area. Thus the rate of alpha heating must be greater than the loss rate, termed bootstrapping. Given the right conditions—high enough density, temperature, and duration—bootstrapping results in a chain reaction, burning outward from the center. This is known as ignition, which fuses a significant portion of the fuel and releases large amounts of energy.\n\nSOURCE pubmed.ncbi.nlm.nih.gov (https://pubmed.ncbi.nlm.nih.gov/23629059):\n# Overview of the National Ignition Facility. Sandra Brereton Health physics · 2013-06-01 · 104(6):544-56 · DOI: 10.1097/HP.0b013e31828cf5cd · PMID: 23629059 Publication type: Journal Article, Research Support, U.S. Gov't, Non-P.H.S. ## Abstract The National Ignition Facility (NIF) at Lawrence Livermore National Laboratory is the world's largest and most energetic laser system for inertial confinement fusion (ICF) and experiments studying high energy density (HED) science. The NIF is a 192-beam, Nd-glass laser facility that is capable of producing 1.8 MJ, 500 TW of ultraviolet light, and over 50 times more energetic than other existing ICF facilities. The NIF construction began in 1997, and the facility, which was completed in 2009, is now fully operational. The facility is capable of firing up to 192 laser beams onto a target placed at the center of a 10-m-diameter spherical target chamber. Experiments involving the use of tritium have been underway for some time. These experiments present radiological issues: prompt neutron/gamma radiation, neutron activation, fission product generation, and decay radiation. This paper provides an introduction to the NIF facility and its operation, describes plans for the experimental program, and discusses radiological issues associated with the NIF's operations. ## MeSH Terms - California - Deuterium - Lasers - Nuclear Fusion* - Radiation - Tritium\n\nSOURCE spectrum.ieee.org (https://spectrum.ieee.org/national-ignition-facility-achieves-record-energies):\nBig fusion milestones are rare things. But a team based at the National Ignition Facility (NIF) says they've reached one. For the first time, they've been able to get their deuterium-tritium fuel to fuse so that it produces more energy than was deposited into it. The researchers are quick to note they've not achieved the long-awaited goal of ignition—a self-sustaining fusion reaction that produces more energy than what is sent into the experiment. Most of the 1.8 megajoules of energy in the facility's lasers is still lost in the effort to achieve the temperatures and pressures needed to get fusion started. This process involves hitting the inside of a cylindrical gold container with 192 lasers in order to produce X-rays. That radiation then heats and blasts away the outer layer of a spherical capsule suspended at the center of the cylinder. The reaction force sends the remainder of this target inwards, compressing some 170 micrograms of frozen deuterium-tritium fuel at the center. Today only about 1 percent of the energy poured into the cylinder actually winds up in the fuel. Still, team leader Omar Hurricane told reporters in a press briefing on Monday that this latest milestone is \"kind of a major turning point in a lot of our minds.\" The results are published this week in a paper in *Nature.* (A similar announcement was made in August of last year, when some 8000 joules of energy were released in the form ofneutrons. In this paper, the team reports yields as high as 17 000 joules.) The team is also encouraged by evidence of what's called alpha particle heating—a process by which helium atoms created in fusion reactions deposit their energy into the fuel instead of escaping. This \"bootstrapping\" process—using fusion to create more fusion—is what will be needed to ultimately get the yield up to ignition levels. NIF has been taking a more research-oriented approach to fusion since late 2012, when the facility wrapped up the National Ignition Campaign, aimed at achieving ignition in just two years. The laser shots fired during that campaign tended to have what's called a \"low-foot\"—the laser power began at low power and was then ramped up. This approach made targ\n\nSOURCE britannica.com (https://www.britannica.com/topic/National-Ignition-Facility):\n**Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. *verified*Cite laser-activated fusionInterior of the U.S. Department of Energy's National Ignition Facility (NIF), located at Lawrence Livermore National Laboratory, Livermore, California. The NIF target chamber uses a high-energy laser to heat fusion fuel to temperatures sufficient for thermonuclear ignition. The facility is used for basic science, fusion energy research, and nuclear weapons testing. # National Ignition Facility ## News • Target fabrication achieves new precision through additive manufacturing• Nov. 6, 2026, 6:04 AM ET (Tech Xplore) **National Ignition Facility (NIF)**, laser-based fusion research device, located at Lawrence Livermore National Laboratory in Livermore, California, U.S. A major goal for the device is to create a self-renewing, or energy-producing, fusion reaction for the first time. If successful, it may demonstrate the feasibility of laser-based fusion reactors, a way for astrophysicists to perform stellar experiments, and allow physicists to better understand and test nuclear weapons. First proposed in 1994, with a cost of $1.2 billion and an estimated completion time of eight years, the device was not approved until 1997, and its construction was plagued with problems and cost overruns. By the time the 192 lasers used in it were first test-fired together in February 2009, the price tag had grown to $3.5 billion. Construction of the NIF was certified complete by the U.S. Department of Energy on March 31, and it was formally dedicated on May 29. Fusion ignition experiments began in 2011, and the device was expected to perform 700 to 1,000 experiments per year for the following 30 years. The laser beams used in the NIF start from a master oscillator as a single low-energy (infrared) laser pulse lasting from 100 trillionths to 25 billionths of a second. This beam is split into 48 new beams that are routed through individual optical fibres to powerful preamplifiers that boost each beam’s energy by a factor of about 10 billion. Each of these 48 beams is then split into 4 new beams, which \n\nSOURCE sciencedaily.com (https://sciencedaily.com/releases/2022/12/221213102033.htm):\n# National Ignition Facility achieves fusion ignition Date: December 13, 2022 Source: DOE/Lawrence Livermore National Laboratory Summary: The U.S. Department of Energy (DOE) and DOE's National Nuclear Security Administration (NNSA) has announced the achievement of fusion ignition at Lawrence Livermore National Laboratory (LLNL) -- a major scientific breakthrough decades in the making. On Dec. 5, a team at LLNL's National Ignition Facility (NIF) conducted the first controlled fusion experiment in history to reach this milestone, also known as scientific energy breakeven, meaning it produced more energy from fusion than the laser energy used to drive it. Share: The U.S. Department of Energy (DOE) and DOE's National Nuclear Security Administration (NNSA) today announced the achievement of fusion ignition at Lawrence Livermore National Laboratory (LLNL) -- a major scientific breakthrough decades in the making that will pave the way for advancements in national defense and the future of clean power. On Dec. 5, a team at LLNL's National Ignition Facility (NIF) conducted the first controlled fusion experiment in history to reach this milestone, also known as scientific energy breakeven, meaning it produced more energy from fusion than the laser energy used to drive it. This first-of-its-kind feat will provide unprecedented capability to support NNSA's Stockpile Stewardship Program and will provide invaluable insights into the prospects of clean fusion energy, which would be a game-changer for efforts to achieve President Biden's goal of a net-zero carbon economy. \"This is a landmark achievement for the researchers and staff at the National Ignition Facility who have dedicated their careers to seeing fusion ignition become a reality, and this milestone will undoubtedly spark even more discovery,\" said U.S. Secretary of Energy Jennifer M. Granholm. \"The Biden-Harris Administration is committed to supporting our world-class scientists -- like the team at NIF -- whose work will help us solve humanity's most complex and pressing problems, like providing clean power to combat climate change and maintaining a nuclear deterrent without nuclear testing.\" \"We have had a theoreti",
+  "extra_sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/23629059",
+   "https://spectrum.ieee.org/national-ignition-facility-achieves-record-energies",
+   "https://www.britannica.com/topic/National-Ignition-Facility",
+   "https://sciencedaily.com/releases/2022/12/221213102033.htm"
+  ]
+ },
+ "_writer": "gemini"
+}
