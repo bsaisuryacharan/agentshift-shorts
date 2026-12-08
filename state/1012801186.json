@@ -1,5 +1,5 @@
 {
- "current": "nif-vs-lightning-a1",
+ "current": "solar-wind-ranked-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1649,6 +1649,25 @@
     "safe_zone": 10
    },
    "run_id": "47971185968"
+  },
+  "solar-wind-ranked-a1": {
+   "title": "5 Extreme Facts About the Solar Wind",
+   "base": "solar-wind",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 6,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 4,
+    "polish": 5,
+    "hierarchy": 6,
+    "consistency": 7,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "48023015744"
   }
  }
 }

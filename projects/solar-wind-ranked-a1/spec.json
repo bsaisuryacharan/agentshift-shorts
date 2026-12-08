@@ -1,0 +1,212 @@
+{
+ "id": "solar-wind-ranked-a1",
+ "title": "5 Extreme Facts About the Solar Wind",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "TOP 5",
+ "format": "ranked",
+ "theme": "earth",
+ "look": "risograph",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Solar_wind",
+  "b1": "https://en.wikipedia.org/wiki/Solar_wind",
+  "b2": "https://en.wikipedia.org/wiki/Solar_wind",
+  "b3": "https://en.wikipedia.org/wiki/Solar_wind",
+  "b4": "https://en.wikipedia.org/wiki/Solar_wind",
+  "b5": "https://en.wikipedia.org/wiki/Solar_wind",
+  "outro": "https://en.wikipedia.org/wiki/Solar_wind",
+  "wiki": "https://en.wikipedia.org/wiki/Solar_wind",
+  "ref1": "https://arxiv.org/html/2401.10863v1",
+  "ref2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5063966",
+  "ref3": "http://pwg.gsfc.nasa.gov/Education/wsolwind.html",
+  "ref4": "http://www.space.com/22215-solar-wind.html",
+  "ref5": "https://www.nature.com/articles/ncomms13001?code=e813bda6-6be6-4efd-811f-98432c046458&error=cookies_not_supported"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 image of the glowing solar corona and plasma ejection in deep space, no text, no logos",
+   "photo": "sun corona plasma",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Here are 5 extreme facts about the solar wind stream.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "top 5",
+     "at": "5"
+    },
+    {
+     "t": "title",
+     "html": "*Solar Wind* Facts",
+     "at": "solar"
+    }
+   ],
+   "fx": "shine"
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "img": "s1.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 1. Johannes Kepler referred to solar winds as a heavenly breeze in 1610.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1610",
+      "kicker": "fact one"
+     },
+     "at": "1610",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "img": "s2.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 2. In 1859, Carrington observed a sudden increase in brightness on the solar disc.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1859,
+      "prefix": "year"
+     },
+     "at": "1859",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "img": "s3.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 3. Kristian Birkeland proposed in 1916 that solar rays consist of both polarities.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "birkeland 1916",
+      "keyword": "1916",
+      "note": "polarities"
+     },
+     "at": "1916",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "img": "s4.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 4. In 1956, Eugene Parker calculated the hydrodynamic equations.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "year",
+      "options": "1950, 1956"
+     },
+     "at": "1956",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 image of high speed solar particle flow in space, no text, no logos",
+   "photo": "solar wind particle flow",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 5. The solar wind reaches speeds of 750 km per second.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "750 km speed"
+     },
+     "at": "750",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "prompt": "photoreal cinematic 9:16 image of distant sun and aurora glow, no text, no logos",
+   "photo": "aurora borealis earth",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow for more space explainers.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "follow",
+     "col": "ok",
+     "at": "follow"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "earth_hazard",
+  "why": "topic fit",
+  "lemo_style": [
+   "Satellite Briefing",
+   "Risograph Print",
+   "Chinese Ink Wash"
+  ]
+ },
+ "_facts": {
+  "title": "Solar wind",
+  "url": "https://en.wikipedia.org/wiki/Solar_wind",
+  "text": "Solar wind is a stream of charged particles released from the Sun's outermost atmospheric layer, the corona. This plasma mostly consists of electrons, protons and alpha particles with kinetic energy between 0.5 and 10 keV. The composition of the solar wind plasma also includes a mixture of particle species found in the solar plasma: trace amounts of heavy ions and atomic nuclei of elements such as carbon, nitrogen, oxygen, neon, magnesium, silicon, sulfur, and iron. There are also rarer traces of some other nuclei and isotopes such as phosphorus, titanium, chromium, and nickel's isotopes 58Ni, 60Ni, and 62Ni. Superimposed with the solar-wind plasma is the interplanetary magnetic field. The solar wind varies in density, temperature and speed over time and over solar latitude and longitude. Its particles can escape the Sun's gravity because of their high energy resulting from the high temperature of the corona, which in turn is a result of the coronal magnetic field. The boundary separating the corona from the solar wind is called the Alfvén surface. At a distance of more than a few solar radii from the Sun, the solar wind reaches speeds of 250–750 km/s and is supersonic, meaning it moves faster than the speed of fast magnetosonic waves. The flow of the solar wind is no longer supersonic at the termination shock. Other related phenomena include the aurora (northern and southern lights), comet tails that always point away from the Sun, and geomagnetic storms that can change the direction of magnetic field lines. == History ==\n\n\n=== Observations from Earth ===\nAlthough the timeline begins in 1610 with Johannes Kepler's letter to Galileo, where solar winds are referred to as a \"heavenly breeze\", pushing comets out into space, the existence of particles flowing outward from the Sun to the Earth was first formally suggested by British astronomer Richard C. Carrington. In 1859, Carrington and Richard Hodgson independently made the first observations of what would later be called a solar flare. This is a sudden, localised increase in brightness on the solar disc, which is now known to often occur in conjunction with an episodic ejection of material and magnetic flux from the Sun's atmosphere, known as a coronal mass ejection. The following day, a powerful geomagnetic storm was observed, and Carrington suspected that there might be a connection; the geomagnetic storm is now attributed to the arrival of the coronal mass ejection in near-Earth space and its subsequent interaction with the Earth's magnetosphere. Irish academic George FitzGerald later suggested that matter was being regularly accelerated away from the Sun, reaching the Earth after several days. In 1910, British astrophysicist Arthur Eddington essentially suggested the existence of the solar wind, without naming it, in a footnote to an article on Comet Morehouse. Eddington's proposition was never fully embraced, even though he had also made a similar suggestion at a Royal Institution address the previous year, in which he had postulated that the ejected material consisted of electrons, whereas in his study of Comet Morehouse he had supposed them to be ions. The idea that the ejected material consisted of both ions and electrons was first suggested by Norwegian scientist Kristian Birkeland. His geomagnetic surveys showed that auroral activity was almost uninterrupted. As these displays and other geomagnetic activity were being produced by particles from the Sun, he concluded that the Earth was being continually bombarded by \"rays of electric corpuscles emitted by the Sun\". He proposed in 1916 that, \"From a physical point of view it is most probable that solar rays are neither exclusively negative nor positive rays, but of both kinds\"; in other words, the solar wind consists of both negative electrons and positive ions. Three years later, in 1919, British physicist Frederick Lindemann also suggested that the Sun ejects particles of both polarities: protons as well as electrons. Around the 1930s, scientists had concluded that the temperature of the solar corona must be a million degrees Celsius because of the way it extended into space (as seen during a total solar eclipse). Later spectroscopic work confirmed this extraordinary temperature to be the case. In the mid-1950s, British mathematician Sydney Chapman calculated the properties of a gas at such a temperature and determined that the corona being such a superb conductor of heat, it must extend way out into space, beyond the orbit of Earth. Also in the 1950s, German astronomer Ludwig Biermann became interested in the fact that the tail of a comet always points away from the Sun, regardless of the direction in which the comet is travelling. Biermann postulated that this happens because the Sun emits a steady stream of particles that pushes the comet's tail away. German astronomer Paul Ahnert is credited (by Wilfried Schröder) as being the first to relate solar wind to the direction of a comet's tail based on observations of the comet Whipple–Fedke (1942g). === Theoretical prediction ===\nIn 1956, Biermann came to the University of Chicago, where he discussed his results with the astrophysicist Eugene Parker. Parker also discussed the solar corona with mathematician Sydney Chapman, who mentioned that \"the corona is so hot that it should extend clear to the orbit of the Earth\". Parker then conjectured that \"the corona and solar corpuscular radiation must be the same thing\": Parker himself said that the math needed for the solar wind discovery was just \"four lines of algebra\". I called it the solar wind because I felt that solar corpuscular radiation gives the wrong idea. With that term, one thinks of individual particles \nbeing shot out, which was the original picture we had. But it really is an ordinary flow of gas. The math needed to discover the solar wind was, per Parker just \"four lines of algebra\". Parker proposed that although the Sun's corona is strongly attracted by solar gravity, it is such a good conductor of heat that it is still very hot at large distances from the Sun. As solar gravity weakens with increasing distance from the Sun, the hydrodynamic effect is identical to a de Laval nozzle, inciting a transition from subsonic to supersonic flow. When Parker wrote hydrodynamic equations for an isothermal, extended coronal atmosphere, the plasma flow velocity integrated to a closed form:\n[v2vm2−ln⁡(v2vm2)]=4ln⁡(ra)+(vesc2vm2)(ar)−4ln⁡(vesc2vm2)−3+ln⁡256 \nOne solution to this equation was immediately recognizable as a solar wind.\n\nSOURCE arxiv.org (https://arxiv.org/html/2401.10863v1):\n##### Report GitHub Issue Content selection saved. Describe the issue below: Bisoi Rout Janardhan Fujiki Chakrabarty Sahu 1]Department of Physics and Astronomy, National Institute of Technology, Rourkela -769008, India 2]National Atmospheric Research Laboratory, Gadanki, India 3]Astronomy & Astrophysics Division, Physical Research Laboratory, Navrangpura, Ahmedabad, India. 4]Institute for Space-Earth Environmental Research, Nagoya, Japan 5]Space & Atmospheric Science Division, Physical Research Laboratory, Navrangpura, Ahmedabad, India. \\correspondancebisois@nitrkl.ac.in # Prolonged and Extremely Non-radial Solar Wind Flows ###### Abstract We present a study of three highly non-radial solar wind events when the azimuthal solar wind flow angle exceeds >> 6∘ for one day or more. None of the events are associated with coronal mass ejections and co-rotating interaction regions observed at 1 AU. For all events, the solar wind outflows at 1 AU have low solar wind velocity and solar wind density. Based on the significant increase in the Oxygen charge state ratio of O7+/O6+{O^{7+}}/{O^{6+}} at 1 AU for all of the events, we have traced them back to the Sun and found that their source regions originated in an active region and coronal hole (AR-CH) pairs mainly located at the central meridian. Further, examining the dynamical evolutions in their source regions using both the Extreme ultra-violet Imaging Telescope and Michelson Doppler Imager, it is found that the changes taking place in AR-CH boundaries eventually disturbed the stable CH configurations, resulting in a reduction of the CH area and finally its disappearance, leaving only with the AR. Our study provides a possible explanation to discuss the origin of the prolonged and highly non-radial solar wind flows. ###### keywords ## 1 Introduction The solar corona’s high temperature (106 K) helps coronal plasma escape the Sun’s gravitational potential well and flow upward along open magnetic field lines to form the solar wind. The solar wind drags the frozen-in magnetic field out to 1 AU and beyond in the well-known Parker’s spiral, and therefore, it is generally radial beyond the Alfvén radius (RA). However, it is obs\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC5063966):\n# Earth's magnetosphere and outer radiation belt under sub-Alfvénic solar wind Noé Lugaz, Charles J. Farrugia, Chia-Lin Huang, Reka M. Winslow, Harlan E. Spence, Nathan A. Schwadron Nature Communications · 2016-10-03 · 7:13001 · DOI: 10.1038/ncomms13001 · PMID: 27694887 · PMCID: PMC5063966 ## Abstract The interaction between Earth's magnetic field and the solar wind results in the formation of a collisionless bow shock 60,000–100,000 km upstream of our planet, as long as the solar wind fast magnetosonic Mach (hereafter Mach) number exceeds unity. Here, we present one of those extremely rare instances, when the solar wind Mach number reached steady values <1 for several hours on 17 January 2013. Simultaneous measurements by more than ten spacecraft in the near-Earth environment reveal the evanescence of the bow shock, the sunward motion of the magnetopause and the extremely rapid and intense loss of electrons in the outer radiation belt. This study allows us to directly observe the state of the inner magnetosphere, including the radiation belts during a type of solar wind-magnetosphere coupling which is unusual for planets in our solar system but may be common for close-in extrasolar planets. ## Web Summary The interaction between the Earth's magnetic field and the solar wind results in the formation of a collisionless bow shock. Here, the authors study an even in which the solar wind Mach number remained steadily below one, leading to the evanescence of the bow shock and loss of electrons in the outer belts. Under normal solar wind conditions, a bow shock forms sunward of Earth with a subsolar distance of 11–14 Earth radii (RE=6,371 km). Behind it, in the magnetosheath, the flow becomes slower than the fast magnetosonic speed. The magnetosheath is separated from the magnetosphere by the magnetopause, with a typical subsolar distance of 9–11 RE. Inside the magnetosphere, the radiation belts extend from ∼2–7 RE and contain trapped electrons with energies between few hundreds of keV and several MeV. The shape and location of these boundaries are strongly determined by the solar wind Mach number and dynamic pressure as well as the interplanetary magnetic field12. In\n\nSOURCE pwg.gsfc.nasa.gov (http://pwg.gsfc.nasa.gov/Education/wsolwind.html):\n# Disclaimer: The following material is being kept online for archival purposes. ## Although accurate at the time of publication, it is no longer being updated. The page may contain broken links or outdated information, and parts may not function in current web browsers. [an error occurred while processing this directive] | | | | | | | | | | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | | | | | | | | | | | --- | --- | --- | --- | --- | --- | --- | --- | | Site Map | Quest. & Ans. | Glossary | Timeline | For Teachers | Review (1) | Review (2) | Central link | | [an error occurred while processing this directive] # *#18. The Solar Wind* | | | | | --- | --- | --- | | ***(Files in red–history)*** **Index** 16. The Sun 16H. Schwabe, 1843 16a. Schwabe paper 16b. Carrington, 1859 17. The Corona 18. Solar Wind 18H.Solar Wind obs. 18A. Interplan. Field 18B. Heliosphere. 19. Magnetopause 19H.Chapman, 1930 20.Global Structure 21. Lagrangian pts. 22. \"Wind\" s/c | The first indication that the sun might be emitting a \"wind\" came from **comet tails**, observed to point away from the Sun, whether the comet was approaching the Sun or whether it was moving away. Kepler in the early 1600s guessed that those tails were driven by the pressure of sunlight, and his guess still holds true for the many comet tails which consist of dust. | | | | Comet Halley, with plasma tail kink | Comets however also have **ion** tails, shining in their own spectral lines, not just in scattered sunlight. Such tails may point in slightly different directions, and are at times observed to accelerate quite suddenly, causing them to become kinked or bent. Comet Hale-Bopp , a prominent comet which was at its brightest in March-April 1997, clearly exhibited such twin tails. While the dust tail was much brighter, the plasma tail had a different color, tending towards the blue. Sunlight pressure cannot explain such behavior, but in 1943 Cuno Hoffmeister in Germany, and later Ludwig Biermann, proposed that apart from sunlight, the Sun also emitted a steady stream of particles, a **\"solar corpuscular radiation\"** which pushed the ions. Variations in the speed of the particles would explain the accel\n\nSOURCE space.com (http://www.space.com/22215-solar-wind.html):\n# Solar wind: What is it and how does it affect Earth? References Daisy Dobrijevic Any way the solar wind blows, its effects can be felt throughout the solar system. Follow us The solar wind is a continual stream of protons and electrons from the sun's outermost atmosphere — the corona. These charged particles breeze through the solar system at speeds ranging from around 250 miles (400 kilometers) per second to 500 miles (800 km) per second, in a plasma state, according to the National Oceanic and Administration Space Weather Prediction Center (SWPC). When the solar wind reaches Earth it sends a flurry of charged particles into the magnetosphere and along Earth's magnetic field lines, towards the poles. The interaction of these particles with Earth's atmosphere can produce glowing aurora displays above polar regions. **Related:** How hot is the sun? The existence of the solar wind was first proposed by pioneering astrophysicist Eugene Parker whose name graces NASA's Parker Solar Probe mission. In 1957, Parker was working as an assistant professor at the University of Chicago when he realized the superheated corona of the sun should, in theory, emit charged particles at high speed, according to the University of Chicago. (This superheating is one of the most mysterious aspects of the sun's behavior and solar physicists still don't completely understand why the sun's atmosphere is hotter than its surface.) Parker's theory described that in the sun's corona, plasma is continually heated with temperatures in this region reaching a blistering 3.5 million degrees Fahrenheit (2 million degrees Celsius). Eventually, the plasma becomes so hot that the sun's gravity can no longer hold it down so it is hurled into space as the solar wind, dragging the sun's magnetic field along with it, according to NASA JPL. The solar wind transports a million tons of matter into space every second, according to NASA. His theory was widely criticized at the time, Parker recalled in 2018. \"The first reviewer on the paper said, 'Well I would suggest that Parker go to the library and read up on the subject before he tries to write a paper about it, because this is utter nonsense.'\" Support f\n\nSOURCE nature.com (https://www.nature.com/articles/ncomms13001?code=e813bda6-6be6-4efd-811f-98432c046458&error=cookies_not_supported):\nSkip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement ![Nature Communications](/ncomms) - View all journals - Saved research - Search - Account Log in <!--THE END--> - Content Explore content - About the journal - Publish with us <!--THE END--> - Sign up for alerts - RSS feed <!--THE END--> 1. nature 2. nature communications 3. articles 4. article Earth’s magnetosphere and outer radiation belt under sub-Alfvénic solar wind Download PDF Download PDF - Article - Open access - Published: 03 October 2016 # Earth’s magnetosphere and outer radiation belt under sub-Alfvénic solar wind - Noé Lugaz1,2, - Charles J. Farrugia1,2, - Chia-Lin Huang1,2, - Reka M. Winslow1, - Harlan E. Spence1,2 & - … - Nathan A. Schwadron1,2 Show authors *Nature Communications* **volume 7**, Article number: 13001 (2016) Cite this article Save article View saved research - 8369 Accesses - 44 Citations - 68 Altmetric - Metrics details ## Abstract The interaction between Earth’s magnetic field and the solar wind results in the formation of a collisionless bow shock 60,000–100,000 km upstream of our planet, as long as the solar wind fast magnetosonic Mach (hereafter Mach) number exceeds unity. Here, we present one of those extremely rare instances, when the solar wind Mach number reached steady values &lt;1 for several hours on 17 January 2013. Simultaneous measurements by more than ten spacecraft in the near-Earth environment reveal the evanescence of the bow shock, the sunward motion of the magnetopause and the extremely rapid and intense loss of electrons in the outer radiation belt. This study allows us to directly observe the state of the inner magnetosphere, including the radiation belts during a type of solar wind-magnetosphere coupling which is unusual for planets in our solar system but may be common for close-in extrasolar planets. ### Similar content being viewed by others ###",
+  "extra_sources": [
+   "https://arxiv.org/html/2401.10863v1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5063966",
+   "http://pwg.gsfc.nasa.gov/Education/wsolwind.html",
+   "http://www.space.com/22215-solar-wind.html",
+   "https://www.nature.com/articles/ncomms13001?code=e813bda6-6be6-4efd-811f-98432c046458&error=cookies_not_supported"
+  ]
+ },
+ "_writer": "gemini"
+}
