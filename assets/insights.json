@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:51:54+00:00",
+ "generated_at": "2026-12-08T14:41:40+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,21 +11,21 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
-  "These Animals Did Something Nobody Expected",
   "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
   "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS",
   "Strange Animal Facts Most People Don't Know!🙄",
+  "When Animals Do the Most Extraordinary Things",
   "The Secret Engineering Behind Hydroelectric Dams 😳⚡",
   "8 Strangest Animals moments Ever Caught on Camera",
   "Everyone Thinks This Bird Gives Humans Its Feathers",
-  "The Most Unbelievable Animal Encounters Ever Caught on Camera",
+  "Why Does This Animal Carry a Stone Everywhere?",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-  "How Silkworms Make Silk! 🐛 The Amazing Silk Cocoon Process",
-  "Display Ports Explained",
-  "How fast does Jupiter spin? 🪐"
+  "The Most Unbelievable Animal Encounters Ever Caught on Camera",
+  "How fast does Jupiter spin? 🪐",
+  "Display Ports Explained"
  ],
  "learned": {
-  "shorts_scored": 56,
+  "shorts_scored": 58,
   "best": [
    {
     "title": "A Star System 28 Light-Years Away Shouldn't Exist",
@@ -50,14 +50,14 @@
     "weakest": "visual_variety"
    },
    {
+    "title": "5 Extreme Facts About the Solar Wind",
+    "avg": 7.1,
+    "weakest": "visual_variety"
+   },
+   {
     "title": "The 600 Billion Dollar Bug",
     "avg": 7.1,
     "weakest": "visual_quality"
-   },
-   {
-    "title": "Inside a GPS Satellite: 5 Parts",
-    "avg": 7.2,
-    "weakest": "visual_variety"
    }
   ],
   "weakest_dimensions": [
@@ -67,70 +67,70 @@
   ]
  },
  "stage_averages": {
-  "hook": 7.9,
-  "story": 7.5,
+  "hook": 8.0,
+  "story": 7.7,
   "visuals": 6.9,
-  "polish": 6.7,
+  "polish": 6.6,
   "policy": 9.3
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 62,
- "trend_signals_on_niche": 34,
+ "trend_signals_on_niche": 47,
  "niche_winners": [
   {
-   "title": "These Animals Did Something Nobody Expected",
-   "views": 28726713,
-   "url": "https://www.youtube.com/watch?v=4ZViICD945E"
+   "title": "Why He Bent A Pipeline Into 1,000 Loops",
+   "views": 16887740,
+   "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
    "title": "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
-   "views": 26696461,
+   "views": 26909276,
    "url": "https://www.youtube.com/watch?v=EV6Z6aEHdWM"
   },
   {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 2053425,
+   "views": 3435537,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   },
   {
    "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-   "views": 1592505,
+   "views": 1958632,
    "url": "https://www.youtube.com/watch?v=kLsDD3MvOWY"
   },
   {
    "title": "The Most Unbelievable Animal Encounters Ever Caught on Camera",
-   "views": 2729413,
+   "views": 2970292,
    "url": "https://www.youtube.com/watch?v=php5_We3Rxo"
   },
   {
-   "title": "Display Ports Explained",
-   "views": 1656821,
-   "url": "https://www.youtube.com/watch?v=8KrRpYH5Wg8"
-  },
-  {
    "title": "Strange Animal Facts Most People Don't Know!🙄#city #facts #new #tending #shorts #vairal #a",
-   "views": 5915953,
+   "views": 6083703,
    "url": "https://www.youtube.com/watch?v=08WPV1wAYGk"
   },
   {
+   "title": "Display Ports Explained",
+   "views": 1828705,
+   "url": "https://www.youtube.com/watch?v=8KrRpYH5Wg8"
+  },
+  {
    "title": "The Secret Engineering Behind Hydroelectric Dams 😳⚡ #shorts",
-   "views": 5382715,
+   "views": 5491541,
    "url": "https://www.youtube.com/watch?v=JPFd2Gncig0"
   }
  ],
  "news": [
+  "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+  "Saturn’s icy moon may be making alien life easier to find",
+  "MIT physicists push a surprisingly large object to the brink of the quantum world",
+  "Four tiny molecular changes reveal a new way to rewire living cells",
+  "Popular sweeteners may have hidden effects that last for generations",
   "Popular sleep supplement linked to a 90% higher risk of heart failure",
   "Stretching diamonds unlocks a hidden quantum power",
-  "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-  "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-  "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-  "A natural antibiotic disarms a deadly fungus without killing it",
-  "APOD: 2026 December 7 – Deep Andromeda",
-  "A Greener Anatahan",
-  "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-  "APOD: 2026 December 5 – MESSENGER’s First Day",
-  "Sols 5091-5096: The Little Camera That Could",
-  "Artemis III Crew Inspects Orion"
+  "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+  "NASA’s Roman Space Telescope First Images Revealed",
+  "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+  "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+  "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole"
  ]
 }
