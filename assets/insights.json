@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:41:40+00:00",
+ "generated_at": "2026-12-09T17:01:03+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,21 +11,21 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
-  "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
   "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS",
   "Strange Animal Facts Most People Don't Know!🙄",
-  "When Animals Do the Most Extraordinary Things",
   "The Secret Engineering Behind Hydroelectric Dams 😳⚡",
   "8 Strangest Animals moments Ever Caught on Camera",
+  "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
   "Everyone Thinks This Bird Gives Humans Its Feathers",
   "Why Does This Animal Carry a Stone Everywhere?",
-  "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
   "The Most Unbelievable Animal Encounters Ever Caught on Camera",
   "How fast does Jupiter spin? 🪐",
-  "Display Ports Explained"
+  "Display Ports Explained",
+  "One earthquake can trigger another thousands of miles away. Now we may know why",
+  "Man starts seeing his cat’s eyes on human faces after brain surgery"
  ],
  "learned": {
-  "shorts_scored": 58,
+  "shorts_scored": 59,
   "best": [
    {
     "title": "A Star System 28 Light-Years Away Shouldn't Exist",
@@ -67,70 +67,70 @@
   ]
  },
  "stage_averages": {
-  "hook": 8.0,
-  "story": 7.7,
-  "visuals": 6.9,
-  "polish": 6.6,
-  "policy": 9.3
+  "hook": 8.2,
+  "story": 7.8,
+  "visuals": 7.0,
+  "polish": 6.8,
+  "policy": 9.4
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 62,
- "trend_signals_on_niche": 47,
+ "trend_signals_on_niche": 45,
  "niche_winners": [
   {
    "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 16887740,
+   "views": 17154111,
    "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
-   "title": "Evolution of Physics: GTA 6 VS GTA 4 VS GTA 5",
-   "views": 26909276,
-   "url": "https://www.youtube.com/watch?v=EV6Z6aEHdWM"
+   "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
+   "views": 4112655,
+   "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
   },
   {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 3435537,
+   "views": 4191446,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   },
   {
    "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-   "views": 1958632,
+   "views": 2630462,
    "url": "https://www.youtube.com/watch?v=kLsDD3MvOWY"
   },
   {
    "title": "The Most Unbelievable Animal Encounters Ever Caught on Camera",
-   "views": 2970292,
+   "views": 3154728,
    "url": "https://www.youtube.com/watch?v=php5_We3Rxo"
   },
   {
    "title": "Strange Animal Facts Most People Don't Know!🙄#city #facts #new #tending #shorts #vairal #a",
-   "views": 6083703,
+   "views": 6271888,
    "url": "https://www.youtube.com/watch?v=08WPV1wAYGk"
   },
   {
-   "title": "Display Ports Explained",
-   "views": 1828705,
-   "url": "https://www.youtube.com/watch?v=8KrRpYH5Wg8"
+   "title": "Never Run From A Fallen Power Line",
+   "views": 5747429,
+   "url": "https://www.youtube.com/watch?v=M0v05PZ9dsg"
   },
   {
    "title": "The Secret Engineering Behind Hydroelectric Dams 😳⚡ #shorts",
-   "views": 5491541,
+   "views": 5550239,
    "url": "https://www.youtube.com/watch?v=JPFd2Gncig0"
   }
  ],
  "news": [
+  "One earthquake can trigger another thousands of miles away. Now we may know why",
+  "Man starts seeing his cat’s eyes on human faces after brain surgery",
+  "The universe’s ghostliest particles expose a hidden limit of quantum physics",
   "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+  "Meat-eating dinosaurs may have eaten very differently than we thought",
   "Saturn’s icy moon may be making alien life easier to find",
-  "MIT physicists push a surprisingly large object to the brink of the quantum world",
-  "Four tiny molecular changes reveal a new way to rewire living cells",
-  "Popular sweeteners may have hidden effects that last for generations",
-  "Popular sleep supplement linked to a 90% higher risk of heart failure",
-  "Stretching diamonds unlocks a hidden quantum power",
-  "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-  "NASA’s Roman Space Telescope First Images Revealed",
-  "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-  "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-  "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole"
+  "Mysterious snake collected in 1965 turns out to be an entirely new species",
+  "James Webb reveals the surprisingly rocky past of giant gas planets",
+  "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+  "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+  "Hunting for Hidden Fires in the Amazon",
+  "Perseverance Update: When Hearing Hoofbeats, Think… Zebras"
  ]
 }

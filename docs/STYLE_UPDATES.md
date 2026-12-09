@@ -1,3 +1,38 @@
+## 2026-12-09 — faceless-Short style radar
+
+- **[apply]** Cut clips to 0.2‑0.4s beats and sync each cut to a percussive audio cue
+- **[apply]** Reveal maps or scene layouts with CSS clip‑path expanding from a focal point
+- **[apply]** Animate kinetic typography using variable‑font weight, letter‑spacing, and opacity per syllable
+- **[apply]** Layer free‑license photos behind animated SVG icons and apply mix‑blend-mode:multiply for depth
+- **[apply]** Pop‑in stat cards that slide from opposite edges with translateX and fade‑in, staying ≤3s on screen
+- **[apply]** Use bounce‑easing keyframes (cubic‑bezier(.34,1.56,.64,1)) for quick entrances of text or icons
+- **[apply]** Shift background gradients (day→night) over 1s to match narrative tone
+- **[apply]** Add subtle motion‑blur (filter:blur(1px)) to fast‑moving elements for speed perception
+
+Dial down (overused right now):
+- Looping background music that isn’t synced to visual beats
+- Heavy 3‑D camera pans that require costly rendering
+- Stock footage with visible watermarks or branding
+- Title screens that linger longer than 2 seconds
+
+Styles to watch:
+- Map‑wipe reveal – map sections slide in via clip‑path while narration points
+- Hand‑drawn kinetic type – hand‑script fonts animated with stroke‑dashoffset
+- Stat‑card burst – rapid succession of infographic cards with staggered delays
+- Gradient‑pulse background – pulsing gradient synced to beat for tech explainer vibes
+
+Signals watched (views/hour):
+- [They Kept Erasing Poland… 🇵🇱](https://www.youtube.com/watch?v=fblETT_nb4A) — 4,788,549 views (map animation shorts)
+- [Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts](https://www.youtube.com/watch?v=4W_MROLd1pw) — 25,336,819 views (map animation shorts)
+- [Do Not Steal An Egg (Roblox Animation) #shorts](https://www.youtube.com/watch?v=rPr8jNzV_T0) — 20,847,066 views (map animation shorts)
+- [Handwritten Animation](https://www.youtube.com/watch?v=_73TP_Fych8) — 12,306,478 views (kinetic typography shorts)
+- [Jaldi se aajao 😅#shorts #typography #shyari #shortsfeed #youtubeshorts](https://www.youtube.com/watch?v=pnFEbprEXvo) — 203,706 views (kinetic typography shorts)
+- [fruit fly simulator for @coldones #shorts #comedy #gaming #funny #memes #animation](https://www.youtube.com/watch?v=HF6WQ7A5PCM) — 7,636,668 views (map animation shorts)
+- [Diwali special rangoli design 😍🪔✨ #shorts #youtubeshorts #diwali #rangoli #festival #youtube #art](https://www.youtube.com/watch?v=YzH7MTzjp_0) — 2,544,684 views (motion graphics youtube shorts)
+- [Slideshow | Blender Animation](https://www.youtube.com/watch?v=p3BVgW0XQls) — 4,131,289 views (motion graphics youtube shorts)
+
+---
+
 ## 2026-12-03 — faceless-Short style radar
 
 - **[apply]** Use CSS‑keyframe Ken Burns zoom/pan on free‑licence photos (2‑3 s per clip) to keep stills lively.
@@ -169,6 +204,7 @@ Signals watched (views/hour):
 - [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 8,622,322 views (map animation shorts)
 - [Introducing Claude Dashboards and Claude Motion](https://www.youtube.com/watch?v=en0GuyhieQk) — 1,400,691 views (motion graphics youtube shorts)
 - [Ha Mujhe Parwaah Hai | Tony & Peter | #shorts #youtubeshorts #shortvideo](https://www.youtube.com/watch?v=GyhjuFc2S8g) — 4,416,769 views (motion graphics youtube shorts)
+
 
 
 
