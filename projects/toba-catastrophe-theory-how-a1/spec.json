@@ -1,0 +1,199 @@
+{
+ "id": "toba-catastrophe-theory-how-a1",
+ "title": "How Toba Catastrophe Theory Works",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "mono",
+ "look": "explainer-diagram",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b1": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b2": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b3": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b4": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b5": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "outro": "https://www.bbc.com/news/science-environment-22355515",
+  "wiki": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "ref1": "https://www.bbc.com/news/science-environment-22355515",
+  "ref2": "https://www.livescience.com/29130-toba-supervolcano-effects.html",
+  "ref3": "https://www.sciencedaily.com/terms/toba_catastrophe_theory.htm",
+  "ref4": "https://pubs.usgs.gov/bul/1855/report.pdf",
+  "ref5": "https://ntrs.nasa.gov/api/citations/19890011916/downloads/19890011916.pdf"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Lake Toba Sumatra aerial",
+   "prompt": "photorealistic cinematic 9:16 aerial view of Lake Toba caldera in Sumatra Indonesia, overcast sky, calm water surface, sharp documentary photography, natural practical light, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "How did the 74,000 years volcanic eruption at Lake Toba actually work?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "How"
+    },
+    {
+     "t": "title",
+     "html": "Toba *eruption*",
+     "at": "74,000"
+    }
+   ],
+   "sfx": [
+    [
+     "How",
+     "whoosh",
+     "0.2"
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "volcanic ash strata geological layer",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Five distinct magma bodies activated within a few centuries before the eruption.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "Magma bodies",
+     "col": "am",
+     "at": "Five"
+    }
+   ],
+   "prompt": "documentary photograph of volcanic ash strata geological layer, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "say": "The eruption lasted perhaps 9 to 14 days during the northern summer.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 14,
+      "prefix": "Up to",
+      "suffix": "days"
+     },
+     "at": "14"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "volcanic ash cloud plume",
+   "prompt": "photorealistic cinematic 9:16 dark volcanic ash plume rising into atmosphere, dramatic documentary lighting, natural earth tones, no text, no people",
+   "focal": [
+    0.5,
+    0.3
+   ],
+   "say": "A co-ignimbrite column developed on top of pyroclastic flows reached a height of 32 km.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Column height",
+     "at": "32"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "say": "The total amount of material released was at least 2,800 km3.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Material released"
+     },
+     "at": "total"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "photo": "volcanic ash layer soil profile",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "Its horizon of ashfall covered an area of more than 38,000,000 km2.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "Ashfall area",
+     "col": "ok",
+     "at": "horizon"
+    }
+   ],
+   "prompt": "documentary photograph of volcanic ash layer soil profile, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "Lake Malawi ancient sediment core site",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ancient sediments in Lake Malawi show new data on the climate catastrophe. Follow for more.",
+   "hud": [
+    {
+     "t": "sub",
+     "html": "New lake data",
+     "at": "Lake"
+    }
+   ],
+   "sfx": [
+    [
+     "more",
+     "ding",
+     "0.3"
+    ]
+   ],
+   "prompt": "documentary photograph of Lake Malawi ancient sediment core site, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "topic fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "Youngest Toba eruption",
+  "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "text": "The Toba eruption (also called the Toba supereruption and the Youngest Toba eruption) was a large volcanic eruption that occurred around 74,000 years ago during the Late Pleistocene, at the site of present-day Lake Toba in Sumatra, Indonesia. It was the last in a series of at least four caldera-forming eruptions there, the earlier known caldera having formed about 1.2 million years ago. The eruption had an estimated volcanic explosivity index of 8, making it the largest known explosive volcanic eruption in the Quaternary and one of the largest known explosive eruptions in the Earth's history. == Eruption ==\n\n\n=== Chronology ===\nThe pattern of ash deposits suggests that the eruption occurred during the northern summer because only the summer monsoon could have deposited Toba ashfall in the South China Sea. The eruption lasted perhaps 9 to 14 days. The most recent two high-precision argon–argon datings place the eruption at 73,880 ± 320 and 73,700 ± 300 years ago. Five distinct magma bodies were activated within a few centuries before the eruption. The eruption commenced with small and limited air-fall and was directly followed by the main phase of ignimbrite flows. The ignimbrite phase is characterized by low eruption fountain, but co-ignimbrite column developed on top of pyroclastic flows reached a height of 32 km (20 mi). Petrological constraints on sulfur emission yielded a wide range from 1×1013 to 1×1015 g, depending on the existence of separate sulfur gas in the magma chamber. The lower end of the estimate is related to the low solubility of sulfur in the magma. Ice core records estimate the sulfur emission on the order of 1×1014 g. === Effects ===\nBill Rose and Craig Chesner of Michigan Technological University estimate that the total amount of material released in the eruption was at least 2,800 km3 (670 cu mi)—about 2,000 km3 (480 cu mi) of ignimbrite that flowed over the ground, and approximately 800 km3 (190 cu mi) that fell as ash mostly to the west. However, as more outcrops become available, the most recent estimate of eruptive volume is 3,800 km3 (910 cu mi) dense-rock equivalent, of which 1,800 km3 (430 cu mi) was deposited as ash fall and 2,000 km3 (480 cu mi) as ignimbrite, making the eruption the largest during the Quaternary period. Previous volume estimates have ranged from 2,000 km3 (480 cu mi) to 6,000 km3 (1,400 cu mi). Inside the caldera, the maximum thickness of pyroclastic flows is over 600 m (2,000 ft). The outflow sheet originally covered an area of 20,000–30,000 km2 (7,700–11,600 sq mi) with thickness nearly 100 m (330 ft), likely reaching into the Indian Ocean and the Strait of Malacca. The air-fall blanketed the Indian subcontinent in a layer of 5 cm (2.0 in) ash, the Arabian Sea in 1 mm (0.039 in), the South China Sea in 3.5 cm (1.4 in), and Central Indian Ocean Basin in 10 cm (3.9 in). Its horizon of ashfall covered an area of more than 38,000,000 km2 (15,000,000 sq mi) in 1 cm (0.39 in) or more thickness (~7.5% of the Earth's surface). Microscopic glass shards from this eruption have been discovered on the south coast of South Africa, in northwest Ethiopia, in Lake Malawi, and in Lake Chala. In South China, tephra is found in Maar Lake. The subsequent collapse formed a caldera that filled with water, creating Lake Toba. The island in the center of the lake is formed by a resurgent dome. === Climatic effects ===\n\n\n==== Climate at the time of the eruption ====\nGreenland stadial 20 (GS20) is a millennium-long cold event in the north Atlantic Ocean that started around the time of the Toba eruption. The initiation of GS20 is dated to 74.0–74.2 kyr, and the event lasted about 1,500 years. It is the stadial part of Dansgaard–Oeschger event 20 (DO20), commonly explained by an abrupt reduction in the strength of the Atlantic meridional overturning circulation (AMOC). A weaker AMOC caused warming in the Southern Ocean and Antarctica, and this asynchrony is known as bipolar seesaw. The start of the GS20 cooling event corresponds to the start of the Antarctic Isotope Maxima 19 warming event. GS20 was associated with iceberg discharges into the north Atlantic, thus it was also named Heinrich stadial 7a. Heinrich events tend to be longer, colder and with weaker AMOC in the Atlantic Ocean than other DO stadials. From 74 to 58 kyr, Earth transitioned from interglacial marine isotope stage (MIS) 5 to glacial MIS 4, experiencing cooling and glacial expansion. This transition is a part of the Pleistocene interglacial-glacial cycle driven by variations in the Earth's orbit. Ocean temperatures cooled by 0.9 °C (1.6 °F), and sea level fell 60 m (200 ft). Northern Hemisphere ice sheets embarked on significant expansion and surpassed the extent of the Last Glacial Maximum in eastern Europe, Northeast Asia and the North American Cordillera. Southern Hemisphere glaciation grew to its maximum extent during MIS 4. Australasia, Africa and Europe were characterized by increasingly cold and arid environments. ==== Possible climate records ====\nWhile the Toba eruption occurred in the backdrop of the rapid climate transitions of GS20 and MIS 4, triggered by changes in ocean currents and insolation, whether the eruption played any role in accelerating these events is debated. South China Sea marine records of climate, sampled at every centennial interval, show 1 °C (1.8 °F) cooling above the Toba ash layer for a thousand years, but the authors concede that it may just be GS20. Arabian Sea marine records confirm that Toba ash occurred after the onset of GS20 but also that GS20 is not colder than GS21 in the records, from which authors conclude that the eruption did not intensify GS20 cooling. Dense sampling of environmental records at every 6–9-year interval in Lake Malawi show no cooling-induced change in lake ecology and in grassy woodlands after the deposition of Toba ash, but cooling-forced aridity killed high-elevation afromontane forests.\n\nSOURCE bbc.com (https://www.bbc.com/news/science-environment-22355515):\nToba traces: The volcanic glass fragments are thinner than human hair **The idea that humans nearly became extinct 75,000 ago because of a super-volcano eruption is not supported by new data from Africa, scientists say.** In the past, it has been proposed that the so-called Toba event plunged the world into a volcanic winter, killing animal and plant life and squeezing our species to a few thousand individuals. An Oxford University-led team examined ancient sediments in Lake Malawi for traces of this climate catastrophe. It could find none. \"The eruption would certainly have triggered some short-term effects over perhaps a few seasons but it does not appear to have switched the climate into a new mode,\" said Dr Christine Lane, external from Oxford's School of Archaeology. \"This puts a nail in the coffin of the disaster-catastrophe theory in my view; it's just too simplistic,\" she told BBC News. The results of her team's investigation are published in the Proceedings of the National Academy of Sciences (PNAS), external. ## Glass signature The Toba super-eruption was the biggest volcanic blast on Earth in the past 2.5 million years, and probably further back than that as well. Researchers estimate some 2,000-3,000 cubic kilometres of rock and ash were thrown from the volcano when it blew its top on what is now the Indonesian island of Sumatra. Much of that debris landed close by, piling hundreds of metres deep in places. But a lot of it would also have gone into the high atmosphere, blocking out sunlight and cooling the planet. Sulphurous gases emitted in the eruption would have compounded this effect. The cores record climate changes in East Africa stretching back half a million years Some scientists have argued that the winter conditions this would have induced could have posed an immense challenge to early humans and have pointed to some genetic studies that indicated our ancestors likely experienced a dramatic drop in numbers - a population \"bottleneck\" - around the time of the eruption. The Oxford team reasoned that if this perturbation was so great, it ought to be evident in the sediments of Lake Malawi. This body of water is some 7,000km west of Toba in the\n\nSOURCE livescience.com (https://www.livescience.com/29130-toba-supervolcano-effects.html):\n# Supervolcano Not to Blame for Humanity's Near-Extinction Charles Q. Choi News Follow us A supervolcanic eruption thought to have nearly driven humanity extinct may not have endangered the species after all, a new investigation suggests. Supervolcanoes are capable of eruptions dwarfing anything ever seen in recorded history, expelling thousands of times more magma and ash than even a Mount St. Helens or Pinatubo. A supervolcanic eruption could wreak as much havoc as the impact of a mile-wide asteroid,by blotting out the sun with ash, reflecting its rays and cooling the Earth — a phenomenon called a \"volcanic winter.\" A dozen or so supervolcanoes exist today, some of them lying at the bottom of the sea. The largest supervolcano eruption of the past 2.5 million years was a series of explosions of Mount Toba on the Indonesian island of Sumatra about 75,000 years ago. Researchers say Toba spewed out a staggering 700 cubic miles (2,800 cubic kilometers) of magma, equivalent in mass to more than 19 million Empire State Buildings. By comparison, the infamous blast from the volcanic Indonesian island of Krakatoa in 1883, one of the largest eruptions in recorded history, released about 3 cubic miles (12 cubic km) of magma. About the same time the eruption took place, the number of modern humans apparently dropped cataclysmically, as shown by genetic research. People today evolved from the few thousand survivors of whatever befell humans in Africa at the time. The giant plume of ash from Toba stretched from the South China Sea to the Arabian Sea, and in the past investigators proposed the resulting volcanic winter might have caused this die-off. \\[Countdown: History's Most Destructive Volcanoes] However, recently scientists have suggested that Toba did not sway the course of human history as much as previously thought. For instance, prehistoric artifacts discovered in India and dating from after the eruption hinted that people coped fairly well with any effects of the eruption. Now researchers have found that the evidence shows Toba didn't actually cause a volcanic winter in East Africa where humans dwelled. \"We have been able to show that the largest volcanic eruption o\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/terms/toba_catastrophe_theory.htm):\n# Toba catastrophe theory According to the Toba catastrophe theory, modern human evolution was affected by a recent, large volcanic event. Within the last three to five million years, after human and other ape lineages diverged from the hominid stem-line, the human line produced a variety of human species. According to the Toba catastrophe theory, a massive volcanic eruption changed the course of human history by severely reducing the human population. This may have occurred when around 70–75,000 years ago the Toba caldera in Indonesia underwent a category 8 or \"mega-colossal\" eruption on the Volcanic Explosivity Index. This may have reduced the average global temperature by 3 to 3.5 degrees Celsius for several years and may possibly have triggered an ice age. This massive environmental change is believed to have created population bottlenecks in the various species that existed at the time; this in turn accelerated differentiation of the isolated human populations, eventually leading to the extinction of all the other human species except for the branch that became modern humans.\n\nSOURCE pubs.usgs.gov (https://pubs.usgs.gov/bul/1855/report.pdf):\nHistorical Unrest at Large Calderas of the World Volume 1 U.S. GEOLOGICAL SURVEY BULLETIN 1855 COVER Long Valley Caldera and Mono-lnyo chain of domes and craters, viewed from the southeast. Unrest since 1979, including earthquakes along and near the caldera's southern boundary and uplift of the caldera floor and resurgent dome, heightened concern about a possible strong earth- quake or volcanic eruption and stimulated this review of unrest at calderas around the world. (From Tau Rho Alpha, Roy A. Bailey, Kenneth R. Lajoie, and Malcolm M. Clark, 1983, Physio- graphic diagrams of Long Valley, Mono and Inyo Counties, California: U.S. Geological Survey Miscellaneous Field Investigations Map MF-1659, sheet 1 of 2.) Historical Unrest at Large Calderas of the World Ruins of the Roman marketplace Ser- apeo near the center of the Phlegraean Fields Caldera, Italy, where marine borings record two millenia of ground subsidence and uplift. Photograph taken in October 1983, during the peak of the most recent episode of caldera unrest. \"In the year 1749, the upper portions of three marble columns that had been nearly concealed by underwood, were discovered, in the neighbourhood of the town of Pozzuoli. In the following year excavations were made, and ultimately it was found that they formed part of a large temple [now known to be a marketplace] which was supposed to have been dedicated to the god Serapis***. \"The most remarkable circumstance which first attracts the attention of the observer is the state of the remaining three large columns. Throughout a part of their height, commencing at nearly 11 feet above the floor of the temple, and continuing about 8 feet, they are perforated in all directions by a species of boring marine animal, the Modiola lithophaga of Lamarck which still exists in the adjacent parts of the Mediterranean***. \"It appears***that the joint action of certain existing and admitted causes must necessarily produce on the earth's surface a continual but usually slow change in the relative levels of the land and the water. Large tracts of its surface must be slowly susiding through ages, whilst other portions must be rising irregularly at various rates: some\n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/api/citations/19890011916/downloads/19890011916.pdf):\nGLOBAL CATASTROPHES IN EARTH HISTORY An Interdisciplinary Conference on Impacts, Volcanism, and Mass Mortality Snowbird, Utah October 20-23, 1988 N89-2 12E7 - - ? H E W - Sponsored by The Lunar and Planetary Institute and The National Academy of Sciences Abstracts Presented to the Topical Conference Global Catastrophes in Earth History: An Interdisciplinary Conference on Impacts, Volcanism, and Mass Mortality Snowbird, Utah October 20 - 23,1988 Sponsored by Lunar and Planetary Institute and The National Academy of Sciences LPI Contribution No. 673 Compiled in 1988 Lunar and Planetary Institute Material in this volume may be copied without restraint for library, abstract service, educational, or personal research purposes; however, republication of any paper or portion thereof requires the written permission of the authors as well as appropriate acknowledgment of this publication. PREFACE This volume contains abstracts that have been accepted for presentation at the topical conference Global Catastrophes in Earth History: An Interdisciplinary Conference on Impacts, Volcanism and Mass Mortality. The Organizing Committee consisted of Robert Ginsburg, Chairman, University of Miami; Kevin Burke, Lunar and Planetary Institute; Lee M. Hunt, National Research Council; Digby McLaren, University of Ottawa; Thomas Simkin, National Museum of Natural History; Starley L. Thompson, National Center for Atmospheric Research; Karl K. Turekian, Yale University; George W. Wetherill, Carnegie Institution of Washington. Logistics and administrative support were provided by the Projects Ofice at the Lunar and Planetary Institute. This abstract volume was prepared by the Publications Office staff at the Lunar and Planetary Institute. The Lunar and Planetary Institute is operated by the Universities Space Research Association under contract No. NASW-4066 with the National Aeronautics and Space Administration. iii TABLE OF CONTENTS Die Debate over the Cretaceous-Tertiay Bounday W. Alvarez, F. Asaro, L. W. Alvarez, and H. V. Michel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1 Geologi",
+  "extra_sources": [
+   "https://www.bbc.com/news/science-environment-22355515",
+   "https://www.livescience.com/29130-toba-supervolcano-effects.html",
+   "https://www.sciencedaily.com/terms/toba_catastrophe_theory.htm",
+   "https://pubs.usgs.gov/bul/1855/report.pdf",
+   "https://ntrs.nasa.gov/api/citations/19890011916/downloads/19890011916.pdf"
+  ]
+ },
+ "_writer": "gemini"
+}
