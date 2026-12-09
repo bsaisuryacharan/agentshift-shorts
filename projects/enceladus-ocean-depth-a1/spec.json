@@ -1,0 +1,203 @@
+{
+ "id": "enceladus-ocean-depth-a1",
+ "title": "How Deep Is Enceladus Ocean",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "SCALE",
+ "theme": "cool",
+ "format": "scale",
+ "look": "explainer-diagram",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Enceladus",
+  "b1": "https://en.wikipedia.org/wiki/Enceladus",
+  "b2": "https://en.wikipedia.org/wiki/Enceladus",
+  "b3": "https://en.wikipedia.org/wiki/Enceladus",
+  "b4": "https://science.nasa.gov/mission/cassini/science/enceladus",
+  "b5": "https://science.nasa.gov/mission/cassini/science/enceladus",
+  "outro": "https://en.wikipedia.org/wiki/Enceladus",
+  "wiki": "https://en.wikipedia.org/wiki/Enceladus",
+  "ref1": "https://science.nasa.gov/mission/cassini/science/enceladus",
+  "ref2": "https://www.space.com/25340-saturn-moon-enceladus-ocean-discovery.html",
+  "ref3": "https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/cassini-proves-complex-chemistry-in-enceladus-ocean",
+  "ref4": "https://www.sciencedaily.com/releases/2025/11/251109013238.htm",
+  "ref5": "https://www.scientificamerican.com/article/is-life-inside-enceladus-cassini-uncovers-complex-organic-chemistry-in"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Saturn moon Enceladus global view",
+   "motion": "godrays",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Just how deep is the hidden ocean inside Saturn's moon Enceladus?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how big?",
+     "at": "deep"
+    },
+    {
+     "t": "title",
+     "html": "Hidden *Ocean*",
+     "at": "ocean"
+    }
+   ],
+   "prompt": "documentary photograph of Saturn moon Enceladus global view, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "Cassini spacecraft raw image Enceladus",
+   "motion": "mesh-gradient",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Before modern measurements, the whole icy body measured only 500 kilometres across.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "500 KM",
+      "label": "DIAMETER"
+     },
+     "at": "500",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Cassini spacecraft raw image Enceladus, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "graphic": true,
+   "say": "Then spacecraft gravity data revealed a layer buried beneath surface snow.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Subsurface liquid water layer",
+      "keyword": "layer",
+      "note": "global"
+     },
+     "at": "layer",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "say": "That global liquid water ocean reaches a thickness of around 10 km.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 10,
+      "suffix": "KM"
+     },
+     "at": "10",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "Enceladus south pole plumes Cassini",
+   "motion": "plasma",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Active cryovolcanoes shoot geyser jets into space at 200 kilograms per second.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Cryovolcanic Plume Jets"
+     },
+     "at": "jets",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Enceladus south pole plumes Cassini, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "say": "More than 100 geysers vent material that supplies Saturn's massive E ring.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Active",
+      "options": "vents,geysers,plumes"
+     },
+     "at": "geysers",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "Saturn E ring backlit Cassini",
+   "motion": "swirl",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow our channel for more deep science facts.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "FOLLOW",
+     "col": "am",
+     "at": "Follow"
+    }
+   ],
+   "prompt": "documentary photograph of Saturn E ring backlit Cassini, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Enceladus",
+  "url": "https://en.wikipedia.org/wiki/Enceladus",
+  "text": "Enceladus is the sixth-largest moon of Saturn and the 18th largest in the Solar System. It is about 500 kilometres (310 miles) in diameter, about a tenth of that of Saturn's largest moon, Titan. It is covered by clean, freshly deposited snow hundreds of meters thick, making it one of the most reflective bodies of the Solar System. Consequently, its surface temperature at noon reaches only −198 °C (75.1 K; −324.4 °F), far colder than a light-absorbing body would be. Despite its small size, Enceladus has a wide variety of surface features, ranging from old, heavily cratered regions to young, tectonically deformed terrain. Enceladus was discovered on August 28, 1789, by William Herschel, but little was known about it until the two Voyager spacecraft, Voyager 1 and Voyager 2, flew by Saturn in 1980 and 1981, respectively. In 2005, the spacecraft Cassini started multiple close flybys of Enceladus, revealing its surface and environment in greater detail. In particular, Cassini discovered water-rich plumes venting from the south polar region. Cryovolcanoes near the south pole shoot geyser-like jets of water vapour, molecular hydrogen, other volatiles, and solid material, including sodium chloride crystals and ice particles, into space, totalling about 200 kilograms (440 pounds) per second. More than 100 geysers have been identified. Some of the water vapour falls back as snow, now several hundred metres thick; the rest escapes and supplies most of the material making up Saturn's E ring. According to NASA scientists, the plumes are similar in composition to comets. In 2014, NASA reported that Cassini had found evidence for a large south polar subsurface ocean of liquid water with a thickness of around 10 km (6 mi). The existence of Enceladus's subsurface ocean has since been mathematically modelled and replicated. These observations of active cryoeruptions, along with the finding of escaping internal heat and very few (if any) impact craters in the south polar region, show that Enceladus is currently geologically active. Like many other satellites in the extensive systems of the giant planets, Enceladus participates in an orbital resonance. Its resonance with Dione excites its orbital eccentricity, which is damped by tidal forces, tidally heating its interior and driving the geological activity. Cassini performed chemical analysis of Enceladus's plumes, finding evidence for hydrothermal activity, possibly driving complex chemistry. Still-ongoing research suggests that Enceladus's hydrothermal environment could be habitable to some of Earth's hydrothermal vent microorganisms, and that plume-found methane could be produced by such organisms. == History ==\n\n\n=== Discovery ===\n\nEnceladus was discovered by William Herschel on August 28, 1789, during the first use of his new 1.2 m (47 in) 40-foot telescope, then the largest in the world, at Observatory House in Slough, England. Its faint apparent magnitude (HV = +11.7) and its proximity to the much brighter Saturn and Saturn's rings make Enceladus difficult to observe from Earth with smaller telescopes. Like many satellites of Saturn discovered prior to the Space Age, Enceladus was first observed during a Saturnian equinox, when Earth is within the ring plane. At such times, the reduction in glare from the rings makes the moons easier to observe. Prior to the Voyager missions the view of Enceladus improved little from the dot first observed by Herschel. Only its orbital characteristics were known, with estimations of its mass, density and albedo. === Naming ===\n\nEnceladus is named after the giant Enceladus of Greek mythology. The name, like the names of each of the first seven satellites of Saturn to be discovered, was suggested by William Herschel's son John Herschel in his 1847 publication Results of Astronomical Observations made at the Cape of Good Hope. He chose these names because Saturn, known in Greek mythology as Cronus, was the leader of the Titans. Geological features on Enceladus are named by the International Astronomical Union (IAU) after characters and places from Richard Francis Burton's 1885 translation of The Book of One Thousand and One Nights. Impact craters are named after characters, whereas other feature types, such as fossae (long, narrow depressions), dorsa (ridges), planitiae (plains), sulci (long parallel grooves), and rupes (cliffs) are named after places. The IAU has officially named 85 features on Enceladus, most recently Samaria Rupes, formerly called Samaria Fossa. Planetary moons other than Earth's were never given symbols in the astronomical literature. Denis Moskowitz, a software engineer who designed most of the dwarf planet symbols, proposed a Greek epsilon (the initial of Enceladus) combined with the crook of the Saturn symbol as the symbol of Enceladus (). This symbol is not widely used. == Orbit and rotation ==\n\nEnceladus is the second major moon from Saturn. It orbits at 238,000 km (148,000 mi) from Saturn's center and 180,000 km (110,000 mi) from its cloud tops, between the orbits of Mimas and Tethys. It orbits Saturn every 32.9 hours, fast enough for its motion to be observed over a single night of observation. Enceladus is currently in a 2:1 mean-motion orbital resonance with Dione, completing two orbits around Saturn for every one orbit completed by Dione. This resonance maintains Enceladus's orbital eccentricity (0.0047), which is known as a forced eccentricity. This non-zero eccentricity results in tidal deformation of Enceladus.\n\nSOURCE science.nasa.gov (https://science.nasa.gov/mission/cassini/science/enceladus):\n## Cassini at Enceladus: Overview For decades, scientists didn’t know why Enceladus was the brightest world in the solar system, or how it related to Saturn’s E ring. Cassini found that both the fresh coating on its surface, and icy material in the E ring originate from vents connected to a global subsurface saltwater ocean that might host hydrothermal vents. ## Key Points ◆ Saturn’s moon Enceladus is a small, icy body, but Cassini revealed this ocean world to be one of the solar system’s most scientifically interesting destinations. ◆ Cassini discovered that geyser-like jets spew water vapor and ice particles from an underground ocean beneath the icy crust of Enceladus. ◆ With its global ocean, unique chemistry and internal heat, Enceladus has become a promising lead in our search for worlds where life could exist. ## Before Cassini Before Cassini arrived at the Saturn system, planetary explorers only had hints that something interesting might be happening at Enceladus. Pictures from the Voyager spacecraft in the 1980s indicated that although this moon is small—only about 310 miles (500 kilometers) across—its icy surface is remarkably smooth in some places, and bright white all over. In fact, it’s the most reflective body in the solar system. It was data from the magnetometer aboard the Cassini spacecraft that prompted scientists to take a closer look at Enceladus with a targeted flyby. Something—perhaps an atmosphere—was pushing against Saturn's magnetic field near Enceladus. This meant gases may have been originating from the moon's surface or interior. Cassini revealed the dramatic truth: Enceladus is an active moon that hides a global ocean of liquid salty water beneath its crust. What’s more, jets of icy particles from that ocean, laced with a brew of water and simple organic chemicals, gush out into space continuously from this fascinating ocean world. The material shoots out at about 800 miles per hour (400 meters per second) and forms a plume that extends hundreds of miles into space. Some of the material falls back onto Enceladus, and some escapes to form Saturn’s vast E ring. The E ring is mostly made of ice droplets, but among them are peculiar nanop\n\nSOURCE space.com (https://www.space.com/25340-saturn-moon-enceladus-ocean-discovery.html):\nFollow us The Saturn moon Enceladus harbors a big ocean of liquid water beneath its icy crust that may be capable of supporting life as we know it, a new study reports. The water ocean on Enceladus is about 6 miles (10 kilometers) deep and lies beneath a shell of ice 19 to 25 miles (30 to 40 km) thick, researchers said. Further, it's in direct contact with a rocky seafloor, theoretically making possible all kinds of complex chemical reactions — such as, perhaps, the kind that led to the rise of life on Earth. \"The main implication is that there are potentially habitable environments in the solar system in places which are completely unexpected,\" study lead author Luciano Iess said in a video about the discovery produced by his home institution, Sapienza University in Rome. \"Enceladus has a surface temperature of about minus 180 degrees Celsius \\[minus 292 degrees Fahrenheit], but under that surface there is liquid water.\" \\[Photos: Enceladus, Saturn's Cold, Bright Moon] The new finding, which is published online today (April 3) in the journal Science, doesn't exactly come out of left field. Rather, it confirms suspicions many researchers have had about Enceladus since 2005, when NASA's Cassini spacecraft first spotted ice and water vapor spewing from fractures near the moon's south pole. **Measuring Enceladus' gravity** Iess and his colleagues mapped out Enceladus' gravity by measuring how the 313-mile-wide (504 km) moon tugged on Cassini during three close flybys from 2010 to 2012. \"As the spacecraft flies by Enceladus, its velocity is perturbed by an amount that depends on variations in the gravity field that we're trying to measure,\" co-author Sami Asmar, of NASA's Jet Propulsion Laboratory in Pasadena, Calif., said in a statement. \"We see the change in velocity as a change in radio frequency, received at our ground stations here all the way across the solar system.\" This ultra-precise tracking system — NASA's Deep Space Network can tell if Cassini speeds up or slows down by just 1 foot (0.3 meters) per hour — revealed the presence of a \"negative mass anomaly\" at Enceladus' south pole. In other words, the area harbors less mass than would be expected for a pe\n\nSOURCE esa.int (https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/cassini-proves-complex-chemistry-in-enceladus-ocean):\nScientists digging through data collected by the Cassini spacecraft have found new complex organic molecules spewing from Saturn’s moon Enceladus. This is a clear sign that complex chemical reactions are taking place within its underground ocean. Some of these reactions could be part of chains that lead to even more complex, potentially biologically relevant molecules. Published today in *Nature Astronomy*, this discovery further strengthens the case for a dedicated European Space Agency (ESA) mission to orbit and land on Enceladus. ## Media modal In 2005, Cassini found the first evidence that Enceladus has a hidden ocean beneath its icy surface. Jets of water burst from cracks close to the moon’s south pole, shooting ice grains into space. Smaller than grains of sand, some of the tiny pieces of ice fall back onto the moon’s surface, whilst others escape and form a ring around Saturn that traces Enceladus’s orbit. Lead author Nozair Khawaja explains what we already knew: “Cassini was detecting samples from Enceladus all the time as it flew through Saturn’s E ring. We had already found many organic molecules in these ice grains, including precursors for amino acids. ## Media modal The ice grains in the ring can be hundreds of years old. As they have aged, they may have been ‘weathered’ and therefore altered by intense space radiation. Scientists wanted to investigate fresh grains ejected much more recently to get a better idea of what exactly is going on in Enceladus’s ocean. Fortunately, we already had the data. Back in 2008, Cassini flew straight through the icy spray. Pristine grains ejected only minutes before hit the spacecraft’s Cosmic Dust Analyzer (CDA) instrument at about 18 km/s. These were not only the freshest ice grains Cassini had ever detected, but also the fastest. ## Media modal The speed mattered. Nozair explains why: “The ice grains contain not just frozen water, but also other molecules, including organics. At lower impact speeds, the ice shatters, and the signal from clusters of water molecules can hide the signal from certain organic molecules. But when the ice grains hit CDA fast, water molecules don’t cluster, and we have a chance to see t\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2025/11/251109013238.htm):\n# Supercomputer breakthrough exposes Enceladus’s hidden ocean ## Advanced simulations are unveiling the icy secrets of Enceladus—and hinting at life beneath its frozen surface. Date: November 10, 2025 Source: University of Texas at Austin Summary: From Cassini’s awe-inspiring flybys to cutting-edge simulations, scientists are decoding the secrets of Enceladus’s geysers. Supercomputer models show the icy moon’s plumes lose less mass than expected, refining our understanding of its mysterious interior. These discoveries could shape future missions that may one day explore its subsurface ocean—and perhaps even detect life below the ice. Share: In the 17th century, Christiaan Huygens and Giovanni Cassini focused their telescopes on Saturn and realized its bright bands were not solid features. Instead, they identified immense, separate rings formed from innumerable nested arcs. Centuries later, NASA's Cassini-Huygens (Cassini) mission pushed that exploration forward. Starting in 2005, it returned striking images that reshaped scientists' understanding of Saturn. Among the most dramatic findings were the towering geysers on the icy moon Enceladus that hurled debris into space and produced a faint sub-ring around the planet. **New Simulations: How Much Ice Escapes Enceladus** Recent supercomputer simulations from the Texas Advanced Computing Center (TACC), built on data from the Cassini spacecraft, refined estimates of how much ice Enceladus loses to space. The results support planning for future robotic exploration and deepen insight into conditions beneath the moon's surface, which could be suitable for life. \"The mass flow rates from Enceladus are between 20 to 40 percent lower than what you find in the scientific literature,\" said Arnaud Mahieux, a senior researcher at the Royal Belgian Institute for Space Aeronomy and an affiliate of the UT Austin Department of Aerospace Engineering & Engineering Mechanics. **Modeling the Plumes: DSMC Approach and Progress** Mahieux is the corresponding author of a computational study of Enceladus published August 2025 in the Journal of Geophysical Research: Planets. In this work, he and collaborators created Direct Simulation Mon\n\nSOURCE scientificamerican.com (https://www.scientificamerican.com/article/is-life-inside-enceladus-cassini-uncovers-complex-organic-chemistry-in):\nEnceladus, a 500-kilometer-wide moon of Saturn, has been a top target in the hunt for extraterrestrial life for two decades. In 2005, shortly after arriving in orbit around the ringed planet, the joint NASA–European Space Agency (ESA) Cassini mission found plumes of water spraying up from Enceladus’s south pole—clinching evidence that the moon harbored a liquid-water ocean underneath its bright-white icy crust. Astrobiologists have become ever more enthralled by Enceladus as further studies of the plumes’ ice grains have revealed multiple molecular building blocks of life blasting out from the hidden ocean. Recently scientists revisiting data from Cassini, which ended its mission to Saturn in 2017, spied even more tantalizing ingredients in the plumes: suites of complex organic molecules that, on Earth, are involved in the chemistry associated with even bigger compounds considered essential for biology. The discovery, published in November 2025 in *Nature Astronomy*, bolsters the case for follow-up missions to search for signs of life within this enigmatic moon. Its remoteness from Earth isn’t the only thing that has let Enceladus keep so many secrets for so long. The Cassini orbiter wasn’t really designed for deep scrutiny of a single, specific object in Saturn’s system, says Nozair Khawaja, a planetary scientist at the Free University of Berlin, who led the *Nature Astronomy* study. Cassini launched nearly 30 years ago, back when Enceladus’s subsurface ocean and south polar plumes were unknown. Repurposing its vintage kit for in-depth astrobiology was difficult—not least because of how hard the resulting data were to work with. ## On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today. One problem was the relatively low resolution available from a mass spectrometer on Cassini called the Cosmic Dust Analyzer (CDA), which parsed the chemical composition of puffs of dust from ice grains striking its detectors each time the spacecraft swooped throug",
+  "extra_sources": [
+   "https://science.nasa.gov/mission/cassini/science/enceladus",
+   "https://www.space.com/25340-saturn-moon-enceladus-ocean-discovery.html",
+   "https://www.esa.int/articles/about-us/directorates/science/cassini-huygens/cassini-proves-complex-chemistry-in-enceladus-ocean",
+   "https://www.sciencedaily.com/releases/2025/11/251109013238.htm",
+   "https://www.scientificamerican.com/article/is-life-inside-enceladus-cassini-uncovers-complex-organic-chemistry-in"
+  ]
+ },
+ "_writer": "gemini"
+}

@@ -1,5 +1,5 @@
 {
- "current": "toba-catastrophe-theory-how-a1",
+ "current": "enceladus-ocean-depth-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1687,6 +1687,25 @@
     "safe_zone": 10
    },
    "run_id": "48227411451"
+  },
+  "enceladus-ocean-depth-a1": {
+   "title": "How Deep Is Enceladus Ocean",
+   "base": "enceladus-ocean-depth-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "48264307163"
   }
  }
 }
