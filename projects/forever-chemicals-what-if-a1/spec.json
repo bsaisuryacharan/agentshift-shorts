@@ -1,0 +1,209 @@
+{
+ "id": "forever-chemicals-what-if-a1",
+ "title": "What If We Destroyed Forever Chemicals?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "WHAT IF",
+ "format": "what_if",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/PFAS",
+  "b1": "https://en.wikipedia.org/wiki/PFAS",
+  "b2": "https://en.wikipedia.org/wiki/PFAS",
+  "b3": "https://en.wikipedia.org/wiki/PFAS",
+  "b4": "https://en.wikipedia.org/wiki/PFAS",
+  "b5": "https://en.wikipedia.org/wiki/PFAS",
+  "b6": "https://en.wikipedia.org/wiki/PFAS",
+  "outro": "https://en.wikipedia.org/wiki/PFAS",
+  "wiki": "https://en.wikipedia.org/wiki/PFAS",
+  "ref1": "https://phys.org/news/2022-08-chemicals-simple-method.html",
+  "ref2": "https://www.sciencedaily.com/releases/2026/07/260718010147.htm"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of laboratory glassware and chemical residue, no text, no logos, no faces, documentary look",
+   "photo": "laboratory glassware chemical",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "What if we finally found a way to destroy forever chemicals?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "what if?",
+     "at": "What"
+    },
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "FOREVER CHEMICALS",
+      "kicker": "WHAT IF",
+      "rule": "show"
+     },
+     "at": "destroy"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 industrial manufacturing surface coating, macro shot, no text, no logos, no faces, documentary look",
+   "photo": "industrial coating surface",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "These synthetic compounds have resisted breakdown since 1938 when Teflon first entered widespread production.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Teflon production started 1938",
+      "split": "word"
+     },
+     "at": "1938"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic 9:16 chemical database interface screen macro shot, no text, no logos, no faces, documentary look",
+   "photo": "chemical database screen",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Today, databases track over 14,735 unique variants of these synthetic molecules.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 14735,
+      "prefix": "ID"
+     },
+     "at": "14,735"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 water treatment facility pipe macro shot, no text, no logos, no faces, documentary look",
+   "photo": "water treatment facility",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "They spread into wastewater and groundwater, contaminating drinking water supplies across the world.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "groundwater pollution detected",
+      "keyword": "groundwater",
+      "note": "spread"
+     },
+     "at": "groundwater"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "prompt": "photoreal cinematic 9:16 regulatory document archive top down shot, no text, no logos, no faces, documentary look",
+   "photo": "regulatory document archive",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Global regulators listed persistent compounds under the Stockholm Convention starting in 2009.",
+   "hud": []
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 laboratory containment chamber macro shot, no text, no logos, no faces, documentary look",
+   "photo": "laboratory containment chamber",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Eliminating them completely remains an enormous challenge due to massive data gaps in toxicity.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "status:",
+      "options": "data gaps,challenge,limit"
+     },
+     "at": "challenge"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "prompt": "photoreal cinematic 9:16 chemical testing laboratory bench macro shot, no text, no logos, no faces, documentary look",
+   "photo": "chemical testing laboratory",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "New reduction methods could finally remove these resilient bonds from the biosphere.",
+   "hud": []
+  },
+  {
+   "key": "outro",
+   "img": "s7.jpg",
+   "prompt": "photoreal cinematic 9:16 clean laboratory instrument macro shot, no text, no logos, no faces, documentary look",
+   "photo": "clean laboratory instrument",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow Agent Shift to explore the science of tomorrow.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "FOLLOW",
+     "col": "am",
+     "at": "Agent"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "what_if",
+  "why": "topic fit",
+  "lemo_style": [
+   "Sci-fi Hologram HUD",
+   "Isometric Infographic",
+   "Sports Telestrator"
+  ]
+ },
+ "_facts": {
+  "title": "PFAS",
+  "url": "https://en.wikipedia.org/wiki/PFAS",
+  "text": "Per- and polyfluoroalkyl substances (PFAS or PFASs) are a group of synthetic organofluorine chemical compounds that have multiple fluorine atoms attached to an alkyl chain. Because of their high chemical and thermal stability, these compounds have long environmental lifetimes, and thus are commonly called \"forever chemicals\". The first PFAS, polychlorotrifluoroethylene, was synthesized in 1934. Their widespread use began in 1938 with the invention of Teflon (polytetrafluoroethylene), a fluoropolymer coating that resists heat, oil, stains, grease, and water. Since their inception, thousands of PFAS compounds have been created. They are used in a wide variety of products including waterproof fabric, yoga pants, carpets, shampoo, mobile phone screens, wall paint, furniture, adhesives, food packaging, firefighting foam, electrical insulation, and cosmetics. PFAS are often found in rainwater, groundwater, wastewater and soil; wastewater treatment facilities and landfills have the highest levels of pollution. Furthermore, crop uptake of PFAS and bioaccumulation of PFAS into fish, livestock, and wildlife can act as potential routes of human exposure. In addition, areas near airports and air force bases are contaminated from the use of PFAS-containing firefighting foam. Exposure to PFAS, some of which are carcinogens or endocrine disruptors, has been linked to diseases and health conditions including cancers, ulcerative colitis, thyroid disease, suboptimal antibody response or decreased immunity, decreased fertility, hypertensive disorders in pregnancy, fetal and child developmental issues, obesity, and high cholesterol. Due to the health and environmental concerns associated with many PFAS, PFOS and PFOA were listed in the Stockholm Convention on Persistent Organic Pollutants in 2009 and 2019, respectively. However, it is challenging to assess the potential risks of all PFAS due to the large data-gaps in toxicity and physicochemical properties. With thousands of compounds used in various application, only a few have undergone comprehensive biological testing. In some jurisdictions, such as the European Union, further reductions and phase-outs of PFAS are planned. Several companies are voluntarily ending or planning to end the sale of PFAS and PFAS-containing products due to health and litigation concerns. However, major producers and users such as the United States, Israel, and Malaysia have not ratified the agreement and the chemical industry has lobbied governments to reduce regulations. == Definition ==\n\nPer- and polyfluoroalkyl substances are a group of synthetic organofluorine chemical compounds that have multiple fluorine atoms attached to an alkyl chain. Different organizations use different definitions for PFAS, leading to estimates of between 8,000 and 7 million chemicals within the group. The EPA toxicity database, DSSTox, lists 14,735 unique PFAS chemical compounds. 7 million are listed in PubChem. An early definition stated that PFAS were \"aliphatic substances that contain 1 or more C atoms on which all the H substituents (present in the nonfluorinated analogues from which they are notionally derived) have been replaced by F atoms, in such a manner that they contain the perfluoroalkyl moiety, −CnF2n+1\". Beginning in 2021, the OECD expanded its terminology, stating that \"PFAS are defined as fluorinated substances that contain at least one fully fluorinated methyl or methylene carbon atom (without any H/Cl/Br/I atom attached to it), i.e., with a few noted exceptions, any chemical with at least a perfluorinated methyl group (−CF3) or a perfluorinated methylene group (−CF2−) is a PFAS.\"\nThe United States Environmental Protection Agency (EPA) defines PFAS more narrowly in the Drinking Water Contaminant Candidate List 5 as substances that contain \"at least one of the following three structures: R−CF2−CF(R')R\", where both the −CF2− and −CF− moieties are saturated carbons, and none of the R groups can be hydrogen; R−CF2−O−CF2−(R'), where both the −CF2− moieties are saturated carbons, and none of the R groups can be hydrogen; or CF3−C−(CF3)RR', where all the carbons are saturated, and none of the R groups can be hydrogen. A summary table of some PFAS definitions is provided in Hammel et al (2022). === Sample chemicals ===\n\nCommon PFAS include:\n\nPerfluoroalkyl carboxylic acids (PFCAs), such as trifluoroacetic acid (TFA)\nPerfluorosulfonic acids (PFSAs), such as perfluorooctanesulfonic acid (PFOS)\nPrecursors to PFCAs, such as fluorotelomers, including as fluorotelomer alcohols (FTOHs)\nPrecursors to PFSAs, such as perfluorobutane sulfonamide (H-FBSA), perfluorooctanesulfonamide (PFOSA), perfluorobutanesulfonyl fluoride (PFOSB) or perfluorooctanesulfonyl fluoride (PFOSF)\nFluoropolymers such as polytetrafluoroethylene (PTFE, aka Teflon)\n\n\n== Uses ==\n\n\n=== Products ===\nPFAS are used to produce fluoropolymers by emulsion polymerization. Because they resist heat, oil, stains, grease, and water, they are ingredients in stain repellents, polishes, paints, and coatings. They came into use with the invention of Teflon in 1938. They have been used in products including waterproof fabric such as nylon, yoga pants, carpets, shampoo, feminine hygiene products, mobile phone screens, wall paint, furniture, adhesives, food packaging, firefighting foam, the insulation of electrical wires, dental floss and sunscreen. PFAS have been used by the cosmetic industry in cosmetics and personal care products, including lipstick, eye liner, mascara, foundation, concealer, lip balm, blush, and nail polish. Pesticides including fluazinam and flufenacet break down to produce trifluoroacetic acid. In 2025, a report by the US FDA stated that in 2021, up to 1.4% of cosmetics sold in Europe contained PFAS and as of 2025, less than 1% of cosmetics sold in the US contained PFAS. === Fluorosurfactants ===\n\nFluorinated surfactants or fluorosurfactants are a subgroup of PFAS characterized by a hydrophobic fluorinated \"tail\" and a hydrophilic \"head\" that behave as surfactants. These are more effective at reducing the surface tension of water than comparable hydrocarbon surfactants. Fluorosurfactants tend to concentrate at the phase interfaces. Fluorocarbons are both lipophobic and hydrophobic, repelling both oil and water. Their lipophobicity results from the relative lack of London dispersion forces compared to hydrocarbons, a consequence of fluorine's large electronegativity and small bond length, which reduce the polarizability of the surfactants' fluorinated molecular surface. Fluorosurfactants are more stable than hydrocarbon surfactants due to the stability of the carbon–fluorine bond. Perfluorinated surfactants persist in the environment for the same reason. Fluorosurfactants such as PFOS, PFOA, and perfluorononanoic acid (PFNA) have caught the attention of regulatory agencies because of their persistence, toxicity, and widespread occurrence in the blood of general populations. === Market ===\nThe market for PFAS was estimated to be US$28 billion in 2023. The majority are produced by 12 companies: 3M, AGC Inc., Archroma, Arkema, BASF, Bayer, Chemours, Daikin, Honeywell, Merck Group, Shandong Dongyue Chemical, and Solvay.\n\nSOURCE phys.org (https://phys.org/news/2022-08-chemicals-simple-method.html):\n### Science X Account Sign in with Forget Password? Learn more share this! 7.4K 302 Share Email August 18, 2022 # 'Forever chemicals' destroyed by simple new method by Northwestern University PFAS, a group of manufactured chemicals commonly used since the 1940s, are called \"forever chemicals\" for a reason. Bacteria can't eat them; fire can't incinerate them; and water can't dilute them. And, if these toxic chemicals are buried, they leach into surrounding soil, becoming a persistent problem for generations to come. Now, Northwestern University chemists have done the seemingly impossible. Using low temperatures and inexpensive, common reagents, the research team developed a process that causes two major classes of PFAS compounds to fall apart, leaving behind only benign end products. The simple technique potentially could be a powerful solution for finally disposing of these harmful chemicals, which are linked to many dangerous health effects in humans, livestock and the environment. \"PFAS has become a major societal problem,\" said Northwestern's William Dichtel, who led the study. \"Even just a tiny, tiny amount of PFAS causes negative health effects, and it does not break down. We can't just wait out this problem. We wanted to use chemistry to address this problem and create a solution that the world can use. It's exciting because of how simple—yet unrecognized—our solution is.\" Dichtel is the Robert L. Letsinger Professor of Chemistry in Northwestern's Weinberg College of Arts and Sciences. Brittany Trang, who conducted the project as a part of her recently completed doctoral thesis in Dichtel's laboratory, is the paper's co-first author. ## 'The same category as lead' Short for per- and polyfluoroalkyl substances, PFAS has been in use for 70 years as nonstick and waterproofing agents. They are commonly found in nonstick cookware, waterproof cosmetics, firefighting foams, water-repellent fabrics and products that resist grease and oil. Over the years, however, PFAS has made its way out of consumer goods and into our drinking water and even into the blood of 97% of the U.S. population. Although the health effects are not yet fully understood, PFAS exposure is st\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2026/07/260718010147.htm):\nSkip to main content ![ScienceDaily](/ \"ScienceDaily\") * * * Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations * * * # Scientists found two powerful new ways to destroy forever chemicals ## A combination of collapsing bubbles and cold plasma could finally offer a way to destroy stubborn PFAS “forever chemicals” in water. Date: July 19, 2026 Source: Helmholtz-Zentrum Dresden-Rossendorf Summary: Scientists are testing two promising ways to destroy PFAS, the stubborn “forever chemicals” that can accumulate in water and resist normal treatment. One method uses collapsing vapor bubbles to generate extreme heat and reactive molecules, while the other uses cold plasma and rising gas bubbles to pull PFAS to the surface and break them apart. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY * * * Plasma plus cavitation: Cold atmospheric plasma destroys toxic pollutants at the interface between gas bubbles and water. Credit: B. Schröder/HZDR Researchers at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR) are testing two technologies designed to destroy per- and polyfluoroalkyl substances (PFAS), a vast family of industrial chemicals known for resisting natural and conventional breakdown processes. The first approach uses hydrodynamic cavitation, which creates and collapses tiny vapor bubbles in contaminated water. The second combines cold atmospheric plasma with gas dispersion. Analyses performed by specialists at the Helmholtz Centre for Environmental Research (UFZ) confirmed that PFAS molecules were being degraded and that fluoride was released during treatment. Once the technologies are sufficiently developed for commercial use, they could help industries treat contaminated wastewater before it reaches rivers, lakes, and oceans. **Why PFAS Are So Difficult to Destroy** Some PFAS are suspected of damaging genetic material and raising cancer risk, although the biological effects of many compounds in this group are still poorly understood. More than 10,000 short-chain and long-chain industrial chemicals are classif",
+  "extra_sources": [
+   "https://phys.org/news/2022-08-chemicals-simple-method.html",
+   "https://www.sciencedaily.com/releases/2026/07/260718010147.htm"
+  ]
+ },
+ "_writer": "gemini"
+}

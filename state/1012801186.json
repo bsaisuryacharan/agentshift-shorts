@@ -1,5 +1,5 @@
 {
- "current": "enceladus-ocean-depth-a1",
+ "current": "forever-chemicals-what-if-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1706,6 +1706,25 @@
     "safe_zone": 10
    },
    "run_id": "48264307163"
+  },
+  "forever-chemicals-what-if-a1": {
+   "title": "What If We Destroyed Forever Chemicals?",
+   "base": "forever-chemicals-what-if-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 8,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "48470897045"
   }
  }
 }
