@@ -1,0 +1,245 @@
+{
+ "id": "deep-sea-submersible-anatomy-a1",
+ "title": "Inside a Deep-Sea Submersible, Part by Part",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "ANATOMY",
+ "format": "anatomy",
+ "theme": "cool",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "b1": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "b2": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "b3": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "b4": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "b5": "https://www.smithsonianmag.com/smart-news/private-submarine-first-reach-bottom-atlantic-ocean-180971144",
+  "b6": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "outro": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "wiki": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "ref1": "https://www.smithsonianmag.com/smart-news/private-submarine-first-reach-bottom-atlantic-ocean-180971144",
+  "ref2": "https://www.nature.com/articles/d44151-025-00032-2",
+  "ref3": "https://www.britannica.com/topic/Alvin",
+  "ref4": "https://phys.org/news/2025-02-alvin-ocean-depths.pdf",
+  "ref5": "https://www.sciencedaily.com/releases/2002/11/021122073446.htm"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "Photorealistic cinematic 9:16 image of a deep-sea submersible from the outside, viewed from a low angle, with dark, mysterious ocean water surrounding it. Natural, practical lighting. Documentary look.",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Inside? This deep-sea submersible has a lot of parts.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "inside?",
+     "at": "Inside"
+    },
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "Deep-Sea Submersible Anatomy"
+     },
+     "at": "Inside"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "Photorealistic cinematic 9:16 image inside the pressure hull of a deep-sea submersible, showing complex wiring and control panels. Documentary look with natural, practical light.",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The pressure hull is the main body, protecting the crew from crushing ocean depths.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Protecting the crew with",
+      "options": "a hull, strong walls, titanium shell"
+     },
+     "at": "hull"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "say": "It needs a robust life support system, managing air and temperature.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 24,
+      "prefix": "Space for up to",
+      "suffix": "people"
+     },
+     "at": "needs"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "pop",
+     0.2
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s2.jpg",
+   "prompt": "Photorealistic cinematic 9:16 image of the ballast tanks of a deep-sea submersible, showing pipes and valves. Documentary look with natural, practical light.",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ballast tanks control buoyancy, allowing the submersible to ascend and descend.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Controlling buoyancy with ballast tanks",
+      "keyword": "buoyancy",
+      "note": "Ascend/descend control"
+     },
+     "at": "buoyancy"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "deep sea submersible propulsion",
+   "prompt": "Photorealistic cinematic 9:16 image of the propulsion system of a deep-sea submersible, showing thrusters and motors. Documentary look with natural, practical light.",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Electric motors and thrusters provide precise maneuverability in the deep.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Precise maneuverability"
+     },
+     "at": "maneuverability"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "key": "b5",
+   "img": "s4.jpg",
+   "photo": "deep sea submersible sonar",
+   "prompt": "Photorealistic cinematic 9:16 image of the sonar system inside a deep-sea submersible, with screens displaying underwater topography. Documentary look with natural, practical light.",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Advanced sonar maps the ocean floor, revealing unseen landscapes.",
+   "hud": [],
+   "sfx": [
+    [
+     "pop",
+     "pop",
+     0.2
+    ]
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s5.jpg",
+   "prompt": "Photorealistic cinematic 9:16 image showing the exterior of a deep-sea submersible as it descends into the dark ocean. Documentary look with natural, practical light.",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "These complex machines allow us to explore the ocean's deepest, most mysterious realms.",
+   "hud": [],
+   "sfx": [
+    [
+     "whoosh",
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "outro",
+   "say": "Follow for more amazing machines.",
+   "hud": [
+    {
+     "t": "sub",
+     "html": "Follow for more like this",
+     "at": "Follow"
+    }
+   ]
+  }
+ ],
+ "look": "blueprint",
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Deep-submergence vehicle",
+  "url": "https://en.wikipedia.org/wiki/Deep-submergence_vehicle",
+  "text": "A deep-submergence vehicle (DSV) is a deep-diving crewed submersible that is self-propelled. Several navies operate vehicles that can be accurately described as DSVs. DSVs are commonly divided into two types: research DSVs, which are used for exploration and surveying, and DSRVs (deep-submergence rescue vehicles), which are intended to be used for rescuing the crew of a sunken navy submarine, clandestine (espionage) missions (primarily installing wiretaps on undersea communications cables), or both. DSRVs are equipped with docking chambers to allow personnel ingress and egress via a manhole. Strictly speaking, bathyscaphes are not submarines because they have minimal mobility and are built like a balloon, using a habitable spherical pressure vessel hung under a liquid hydrocarbon filled float drum. In a DSV/DSRV, the passenger compartment and the ballast tank functionality is incorporated into a single structure to afford more habitable space (up to 24 people in the case of a DSRV). Most DSV/DSRV vehicles are powered by traditional electric battery propulsion and have very limited endurance, while a few (like NR-1 or AS-12/31) are/were nuclear-powered, and could sustain much longer missions. Plans have been made to equip DSVs with LOX Stirling engines, but none have been realized so far due to cost and maintenance considerations. All DSVs to date (2023) are dependent on a surface support ship or a mother submarine that can piggyback or tow them (in case of the NR-1) to the scene of operations. Some DSRV vessels are air transportable in very large military cargo planes to speed up deployment in case of emergency rescue missions. == List of deep submergence vehicles ==\n\n\n=== Trieste-class bathyscaphes ===\nFNRS-2\nThe first bathyscaphe, developed by Swiss engineer Auguste Piccard and named after the Belgian Fonds National de la Recherche Scientifique (FNRS), the funding organization for the venture. FNRS also funded the FNRS-1, a balloon that set a world altitude record, also built by Piccard. This bathyscaphe consisted of a gasoline filled float, 22 feet long and 10 feet wide, and oval shaped. Gasoline being less dense than water, would provide buoyancy for when the bathyscaphe needed to rise to the surface. The ovular float was divided into six tanks for holding gasoline, having a combined total of 6,600 gallons. FNRS-3\nAfter damage to the FNRS-2 during its sea trials in 1948, the FNRS ran out of funding and the submersible was sold to the French Navy in 1950. It was subsequently substantially rebuilt and improved at Toulon naval base, and renamed FNRS-3. It was relaunched in 1953 under the command of Georges Houot, a French naval officer. DSV-0 Trieste\nThe X-1 Trieste bathyscaphe has reached Challenger Deep, the world's deepest seabed. It was retired in 1966. DSV-1 X-2 Trieste II\nAn updated bathyscaphe design, it participated in clandestine missions. Trieste II was retired in 1984. === Alvin-class submersibles ===\nOriginally designed for 6,000 ft (1,800 m) operation, and initially built to a similar design, Alvin and her sister submersibles have been subsequently, independently upgraded. Utilizing syntactic foam, these submersibles were more compact and maneuverable than earlier bathyscaphes like Trieste, although not as deep diving. DSV-2 Alvin\nLaunched in June 1964 with an initial depth capability of 6,000 ft (1,800 m); rebuilt in 1973 to 4,500 m (14,800 ft). Owned by the United States Navy and operated under secondment by the Woods Hole Oceanographic Institution (WHOI) where it conducts science-oriented missions funded by the National Science Foundation (NSF), National Oceanic and Atmospheric Administration (NOAA) and the Office of Naval Research (ONR). Alvin operates from R/V Atlantis, an AGOR-23 class vessel owned by the ONR and operated by WHOI under a charter party agreement. In 2004, the National Science Foundation funded a 6,500 m (21,300 ft) capable replacement for Alvin, however the key components, such as a new titanium personnel hull, and funding were used to substantially rebuild Alvin in 2011 and 2020 instead. In 2022, Alvin was certified for 6,500 m operations. DSV-3 Turtle\nAlvin's identical sibling, launched in December 1968 and retired 1998. Owned and operated by the United States Navy. DSV-4 Sea Cliff\nAnother Alvin-class DSV sub, launched in December 1968, retired in 1998, and returned to active service in September 2002. Since 1981, Sea Cliff has a depth capability of 6,000 m (20,000 ft), and is owned and operated by the United States Navy. DSV-5 Nemo\nAnother Alvin-class DSV sub, launched in June 1970 and retired in 1998. Owned and operated by the United States Navy. === Star-class DSV ===\nStar II\nStar III\nBoth Star II and Star III were built by General Dynamics Electric Boat Division in Groton, Connecticut. Both were launched on May 3, 1966, and were used for civilian research. === NR-1–class DSVN ===\nNR-1\na decommissioned US Navy nuclear powered research and clandestine DSV submarine, which could roll on the seabed using large balloon wheels. === Aluminaut ===\nAluminaut\na DSV made completely of aluminum by the Reynolds Metals Aluminum Company, for the US Navy, once held the submarine deep diving record. It is no longer operational.\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/private-submarine-first-reach-bottom-atlantic-ocean-180971144):\nSearch Shop Newsletters Renew Give a Gift Subscribe Membership Subscribe to Smithsonian magazine and get a FREE tote. Trending Today # Submersible Is First to Reach Bottom of Atlantic Ocean ## U.S. equity-firm founder piloted the craft to the bottom of the Puerto Rico Trench, in a bid to reach the deepest spot in each of the world’s oceans Jason Daley - Correspondent Get our newsletter! Get our newsletter! A few days before Christmas, a submersible journeyed all 27,480 feet down to the very bottom of the Puerto Rico Trench. The feat made U.S. private equity firm founder Victor Vescovo the first person to reach the deepest spot in the Atlantic Ocean, reports Rupert Neate at *The Guardian.* It took Vescovo 2.5 hours to pilot his custom-built, $35 million Triton submersible, called the Deep Submergence Vehicle (DSV) Limiting Factor, to the true bottom of the trench, which was determined using a state-of-the-art sonar system, according to an expedition press release. While in the trench, the team believes Vescovo recorded or collected four deep-sea species new to science. Vescovo has previously trekked to both the North and South Poles and climbed the highest mountain on each continent, including Mount Everest, a combo known as the “Explorer’s Grand Slam.” But that club is—relatively speaking—a little crowded, with more than 60 people having completed the feat. That’s one reason Vescovo decided to take to the water. The Puerto Rico Trench dive is the first leg of his latest challenge: to reach the lowest spot in each of the world's five oceans. He’s dubbed the feat, inaccessible to anyone without millions of dollars of resources, the “Five Deeps Expedition.” Josh Dean at *Popular Science* reports that Limiting Factor and its support ship, Pressure Drop, are truly unique. Currently, there are only five manned submersibles on Earth capable of descending past 13,123 feet and all of those are state-run. That makes the Limiting Factor something of a test vehicle. Vescovo’s next stop on the tour is the South Sandwich Trench, the deepest spot in the Southern Ocean surrounding Antarctica, which is scheduled for February. Of all the deep spots, that one is perhaps the least \n\nSOURCE nature.com (https://www.nature.com/articles/d44151-025-00032-2):\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement ![Nature India](/natindia) - View all journals - Saved research - Search - Log in <!--THE END--> - Content Explore content - About the journal <!--THE END--> - Sign up for alerts - RSS feed <!--THE END--> 1. nature 2. nature india 3. news 4. article <!--THE END--> - NEWS - 25 February 2025 # India tests first crewed deep-sea submersible Successful wet trials ready Matsya 6000 for 2026 scientific mission By - Sahana Ghosh <!--THE END--> 1. Sahana Ghosh View author publications Search author on: PubMed Google Scholar <!--THE END--> - Email - Bluesky - Facebook - LinkedIn - Reddit - Whatsapp - X Save article View saved research A three-member crew occupied a two-metre spherical steel for the test dives. Credit: NIOT India’s first crewed deep-sea submersible, Matsya 6000, successfully completed wet tests in the Bay of Bengal earlier this month, marking a critical step toward its 2026 mission into one of Earth's least explored frontiers. Lowered 10 meters into the sea from a port in Chennai, the craft underwent eight submersions, half of them crewed, to assess its life-support and maneuvering capabilities. Engineers evaluated its structural integrity, electrical systems, and endurance, building on four years of development that included testing batteries, propellers, and communication systems. A three-member crew occupied the two-meter spherical steel hull during dives lasting up to three hours. Vedachalam Narayanaswamy, Matsya 6000’s project director at the National Institute of Ocean Technology (NIOT) in Chennai and one of the test crew, said shallow-water trials are also being planned before deeper dives using a 28-tonne, 80-mm thick titanium alloy sphere, currently being forged by the Indian Space Research Organisation. The upgraded hull will allow Matsya 6000 to withstand the immense pressure and freezing temperatures of\n\nSOURCE britannica.com (https://www.britannica.com/topic/Alvin):\n# Alvin ## Quick Summary The research submarine *Alvin* *Alvin*. The Alvin is a deep-submergence research vehicle, also known as a submersible. It can carry a pilot and two scientific observers to depths of up to 4,000 meters. The Alvin's maneuverability has been crucial in discovering mineral deposits at mid-ocean seafloor spreading centers and previously unknown biological communities in those locations.1 The Alvin is operated by the Woods Hole Oceanographic Institution (WHOI), which is an independent international research and educational organization founded in 1930. WHOI supports hundreds of research projects, including studies of marine life, ocean chemistry, climate change, and seafloor geology. The institution has developed various exploration devices, including the Alvin, the remotely operated vehicle Jason, and the robotic submersible ABE.2 using AI. AI can make mistakes, so verify using Britannica articles. Ask Britannica AI about this topic Britannica doesn't have a full article on this topic, so we've curated a list of our relevant coverage. - Deepwater Horizon oil spill/ Environmental costs …Gulf (ECOGIG) aboard the submersible Read More*Alvin*—which had famously been involved in investigating the wreckage of the *Titanic*—noted some ecological recovery of oiled areas of the seafloor, though detectable oil levels in sediment cores remained the same as they had been four years earlier. …Gulf (ECOGIG) aboard the submersible Read More*Alvin*—which had famously been involved in investigating the wreckage of the *Titanic*—noted some ecological recovery of oiled areas of the seafloor, though detectable oil levels in sediment cores remained the same as they had been four years earlier. <!--THE END--> - Titan submersible implosion/ How was the Titan different from other submersibles? …of the Read More*Titan* and the *Alvin*, the first submersible to take people to the wreckage of the *Titanic*, which is considered the gold standard of submersibles. *Alvin* was certified in 1965, and it underwent several renovations in subsequent years, including an upgrade that was completed in 2022. …of the Read More*Titan* and the *Alvin*, the first submersible to take p\n\nSOURCE phys.org (https://phys.org/news/2025-02-alvin-ocean-depths.pdf):\nAn upgraded Alvin puts new ocean depths within reach February 3 2025, by Kenna Harmony Rubin, Anna P. M. Michel and S. Adam Soule Alvin samples a hydrothermal vent site unexpectedly discovered in 2021 near 9°54′N on the East Pacific Rise during a 2024 expedition. The vent is off the ridge axis, where most venting occurs. This image was taken by a new high-resolution Multidisciplinary Instrumentation in Support of Oceanography (MISO) camera deployed on an imaging lander. The image was cropped, and the color and sharpness were corrected by K.H.R. Credit: WHOI-MISO, D. Fornari, S. A. Soule, WHOI/NSF/2022, Woods Hole Oceanographic Institution 1/7 The deepest regions of Earth's oceans, known as the abyssal and hadal zones, lie at least as far under the water's surface as Mount Rainier's peak rises above the land surface. These great depths of 4,000 or more meters make up one of Earth's least explored frontiers and are home to some of its most extreme environments and habitats. The conditions in these regions—immense pressures, cold temperatures, and the total lack of sunlight—shape the physical, chemical, and geological phenomena that occur there in ways both predictable and surprising [e.g., Marlow et al, 2021]. They also support unique life-forms that—far removed from the sunlit world above—thrive on alternative energy sources such as hydrothermal vents, seeps, and whale falls. This part of the ocean remains largely unexplored because of the technical challenges of reaching such depths. However, potential discoveries within abyssal and hadal regions—such as dark oxygen, critical mineral resources, pressure-adapted extremophilic organisms, distinct ecosystems, archaeological sites (e.g., submerged human artifacts, including shipwrecks), and otherwise unknown landscapes—reinforce their allure. Remotely operated and autonomous vehicles offer valuable access to these regions, but there is no substitute for direct human observation: The situational awareness and targeted, delicate sampling that human-occupied vehicles (HOVs) enable are unique capabilities. Yet the small number of vehicles capable of reaching abyssal and hadal depths—and the even smaller subset that can \n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2002/11/021122073446.htm):\nSkip to main content ![ScienceDaily](/ \"ScienceDaily\") * * * Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations * * * # Deep-Sea Technology Is Put To The Test In Campus Tank; Tethered Robotic Sub Helps Engineers Refine Computerized Navigation, Control Systems Date: November 25, 2002 Source: Johns Hopkins University Summary: In a new indoor tank filled with almost 43,000 gallons of water, Johns Hopkins engineers are developing and testing computer control systems to serve as the &#34;brains&#34; for some of the world&#39;s leading deep sea robotic exploration vehicles. To promote advances in underwater robotics, the Whiting School of Engineering recently constructed the circular hydrodynamics tank, 14 feet deep and 25 feet in diameter, inside a large lab space within Maryland Hall. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY * * * In a new indoor tank filled with almost 43,000 gallons of water, Johns Hopkins engineers are developing and testing computer control systems to serve as the \"brains\" for some of the world's leading deep sea robotic exploration vehicles. To promote advances in underwater robotics, the Whiting School of Engineering recently constructed the circular hydrodynamics tank, 14 feet deep and 25 feet in diameter, inside a large lab space within Maryland Hall. In the tank, researchers are testing the JHU Remotely Operated Vehicle, a small underwater robot developed at the university. Its navigation and control systems, also developed at Johns Hopkins, have recently been adapted and enhanced for use in the much larger Jason II vehicle, a new deep-sea oceanographic research robot operated by the Woods Hole Oceanographic Institution. The Johns Hopkins navigation program also has been deployed aboard the Deep Submergence Vehicle Alvin, Woods Hole's inhabited oceanographic submersible. Future navigation and control techniques devised in the new test tank are expected to improve the operations of deep-sea robots such as Jason II and Isis, a similar vessel that Woods Hole is developing for t",
+  "extra_sources": [
+   "https://www.smithsonianmag.com/smart-news/private-submarine-first-reach-bottom-atlantic-ocean-180971144",
+   "https://www.nature.com/articles/d44151-025-00032-2",
+   "https://www.britannica.com/topic/Alvin",
+   "https://phys.org/news/2025-02-alvin-ocean-depths.pdf",
+   "https://www.sciencedaily.com/releases/2002/11/021122073446.htm"
+  ]
+ },
+ "_writer": "gemini"
+}
