@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:01+00:00",
+ "updated": "2026-12-10T18:35+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 15308,
-  "gained": 9527,
+  "channel_views": 15324,
+  "gained": 9543,
   "pct": 0.95,
-  "pace_per_day": 12,
-  "needed_per_day": 990473,
-  "projected": 9527,
+  "pace_per_day": 11,
+  "needed_per_day": 990457,
+  "projected": 9543,
   "on_track": false,
   "subs": 18
  },
@@ -160,7 +160,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 9527
+   "now": 9543
   }
  ],
  "focus_words": [
@@ -191,12 +191,12 @@
    "views": 1692
   },
   {
-   "title": "Earth, Jupiter, and the Sun to Scale",
-   "views": 508
-  },
-  {
    "title": "Inside a Submarine: 5 Systems",
    "views": 1125
+  },
+  {
+   "title": "Earth, Jupiter, and the Sun to Scale",
+   "views": 508
   }
  ],
  "flops": [
@@ -221,7 +221,7 @@
  "actions": [
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
   "Topic classes on the channel's own results: more of inside_machine, awe_scale, myth_fact; less of jargon_science, general, ai_tips.",
-  "Double down on what already wins on this channel: 'Space Is Too Big For Your Brain 🤯 #shorts' (1,692 views); 'Earth, Jupiter, and the Sun to Scale' (508 views); 'Inside a Submarine: 5 Systems' (1,125 views).",
+  "Double down on what already wins on this channel: 'Space Is Too Big For Your Brain 🤯 #shorts' (1,692 views); 'Inside a Submarine: 5 Systems' (1,125 views); 'Earth, Jupiter, and the Sun to Scale' (508 views).",
   "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'GPS Clocks Need Einstein to Keep You on ' (6).",
   "Prefer the formats the judge scores best: myth_vs_fact, versus.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",

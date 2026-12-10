@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:01:03+00:00",
+ "generated_at": "2026-12-10T18:35:19+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,21 +11,21 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
-  "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS",
-  "Strange Animal Facts Most People Don't Know!🙄",
-  "The Secret Engineering Behind Hydroelectric Dams 😳⚡",
   "8 Strangest Animals moments Ever Caught on Camera",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-  "Everyone Thinks This Bird Gives Humans Its Feathers",
   "Why Does This Animal Carry a Stone Everywhere?",
   "The Most Unbelievable Animal Encounters Ever Caught on Camera",
   "How fast does Jupiter spin? 🪐",
+  "5 Animals That Eat Things You Never Expect😱🤯",
+  "This Is How Astronauts Escape Zero Gravity 🤯🚀",
   "Display Ports Explained",
-  "One earthquake can trigger another thousands of miles away. Now we may know why",
-  "Man starts seeing his cat’s eyes on human faces after brain surgery"
+  "Animals With Incredible Abilities That Will Leave You Amazed",
+  "they found rare animals",
+  "This is not just a jump.This is a History 😱 Space Se Earth Tak 41.42 km Ka Sabse Bada Jump!🌍",
+  "This Impossible Shaolin Trick Is Actually Physics"
  ],
  "learned": {
-  "shorts_scored": 59,
+  "shorts_scored": 60,
   "best": [
    {
     "title": "A Star System 28 Light-Years Away Shouldn't Exist",
@@ -69,68 +69,68 @@
  "stage_averages": {
   "hook": 8.2,
   "story": 7.8,
-  "visuals": 7.0,
-  "polish": 6.8,
+  "visuals": 7.1,
+  "polish": 6.9,
   "policy": 9.4
  },
  "weakest_stage": "polish",
  "region": "IN",
- "trend_signals_total": 62,
- "trend_signals_on_niche": 45,
+ "trend_signals_total": 70,
+ "trend_signals_on_niche": 50,
  "niche_winners": [
   {
    "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 17154111,
+   "views": 17272366,
    "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
    "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
-   "views": 4112655,
+   "views": 4123200,
    "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
   },
   {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 4191446,
+   "views": 4364804,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   },
   {
+   "title": "Animals With Incredible Abilities That Will Leave You Amazed",
+   "views": 2043101,
+   "url": "https://www.youtube.com/watch?v=B4BYdpDM5k4"
+  },
+  {
    "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-   "views": 2630462,
+   "views": 2818432,
    "url": "https://www.youtube.com/watch?v=kLsDD3MvOWY"
   },
   {
-   "title": "The Most Unbelievable Animal Encounters Ever Caught on Camera",
-   "views": 3154728,
-   "url": "https://www.youtube.com/watch?v=php5_We3Rxo"
+   "title": "they found rare animals",
+   "views": 1895706,
+   "url": "https://www.youtube.com/watch?v=nO9w0Jk0SrM"
   },
   {
-   "title": "Strange Animal Facts Most People Don't Know!🙄#city #facts #new #tending #shorts #vairal #a",
-   "views": 6271888,
-   "url": "https://www.youtube.com/watch?v=08WPV1wAYGk"
+   "title": "This Impossible Shaolin Trick Is Actually Physics!",
+   "views": 705065,
+   "url": "https://www.youtube.com/watch?v=0SWvzvElZR8"
   },
   {
    "title": "Never Run From A Fallen Power Line",
-   "views": 5747429,
+   "views": 6169532,
    "url": "https://www.youtube.com/watch?v=M0v05PZ9dsg"
-  },
-  {
-   "title": "The Secret Engineering Behind Hydroelectric Dams 😳⚡ #shorts",
-   "views": 5550239,
-   "url": "https://www.youtube.com/watch?v=JPFd2Gncig0"
   }
  ],
  "news": [
+  "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+  "Our obsession with perfect sleep may be what’s keeping us awake",
+  "Astronomers discover the first known “disappearing planet”",
+  "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+  "A popular superfood could help fight vitamin B12 deficiency",
+  "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
   "One earthquake can trigger another thousands of miles away. Now we may know why",
   "Man starts seeing his cat’s eyes on human faces after brain surgery",
-  "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-  "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-  "Meat-eating dinosaurs may have eaten very differently than we thought",
-  "Saturn’s icy moon may be making alien life easier to find",
-  "Mysterious snake collected in 1965 turns out to be an entirely new species",
-  "James Webb reveals the surprisingly rocky past of giant gas planets",
-  "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-  "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-  "Hunting for Hidden Fires in the Amazon",
-  "Perseverance Update: When Hearing Hoofbeats, Think… Zebras"
+  "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+  "Replica Spacesuit at Embassy of Italy",
+  "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+  "APOD: 2026 December 10 – Toward the Galactic Center Roman"
  ]
 }
