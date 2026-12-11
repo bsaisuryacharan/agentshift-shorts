@@ -1,0 +1,205 @@
+{
+ "id": "truth-about-disappearing-planets-a3",
+ "title": "The truth about disappearing planets: they really can vanish",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "MYTH VS FACT",
+ "format": "myth_vs_fact",
+ "theme": "mono",
+ "look": "explainer-diagram",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/BD%2B05_4868Ab",
+  "b1": "https://www.smithsonianmag.com/smart-news/astronomers-discover-a-doomed-exoplanet-thats-crumbling-away-and-leaving-behind-a-comet-like-tail-180986498",
+  "b2": "https://en.wikipedia.org/wiki/BD%2B05_4868Ab",
+  "b3": "https://www.smithsonianmag.com/smart-news/astronomers-discover-a-doomed-exoplanet-thats-crumbling-away-and-leaving-behind-a-comet-like-tail-180986498",
+  "b4": "https://www.smithsonianmag.com/smart-news/astronomers-discover-a-doomed-exoplanet-thats-crumbling-away-and-leaving-behind-a-comet-like-tail-180986498",
+  "b5": "https://en.wikipedia.org/wiki/BD%2B05_4868Ab",
+  "outro": "https://en.wikipedia.org/wiki/BD%2B05_4868Ab",
+  "wiki": "https://en.wikipedia.org/wiki/BD%2B05_4868Ab",
+  "ref1": "https://phys.org/news/2025-01-tess-jwst-unveil-disintegrating-planetary.html",
+  "ref2": "https://www.smithsonianmag.com/smart-news/astronomers-discover-a-doomed-exoplanet-thats-crumbling-away-and-leaving-behind-a-comet-like-tail-180986498",
+  "ref3": "http://www.sciencedaily.com/releases/2025/04/250422131330.htm",
+  "ref4": "https://arxiv.org/html/2501.05431",
+  "ref5": "https://ar5iv.labs.arxiv.org/html/2501.05431"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "exoplanet transit space telescope",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Most people think planets last forever, but that belief is completely wrong.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "true?",
+     "at": "Most"
+    },
+    {
+     "t": "title",
+     "text": "*Planets* vanish",
+     "at": "planets",
+     "at_word": "planets"
+    }
+   ],
+   "sfx": [
+    [
+     "Most",
+     "whoosh",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of exoplanet transit space telescope, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "We assume rocky worlds are permanent fixtures frozen in stable orbits.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "PERMANENT",
+      "kicker": "MYTH"
+     },
+     "at": "assume"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "stellar space background",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Worlds like BD+05 4868Ab prove otherwise as they orbit extremely close to stars.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "BD+05 4868Ab",
+     "col": "cy",
+     "at": "BD+05"
+    }
+   ],
+   "motion": "lens-flare",
+   "prompt": "documentary photograph of stellar space background, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The scorching heat reaches nearly 3,000 degrees Fahrenheit on the surface.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 3000,
+      "suffix": "F"
+     },
+     "at": "3,000"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "glowing nebula deep space",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Because of this intense heat, the planet completes a frantic orbit every 30.5 hours.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Orbit time",
+      "keyword": "30.5",
+      "note": "hours"
+     },
+     "at": "30.5"
+    }
+   ],
+   "motion": "plasma",
+   "prompt": "documentary photograph of glowing nebula deep space, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Material boils away continuously, stretching into a huge tail 5.5 million miles long.",
+   "hud": [],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "distant star field",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Disintegrating worlds reveal how fragile planetary systems really are. Follow for more.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "REALITY",
+     "col": "am",
+     "at": "Disintegrating"
+    }
+   ],
+   "motion": "godrays",
+   "prompt": "documentary photograph of distant star field, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "BD+05 4868Ab",
+  "url": "https://en.wikipedia.org/wiki/BD%2B05_4868Ab",
+  "text": "BD+05 4868Ab is an exoplanet located 140 light years from Earth in the constellation of Pegasus. It orbits at a distance of 0.02 AU around the primary star of the BD+05 4868 binary star system. Due to the close proximity to its host star, the planet is likely covered in magma, making it a lava planet. It was discovered in 2025 using the transit method. == Evaporation ==\n\nThe planet currently has a mass similar to the Moon. However, mass is being stripped off, forming long comet-like trails 9 million kilometers long behind and in front of it. These trails extend over half of the planet's orbit around the star. Dust grains found within the trails are found to be 1–10 microns in size. BD+05 4868Ab represents an extreme case of a catastrophically evaporating planet. It is thought that BD+05 4868Ab initially had a mass greater than Mercury, but over a time scale of several billion years, it lost that mass due to evaporation. As of 2025 it is one of four known disintegrating planets, along with Kepler-1520b, KOI-2700b, and K2-22b. == References ==\n\nSOURCE phys.org (https://phys.org/news/2025-01-tess-jwst-unveil-disintegrating-planetary.html):\nTESS and JWST unveil disintegrating planetary interiors =============== ![Image 1: Phys.org](https://phys.org/) Topics * Week's top * Latest news * Unread news * Subscribe ### Science X Account Sign In Sign in with Forget Password? Not a member? **Sign up** Learn more * Nanotechnology * Physics * Earth * Astronomy & Space * Chemistry * Biology * Other Sciences * ![Image 2: Medical Xpress Medicine](https://medicalxpress.com/) * ![Image 3: Tech Xplore Technology](https://techxplore.com/) * share this! * 100) * Tweet * Share * Email 1. Home 2. Astronomy & Space 3. Astronomy 1. Home 2. Astronomy & Space 3. Planetary Sciences * ) * * \"Print\") * * * January 23, 2025 TESS and JWST unveil disintegrating planetary interiors ======================================================= by American Astronomical Society Editors' notes) This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked preprint proofread The GIST) Add as preferred source * * * A zoomed-in view of the target, BD+05 4868 A, and its fainter binary companion, BD+05 4868 B, located 3.0′′ to the North-East. Credit: _arXiv_ (2025). DOI: 10.48550/arxiv.2501.05431 At the 2025 Meeting of the American Astronomical Society, two teams of astronomers—centered at Penn State and MIT—independently announced new discoveries about an extreme form of planetary destruction: apparently rocky planets disintegrating under the intense heat of their host stars. The Penn State team presented novel measurements of a rocky planet's interior composition using the James Webb Space Telescope (JWST), while the MIT team presented the discovery of the nearest and most rapidly disintegrating planet to date using the Transiting Exoplanet Survey Satellite (TESS). The findings are published on the _arXiv_ preprint server. Both space observatories stared at thousands of stars in search for tiny, periodic dips of light—called transits—due to orbiting planets on orbits that fortuitously take them between Earth and the sun. Normally, these dips are symmetric and occur every several weeks or months—once every time th\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/astronomers-discover-a-doomed-exoplanet-thats-crumbling-away-and-leaving-behind-a-comet-like-tail-180986498):\nSkip to main content Search Shop Newsletters Renew Give a Gift Subscribe Subscribe to Smithsonian magazine and get a FREE tote. # Astronomers Discover a Doomed Exoplanet That’s Crumbling Away and Leaving Behind a Comet-Like Tail ## The planet orbits its host star in just 30.5 hours, losing a mass of material roughly equal to Mount Everest each time Margherita Bassi - Daily Correspondent Get our newsletter! Get our newsletter! Astronomers have spotted a distant planet shedding matter with each orbit around its host star, generating a comet-like tail of debris. As detailed in a study published Tuesday in *The Astrophysical Journal Letters*, the discovery could have important implications for researching the interior of other rocky exoplanets. Located 140 light-years away from Earth, the planet, named BD+05 4868 Ab, has approximately the same mass as Mercury—but its orbit around its host star is around 20 times closer than Mercury’s path around our sun. This proximity means the planet is likely roasting at nearly 3,000 degrees Fahrenheit. As such, its surface is constantly boiling away and cooling into a long, trailing tail—which, at more than 5.5 million miles long, wraps around about half the planet’s orbit. The ill-fated world is rapidly disintegrating, losing approximately one Mount Everest’s worth of material with each 30.5-hour trip around its star, per a statement from MIT. “This is a very tiny object with very weak gravity, so it easily loses a lot of mass, which then further weakens its gravity, so it loses even more mass,” study co-author Avi Shporer, of the MIT Kavli Institute for Astrophysics and Space Research, says in the statement. “It’s a runaway process, and it’s only getting worse and worse for the planet.” The researchers estimate the planet will disintegrate entirely within one to two million years. Astronomers stumbled upon the doomed planet while using NASA’s Transiting Exoplanet Survey Satellite (TESS) to search for star transits: regular dips in light that could signal the presence of an orbiting exoplanet passing in front of its stellar host. During their search, they noted an irregular transit that took longer for the star’s brightness to \n\nSOURCE sciencedaily.com (http://www.sciencedaily.com/releases/2025/04/250422131330.htm):\n![ScienceDaily](/ \"ScienceDaily\") --- Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations --- # Astronomers discover a planet that's rapidly disintegrating, producing a comet-like tail ## The small and rocky lava world sheds an amount of material equivalent to the mass of Mount Everest every 30.5 hours Date: : April 22, 2025 Source: : Massachusetts Institute of Technology Summary: : A planet 140 light-years from Earth is rapidly coming apart due to its close proximity to its star. The roasting planet is effectively evaporating away: It sheds an enormous amount of surface minerals as it whizzes around its star. Share: : Facebook Twitter Pinterest LinkedIN Email FULL STORY --- MIT astronomers have discovered a planet some 140 light-years from Earth that is rapidly crumbling to pieces. The disintegrating world is about the mass of Mercury, although it circles about 20 times closer to its star than Mercury does to the sun, completing an orbit every 30.5 hours. At such close proximity to its star, the planet is likely covered in magma that is boiling off into space. As the roasting planet whizzes around its star, it is shedding an enormous amount of surface minerals and effectively evaporating away. The astronomers spotted the planet using NASA's Transiting Exoplanet Survey Satellite (TESS), an MIT-led mission that monitors the nearest stars for transits, or periodic dips in starlight that could be signs of orbiting exoplanets. The signal that tipped the astronomers off was a peculiar transit, with a dip that fluctuated in depth every orbit. The scientists confirmed that the signal is of a tightly orbiting rocky planet that is trailing a long, comet-like tail of debris. \"The extent of the tail is gargantuan, stretching up to 9 million kilometers long, or roughly half of the planet's entire orbit,\" says Marc Hon, a postdoc in MIT's Kavli Institute for Astrophysics and Space Research. It appears that the planet is disintegrating at a dramatic rate, shedding an amount of material equivalent to one Mount Everest each time it\n\nSOURCE arxiv.org (https://arxiv.org/html/2501.05431):\n##### Report GitHub Issue Content selection saved. Describe the issue below: # A Disintegrating Rocky Planet with Prominent Comet-like Tails Around a Bright StarFacilities: TESS, LCOGTAstroImageJ (Collins et al. 2017), TAPIR (Jensen 2013), Dynesty (Speagle 2020) ###### Abstract We report the discovery of BD+05 4868 Ab, a transiting exoplanet orbiting a bright (V=10.16V=10.16) K-dwarf (TIC 466376085) with a period of 1.27 days. Observations from NASA’s Transiting Exoplanet Survey Satellite (TESS) reveal variable transit depths and asymmetric transit profiles that are characteristic of comet-like tails formed by dusty effluents emanating from a disintegrating planet. Unique to BD+05 4868 Ab is the presence of prominent dust tails in both the trailing and leading directions that contribute to the extinction of starlight from the host star. By fitting the observed transit profile and analytically modeling the drift of dust grains within both dust tails, we infer large grain sizes (∼1−10​μ\\sim 1-10\\,\\mum) and a mass loss rate of 10​M⊕10\\,M\\_{\\rm\\oplus} Gyr-1, suggestive of a lunar-mass object with a disintegration timescale of only several Myr. The host star is probably older than the Sun and is accompanied by an M-dwarf companion at a projected physical separation of 130 AU. The brightness of the host star, combined with the planet’s relatively deep transits (0.8−2.0%0.8-2.0\\%), presents BD+05 4868 Ab as a prime target for compositional studies of rocky exoplanets and investigations into the nature of catastrophically evaporating planets. ## I Introduction Small, rocky planets orbiting their host stars too closely can vaporize. Subject to tidal locking and extreme stellar irradiation, the day-side surfaces of such planets are hot enough to melt and develop thin atmospheres of evaporated rocky material (e.g., Léger et al. 2011; Kite et al. 2016; Zilinskas et al. 2022; Curry et al. 2024). The surface gravity of a hot, close-in planet with a mass comparable to that of Mercury, or smaller, is too weak to retain such an atmosphere. In such cases, the atmospheric vapor tends to escape into space through a thermally driven wind (Rappaport et al. 2012), often referred to as\n\nSOURCE ar5iv.labs.arxiv.org (https://ar5iv.labs.arxiv.org/html/2501.05431):\n# A Disintegrating Rocky Planet with Prominent Comet-like Tails Around a Bright StarFacilities: TESS, LCOGT AstroImageJ \\[16], TAPIR \\[41], Dynesty \\[73] Marc Hon Affiliation: Kavli Institute for Astrophysics and Space Research, Massachusetts Institute of Technology, Cambridge, MA 02139, USA Email: mtyhon@mit.edu Corresponding author: Marc Hon Saul Rappaport Affiliation: Kavli Institute for Astrophysics and Space Research, Massachusetts Institute of Technology, Cambridge, MA 02139, USA Avi Shporer Affiliation: Kavli Institute for Astrophysics and Space Research, Massachusetts Institute of Technology, Cambridge, MA 02139, USA Andrew Vanderburg Affiliation: Kavli Institute for Astrophysics and Space Research, Massachusetts Institute of Technology, Cambridge, MA 02139, USA Karen A. Collins Affiliation: Center for Astrophysics || Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA Cristilyn N. Watkins Affiliation: Center for Astrophysics || Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA Richard P. Schwarz Affiliation: Center for Astrophysics || Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA Khalid Barkaoui Affiliation: Astrobiology Research Unit, Université de Liège, 19C Allée du 6 Août, 4000 Liège, Belgium Affiliation: Department of Earth, Atmospheric, and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA 02139, USA Affiliation: Instituto de Astrofísica de Canarias (IAC), Calle Vía Láctea s/n, 38200, La Laguna, Tenerife, Spain Samuel W. Yee Affiliation: Center for Astrophysics || Harvard & Smithsonian, 60 Garden Street, Cambridge, MA 02138, USA Affiliation: Department of Astrophysical Sciences, Princeton University, 4 Ivy Lane, Princeton, NJ 08540, USA Joshua N. Winn Affiliation: Department of Astrophysical Sciences, Princeton University, 4 Ivy Lane, Princeton, NJ 08540, USA Alex S. Polanski Alternate Affiliation: Percival Lowell Fellow Affiliation: Lowell Observatory, 1400 W Mars Hill Road, Flagstaff, AZ, 86001, USA Affiliation: Department of Physics and Astronomy, University of Kansas, Lawrence, KS, USA Emily A. Gilbert Affiliation: Jet Propulsion Laboratory, California Institute of Techno",
+  "extra_sources": [
+   "https://phys.org/news/2025-01-tess-jwst-unveil-disintegrating-planetary.html",
+   "https://www.smithsonianmag.com/smart-news/astronomers-discover-a-doomed-exoplanet-thats-crumbling-away-and-leaving-behind-a-comet-like-tail-180986498",
+   "http://www.sciencedaily.com/releases/2025/04/250422131330.htm",
+   "https://arxiv.org/html/2501.05431",
+   "https://ar5iv.labs.arxiv.org/html/2501.05431"
+  ]
+ },
+ "_writer": "gemini"
+}

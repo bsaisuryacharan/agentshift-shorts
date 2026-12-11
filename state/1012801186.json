@@ -1,5 +1,5 @@
 {
- "current": "deep-sea-submersible-anatomy-a1",
+ "current": "truth-about-disappearing-planets-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1744,6 +1744,25 @@
     "safe_zone": 10
    },
    "run_id": "48508051091"
+  },
+  "truth-about-disappearing-planets-a3": {
+   "title": "The truth about disappearing planets: they really can vanish",
+   "base": "truth-about-disappearing-planets-a3",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 7,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 6,
+    "polish": 7,
+    "hierarchy": 7,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "48712169428"
   }
  }
 }
