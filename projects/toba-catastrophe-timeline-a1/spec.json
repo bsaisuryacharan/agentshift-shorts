@@ -1,0 +1,198 @@
+{
+ "id": "toba-catastrophe-timeline-a1",
+ "title": "How Toba Catastrophe Theory Happened",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "TIMELINE",
+ "format": "timeline",
+ "theme": "earth",
+ "look": "paper-cut",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b1": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b2": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b3": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b4": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "b5": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "outro": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "wiki": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "ref1": "https://www.sciencedaily.com/terms/toba_catastrophe_theory.htm",
+  "ref2": "https://pubs.usgs.gov/bul/1855/report.pdf",
+  "ref3": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3503200",
+  "ref4": "https://www.history.com/articles/toba-supervolcano-human-survival",
+  "ref5": "https://www.science.org/doi/10.1126/sciadv.aea2075"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 wide view of a large volcanic caldera lake in Sumatra Indonesia, overcast sky, dark water, steep forested slopes, no people, documentary look with natural light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "photo": "Lake Toba Sumatra aerial",
+   "say": "How did the biggest volcanic explosion unfold 74,000 years ago?",
+   "hud": [
+    {
+     "t": "bubble",
+     "at": "How",
+     "text": "when?"
+    },
+    {
+     "t": "title",
+     "at": "74,000",
+     "text": "*74,000* years"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 macro view of layered volcanic ash strata in an outcrop, dark grey and white mineral bands, no people, documentary look with natural light",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "graphic": true,
+   "say": "Five distinct magma bodies activated within a few centuries before the main event.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "at": "Five",
+     "vars": {
+      "text": "magma bodies active"
+     }
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "footage": "volcanic eruption ash cloud",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "photo": "volcanic ash cloud eruption",
+   "say": "The eruption lasted perhaps 9 to 14 days, sending columns 32 km high.",
+   "hud": [
+    {
+     "t": "big",
+     "at": "32",
+     "text": "32 km",
+     "col": "am"
+    }
+   ],
+   "prompt": "documentary photograph of volcanic ash cloud eruption, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of pumice stone and dense rock fragments, rough texture, natural grey tones, no people, documentary look with natural light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "photo": "pumice volcanic rock texture",
+   "say": "Total material released reached 3,800 km3 dense-rock equivalent.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "at": "3,800",
+     "vars": {
+      "end": 3800,
+      "suffix": "km3"
+     }
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "graphic": true,
+   "say": "Its ashfall blanketed an area covering over 38,000,000 km2.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "at": "38,000,000",
+     "vars": {
+      "prefix": "area:",
+      "options": "38,000,000 km2"
+     }
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 wide view of a massive volcanic crater rim filled with deep blue water, steep rock walls, no people, documentary look with natural light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "photo": "Lake Toba caldera resurgent dome",
+   "say": "Subsequent collapse formed the caldera that filled to create Lake Toba.",
+   "hud": [
+    {
+     "t": "label",
+     "at": "Lake",
+     "text": "caldera collapse"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s5.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "photo": "Lake Toba caldera resurgent dome",
+   "say": "An explosive event of planetary scale. Follow for more.",
+   "hud": [
+    {
+     "t": "toast",
+     "at": "Follow",
+     "title": "AGENT SHIFT",
+     "sub": "for more like this"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "earth_hazard",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Satellite Briefing",
+   "Risograph Print",
+   "Chinese Ink Wash"
+  ]
+ },
+ "_facts": {
+  "title": "Youngest Toba eruption",
+  "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption",
+  "text": "The Toba eruption (also called the Toba supereruption and the Youngest Toba eruption) was a large volcanic eruption that occurred around 74,000 years ago during the Late Pleistocene, at the site of present-day Lake Toba in Sumatra, Indonesia. It was the last in a series of at least four caldera-forming eruptions there, the earlier known caldera having formed about 1.2 million years ago. The eruption had an estimated volcanic explosivity index of 8, making it the largest known explosive volcanic eruption in the Quaternary and one of the largest known explosive eruptions in the Earth's history. == Eruption ==\n\n\n=== Chronology ===\nThe pattern of ash deposits suggests that the eruption occurred during the northern summer because only the summer monsoon could have deposited Toba ashfall in the South China Sea. The eruption lasted perhaps 9 to 14 days. The most recent two high-precision argon–argon datings place the eruption at 73,880 ± 320 and 73,700 ± 300 years ago. Five distinct magma bodies were activated within a few centuries before the eruption. The eruption commenced with small and limited air-fall and was directly followed by the main phase of ignimbrite flows. The ignimbrite phase is characterized by low eruption fountain, but co-ignimbrite column developed on top of pyroclastic flows reached a height of 32 km (20 mi). Petrological constraints on sulfur emission yielded a wide range from 1×1013 to 1×1015 g, depending on the existence of separate sulfur gas in the magma chamber. The lower end of the estimate is related to the low solubility of sulfur in the magma. Ice core records estimate the sulfur emission on the order of 1×1014 g. === Effects ===\nBill Rose and Craig Chesner of Michigan Technological University estimate that the total amount of material released in the eruption was at least 2,800 km3 (670 cu mi)—about 2,000 km3 (480 cu mi) of ignimbrite that flowed over the ground, and approximately 800 km3 (190 cu mi) that fell as ash mostly to the west. However, as more outcrops become available, the most recent estimate of eruptive volume is 3,800 km3 (910 cu mi) dense-rock equivalent, of which 1,800 km3 (430 cu mi) was deposited as ash fall and 2,000 km3 (480 cu mi) as ignimbrite, making the eruption the largest during the Quaternary period. Previous volume estimates have ranged from 2,000 km3 (480 cu mi) to 6,000 km3 (1,400 cu mi). Inside the caldera, the maximum thickness of pyroclastic flows is over 600 m (2,000 ft). The outflow sheet originally covered an area of 20,000–30,000 km2 (7,700–11,600 sq mi) with thickness nearly 100 m (330 ft), likely reaching into the Indian Ocean and the Strait of Malacca. The air-fall blanketed the Indian subcontinent in a layer of 5 cm (2.0 in) ash, the Arabian Sea in 1 mm (0.039 in), the South China Sea in 3.5 cm (1.4 in), and Central Indian Ocean Basin in 10 cm (3.9 in). Its horizon of ashfall covered an area of more than 38,000,000 km2 (15,000,000 sq mi) in 1 cm (0.39 in) or more thickness (~7.5% of the Earth's surface). Microscopic glass shards from this eruption have been discovered on the south coast of South Africa, in northwest Ethiopia, in Lake Malawi, and in Lake Chala. In South China, tephra is found in Maar Lake. The subsequent collapse formed a caldera that filled with water, creating Lake Toba. The island in the center of the lake is formed by a resurgent dome. === Climatic effects ===\n\n\n==== Climate at the time of the eruption ====\nGreenland stadial 20 (GS20) is a millennium-long cold event in the north Atlantic Ocean that started around the time of the Toba eruption. The initiation of GS20 is dated to 74.0–74.2 kyr, and the event lasted about 1,500 years. It is the stadial part of Dansgaard–Oeschger event 20 (DO20), commonly explained by an abrupt reduction in the strength of the Atlantic meridional overturning circulation (AMOC). A weaker AMOC caused warming in the Southern Ocean and Antarctica, and this asynchrony is known as bipolar seesaw. The start of the GS20 cooling event corresponds to the start of the Antarctic Isotope Maxima 19 warming event. GS20 was associated with iceberg discharges into the north Atlantic, thus it was also named Heinrich stadial 7a. Heinrich events tend to be longer, colder and with weaker AMOC in the Atlantic Ocean than other DO stadials. From 74 to 58 kyr, Earth transitioned from interglacial marine isotope stage (MIS) 5 to glacial MIS 4, experiencing cooling and glacial expansion. This transition is a part of the Pleistocene interglacial-glacial cycle driven by variations in the Earth's orbit. Ocean temperatures cooled by 0.9 °C (1.6 °F), and sea level fell 60 m (200 ft). Northern Hemisphere ice sheets embarked on significant expansion and surpassed the extent of the Last Glacial Maximum in eastern Europe, Northeast Asia and the North American Cordillera. Southern Hemisphere glaciation grew to its maximum extent during MIS 4. Australasia, Africa and Europe were characterized by increasingly cold and arid environments. ==== Possible climate records ====\nWhile the Toba eruption occurred in the backdrop of the rapid climate transitions of GS20 and MIS 4, triggered by changes in ocean currents and insolation, whether the eruption played any role in accelerating these events is debated. South China Sea marine records of climate, sampled at every centennial interval, show 1 °C (1.8 °F) cooling above the Toba ash layer for a thousand years, but the authors concede that it may just be GS20. Arabian Sea marine records confirm that Toba ash occurred after the onset of GS20 but also that GS20 is not colder than GS21 in the records, from which authors conclude that the eruption did not intensify GS20 cooling. Dense sampling of environmental records at every 6–9-year interval in Lake Malawi show no cooling-induced change in lake ecology and in grassy woodlands after the deposition of Toba ash, but cooling-forced aridity killed high-elevation afromontane forests.\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/terms/toba_catastrophe_theory.htm):\n# Toba catastrophe theory According to the Toba catastrophe theory, modern human evolution was affected by a recent, large volcanic event. Within the last three to five million years, after human and other ape lineages diverged from the hominid stem-line, the human line produced a variety of human species. According to the Toba catastrophe theory, a massive volcanic eruption changed the course of human history by severely reducing the human population. This may have occurred when around 70–75,000 years ago the Toba caldera in Indonesia underwent a category 8 or \"mega-colossal\" eruption on the Volcanic Explosivity Index. This may have reduced the average global temperature by 3 to 3.5 degrees Celsius for several years and may possibly have triggered an ice age. This massive environmental change is believed to have created population bottlenecks in the various species that existed at the time; this in turn accelerated differentiation of the isolated human populations, eventually leading to the extinction of all the other human species except for the branch that became modern humans.\n\nSOURCE pubs.usgs.gov (https://pubs.usgs.gov/bul/1855/report.pdf):\nHistorical Unrest at Large Calderas of the World Volume 1 U.S. GEOLOGICAL SURVEY BULLETIN 1855 COVER Long Valley Caldera and Mono-lnyo chain of domes and craters, viewed from the southeast. Unrest since 1979, including earthquakes along and near the caldera's southern boundary and uplift of the caldera floor and resurgent dome, heightened concern about a possible strong earth- quake or volcanic eruption and stimulated this review of unrest at calderas around the world. (From Tau Rho Alpha, Roy A. Bailey, Kenneth R. Lajoie, and Malcolm M. Clark, 1983, Physio- graphic diagrams of Long Valley, Mono and Inyo Counties, California: U.S. Geological Survey Miscellaneous Field Investigations Map MF-1659, sheet 1 of 2.) Historical Unrest at Large Calderas of the World Ruins of the Roman marketplace Ser- apeo near the center of the Phlegraean Fields Caldera, Italy, where marine borings record two millenia of ground subsidence and uplift. Photograph taken in October 1983, during the peak of the most recent episode of caldera unrest. \"In the year 1749, the upper portions of three marble columns that had been nearly concealed by underwood, were discovered, in the neighbourhood of the town of Pozzuoli. In the following year excavations were made, and ultimately it was found that they formed part of a large temple [now known to be a marketplace] which was supposed to have been dedicated to the god Serapis***. \"The most remarkable circumstance which first attracts the attention of the observer is the state of the remaining three large columns. Throughout a part of their height, commencing at nearly 11 feet above the floor of the temple, and continuing about 8 feet, they are perforated in all directions by a species of boring marine animal, the Modiola lithophaga of Lamarck which still exists in the adjacent parts of the Mediterranean***. \"It appears***that the joint action of certain existing and admitted causes must necessarily produce on the earth's surface a continual but usually slow change in the relative levels of the land and the water. Large tracts of its surface must be slowly susiding through ages, whilst other portions must be rising irregularly at various rates: some\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC3503200):\n# Astronomically calibrated 40Ar/39Ar age for the Toba supereruption and global synchronization of late Quaternary records Michael Storey, Richard G. Roberts, Mokhtar Saidin Proceedings of the National Academy of Sciences of the United States of America · 2012-10-29 · 109(46):18684-18688 · DOI: 10.1073/pnas.1208178109 · PMID: 23112159 · PMCID: PMC3503200 ## Abstract The Toba supereruption in Sumatra, ∼74 thousand years (ka) ago, was the largest terrestrial volcanic event of the Quaternary. Ash and sulfate aerosols were deposited in both hemispheres, forming a time-marker horizon that can be used to synchronize late Quaternary records globally. A precise numerical age for this event has proved elusive, with dating uncertainties larger than the millennial-scale climate cycles that characterized this period. We report an astronomically calibrated 40Ar/39Ar age of 73.88 ± 0.32 ka (1σ, full external errors) for sanidine crystals extracted from Toba deposits in the Lenggong Valley, Malaysia, 350 km from the eruption source and 6 km from an archaeological site with stone artifacts buried by ash. If these artifacts were made by Homo sapiens, as has been suggested, then our age indicates that modern humans had reached Southeast Asia by ∼74 ka ago. Our 40Ar/39Ar age is an order-of-magnitude more precise than previous estimates, resolving the timing of the eruption to the middle of the cold interval between Dansgaard–Oeschger events 20 and 19, when a peak in sulfate concentration occurred as registered by Greenland ice cores. This peak is followed by a ∼10 °C drop in the Greenland surface temperature over ∼150 y, revealing the possible climatic impact of the eruption. Our 40Ar/39Ar age also provides a high-precision calibration point for other ice, marine, and terrestrial archives containing Toba sulfates and ash, facilitating their global synchronization at unprecedented resolution for a critical period in Earth and human history beyond the range of 14C dating. ## Keywords geochronology, ice core timescale, paleoclimate, volcanic ash, human dispersal\n\nSOURCE history.com (https://www.history.com/articles/toba-supervolcano-human-survival):\nBy: Becky Little # How Humans Survived the Most Extreme Volcanic Eruption in Ancient History About 74,000 years ago, the Toba supervolcano blew its top in what's considered the largest natural disaster in the past 2.5 million years. Humans managed to adapt—and survive. Becky Little Roughly 74,000 years ago, the Toba supervolcano erupted on the island of Sumatra in modern-day Indonesia, releasing an enormous amount of ash into the atmosphere. This ash settled in different parts of the world—including southern and eastern Africa, where communities of *Homo sapiens* lived. These humans were far enough away from the supervolcano to survive its destructive eruption, but not to escape its effects on global climate. The Toba supervolcano led to more arid weather and possibly cooler temperatures in parts of Africa. In the late 1990s, one scholar proposed that the supervolcano’s effects may have caused a “volcanic winter” that pushed humans to the brink of extinction. More recent research suggests the climate changes caused by the supervolcano were much milder than a “volcanic winter,” and that humans adapted their behavior so successfully to these changes that they didn’t come close to extinction. They not only survived the supervolcano’s effects, but may have actually thrived during them. ## The Science of Volcanoes Find out where lava comes from and what happens when a volcano erupts underwater. ## What Is a Supervolcano? A supervolcano is any volcano that has had a “supereruption” of more than 1,000 cubic kilometers of rock, ash and other debris, according to the U.S. Geological Survey. Sites of prehistoric supervolcano eruptions include Yellowstone in the United States, La Pacana in Chile and Taupō in New Zealand. The Toba supereruption 74,000 years ago is known as the “Youngest Toba” because it is the most recent volcanic eruption at that location. Today, the site of the Youngest Toba is a body of water known as Lake Toba that formed in the volcano’s caldera. There is currently no evidence that any humans or human ancestors had migrated as far as Sumatra in Indonesia when the Youngest Toba blew its top. (And if any had been near the eruption, they likely would’ve d\n\nSOURCE science.org (https://www.science.org/doi/10.1126/sciadv.aea2075):\n# Submillennial timescales of eruptible rhyolite magma: Converging evidence from Aira Caldera, Japan ## Abstract ## INTRODUCTION , *1* ). Instead, many recent studies have suggested a model in which caldera-forming magma is stored in a complex system throughout the crust ( *2* – *3* ) and is predominantly stored as crystal-rich mush bodies ( *6* – *6* ) that can be remobilized into melt-dominated, eruptible bodies over timescales of decades to centuries ( *8* – *9* ). This “cold storage” model ( *13* ) elegantly explains an apparent discrepancy between chronometers: The long timescales from *14* 238U- 206Pb dating of accessory minerals \\[5 to 700 thousand years (kyr)] and 238U- 230Th disequilibria of major phases (1 to 300 kyr) represent the total residence time, at any temperature, because the magma first began crystallizing, whereas the much shorter mineral diffusion timescales (10 to 1000 years) represent the total time that the magmatic systems exist at elevated temperatures capable of producing large volumes of eruptible magma (i.e., above the rheological lock-up temperature). This implies that a given magma system resides in a noneruptible crystal-rich state for more than 90 to 99.9% of the total time ( ), consistent with low melt fractions observed with geophysical imaging for systems worldwide ( *14* – *15* ). *17* *et al.*( ), and therefore, a quartz diffusion timescale of 1 kyr found by numerous studies on caldera systems worldwide would actually be 1.2 or 3.9 million years (Myr) ( *18* , *19* ), respectively. A third study using U-series dating of zircon inclusions within quartz gives an intermediate diffusion coefficient that would give timescales of 0.4 Myr ( *20* ). Because these timescales, which give time at elevated temperatures, are similar to or longer than the total magma crystallization times (at any temperature) determined by absolute U-Pb dating of accessory phases ( *21* ), it would imply that melt-dominated eruptible magmas are perpetually held in “warm storage” for hundreds of thousands to millions of years before eruption. As a result, our understanding of the timescales that lead to CFEs has been cast into a state of uncertainty: Melt",
+  "extra_sources": [
+   "https://www.sciencedaily.com/terms/toba_catastrophe_theory.htm",
+   "https://pubs.usgs.gov/bul/1855/report.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3503200",
+   "https://www.history.com/articles/toba-supervolcano-human-survival",
+   "https://www.science.org/doi/10.1126/sciadv.aea2075"
+  ]
+ },
+ "_writer": "gemini"
+}
