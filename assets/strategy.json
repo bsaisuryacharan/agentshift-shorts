@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:35+00:00",
+ "updated": "2026-12-11T19:52+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -11,7 +11,7 @@
   "channel_views": 15324,
   "gained": 9543,
   "pct": 0.95,
-  "pace_per_day": 11,
+  "pace_per_day": 8,
   "needed_per_day": 990457,
   "projected": 9543,
   "on_track": false,
@@ -74,7 +74,7 @@
   "other": {
    "n": 25,
    "mean_log_views": 1.86,
-   "boost": -0.43
+   "boost": -0.44
   },
   "scale": {
    "n": 4,
