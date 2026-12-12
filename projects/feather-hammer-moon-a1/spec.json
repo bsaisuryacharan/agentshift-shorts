@@ -1,0 +1,221 @@
+{
+ "id": "feather-hammer-moon-a1",
+ "title": "Why a feather and a hammer fall at the same speed on the Moon",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "b1": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "b2": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "b3": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "b4": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "b5": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "outro": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "wiki": "https://en.wikipedia.org/wiki/Drag_%28physics%29",
+  "ref1": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+  "ref2": "https://images.newscientist.com/wp-content/uploads/2022/01/19125508/newscientist_a1-poster_reality.pdf",
+  "ref3": "https://arxiv.org/pdf/2209.13781",
+  "ref4": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4407-etuv1.pdf",
+  "ref5": "https://ntrs.nasa.gov/api/citations/19980236048/downloads/19980236048.pdf"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Apollo 15 lunar surface",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Why do a heavy hammer and a feather hit the ground together on the Moon?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "Why"
+    }
+   ],
+   "sfx": [
+    [
+     "Why",
+     "whoosh",
+     0.3
+    ]
+   ],
+   "prompt": "documentary photograph of Apollo 15 lunar surface, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "Apollo 15 hammer and feather",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "During Apollo 15, Commander David Scott dropped a 1.32 kg hammer alongside a 0.03 kg feather.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1.32,
+      "prefix": "",
+      "suffix": "kg"
+     },
+     "at": "1.32",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "1.32",
+     "ding",
+     0.2
+    ]
+   ],
+   "prompt": "documentary photograph of Apollo 15 hammer and feather, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Both objects fell from a height of 1.6 m in the exact same time.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "height of 1.6 m"
+     },
+     "at": "1.6",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "Lunar module descent stage",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "On Earth, air resistance creates a drag force that slows the light feather down.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "air resistance",
+     "at": "resistance"
+    }
+   ],
+   "prompt": "documentary photograph of Lunar module descent stage, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The lunar surface has no atmosphere, creating a complete vacuum.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "VACUUM",
+      "label": "atmosphere"
+     },
+     "at": "vacuum",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Without gas particles to push back, gravity accelerates every mass equally.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "gravity",
+      "options": "mass,gravity"
+     },
+     "at": "gravity",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "Apollo 15 lunar rover",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Galileo predicted this exact result centuries ago. Follow for more physics.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "SOLVED",
+     "col": "am",
+     "at": "centuries"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "documentary photograph of Apollo 15 lunar rover, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "general",
+  "why": "topic fit",
+  "lemo_style": [
+   "Data Storytelling",
+   "Swiss Motion Graphics"
+  ]
+ },
+ "_facts": {
+  "title": "Drag (physics)",
+  "url": "https://en.wikipedia.org/wiki/Drag_%28physics%29",
+  "text": "In fluid dynamics, drag, sometimes referred to as fluid resistance, and also known as viscous force, is a force acting opposite to the direction of motion of any object moving with respect to a surrounding fluid. This can exist between two fluid layers, or between a fluid and a solid surface. Drag forces tend to decrease fluid velocity relative to the solid object in the fluid's path. Unlike other resistive forces, drag force depends on velocity. Drag force is proportional to the relative velocity for low-speed flow and is proportional to the velocity squared for high-speed flow. This distinction between low and high-speed flow is measured by the Reynolds number. == Examples ==\nExamples of drag include:\n\nNet aerodynamic or hydrodynamic force: Drag acting opposite to the direction of movement of a solid object such as cars, aircraft, and boat hulls. Viscous drag of fluid in a pipe: Drag force on the immobile pipe restricts the velocity of the fluid through the pipe. In the physics of sports, drag force is necessary to explain the motion of balls, javelins, arrows, and frisbees and the performance of runners and swimmers. For a top sprinter, overcoming drag can require 5% of their energy output. == Types ==\nThere are many distinct types of drag caused by different physical interactions between the object and fluid. Two types of drag are relevant for all objects:\n\nForm drag, which is caused by the pressure exerted on the object as the fluid flow goes around the object. Form drag is determined by the cross-sectional shape and area of the body. Skin friction drag (or viscous drag), which is caused by friction between the fluid and the surface of the object. The surface may be the outside of an object, such as a boat hull, or the inside of an object, such as the bore of a pipe. There are two types of which are primarily relevant for aircraft: \n\nLift-induced drag appears with wings or a lifting body in aviation and with semi-planing or planing hulls for watercraft\nWave drag (aerodynamics) is caused by the presence of shockwaves and first appears at subsonic aircraft speeds when local flow velocities become supersonic. The wave drag of the supersonic Concorde prototype aircraft was reduced at Mach 2 by 1.8% by applying the area rule which extended the rear fuselage 3.73 m (12.2 ft) on the production aircraft. Wave resistance affects watercraft:\n\nWave resistance (ship hydrodynamics) occurs when a solid object is moving along a fluid boundary and making surface waves. Last, in aerodynamics the term \"parasitic drag\" is often used. Parasitic drag is the sum of form drag and skin friction drag and is entirely negative to an aircraft, in contrast with lift-induced drag which is a consequence of generating lift. === Comparison of form drag and skin friction ===\n\nThe effect of streamlining on the relative proportions of skin friction and form drag is shown in the table at right for an airfoil, which is a streamlined body, and a cylinder, which is a bluff body. Also shown is a flat plate in two different orientations, illustrating the effect of orientation on the relative proportions of skin friction and form drag, and showing the pressure difference between front and back. A body is known as bluff or blunt when the source of drag is dominated by pressure forces, and streamlined if the drag is dominated by viscous forces. For example, road vehicles are bluff bodies. For aircraft, pressure and friction drag are included in the definition of parasitic drag. Parasite drag is often expressed in terms of a hypothetical. === Lift-induced drag ===\n\nLift-induced drag (also called induced drag) is drag which occurs as the result of the creation of lift on a three-dimensional lifting body, such as the wing or propeller of an airplane. Induced drag consists primarily of two components: drag due to the creation of trailing vortices (vortex drag); and the presence of additional viscous drag (lift-induced viscous drag) that is not present when lift is zero. The trailing vortices in the flow-field, present in the wake of a lifting body, derive from the turbulent mixing of air from above and below the body which flows in slightly different directions as a consequence of creation of lift. With other parameters remaining the same, as the lift generated by a body increases, so does the lift-induced drag. This means that as the wing's angle of attack increases (up to a maximum called the stalling angle), the lift coefficient also increases, and so too does the lift-induced drag. At the onset of stall, lift is abruptly decreased, as is lift-induced drag, but viscous pressure drag, a component of parasite drag, increases due to the formation of turbulent unattached flow in the wake behind the body. === Parasitic drag ===\n\nParasitic drag, or profile drag, is the sum of viscous pressure drag (form drag) and drag due to surface roughness (skin friction drag). Additionally, the presence of multiple bodies in relative proximity may incur so called interference drag, which is sometimes described as a component of parasitic drag. In aeronautics the parasitic drag and lift-induced drag are often given separately. For an aircraft at low speed, induced drag tends to be relatively greater than parasitic drag because a high angle of attack is required to maintain lift, increasing induced drag. As speed increases, the angle of attack is reduced and the induced drag decreases. Parasitic drag, however, increases because the fluid is flowing more quickly around protruding objects increasing friction or drag. At even higher speeds (transonic), wave drag enters the picture. Each of these forms of drag changes in proportion to the others based on speed.\n\nSOURCE science.nasa.gov (https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2):\n# The Apollo 15 Hammer-Feather Drop | Credit | NASA | |---|---| | Language | | At the end of the last Apollo 15 moon walk, Commander David Scott (pictured above) performed a live demonstration for the television cameras. He held out a geologic hammer and a feather and dropped them at the same time. Because they were essentially in a vacuum, there was no air resistance and the feather fell at the same rate as the hammer, as Galileo had concluded hundreds of years before - all objects released together fall at the same rate regardless of mass. Mission Controller Joe Allen described the demonstration in the \"Apollo 15 Preliminary Science Report\": \"During the final minutes of the third extravehicular activity, a short demonstration experiment was conducted. A heavy object (a 1.32-kg aluminum geological hammer) and a light object (a 0.03-kg falcon feather) were released simultaneously from approximately the same height (approximately 1.6 m) and were allowed to fall to the surface. Within the accuracy of the simultaneous release, the objects were observed to undergo the same acceleration and strike the lunar surface simultaneously, which was a result predicted by well-established theory, but a result nonetheless reassuring considering both the number of viewers that witnessed the experiment and the fact that the homeward journey was based critically on the validity of the particular theory being tested.\" - *Joe Allen, NASA SP-289, Apollo 15 Preliminary Science Report, Summary of Scientific Results, p. 2-11*\n\nSOURCE images.newscientist.com (https://images.newscientist.com/wp-content/uploads/2022/01/19125508/newscientist_a1-poster_reality.pdf):\nAs Einstein once wrote, “The most incomprehensible thing about the universe is that it is comprehensible”. Thanks not least to him, our understanding has progressed in leaps and bounds over the past century or so. A few basic principles underlie two grand theories of nature, general relativity and quantum mechanics. But where these theories meet they are incompatible, and the models that build on them create other, currently indecipherable problems. Some new solutions will be needed if we are to complete our picture of the structure of reality THE SPEED OF LIGHT IS A CONSTANT Nothing can exceed this cosmic speed limit Back in the 1860s, James Clerk Maxwell was melding electricity and magnetism into one unified theory. But however he sliced the equations, they only made sense if light travelled through space at the same constant speed, regardless of the speed of its source. This is odd. If someone fires a bullet from a moving car, to a bystander the bullet travels at the sum of its speed and the car’s speed. Yet when 20 years later US physicists Albert Michelson and Edward Morley were looking for the luminiferous ether, a medium supposed to carry light, they reached the same conclusion: however you look at it, the speed of light is a constant. Not only that, it is the ultimate cosmic speed limit. No influence – not matter, not information, not gravity or any other force – may travel faster than it. Reports of cosmic speed breakers, such as faster-than-light neutrinos announced in 2011, have always turned out to be wrong. Einstein raised the constant speed of light to a principle of nature, and began to rebuild physics around it – the starting point of his twin theories of relativity. THE EQUIVALENCE PRINCIPLE Gravity and acceleration always look the same In the 16th century, Galileo noticed that falling objects accelerated at the same rate regardless of their mass. A feather and a hammer dropped from the Leaning Tower of Pisa will hit the ground at the same time, once you discount air resistance. During the Apollo 15 lunar landing, astronaut David Scott confirmed that principle on the airless moon. Newton showed that this could only be true if an odd coincidence \n\nSOURCE arxiv.org (https://arxiv.org/pdf/2209.13781):\n# Einstein's Happiest Moment: The Equivalence Principle ## Paul Worden Stanford University pworden@stanford.edu and ## James Overduin Towson University and Johns Hopkins University joverduin@towson.edu Einstein’s happiest thought was his leap from the observation that a falling person feels no gravity to the realization that gravity might be *equivalent* to acceleration. It affects all bodies in the same way because it is a property of spacetime — its curvature — not a force propagating through spacetime (like electromagnetic or nuclear forces). When expressed in a way that is manifestly independent of the choice of coordinates, this idea became General Relativity. But the ground for what is now known as the “equivalence principle” was laid long before Einstein, affording a fascinating example of the growth of a scientific idea through the continuous interplay between theory and experiment. That story continues through the present era, with improved techniques and measurements, and in the new environment of space. Theoretically, equivalence is now understood to rank with Lorentz invariance as one of nature’s most fundamental principles. Violations of equivalence are generically predicted by attempts to unify gravity with “non- geometrical” fundamental interactions, but there is no consensus on the form that these violations will take. Experimental tests of equivalence thus face the challenge of maximizing both sensitivity and diversity of test materials. ## <u>The Equivalence Principle</u> In physics a *Principle* is something we believe but do not yet understand. Some Principles, for example the Cosmological Principle, originate primarily in philosophy, but the Equivalence Principle (EP) began with an experimental fact. That two conceptually independent quantities — inertial mass (the “𝑚” in 𝐹 = 𝑚𝑎) and gravitational mass (the “𝑚” in 𝐹 = 𝐺𝑀𝑚⁄𝑟<sup>2</sup>) — should be identical is arguably one of the strangest facts in physics. No such identity holds for any of the other fundamental forces. But this experimental fact, elevated to a postulate, permits gravity to be interpreted as geometry. If it were in any degree not true, different geometries would be needed f\n\nSOURCE nasa.gov (https://www.nasa.gov/wp-content/uploads/2023/04/sp-4407-etuv1.pdf):\nNASA SP-4407 EXPLORING THE UNKNOWN Selected Documents i n the History o f the U . S . C i v i l Space Program Volume I: Organizing for Exploratian John M. Logsdon, Editor with Linda J. Lear, Jannelle Warren-Findley, Ray A. Williamson, and Dwayne A. Day The NMA History Series National Aeronautics and Space Administration NASA History Office Washington, D.C. 1995 Library of Congress Cataloguingin-Publication Data Exploring the Unknown: Selected Documents in the History of the US. Civil Space Program /John M. Logsdon, editor with LindaJ. Lear. .. [et al.] p. cm.-(The NASA history series) (NASA S P 4407) Includes bibliographical references and indexes. Contents: v. 1. Organizing for exploration 1. AstronauticsUnited SIate.+-History I. Logsdon, John M., 1937- . 11. Lear, Linda J., 1940- . 111. Series. I V . Series: NASA SP: 4407. TL789.8.U5E87 1995 95-9066 387.8'09734~20 CIP To the Memory o f Eugene M. E m m (1 91 9 -1 985) The First NASA Historian, Without Whose Early Vision This Collection Would Not Have Been Possible vii Contents Acknowledgments ................................................................................................................ xv Introduction ....................................................................................................................... xvii Biographies of Volume I Essay Authors ............................................................................ xxi ... Glossary ............................................................................................................................. xxiii Chapter One Essay: “Prelude to the Space Age,” by Roger D. Launius ................................................... 1 Documents 1-1 and 1-2 Medieval Universe at the Time of Dante; and The Infinite Universe of Thomas Digges ..................................................... 22 1-3 Edward E. Hale, ‘The Brick Moon,” The Atlantic Monthly, October 1869, pp. 451460; November 1869, pp. 603-611; December 1869, pp. 679-688; February 1870, pp. 215-222 ............................ 23 1-4 Percival Lowell, Mars (Boston: Houghton Mifflin Co., 1895), pp. 201-212 ..............................................................\n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/api/citations/19980236048/downloads/19980236048.pdf):\nAbout the Cover: Adapted from \"Fantasy of light, \"acrylic by A _dreas Notrebohm. Courtesy of the NASA Art Program, no. 93.HC,20. Monographs in Aerospace History #10 NASA's Origins and the Dawn of the Space Age by David S.F. Portree NASA History Division Office of Policy and Plans NASA Headquarters Washington, DC 20546 September 1998 NASA'sOrigins and the Dawn of the SpaceAge Foreword When future generations review the histo_\" of the twentieth century,, they will undoubtedly judge humanity's movement into space, with both machines and people, as one of its seminal develop-ments. Even at this juncture, the compelling nature of spaceflight--and the activity that it has engendered on the part of many peoples and governments--makes the U.S. civil space program a significant area of investigation. People from all avenues of experience and levels of education share an interest in the drama of spaceflight. This monograph relates for a general audience the origins of the space age, the creation of the National Aeronautics and Space Administration (NASA), and the first tentative steps toward an operational capability to undertake space exploration. To a veu' real extent, NASA emerged in 1958 out of the \"cold war\" rivalries of the United States and the Soviet Union, which were engaged in a broad battle over the ideologies and allegiances of the nonaligned nations of the world. Space exploration was one major area eontested. The Soviets gained the upper hand in this competition on October 4, 1957, when they launched Sputnik I, the first artificial satellite to orbit Earth, as part of a larger scientific effort associated with the International Geophysical _t_ar. While U.S. officials congratulated the Soviet Union for this accomplishment, clearly many Ameri-cans thought that the Soviet Union had staged a tremendous coup for the communist system at U.S. expense. Because of this perception, Congress passed and President Dwight D. Eisenhower signed the National Aeronautics and Space Act of 1958, establishing the new agency with a broad man-date to explore and use space for the benefit \"of all mankind.\" NASA hegan operations on October 1, 1958, absorbing into it the earlier Nati",
+  "extra_sources": [
+   "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop-2",
+   "https://images.newscientist.com/wp-content/uploads/2022/01/19125508/newscientist_a1-poster_reality.pdf",
+   "https://arxiv.org/pdf/2209.13781",
+   "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4407-etuv1.pdf",
+   "https://ntrs.nasa.gov/api/citations/19980236048/downloads/19980236048.pdf"
+  ]
+ },
+ "_writer": "gemini"
+}

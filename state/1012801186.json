@@ -1,5 +1,5 @@
 {
- "current": "toba-catastrophe-timeline-a1",
+ "current": "feather-hammer-moon-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1782,6 +1782,25 @@
     "safe_zone": 10
    },
    "run_id": "48725573071"
+  },
+  "feather-hammer-moon-a1": {
+   "title": "Why a feather and a hammer fall at the same speed on the Moon",
+   "base": "feather-hammer-moon-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "48915993198"
   }
  }
 }
