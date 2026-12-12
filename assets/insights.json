@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:52:17+00:00",
+ "generated_at": "2026-12-12T18:34:16+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,18 +11,18 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
+  "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS",
   "Animals That Defy The LAWS OF PHYSICS",
   "8 Strangest Animals moments Ever Caught on Camera",
+  "5 animals that were born killers",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-  "Why Does This Animal Carry a Stone Everywhere?",
+  "These Animals Give Birth In The Worst Way",
+  "From a Barrel to a Nuclear Submarine",
   "The Most Unbelievable Animal Encounters Ever Caught on Camera",
-  "How fast does Jupiter spin? 🪐",
-  "5 Animals That Eat Things You Never Expect😱🤯",
-  "Astronomical events in December 2026😲",
   "Cement ki Jagh tharmacol? | Ghotala",
-  "they found rare animals",
-  "Display Ports Explained",
-  "This Impossible Shaolin Trick Is Actually Physics"
+  "How fast does Jupiter spin? 🪐",
+  "This Impossible Shaolin Trick Is Actually Physics",
+  "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -69,68 +69,68 @@
  "stage_averages": {
   "hook": 8.3,
   "story": 8.0,
-  "visuals": 7.1,
+  "visuals": 7.2,
   "polish": 7.0,
   "policy": 9.7
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 39,
+ "trend_signals_on_niche": 38,
  "niche_winners": [
   {
    "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 17494139,
+   "views": 17745541,
    "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
    "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
-   "views": 4148383,
+   "views": 4177967,
    "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
   },
   {
    "title": "Animals That Defy The LAWS OF PHYSICS",
-   "views": 5167241,
+   "views": 6000731,
    "url": "https://www.youtube.com/watch?v=kHtxCVqwxtw"
   },
   {
-   "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 4369288,
-   "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
-  },
-  {
    "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
-   "views": 4097878,
+   "views": 4543209,
    "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
   },
   {
-   "title": "they found rare animals",
-   "views": 2301382,
-   "url": "https://www.youtube.com/watch?v=nO9w0Jk0SrM"
+   "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
+   "views": 4409282,
+   "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
+  },
+  {
+   "title": "5 animals that were born killers #wildlife",
+   "views": 4501336,
+   "url": "https://www.youtube.com/watch?v=Z16yCbi6toE"
   },
   {
    "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-   "views": 2876188,
+   "views": 2890186,
    "url": "https://www.youtube.com/watch?v=kLsDD3MvOWY"
   },
   {
-   "title": "The Most Unbelievable Animal Encounters Ever Caught on Camera",
-   "views": 3340210,
-   "url": "https://www.youtube.com/watch?v=php5_We3Rxo"
+   "title": "This Impossible Shaolin Trick Is Actually Physics!",
+   "views": 1361339,
+   "url": "https://www.youtube.com/watch?v=0SWvzvElZR8"
   }
  ],
  "news": [
+  "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+  "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+  "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
   "Earth may owe its existence to giant magnetic storms on dying stars",
+  "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
   "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-  "AI beats humans at creative writing but has one surprising weakness",
-  "Our obsession with perfect sleep may be what’s keeping us awake",
-  "Astronomers discover the first known “disappearing planet”",
-  "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+  "APOD: 2026 December 12 – Phaethon’s Brood",
   "Historical Wind Tunnel Gallery",
   "Basic Object Motion",
   "Motion of Free Falling Object",
   "Free Fall without Air Resistance",
-  "Falling Object with Air Resistance",
-  "Aircraft Motion – Newton’s first law"
+  "Falling Object with Air Resistance"
  ]
 }
