@@ -1,0 +1,256 @@
+{
+ "id": "toi-2535-b-disappearing-planet-a1",
+ "title": "What If a Planet Vanished From the Sky?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "WHAT IF",
+ "format": "what_if",
+ "theme": "cool",
+ "look": "paper-cut",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/TOI-2535_b",
+  "b1": "https://arxiv.org/abs/2611.13343",
+  "b2": "https://www.space.com/astronomy/exoplanets/a-distant-exoplanet-mysteriously-vanished-from-sight-astronomers-just-discovered-why",
+  "b3": "https://science.nasa.gov/exoplanet-catalog/toi-2535-b",
+  "b4": "https://en.wikipedia.org/wiki/TOI-2535_b",
+  "b5": "https://arxiv.org/abs/2611.13343",
+  "outro": "https://www.space.com/astronomy/exoplanets/a-distant-exoplanet-mysteriously-vanished-from-sight-astronomers-just-discovered-why",
+  "wiki": "https://en.wikipedia.org/wiki/TOI-2535_b",
+  "ref1": "https://arxiv.org/abs/2611.13343",
+  "ref2": "https://www.space.com/astronomy/exoplanets/a-distant-exoplanet-mysteriously-vanished-from-sight-astronomers-just-discovered-why",
+  "ref3": "https://science.nasa.gov/exoplanet-catalog/toi-2535-b",
+  "ref4": "https://sciencedaily.com/releases/2026/05/260527023212.htm"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Transiting Exoplanet Survey Satellite",
+   "prompt": "photorealistic cinematic 9:16 vertical shot of space telescope in orbit, dark starry void, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "What if a planet could literally vanish from the sky?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "what if?",
+     "at": "vanish"
+    },
+    {
+     "t": "title",
+     "text": "VANISHING PLANET",
+     "at": "planet"
+    }
+   ],
+   "sfx": [
+    [
+     "vanish",
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 2019, astronomers found an exoplanet orbiting a star 1,000 light-years away.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "2019",
+      "kicker": "DISCOVERY"
+     },
+     "at": "2019"
+    }
+   ],
+   "sfx": [
+    [
+     "2019",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "footage": "rotating gas giant exoplanet",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "This hot Jupiter completed its orbit every 8.25 days.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 8.25,
+      "suffix": "DAYS"
+     },
+     "at": "8.25"
+    }
+   ],
+   "motion": "lens-flare",
+   "sfx": [
+    [
+     "8.25",
+     "ding",
+     0.3
+    ]
+   ],
+   "prompt": "documentary photograph of rotating gas giant exoplanet, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Then, telescope observations showed the planet arriving up to 6 hours early.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "ORBIT SHIFT",
+      "keyword": "6",
+      "note": "HOURS"
+     },
+     "at": "6"
+    }
+   ],
+   "sfx": [
+    [
+     "6",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "TESS spacecraft instrument deck",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "By 2026, the transit completely stopped happening from Earth perspective.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "TRANSIT STOPPED"
+     },
+     "at": "2026"
+    }
+   ],
+   "sfx": [
+    [
+     "2026",
+     "whoosh",
+     0.3
+    ]
+   ],
+   "prompt": "documentary photograph of TESS spacecraft instrument deck, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "An unseen hidden companion pulled its orbit out of alignment.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "UNSEEN",
+      "options": "COMPANION"
+     },
+     "at": "hidden"
+    }
+   ],
+   "sfx": [
+    [
+     "companion",
+     "ding",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "footage": "deep space starfield slow zoom",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "It could return in 30 to 50 years. Follow for more.",
+   "hud": [
+    {
+     "t": "toast",
+     "title": "RETURN",
+     "sub": "30 YEARS",
+     "icon": "star",
+     "at": "30"
+    }
+   ],
+   "motion": "godrays",
+   "sfx": [
+    [
+     "years",
+     "ding",
+     0.4
+    ]
+   ],
+   "prompt": "documentary photograph of deep space starfield slow zoom, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "what_if",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Sci-fi Hologram HUD",
+   "Isometric Infographic",
+   "Sports Telestrator"
+  ]
+ },
+ "_facts": {
+  "title": "TOI-2535 b",
+  "url": "https://en.wikipedia.org/wiki/TOI-2535_b",
+  "text": "TOI-2535 b is an exoplanet known to be the first formerly transiting exoplanet. It was detected by the [[Transiting Exoplanet Survey Satellite\n]] since 2019 via the transit method, but it stopped transiting its parent star, from Earth's vantage point, in 2026, due to its changing inclination. == Orbit ==\n\n\n=== Inclination variation ===\nThe observation of transits, both with TESS and ground telescopes confirms that, within a seven-year baseline, from 2019 to 2026, the inclination of TOI-2535 b changed so quickly that the transit chord went from below the stellar equator to grazing the star disk, until stopping transiting the star altogether. TOI-2535 b, at the time of its discovery, is the exoplanet with the largest inclination change ever observed orbiting a single star. Its precession period is measured in decades, while other fast precessing systems, such as TOI 216, have a period of ~150 years. The planet could come back in a transiting configuration in the next 30 to 50 years. === Transit timing variation ===\nBefore the transits disappeared, their timing was also highly variable, being anticipated or delayed by up to six hours, among the largest for hot Jupiters. == Hidden companion ==\nThe orbital dynamics of TOI 2535 b suggests that it is in orbital resonance with another hidden giant planet in a highly mutually inclined orbit. The hidden companion could precess into a transiting configuration in the next decades. Catalogued as TOI-2535 c, it is half the mass of Jupiter and has an orbital period of 16 days, with an orbital inclination of 78 degrees. == References ==\n\nSOURCE arxiv.org (https://arxiv.org/abs/2611.13343):\n# Astrophysics &gt; Earth and Planetary Astrophysics \\[Submitted on 9 Nov 2026] # Title:A TESS Disappearing Act: The Vanishing Transits of TOI-2535 b View PDF HTML (experimental) > Abstract:Planetary transits require a fortuitous alignment between a planet's orbit and our line of sight, but dynamical interactions can render this geometric coincidence only temporary. We report the discovery of the hot Jupiter TOI-2535 b, the first confirmed planet orbiting a single star whose transits have been directly observed to disappear. Over seven years of photometry from NASA's Transiting Exoplanet Survey Satellite (TESS), the planet's transit chord traversed and eventually moved off the stellar disk entirely, with an impact parameter changing at the rate of $\\\\dot{b} = 0.16\\\\,\\\\mathrm{yr}^{-1}$. The transit mid-times also show significant departures of $\\\\pm 6$ hours from a linear ephemeris. Joint modeling of the transit timing and duration variations (TTVs and TDVs) and NEID radial-velocity data indicates the presence of a nearby, mutually inclined ($i\\_\\\\mathrm{mut} \\\\gtrsim 5^\\\\circ$) planetary perturber, with the TDV being primarily due to precession of the planets' orbital planes. Our dynamical modeling reveals that the perturber is likely of Saturn-mass or greater and in a mean-motion resonance with TOI-2535 b, making this an unusual system that contains two short-period giant planets. The TDVs measured for TOI-2535 b represent one of the most extreme examples of planet-planet interactions driving orbital evolution on human timescales. Full-text links: ## Access Paper: view license ### Current browse context: astro-ph.EP Change to browse by: ### References & Citations Loading... ### Bookmark # Bibliographic and Citation Tools Bibliographic Explorer *(*What is the Explorer?) Connected Papers *(*What is Connected Papers?) Litmaps *(*What is Litmaps?) scite Smart Citations *(*What are Smart Citations?) # Code, Data and Media Associated with this Article alphaXiv *(*What is alphaXiv?) CatalyzeX Code Finder for Papers *(*What is CatalyzeX?) DagsHub *(*What is DagsHub?) Gotit.pub *(*What is GotitPub?) Hugging Face *(*What is Huggingface?) ScienceCast *(*What is ScienceCas\n\nSOURCE space.com (https://www.space.com/astronomy/exoplanets/a-distant-exoplanet-mysteriously-vanished-from-sight-astronomers-just-discovered-why):\n# A distant exoplanet mysteriously vanished from sight. Astronomers just discovered why News Robert Lea \"We think of the universe as resembling clockwork, where everything is regular, but that's not true.\" Follow us Astronomers have solved the mystery of an extrasolar planet, or exoplanet, that \"disappeared\" after seven years of observations. New research suggests that the planet hasn't vanished at all, but has been dragged off its orbit by an unseen planet. The exoplanet, designated TOI-2535 b, is located around 1,000 light-years away. TOI-2535 b was routinely observed with NASA's Transiting Exoplanet Survey Satellite (TESS) space telescope for seven years between April 2019 and March 2026 as it completed its 8.25-Earth day orbit of its parent star. That's 10 times quicker than the orbit of Mercury around the sun and means this blisteringly hot planet is classed as a \"hot Jupiter.\" However, something strange happened started to happen as astronomers observed the distant world. The orbits of the planet weren't regular like those of other planets, with TOI-2535 b often arriving six hours early or six hours later than when astronomers expected. Then, in March this year, TESS was no longer spotting the characteristic drops in starlight that TOI-2535 b caused as it crossed, or \"transited,\" the face of its parent star. It seemed to have vanished. This team used TESS data to determine that TOI-2535 b is being pulled on by an unseen neighbor and is, in turn, pulling on that planet as well. This is causing the orbits of both worlds in the TOI-2535 system to \"wobble.\" TOI-2535 b disappeared when that wobble tilted it out of alignment with its star. \"We think of the universe as resembling clockwork, where everything is regular, but that's not true. If there are multiple planets in a system, they can affect each other's orbits. We know of a few systems that are like this,\" team member Samuel Yee of the University of California, Los Angeles, said in a statement. \"This is the most extreme example we've seen because the two planets are interacting so strongly. The planet's orbit is tilting so quickly that its transit disappeared while we were watching.\" TOI-2535 b isn't expec\n\nSOURCE science.nasa.gov (https://science.nasa.gov/exoplanet-catalog/toi-2535-b):\n# TOI-2535 b TOI-2535 b is a gas giant exoplanet that orbits a K-type star. Its mass is 0.205 Jupiters, it takes 8.2 days to complete one orbit of its star, and is 0.076016891643453 AU from its star. Its discovery was announced in 2026. Planet Radius: 0.844 x Jupiter Planet Type: - Gas Giant Discovery Method: - Transit Planet Mass: 0.205 Jupiters Discovery Date: 2026 Orbital Radius: Unknown Orbital Period: 8.2 days Eccentricity: 0.19 Keep Exploring ## Discover More Topics From NASA\n\nSOURCE sciencedaily.com (https://sciencedaily.com/releases/2026/05/260527023212.htm):\n# NASA’s Webb telescope discovers a planet where rock clouds vanish every night ## Astronomers found a giant exoplanet that experiences a wild daily cycle where mineral clouds appear in the morning and vanish by night. Date: May 27, 2026 Source: Johns Hopkins University Summary: A giant planet nearly 700 light-years away has a bizarre daily weather cycle where mineral clouds appear every morning and vanish by nightfall. Using the James Webb Space Telescope, astronomers discovered that WASP-94A b’s mornings are filled with clouds made of rock-like minerals, while its evenings are surprisingly clear. The finding gave scientists their clearest look yet into the planet’s atmosphere and revealed it’s far more Jupiter-like than previously believed. Share: Every morning on the giant exoplanet WASP-94A b, clouds made from rocky minerals gather across the sky. By evening, those clouds are gone. Using observations from the James Webb Space Telescope (JWST), astronomers discovered this dramatic daily weather cycle on the distant world, located nearly 700 light years from Earth in the constellation Microscopium. The findings mark one of the first times scientists have directly observed cloud cycling on a Hot Jupiter exoplanet. The discovery also gave researchers a much clearer view of the planet's atmosphere, helping them better understand what the world is made of and how its weather behaves. The study was published in the journal *Science*. \"I've been looking at exoplanets for 20 years, and general cloudiness has been a thorn in our side. We've known for quite a while that clouds are pervasive on Hot Jupiter planets, which is annoying because it's like trying to look at the planet through a foggy window,\" said co-author and program PI, David Sing, a Bloomberg Distinguished Professor of Earth and Planetary Sciences at Johns Hopkins. \"Not only have we been able to clear the view, but we can finally pin down what the clouds are made out of and how they're condensing and evaporating as they move around the planet.\" **Extreme Weather on WASP-94A b** To study WASP-94A b, scientists observed the planet as it crossed in front of its host star. During this transit, JWST was able t",
+  "extra_sources": [
+   "https://arxiv.org/abs/2611.13343",
+   "https://www.space.com/astronomy/exoplanets/a-distant-exoplanet-mysteriously-vanished-from-sight-astronomers-just-discovered-why",
+   "https://science.nasa.gov/exoplanet-catalog/toi-2535-b",
+   "https://sciencedaily.com/releases/2026/05/260527023212.htm"
+  ]
+ },
+ "_writer": "gemini"
+}

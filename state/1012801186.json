@@ -1,5 +1,5 @@
 {
- "current": "feather-hammer-moon-a1",
+ "current": "toi-2535-b-disappearing-planet-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1801,6 +1801,25 @@
     "safe_zone": 10
    },
    "run_id": "48915993198"
+  },
+  "toi-2535-b-disappearing-planet-a1": {
+   "title": "What If a Planet Vanished From the Sky?",
+   "base": "toi-2535-b-disappearing-planet-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 7,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 7,
+    "polish": 7,
+    "hierarchy": 8,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "48929933787"
   }
  }
 }
