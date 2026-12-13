@@ -1,5 +1,5 @@
 {
- "current": "shark-mounted-cameras-ranked-a2",
+ "current": "what-if-star-forged-earth-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1839,6 +1839,25 @@
     "safe_zone": 10
    },
    "run_id": "49065887642"
+  },
+  "what-if-star-forged-earth-a1": {
+   "title": "What If Star Magnetic Storm Forged Earth",
+   "base": "what-if-star-forged-earth-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "49068616279"
   }
  }
 }

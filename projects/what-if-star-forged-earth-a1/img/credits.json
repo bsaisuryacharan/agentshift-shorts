@@ -1,0 +1,20 @@
+{
+ "s1.jpg": {
+  "file": "File:Protoplanetary Disk XUE 1 (Artist Concept) (2023-152).jpg",
+  "license": "CC BY 4.0",
+  "artist": "ESO/L. Cal\u00e7ada",
+  "url": "https://commons.wikimedia.org/wiki/File:Protoplanetary_Disk_XUE_1_(Artist_Concept)_(2023-152).jpg"
+ },
+ "s2.jpg": {
+  "file": "File:Planet alignment (char-planet-alignment).jpg",
+  "license": "CC BY 4.0",
+  "artist": "F. Char/ESO",
+  "url": "https://commons.wikimedia.org/wiki/File:Planet_alignment_(char-planet-alignment).jpg"
+ },
+ "s3.jpg": {
+  "file": "File:UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg",
+  "license": "Public domain",
+  "artist": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+  "url": "https://commons.wikimedia.org/wiki/File:UGC_1810_and_UGC_1813_in_Arp_273_(captured_by_the_Hubble_Space_Telescope).jpg"
+ }
+}

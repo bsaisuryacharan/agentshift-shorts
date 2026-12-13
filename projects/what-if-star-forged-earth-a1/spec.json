@@ -1,0 +1,236 @@
+{
+ "id": "what-if-star-forged-earth-a1",
+ "title": "What If Star Magnetic Storm Forged Earth",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "WHAT IF",
+ "format": "what_if",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "b1": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "b2": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "b3": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "b4": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "b5": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "outro": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "wiki": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "ref1": "http://britannica.com/science/solar-nebula",
+  "ref2": "https://explore.britannica.com/explore/space/origin-of-the-solar-system",
+  "ref3": "https://www.sciencedaily.com/releases/2021/07/210722121242.htm",
+  "ref4": "https://www.bbc.com/future/article/20220901-what-happens-when-a-star-dies",
+  "ref5": "http://www.space.com/32306-our-planets-magnetism-saved-it-from-solar-sterilization.html"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photorealistic cinematic vertical shot of a massive dense molecular hydrogen cloud in space, glowing gases, no people, dark background",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "What if a colossal giant molecular cloud forged our entire solar system?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "what if?",
+     "at": "What"
+    },
+    {
+     "t": "title",
+     "text": "stellar *birth*",
+     "at": "system"
+    }
+   ],
+   "sfx": [
+    [
+     "What",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "say": "In 1755, Immanuel Kant proposed how matter coalesced from rotating gas.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1755 model",
+      "kicker": "origins",
+      "rule": "show"
+     },
+     "at": "1755",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "1755",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s1.jpg",
+   "photo": "protoplanetary disk artist concept",
+   "footage": "rotating accretion disk space clouds",
+   "prompt": "photorealistic cinematic vertical view of a protoplanetary disk feeding a central star, glowing gas and dust, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A Sun like star usually takes about 1 million years to form its accretion disk.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1,
+      "suffix": "million yrs"
+     },
+     "at": "1",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "1",
+     "ding",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "say": "Over the next 10 million years, dust grains coagulate into solid planetesimals.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "solid growth stages",
+      "split": "word"
+     },
+     "at": "10",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "10",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s2.jpg",
+   "photo": "solar system planets alignment",
+   "prompt": "photorealistic cinematic vertical deep space view of rocky planetary embryos colliding, dust and debris, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Violent mergers produce terrestrial planets in a rapid phase of accretion.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "rapid runaway planetary growth",
+      "keyword": "runaway",
+      "note": "fast phase"
+     },
+     "at": "rapid",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "rapid",
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "say": "Pierre Laplace modified the theory in 1796 to explain the spinning cloud.",
+   "hud": [],
+   "sfx": [
+    [
+     "1796",
+     "ding",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s3.jpg",
+   "photo": "spiral galaxy deep field space",
+   "prompt": "photorealistic cinematic vertical view of a vast spiral galaxy with glowing nebulae, no people, dark background",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Cosmic evolution shaped our world. Follow for more universe science.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "explore cosmos",
+     "col": "am",
+     "at": "Follow"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "whoosh",
+     0.5
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "what_if",
+  "why": "topic fit",
+  "lemo_style": [
+   "Sci-fi Hologram HUD",
+   "Isometric Infographic",
+   "Sports Telestrator"
+  ]
+ },
+ "_facts": {
+  "title": "Nebular hypothesis",
+  "url": "https://en.wikipedia.org/wiki/Nebular_hypothesis",
+  "text": "The nebular hypothesis is the most widely accepted model in the field of cosmogony to explain the formation and evolution of the Solar System (as well as other planetary systems). It suggests the Solar System was formed from gas and dust orbiting the Sun which accreted to form the planets. The theory was developed by Immanuel Kant and published in his Universal Natural History and Theory of the Heavens (1755) and then modified in 1796 by Pierre Laplace. Originally applied to the Solar System, the process of planetary system formation is now thought to be at work throughout the universe. The widely accepted modern variant of the nebular theory is the solar nebular disk model (SNDM) or solar nebular model. It offered explanations for a variety of properties of the Solar System, including the nearly circular and coplanar orbits of the planets, and their motion in the same direction as the Sun's rotation. Some elements of the original nebular theory are echoed in modern theories of planetary formation, but most elements have been superseded. According to the nebular theory, stars form in massive and dense clouds of molecular hydrogen—giant molecular clouds (GMC). These clouds are gravitationally unstable, and matter coalesces within them to smaller denser clumps, which then rotate, collapse, and form stars. Star formation is a complex process, which always produces a gaseous protoplanetary disk (proplyd) around the young star. This may give birth to planets in certain circumstances, which are not well known. Thus the formation of planetary systems is thought to be a natural result of star formation. A Sun-like star usually takes approximately 1 million years to form, with the protoplanetary disk evolving into a planetary system over the next 10–100 million years. The protoplanetary disk is an accretion disk that feeds the central star. Initially very hot, the disk later cools in what is known as the T Tauri star stage; here, formation of small dust grains made of rocks and ice is possible. The grains eventually may coagulate into kilometer-sized planetesimals. If the disk is massive enough, the runaway accretions begin, resulting in the rapid—100,000 to 300,000 years—formation of Moon- to Mars-sized planetary embryos. Near the star, the planetary embryos go through a stage of violent mergers, producing a few terrestrial planets. The last stage takes approximately 100 million to a billion years. The formation of giant planets is a more complicated process. It is thought to occur beyond the frost line, where planetary embryos mainly are made of various types of ice. As a result, they are several times more massive than in the inner part of the protoplanetary disk. What follows after the embryo formation is not completely clear. Some embryos appear to continue to grow and eventually reach 5–10 Earth masses—the threshold value, which is necessary to begin accretion of the hydrogen–helium gas from the disk. The accumulation of gas by the core is initially a slow process, which continues for several million years, but after the forming protoplanet reaches about 30 Earth masses (M🜨) it accelerates and proceeds in a runaway manner. Jupiter- and Saturn-like planets are thought to accumulate the bulk of their mass during only 10,000 years. The accretion stops when the gas is exhausted. The formed planets can migrate over long distances during or after their formation. Ice giants such as Uranus and Neptune are thought to be failed cores, which formed too late when the disk had almost disappeared. == History ==\n\nThere is evidence that Emanuel Swedenborg first proposed parts of the nebular theory in 1734. Immanuel Kant, familiar with Swedenborg's work, developed the theory further in 1755, publishing his own Universal Natural History and Theory of the Heavens, wherein he argued that gaseous clouds (nebulae) slowly rotate, gradually collapse and flatten due to gravity, eventually forming stars and planets. Pierre-Simon Laplace independently developed and proposed a similar model in 1796 in his Exposition du systeme du monde. He envisioned that the Sun originally had an extended hot atmosphere throughout the volume of the Solar System. His theory featured a contracting and cooling protosolar cloud—the protosolar nebula. As this cooled and contracted, it flattened and spun more rapidly, throwing off (or shedding) a series of gaseous rings of material; and according to him, the planets condensed from this material. His model was similar to Kant's, except more detailed and on a smaller scale. While the Laplacian nebular model dominated in the 19th century, it encountered a number of difficulties. The main problem involved angular momentum distribution between the Sun and planets. The planets have 99% of the angular momentum, and this fact could not be explained by the nebular model. As a result, astronomers largely abandoned this theory of planet formation at the beginning of the 20th century.\n\nSOURCE britannica.com (http://britannica.com/science/solar-nebula):\nRelated Topics: Solar system Cosmogony **Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. *verified*Cite # Solar nebula **Solar nebula**, gaseous cloud from which, in the so-called nebular hypothesis of the origin of the solar system, the Sun and planets formed by condensation. Swedish philosopher Emanuel Swedenborg in 1734 proposed that the planets formed out of a nebular crust that had surrounded the Sun and then broken apart. In 1755 the German philosopher Immanuel Kant suggested that a nebula in slow rotation, gradually pulled together by its own gravitational force and flattened into a spinning disk, gave birth to the Sun and planets. A similar model, but with the planets being formed before the Sun, was proposed by the French astronomer and mathematician Pierre-Simon Laplace in 1796. During the late 19th century the Kant-Laplace views were criticized by the British physicist James Clerk Maxwell, who showed that, if all the matter contained in the known planets had once been distributed around the Sun in the form of a disk, the shearing forces of differential rotation would have prevented the condensation of individual planets. Another objection was that the Sun possesses less angular momentum (dependent on the total mass, its distribution, and the speed of rotation) than the theory seemed to require. For several decades most astronomers preferred the so-called collision theory, in which the planets were considered to have been formed as a result of a close approach to the Sun by some other star. Objections to the collision theory more convincing than those against the nebular hypothesis were raised, however, especially as the latter was modified in the 1940s. The masses of the original planets (*see* protoplanet) were assumed to be larger than in the earlier version of the theory, and the apparent discrepancy in angular momentum was attributed to magnetic forces connecting the Sun and planets. The nebular hypothesis has thus become the prevailing theory of the origin of the solar system. Erik Gregersen.\n\nSOURCE explore.britannica.com (https://explore.britannica.com/explore/space/origin-of-the-solar-system):\n* Space Race * Meet the Explorers * Space Business * Quizzes * Videos * Polls * Definitions * Facts and Stats * Visit Britannica.com › * Start Your Free Trial › # Origin of the Solar System Test Your Knowledge ·Solar System As the amount of data on the planets, moons, comets, and asteroids has grown, so too have the problems faced by astronomers in forming theories of the origin of the solar system. In the ancient world, theories of the origin of Earth and the objects seen in the sky were certainly much less constrained by fact. Indeed, a scientific approach to the origin of the solar system became possible only after the publication of Isaac Newton’s laws of motion and gravitation in 1687. Even after this breakthrough, many years elapsed while scientists struggled with applications of Newton’s laws to explain the apparent motions of planets, moons, comets, and asteroids. In 1734 Swedish philosopher Emanuel Swedenborg proposed a model for the solar system’s origin in which a shell of material around the Sun broke into small pieces that formed the planets. This idea of the solar system forming out of an original nebula was extended by the German philosopher Immanuel Kant in 1755. ### Early scientific theories ### The Kant-Laplace nebular hypothesis Kant’s central idea was that the solar system began as a cloud of dispersed particles. He assumed that the mutual gravitational attractions of the particles caused them to start moving and colliding, at which point chemical forces kept them bonded together. As some of these aggregates became larger than others, they grew still more rapidly, ultimately forming the planets. Because Kant was highly versed in neither physics nor mathematics, he did not recognize the intrinsic limitations of his approach. His model does not account for planets moving around the Sun in the same direction and in the same plane, as they are observed to do, nor does it explain the revolution of planetary satellites. A significant step forward was made by Pierre-Simon Laplace of France some 40 years later. A brilliant mathematician, Laplace was particularly successful in the field of celestial mechanics. Besides publishing a monumental treatise \n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2021/07/210722121242.htm):\nSkip to main content ![ScienceDaily](/ \"ScienceDaily\") * * * Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations * * * # Planetary shields will buckle under stellar winds from their dying stars Date: July 22, 2021 Source: Royal Astronomical Society Summary: Any life identified on planets orbiting white dwarf stars almost certainly evolved after the star's death, says a new study that reveals the consequences of the intense and furious stellar winds that will batter a planet as its star is dying. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY * * * Any life identified on planets orbiting white dwarf stars almost certainly evolved after the star's death, says a new study led by the University of Warwick that reveals the consequences of the intense and furious stellar winds that will batter a planet as its star is dying. The research is published in Monthly Notices of the Royal Astronomical Society, and lead author Dr Dimitri Veras will present it today (21 July) at the online National Astronomy Meeting (NAM 2021). The research provides new insight for astronomers searching for signs of life around these dead stars by examining the impact that their winds will have on orbiting planets during the star's transition to the white dwarf stage. The study concludes that it is nearly impossible for life to survive cataclysmic stellar evolution unless the planet has an intensely strong magnetic field -- or magnetosphere -- that can shield it from the worst effects. In the case of Earth, solar wind particles can erode the protective layers of the atmosphere that shield humans from harmful ultraviolet radiation. The terrestrial magnetosphere acts like a shield to divert those particles away through its magnetic field. Not all planets have a magnetosphere, but Earth's is generated by its iron core, which rotates like a dynamo to create its magnetic field. \"We know that the solar wind in the past eroded the Martian atmosphere, which, unlike Earth, does not have a large-scale magnetosphere. What we were not expecting to\n\nSOURCE bbc.com (https://www.bbc.com/future/article/20220901-what-happens-when-a-star-dies):\n# What happens when a star dies? **At the end of their lives, sunlike stars metamorphose into glowing shells of gas – perhaps shaped by unseen companions.** Billions of years from now, as our Sun approaches the end of its life and helium nuclei begin to fuse in its core, it will bloat dramatically and turn into what's known as a red giant star. After swallowing Mercury, Venus and Earth with hardly a burp, it will grow so large that it can no longer hold onto its outermost layers of gas and dust. In a glorious denouement, it will eject these layers into space to form a beautiful veil of light, which will glow like a neon sign for thousands of years before fading. The galaxy is studded with thousands of these jewel-like memorials, known as planetary nebulae. They are the normal end stage for stars that range from half the Sun's mass up to eight times its mass. (More massive stars have a much more violent end, an explosion called a supernova.) Planetary nebulae come in a stunning variety of shapes, as suggested by names like the Southern Crab, the Cat's Eye and the Butterfly. But as beautiful as they are, they have also been a riddle to astronomers. How does a cosmic butterfly emerge from the seemingly featureless, round cocoon of a red giant star? *You might also like:* Observations and computer models are now pointing to an explanation that would have seemed outlandish 30 years ago: most red giants have a much smaller companion star hiding in their gravitational embrace. This second star shapes the transformation into a planetary nebula, much as a potter shapes a vessel on a potter's wheel. *On the left of the image above, a near-infrared image shows spectacular concentric shells of gas in the Southern Ring Nebula, a planetary nebula that lies around 2,500 light years away in the constellation Vela. The shells chronicle the history of the dying star's outbursts. On the right, a mid-infrared image easily distinguishes the dying star at the nebula's centre (red) from its companion star (blue). All of the gas and dust in the nebula was expelled by the red star.* **Mass-shedder** The dominant theory of planetary nebula formation previously involved only a single star\n\nSOURCE space.com (http://www.space.com/32306-our-planets-magnetism-saved-it-from-solar-sterilization.html):\nBreaking space news, the latest updates on rocket launches, skywatching events and more! You are now subscribed Your newsletter sign-up was successful Want to add more newsletters? Delivered daily Daily Newsletter Breaking space news, the latest updates on rocket launches, skywatching events and more! Once a month Watch This Space Sign up to our monthly entertainment newsletter to keep up with all our coverage of the latest sci-fi and space movies, tv shows, games and books. Once a week Night Sky This Week Discover this week's must-see night sky events, moon phases, and stunning astrophotos. Sign up for our skywatching newsletter and explore the universe with us! Twice a month Strange New Words Space.com's Sci-Fi Reader's Club. Read a sci-fi short story every month and join a virtual community of fellow science fiction fans! # Earth's Magnetism Saved It From Solar Sterilization When you purchase through links on our site, we may earn an affiliate commission. Here’s how it works. When our sun was young, it was a *very* nasty star that erupted with \"superflares\" and blowtorched the inner solar system with powerful solar winds. Fortunately, the sun finally grew up and mellowed, reaching the calm(er) state it is now. For early life on Earth, our planet's magnetosphere likely provided much-needed protection against the stellar onslaught, facilitating the evolution of our thriving biosphere. And through the study of a nearby young sun-like star called Kappa Ceti, we now know how lucky we are to have such an effective global magnetic field. PHOTOS: Epic Auroras Throughout the Solar System Kappa Ceti is located only 30 light-years away in the constellation Cetus and astronomers estimate that it is 400-600 million years old. This star may be sun-like, but it has a lot of growing up to do. At this early stage in its life cycle it is a tumultuous mess, erupting with powerful magnetic activity. Like a teenager going through adolescence, its uppermost layers are erupting with huge clusters of starspots, revealing the violent energy that is torturing its stellar interior. The result is a star that is very, very angry, exploding with flares that release 10-100 million times mo",
+  "extra_sources": [
+   "http://britannica.com/science/solar-nebula",
+   "https://explore.britannica.com/explore/space/origin-of-the-solar-system",
+   "https://www.sciencedaily.com/releases/2021/07/210722121242.htm",
+   "https://www.bbc.com/future/article/20220901-what-happens-when-a-star-dies",
+   "http://www.space.com/32306-our-planets-magnetism-saved-it-from-solar-sterilization.html"
+  ]
+ },
+ "_writer": "gemini"
+}
