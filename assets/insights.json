@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:34:16+00:00",
+ "generated_at": "2026-12-13T18:02:37+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,18 +11,18 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
-  "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS",
   "Animals That Defy The LAWS OF PHYSICS",
-  "8 Strangest Animals moments Ever Caught on Camera",
-  "5 animals that were born killers",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-  "These Animals Give Birth In The Worst Way",
   "From a Barrel to a Nuclear Submarine",
-  "The Most Unbelievable Animal Encounters Ever Caught on Camera",
   "Cement ki Jagh tharmacol? | Ghotala",
+  "The Most Unbelievable Animal Encounters Ever Caught on Camera",
+  "they found rare animals",
   "How fast does Jupiter spin? 🪐",
+  "Display Ports Explained",
+  "",
   "This Impossible Shaolin Trick Is Actually Physics",
-  "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision"
+  "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+  "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -55,9 +55,9 @@
     "weakest": "visual_variety"
    },
    {
-    "title": "The 600 Billion Dollar Bug",
-    "avg": 7.1,
-    "weakest": "visual_quality"
+    "title": "Inside a GPS Satellite: 5 Parts",
+    "avg": 7.2,
+    "weakest": "visual_variety"
    }
   ],
   "weakest_dimensions": [
@@ -67,11 +67,11 @@
   ]
  },
  "stage_averages": {
-  "hook": 8.3,
+  "hook": 8.1,
   "story": 8.0,
-  "visuals": 7.2,
-  "polish": 7.0,
-  "policy": 9.7
+  "visuals": 7.3,
+  "polish": 7.1,
+  "policy": 9.9
  },
  "weakest_stage": "polish",
  "region": "IN",
@@ -80,57 +80,57 @@
  "niche_winners": [
   {
    "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 17745541,
+   "views": 17846417,
    "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
-   "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
-   "views": 4177967,
-   "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
-  },
-  {
    "title": "Animals That Defy The LAWS OF PHYSICS",
-   "views": 6000731,
+   "views": 6701370,
    "url": "https://www.youtube.com/watch?v=kHtxCVqwxtw"
   },
   {
+   "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
+   "views": 4214668,
+   "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
+  },
+  {
    "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
-   "views": 4543209,
+   "views": 4584507,
    "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
   },
   {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 4409282,
+   "views": 4421842,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   },
   {
-   "title": "5 animals that were born killers #wildlife",
-   "views": 4501336,
-   "url": "https://www.youtube.com/watch?v=Z16yCbi6toE"
+   "title": "they found rare animals",
+   "views": 3036705,
+   "url": "https://www.youtube.com/watch?v=nO9w0Jk0SrM"
   },
   {
-   "title": "How fast does Jupiter spin? 🪐 #space #facts #astronomy",
-   "views": 2890186,
-   "url": "https://www.youtube.com/watch?v=kLsDD3MvOWY"
+   "title": "If You’re Stuck on an Island, Here’s How to Build a Plane",
+   "views": 1495527,
+   "url": "https://www.youtube.com/watch?v=o-HDeIptdqA"
   },
   {
    "title": "This Impossible Shaolin Trick Is Actually Physics!",
-   "views": 1361339,
+   "views": 1659041,
    "url": "https://www.youtube.com/watch?v=0SWvzvElZR8"
   }
  ],
  "news": [
+  "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+  "Time itself may have a tiny flaw that no clock can escape",
+  "Creatine may help build muscle and strength even without exercise",
   "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+  "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
   "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-  "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
-  "Earth may owe its existence to giant magnetic storms on dying stars",
-  "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-  "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+  "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+  "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
   "APOD: 2026 December 12 – Phaethon’s Brood",
   "Historical Wind Tunnel Gallery",
   "Basic Object Motion",
-  "Motion of Free Falling Object",
-  "Free Fall without Air Resistance",
-  "Falling Object with Air Resistance"
+  "Motion of Free Falling Object"
  ]
 }
