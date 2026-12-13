@@ -1,5 +1,5 @@
 {
- "current": "toi-2535-b-disappearing-planet-a1",
+ "current": "shark-mounted-cameras-ranked-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1820,6 +1820,25 @@
     "safe_zone": 10
    },
    "run_id": "48929933787"
+  },
+  "shark-mounted-cameras-ranked-a2": {
+   "title": "5 Extreme Facts About Shark Mounted Cameras",
+   "base": "shark-mounted-cameras",
+   "status": "approved",
+   "scores": {
+    "hook": 7,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 7,
+    "hierarchy": 7,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "49065887642"
   }
  }
 }

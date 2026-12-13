@@ -1,0 +1,212 @@
+{
+ "id": "shark-mounted-cameras-ranked-a2",
+ "title": "5 Extreme Facts About Shark Mounted Cameras",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "TOP 5",
+ "format": "ranked",
+ "look": "risograph",
+ "theme": "warm",
+ "sources": {
+  "hook": "Smithsonian Magazine https://www.smithsonianmag.com/science-nature/caught-camera-ancient-greenland-sharks-180968303",
+  "b1": "Smithsonian Magazine https://www.smithsonianmag.com/science-nature/caught-camera-ancient-greenland-sharks-180968303",
+  "b2": "Wikipedia https://en.wikipedia.org/wiki/Shark",
+  "b3": "Wikipedia https://en.wikipedia.org/wiki/Shark",
+  "b4": "Smithsonian Magazine https://www.smithsonianmag.com/science-nature/caught-camera-ancient-greenland-sharks-180968303",
+  "b5": "Wikipedia https://en.wikipedia.org/wiki/Shark",
+  "outro": "Wikipedia https://en.wikipedia.org/wiki/Shark",
+  "wiki": "https://en.wikipedia.org/wiki/Shark",
+  "ref1": "https://www.smithsonianmag.com/science-nature/caught-camera-ancient-greenland-sharks-180968303",
+  "ref2": "https://www.livescience.com/shark-facts",
+  "ref3": "https://www.nationalgeographic.com/travel/article/101028-australia-whale-shark-crittercam-vin-video",
+  "ref4": "https://www.fisheries.noaa.gov/species/white-shark",
+  "ref5": "https://oceanservice.noaa.gov/facts/bigfish.html"
+ },
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Greenland shark Arctic Bay",
+   "prompt": "photorealistic wide cinematic shot of a massive shark underwater in dark blue icy polar water, natural minimal light, documentary style, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Scientists mounted cameras on deep sea sharks to reveal what lives down at 2,000 metres.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "top 5",
+     "at": "Scientists"
+    },
+    {
+     "t": "title",
+     "text": "Shark *Cameras*",
+     "at": "cameras"
+    }
+   ],
+   "sfx": [
+    [
+     "deep",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "whale shark underwater",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 1. The whale shark reaches up to 18.8 metres in length.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "18.8 metres",
+     "col": "am",
+     "at": "18.8"
+    }
+   ],
+   "prompt": "documentary photograph of whale shark underwater, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Greenland shark underwater",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 2. These cold water fish can live for more than 400 years.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 400,
+      "suffix": "yrs",
+      "glow": false
+     },
+     "at": "400"
+    }
+   ],
+   "motion": "frost-sequence-camera-orbit",
+   "prompt": "documentary photograph of Greenland shark underwater, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "dwarf lanternshark",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 3. The dwarf lanternshark is tiny at only 17 centimetres long.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "17 cm",
+     "col": "ok",
+     "at": "17"
+    }
+   ],
+   "prompt": "documentary photograph of dwarf lanternshark, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "shark tagging research vessel",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 4. Modern shark tracking began over the decades since 1970.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Since 1970",
+     "at": "1970"
+    }
+   ],
+   "prompt": "documentary photograph of shark tagging research vessel, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "photo": "great white shark breach",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 5. The largest great white shark measured a massive 20 feet.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "20 feet long",
+      "split": "word"
+     },
+     "at": "20"
+    }
+   ],
+   "motion": "lens-flare",
+   "prompt": "documentary photograph of great white shark breach, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "deep ocean sharks",
+   "prompt": "photorealistic wide cinematic shot of dark blue deep ocean water with faint light from above, documentary style, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "These cameras prove how much is left to explore. Follow for more.",
+   "hud": [
+    {
+     "t": "title",
+     "text": "*Agent Shift*",
+     "at": "explore"
+    }
+   ],
+   "sfx": [
+    [
+     "deep",
+     "ding",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "history_event",
+  "why": "topic fit",
+  "lemo_style": [
+   "1920s Newsreel",
+   "Archive Light Table",
+   "Transit Map"
+  ]
+ },
+ "_facts": {
+  "title": "Shark",
+  "url": "https://en.wikipedia.org/wiki/Shark",
+  "text": "Sharks are a group of elasmobranch cartilaginous fishes characterized by a ribless endoskeleton, dermal denticles, five to seven gill slits on each side, and pectoral fins that are not fused to the head. Modern sharks are classified within the division Selachii and are the sister group to the Batomorphi (rays and skates). Some sources extend the term \"shark\" as an informal category including extinct members of Chondrichthyes (cartilaginous fish) with a shark-like morphology, such as hybodonts. Shark-like chondrichthyans such as Cladoselache and Doliodus first appeared in the Devonian Period (419–359 million years), though some fossilized chondrichthyan-like scales are as old as the Late Ordovician (458–444 million years ago). The earliest confirmed modern sharks (Selachii) are known from the Early Jurassic around 200 million years ago, with the oldest known member being Agaleus, though records of true sharks may extend back as far as the Permian. Sharks range in size from the small dwarf lanternshark (Etmopterus perryi), a deep sea species that is only 17 centimetres (6.7 in) in length, to the whale shark (Rhincodon typus), the largest fish in the world, which reaches approximately 12 metres (40 ft) to 18.8 metres (62 ft) in length. They are found in all seas and are common to depths up to 2,000 metres (6,600 ft). They generally do not live in freshwater, although there are a few known exceptions, such as the bull shark and the river sharks, which can be found in both seawater and freshwater, and the Ganges shark, which lives only in freshwater. Sharks have a covering of placoid scales (denticles) that protects the skin from damage and parasites in addition to improving their fluid dynamics. They have numerous sets of replaceable teeth. Several shark species are apex predators, which are organisms that are at the top of their food chain with select examples including the bull shark, tiger shark, great white shark, mako sharks, thresher sharks, greenland sharks and hammerhead sharks. Some sharks are filter-feeding planktivores, such as the whale shark and basking shark, which are among the largest fish that ever lived. Sharks are caught by humans for shark meat or shark fins. Many shark populations are threatened by human activities. Since 1970, shark populations have been reduced by 71%, mostly from overfishing and mutilating practice such as shark finning. == Etymology ==\nUntil the 16th century, sharks were known to mariners as \"sea dogs\". This is still evidential in several species termed \"dogfish\", or the porbeagle. The etymology of the word shark is uncertain. The most likely etymology states that the original sense of the word was that of \"predator, one who preys on others\" from the Dutch schurk, meaning 'villain, scoundrel' (cf. card shark, loan shark, etc.), which was later applied to the fish due to its predatory behaviour. It has been argued to derive from the Yucatec Maya word xoc/xooc (pronounced [ʃoːk]), meaning 'shark'. == Evolutionary history ==\n\n\n=== Fossil record ===\n\nThe oldest total-group chondrichthyans, known as acanthodians or \"spiny sharks\", appeared during the Early Silurian, around 439 million years ago. The oldest confirmed members of Elasmobranchii sensu lato (the group containing all cartilaginous fish more closely related to modern sharks and rays than to chimaeras) appeared during the Devonian. Anachronistidae, the oldest probable representatives of Euselachii, the group containing modern sharks (Selachii) and rays (Batomorphi) to the exclusion of most extinct elasmobranch groups, date to the Carboniferous. Selachii and Batomorphi are suggested by some to have diverged during the Triassic. Fossils of the earliest true sharks may have appeared during the Permian, based on remains of \"synechodontiforms\" found in the Early Permian of Russia, but if remains of \"synechodontiforms\" from the Permian and Triassic are true sharks, they only had low diversity. Modern shark orders first appeared during the Early Jurassic, and during the Jurassic true sharks underwent great diversification. Sharks largely replaced the hybodonts, which had previously been a dominant group of shark-like fish during the Triassic and Early Jurassic. === Taxonomy ===\n\nSharks belong to the division Selachii in the subclass Elasmobranchii in the class Chondrichthyes. The Elasmobranchii also include rays and skates; the Chondrichthyes also include Chimaeras. It was thought that the sharks form a polyphyletic group: some sharks are more closely related to rays than they are to some other sharks, but current molecular studies support monophyly of both groups of sharks and batoids. The division Selachii is divided into the superorders Galeomorphi (or Galea), and Squalomorphi (or Squalea). The galeomorphs are the Heterodontiformes, Orectolobiformes, Lamniformes, and Carcharhiniformes. Lamnoids and carcharhinoids are usually placed in one clade, but recent studies show that Lamnoids and orectoloboids are a clade. Some scientists now think that Heterodontoids may be squalomorphs. The squalomorphs are divided into Hexanchiformes and Squalomorpha. The former includes cow shark and frilled shark, though some authors propose that both families be moved to separate orders. The Squalomorpha contains the Squaliformes and the Hypnosqualea. The Hypnosqualea may be invalid. It includes the Squatiniformes, and the Pristorajea, which may also be invalid, but includes the Pristiophoriformes and the Batomorphi.\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/science-nature/caught-camera-ancient-greenland-sharks-180968303):\n![Smithsonian Magazine white logo](/) Search Shop Newsletters Renew Give a Gift Subscribe Membership Subscribe to Smithsonian magazine and get a FREE tote. New Research # The World’s Most Ancient, Elusive Sharks Were Finally Caught on Video ## Greenland sharks, which can live more than 400 years, reveal how little we know about life in the coldest oceans Brynn Devine and Jonathan A. D. Fisher, The Conversation Share EmailSMSFacebookXRedditLinkedInBlueskyPrint Add as preferred source A large female Greenland shark observed near the community of Arctic Bay, Nunavut. Brynn Devine, Author provided The Greenland shark is one of the world’s largest marine species, reaching lengths over 19 feet. And yet these fish, which prefer the deep, cold waters of the Arctic and North Atlantic oceans, have largely eluded scientific study. Their evasiveness highlights how little we know about Arctic marine ecosystems—and how much we can learn by developing and employing new technologies. For scientists like us, the observation and monitoring of marine species can be challenging under the best of circumstances. But sampling at extreme depths and in seasonally ice-covered waters is especially difficult. Researchers Brynn Devine (right) and Laura Wheeland aboard the vessel Kiviuq I off the community of Grise Fiord on southern Ellesmere Island in 2016. Laura Wheeland, Author provided However, we recently captured some of the first underwater video footage of Greenland sharks in the Canadian Arctic. The recordings gave us valuable insight into their abundance, size and behaviour, as well as their distribution in the Canadian Arctic. These findings are the first step towards closing a major knowledge gap on the population status of the Greenland shark. And we did it without taking any sharks from the water. \\*\\*\\*\\*\\*\\*\\*\\*\\*\\* Until now, most of what we knew about Greenland sharks came from the historical records of commercial landings. They were fished in the North Atlantic for their oily livers until 1960. A limited harvest still occurs in Greenland, and the species is sometimes encountered as bycatch in fisheries that occur within its geographical range. But in areas of the North Atl\n\nSOURCE livescience.com (https://www.livescience.com/shark-facts):\n# Sharks: Facts about some of the ocean's top predators Discover interesting facts about where sharks live, how big they can get, and how likely it is to get bitten by one. Follow us **Where they live:** In every ocean around the globe. **How long they've been around:** 450 million years. **How big they are:** Smaller than a human hand to the size of a school bus. Long portrayed in pop culture as scary beasts, real sharks are no Hollywood monsters. Sharks are a diverse group of mostly predatory fish. They do not have bones; their skeletons are made of a tissue called cartilage. Sharks traveled the seas long before the dinosaurs roamed Earth, and they play vital roles in the ecosystem. These marine creatures face far more dangers from humans than surfers or swimmers do from them. ### 5 fast facts about sharks - The **largest known great white shark** was 20 feet (6 meters) long. - **Sharks sleep**, but they may keep their eyes open while they do it. - Sharks can learn to solve puzzles by **watching other sharks**. - Different shark species swallow their food whole, tear it apart with razor-sharp teeth, or grind it down with flat chompers. - You're **more likely to be killed by** **lightning** than by a shark. ### Everything you need to know about sharks ### Where do sharks live? Sharks are found in every ocean on Earth, in habitats ranging from within coral reefs to under Arctic ice. Species like the glowing kitefin shark even live in the ocean's deep \"twilight zone,\" where light barely penetrates. Some sharks migrate vast distances for food and mates. Seasonal temperature changes and the need to find a place to give birth also motivate these movements. Using GPS tracking, scientists found that great white sharks can journey as far as 2,500 miles (4,000 kilometers) from the California coast to find feeding grounds. That's about the distance from Los Angeles to New York City. Many sharks also migrate up and down within the water, to look for better food and more comfortable temperatures. These vertical journeys usually range from 30 to 300 feet (9 to 90 m). However, blue sharks can make daily drops as far as 1,900 feet (600 m) from the surface, likely to hunt deep\n\nSOURCE nationalgeographic.com (https://www.nationalgeographic.com/travel/article/101028-australia-whale-shark-crittercam-vin-video):\n# New Video Filmed by Whale Sharks Researchers in Australia deploy the National Geographic Crittercam on whale sharks to see if tourists swimming with the sharks are affecting their behavior. Video. On Australia's Ningaloo Reef, tourists can swim with whale sharks. What do the sharks think of this? Researchers deploy the National Geographic Crittercam to study whale shark behavior and the relationship with tourists. *© 2010 National Geographic Crittercam; edited by Brian Kelley and Lara Aqel* **RELATED LINKS** Underwater Photographer On Swimming With Sharks **UNEDITED TRANSCRIPT** Whale sharks are the biggest fish in the sea – growing to over 40ft long. Despite their huge size and prominent color pattern, much of the biology and life history of these gentle giants remains a mystery to shark researchers. Whale sharks are known to gather in certain tropical locations at predictable times of the year. One of these places is Ningaloo Reef in Western Australia. SOUNDBITE: Brad Norman, Marine Scientist: “My name is Brad Norman. I’m a whale shark researcher and conservation biologist. I got into whale sharks many years ago. I was helping a friend do some research on Ningaloo Reef and I heard about the whale sharks, heard there was very little know about them. There was an indication they were a threatened species and a lot of work needed to be done. I work for the not-for-profit group Ecocean Australia and Ecocean USA, and we work on whale sharks projects around the globe.” Brad and his colleagues are heading out to deploy Crittercam – an animal-borne research camera – used to investigate the hidden aspects of animals’ lives. SOUNDBITE: Brad Norman, Marine Scientist: \"To actually put Crittercam . . . to have that on the sharks to actually see what the whale shark sees when it comes in contact with tourists. Hopefully we’ll be able to really assess whether there’s . . . the sharks do actually change their behavior or they’re just doing their own normal thing and tourists in the water don’t seem to bother them at all.\" With assistance from a Department of Fisheries boat and crew, Brad and his team head out to find whale sharks. A spotter plane looks for the sharks from a\n\nSOURCE fisheries.noaa.gov (https://www.fisheries.noaa.gov/species/white-shark):\nSkip to main content # White Shark ## White Shark Carcharodon carcharias ### Quick Facts White shark. ©lindsay\\_imagery, iStock.com. White shark. ©lindsay\\_imagery, iStock.com. ## About the Species White shark. ©lindsay\\_imagery, iStock.com. White shark. ©lindsay\\_imagery, iStock.com. White sharks are a large, wide-ranging species that occurs in temperate and subtropical seas worldwide. As apex predators, white sharks play an important ecological role in the oceans. They are iconic animals due to their large size and frequent appearance in films and documentaries. But despite a fearsome reputation, their large size and low productivity (reproductive rates, growth rates, age at maturity, longevity, etc.) make white sharks vulnerable to declines from human impacts. Due to these natural vulnerabilities, the white shark is one of the most widely protected sharks globally. The white shark is also one of the most well-studied shark species in the world, including its populations off the east and west coasts of the United States. Seasonal aggregations in key feeding areas along the coast allows researchers to study them. NOAA Fisheries studies the biology of white sharks as well as monitors their populations and manages fisheries that may incidentally catch them. However, there is still much we don't know about them. Many basic questions about their abundance, life history, habitats, and movements remain unanswered. ### Population Status The stock status for white shark populations in U.S. waters is unknown and no stock assessments have been completed. Research by NOAA Fisheries scientists indicates that abundance trends have been increasing in the northwest Atlantic since regulations protecting them were first implemented in the 1990s. According to a NOAA Fisheries status review and recent research, the northeastern Pacific white shark population appears to be increasing and is not at risk of becoming endangered in U.S. waters. ### Appearance White sharks get their name from their white-colored underside, which contrasts with their dark gray to brown upper body. As the largest members of the “mackerel” sharks—a group that includes shortfin mako, porbeagle, and salmon \n\nSOURCE oceanservice.noaa.gov (https://oceanservice.noaa.gov/facts/bigfish.html):\n*Despite their tremendous size and intimidating appearance, whale sharks are commonly docile and approachable. Please keep your distance, giving them the respect and space they deserve.* Whale sharks may grow up to 40 feet and weigh as much as 40 tons by some estimates. Whale sharks longer longer than about 39 feet are uncommon. They have broad, flat heads with short snouts and their backs have an interesting white, yellow, and grey checkerboard pattern. It is unknown how long whale sharks can live, however, scientists believe they can live approximately 60-100 years. Whale sharks are found in all tropical and warm-temperate seas around the world, preferring water temperatures of 68-77° Fahrenheit. Whale sharks eat mostly small organisms like plankton, schooling fish, and squid, which they strain from the water as they swim with their meter-long mouths and specialized teeth.",
+  "extra_sources": [
+   "https://www.smithsonianmag.com/science-nature/caught-camera-ancient-greenland-sharks-180968303",
+   "https://www.livescience.com/shark-facts",
+   "https://www.nationalgeographic.com/travel/article/101028-australia-whale-shark-crittercam-vin-video",
+   "https://www.fisheries.noaa.gov/species/white-shark",
+   "https://oceanservice.noaa.gov/facts/bigfish.html"
+  ]
+ },
+ "_writer": "gemini"
+}
