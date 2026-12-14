@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:02:37+00:00",
+ "generated_at": "2026-12-14T19:41:37+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,18 +11,18 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
+  "Sheru bhai Mystery box 🤑",
+  "Astonishing Animal Moments That Nobody Expected",
   "Animals That Defy The LAWS OF PHYSICS",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
   "From a Barrel to a Nuclear Submarine",
+  "5 Animals That Almost Went Extinct Because of Humans😤",
   "Cement ki Jagh tharmacol? | Ghotala",
-  "The Most Unbelievable Animal Encounters Ever Caught on Camera",
   "they found rare animals",
-  "How fast does Jupiter spin? 🪐",
-  "Display Ports Explained",
-  "",
-  "This Impossible Shaolin Trick Is Actually Physics",
-  "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-  "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
+  "How Airbags Saved Khan Sir’s Life? 😱 | Airbag & Seat Belt Science",
+  "Solar System's Biggest Lie!💀☝",
+  "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+  "Fossilized vomit reveals the secret lives of Jurassic sea monsters"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -69,68 +69,68 @@
  "stage_averages": {
   "hook": 8.1,
   "story": 8.0,
-  "visuals": 7.3,
+  "visuals": 7.4,
   "polish": 7.1,
-  "policy": 9.9
+  "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 38,
+ "trend_signals_on_niche": 39,
  "niche_winners": [
   {
    "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 17846417,
+   "views": 17970030,
    "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
+   "title": "Things You Never Heard About Ibex  #shorts",
+   "views": 9214556,
+   "url": "https://www.youtube.com/watch?v=Qt7JSa2A7EE"
+  },
+  {
    "title": "Animals That Defy The LAWS OF PHYSICS",
-   "views": 6701370,
+   "views": 7261743,
    "url": "https://www.youtube.com/watch?v=kHtxCVqwxtw"
   },
   {
+   "title": "How Airbags Saved Khan Sir’s Life? 😱 | Airbag & Seat Belt Science #Shorts  #youtubeshorts",
+   "views": 2573483,
+   "url": "https://www.youtube.com/watch?v=RzYMNn9eakU"
+  },
+  {
+   "title": "5 Animals That Almost Went Extinct Because of Humans😤",
+   "views": 4226100,
+   "url": "https://www.youtube.com/watch?v=fHpfX3NdYYE"
+  },
+  {
    "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
-   "views": 4214668,
+   "views": 4220359,
    "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
   },
   {
    "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
-   "views": 4584507,
+   "views": 4657223,
    "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
   },
   {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 4421842,
+   "views": 4628576,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
-  },
-  {
-   "title": "they found rare animals",
-   "views": 3036705,
-   "url": "https://www.youtube.com/watch?v=nO9w0Jk0SrM"
-  },
-  {
-   "title": "If You’re Stuck on an Island, Here’s How to Build a Plane",
-   "views": 1495527,
-   "url": "https://www.youtube.com/watch?v=o-HDeIptdqA"
-  },
-  {
-   "title": "This Impossible Shaolin Trick Is Actually Physics!",
-   "views": 1659041,
-   "url": "https://www.youtube.com/watch?v=0SWvzvElZR8"
   }
  ],
  "news": [
+  "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+  "Diamonds aren’t forever at eight times the speed of sound",
   "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+  "45,000-year-old bones reveal we may have had ancient human diets all wrong",
   "Time itself may have a tiny flaw that no clock can escape",
   "Creatine may help build muscle and strength even without exercise",
-  "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-  "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-  "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+  "Cyclones Spinning in Opposite Directions",
+  "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+  "Record Heat in California’s Coastal Waters",
   "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
   "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-  "APOD: 2026 December 12 – Phaethon’s Brood",
-  "Historical Wind Tunnel Gallery",
-  "Basic Object Motion",
-  "Motion of Free Falling Object"
+  "APOD: 2026 December 12 – Phaethon’s Brood"
  ]
 }
