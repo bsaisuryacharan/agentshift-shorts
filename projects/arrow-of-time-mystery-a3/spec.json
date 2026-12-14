@@ -1,0 +1,254 @@
+{
+ "id": "arrow-of-time-mystery-a3",
+ "title": "Why Does Time Only Flow One Way?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+28%",
+ "brand": "AGENT SHIFT",
+ "series_label": "UNSOLVED",
+ "theme": "cool",
+ "look": "graphite-ui",
+ "format": "unsolved",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "b1": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "b2": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "b3": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "b4": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "b5": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "b6": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "outro": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "wiki": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "ref1": "https://www.sciencenews.org/article/arrow-time",
+  "ref2": "https://www.bbc.com/future/article/20231115-how-did-time-begin-and-how-will-it-end",
+  "ref3": "https://www.quantamagazine.org/quantum-entanglement-drives-the-arrow-of-time-scientists-say-20140416",
+  "ref4": "https://arxiv.org/html/1801.01783v2",
+  "ref5": "https://www.britannica.com/video/Sean-Carroll-arrow-property-feature-physics/-204018"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 abstract dark space with subtle particle asymmetry, no text, no logos, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Why does time flow in only one direction? Since the 1800s, physics has wrestled with this profound mystery.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "why?",
+     "at": "Why"
+    },
+    {
+     "t": "title",
+     "text": "Time's *Arrow*",
+     "at": "time"
+    }
+   ],
+   "sfx": [
+    [
+     "Why",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 cosmic dust swirling in deep space, macro lens, no text, no logos, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "At the microscopic level, laws are symmetric. A video played backward looks entirely real.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "Microscopic",
+     "col": "am",
+     "at": "microscopic"
+    }
+   ],
+   "sfx": [
+    [
+     "microscopic",
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "say": "Yet at the macroscopic level, an obvious direction emerges. Things break, heat dissipates, and entropy rises.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Macroscopic entropy rises"
+     },
+     "at": "macroscopic"
+    }
+   ],
+   "sfx": [
+    [
+     "macroscopic",
+     "ding",
+     0.4
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 deep space nebula structure with delicate filaments, no text, no logos, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 1927, physicist Arthur Eddington formally developed this concept, naming it the arrow of time.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "1927",
+     "col": "ok",
+     "at": "1927"
+    }
+   ],
+   "sfx": [
+    [
+     "1927",
+     "impact",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "say": "In the 1928 book The Nature of the Physical World, Eddington linked this flow directly to rising randomness.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1928",
+      "kicker": "Physical World",
+      "rule": "show"
+     },
+     "at": "1928"
+    }
+   ],
+   "sfx": [
+    [
+     "1928",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 immense galaxy cluster glowing in deep space, macro view, no text, no logos, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Physicists suggest all these arrows result from our relative proximity to the special conditions of the Big Bang.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Big Bang Origin",
+     "at": "Big"
+    }
+   ],
+   "sfx": [
+    [
+     "Bang",
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "b6",
+   "graphic": true,
+   "say": "Why the universe started in such a low entropy state remains an unsolved mystery in physics.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Low entropy origin",
+      "keyword": "entropy",
+      "note": "Unsolved"
+     },
+     "at": "entropy"
+    }
+   ],
+   "sfx": [
+    [
+     "entropy",
+     "ding",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "prompt": "photoreal cinematic 9:16 serene starfield spanning the infinite void, no text, no logos, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The ultimate direction of time is still open. Follow for more deep science mysteries.",
+   "hud": [
+    {
+     "t": "sub",
+     "text": "Follow for more",
+     "at": "Follow"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "ding",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "general",
+  "why": "topic fit",
+  "lemo_style": [
+   "Data Storytelling",
+   "Swiss Motion Graphics"
+  ]
+ },
+ "_facts": {
+  "title": "Arrow of time",
+  "url": "https://en.wikipedia.org/wiki/Arrow_of_time",
+  "text": "The arrow of time, also called time's arrow, is the concept positing the \"one-way direction\" or \"asymmetry\" of time. It was developed in 1927 by the British astrophysicist Arthur Eddington, and is an unsolved general physics question. This direction, according to Eddington, could be determined by studying the organization of atoms, molecules, and bodies, and might be drawn upon a four-dimensional relativistic map of the world (\"a solid block of paper\"). The arrow of time paradox was originally recognized in the 1800s for gases (and other substances) as a discrepancy between microscopic and macroscopic description of thermodynamics / statistical physics. At the microscopic level physical processes are believed to be either entirely or mostly time-symmetric: if the direction of time were to reverse, the theoretical statements that describe them would remain true. Yet at the macroscopic level it often appears that this is not the case: there is an obvious direction (or flow) of time. == Overview ==\nThe symmetry of time (T-symmetry) can be understood simply as the following: if time were perfectly symmetrical, a video of real events would seem realistic whether played forwards or backwards. Gravity, for example, is a time-reversible force. A ball that is tossed up, slows to a stop, and falls is a case where recordings would look equally realistic forwards and backwards. The system is T-symmetrical. However, the process of the ball bouncing and eventually coming to a stop is not time-reversible. While going forward, kinetic energy is dissipated and entropy is increased. Entropy may be one of the few processes that is not time-reversible. According to the statistical notion of increasing entropy, the \"arrow\" of time is identified with a decrease of free energy. In his book The Big Picture, physicist Sean M. Carroll compares the asymmetry of time to the asymmetry of space: while physical laws are in general isotropic, near Earth there is an obvious distinction between \"up\" and \"down\", due to proximity to this huge body, which breaks the symmetry of space. Similarly, physical laws are in general symmetric to the flipping of time direction, but near the Big Bang (i.e., in the first many trillions of years following it), there is an obvious distinction between \"forward\" and \"backward\" in time, due to relative proximity to this special event, which breaks the symmetry of time. Under this view, all the arrows of time are a result of our relative proximity in time to the Big Bang and the special circumstances that existed then. (Strictly speaking, the weak interactions are asymmetric to both spatial reflection and to flipping of the time direction. However, they do obey a more complicated symmetry that includes both.)\n\n\n== Conception by Eddington ==\nIn the 1928 book The Nature of the Physical World, which helped to popularize the concept, Eddington stated:\n\nLet us draw an arrow arbitrarily. If as we follow the arrow we find more and more of the random element in the state of the world, then the arrow is pointing towards the future; if the random element decreases the arrow points towards the past. That is the only distinction known to physics. This follows at once if our fundamental contention is admitted that the introduction of randomness is the only thing which cannot be undone. I shall use the phrase 'time's arrow' to express this one-way property of time which has no analogue in space. Eddington then gives three points to note about this arrow:\n\nIt is vividly recognized by consciousness. It is equally insisted on by our reasoning faculty, which tells us that a reversal of the arrow would render the external world nonsensical. It makes no appearance in physical science except in the study of organization of a number of individuals. (In other words, it is only observed in entropy, a statistical mechanics phenomenon arising from a system.)\n\n\n== Arrows ==\n\n\n=== Psychological/perceptual arrow of time ===\n\nA related mental arrow arises because one has the sense that one's perception is a continuous movement from the known past to the unknown future. This phenomenon has two aspects: memory (we remember the past but not the future) and volition (we feel we can influence the future but not the past). The two aspects are a consequence of the causal arrow of time: past events (but not future events) are the cause of our present memories, as more and more correlations are formed between the outer world and our brain (see correlations and the arrow of time); and our present volitions and actions are causes of future events. This is because the increase of entropy is thought to be related to increase of both correlations between a system and its surroundings and of the overall complexity, under an appropriate definition; thus all increase together with time. Past and future are also psychologically associated with additional notions. English, along with other languages, tends to associate the past with \"behind\" and the future with \"ahead\", with expressions such as \"to look forward to welcoming you\", \"to look back to the good old times\", or \"to be years ahead\". However, this association of \"behind ⇔ past\" and \"ahead ⇔ future\" is culturally determined. For example, the Aymara language associates \"ahead ⇔ past\" and \"behind ⇔ future\" both in terms of terminology and gestures, corresponding to the past being observed and the future being unobserved. Similarly, the Chinese term for \"the day after tomorrow\" 後天 (\"hòutiān\") literally means \"after (or behind) day\", whereas \"the day before yesterday\" 前天 (\"qiántiān\") is literally \"preceding (or in front) day\", and Chinese speakers spontaneously gesture in front for the past and behind for the future, although there are conflicting findings on whether they perceive the ego to be in front of or behind the past. There are no languages that place the past and future on a left–right axis (e.g., there is no expression in English such as *the meeting was moved to the left), although at least English speakers associate the past with the left and the future with the right, which seems to have its origin in the left-to-right writing system. The words \"yesterday\" and \"tomorrow\" both translate to the same word in Hindi: कल (\"kal\"), meaning \"[one] day remote from today.\" The ambiguity is resolved by verb tense. परसों (\"parson\") is used for both \"day before yesterday\" and \"day after tomorrow\". The other side of the psychological passage of time is in the realm of volition and action.\n\nSOURCE sciencenews.org (https://www.sciencenews.org/article/arrow-time):\n**LOOKING TO THE FUTURE(S)** In this illustration, the dual faces of the Roman god Janus gaze at the universe in opposing directions of time. A new simulation suggests that gravity sends an orderly universe in two temporal directions. James Provost In T.H. White’s fantasy novel *The Once and Future King*, Merlyn the magician suffers from a rare and incurable condition: He experiences time in reverse. He knows what will happen, he laments, but not what has happened. “I have to live backwards from in front, while surrounded by a lot of people living forwards from behind,” he explains to a justifiably confused companion. While Merlyn is fictional, the backward flow of time should not be. As the society of ants in White’s novel proclaimed, “everything not forbidden is compulsory,” and the laws of physics do not forbid time to run backward. Equations that determine the acceleration of a rocket or the momentum of a billiard ball all work just as well with time flowing backward as forward. Yet unlike Merlyn, we remember the past but not the future. We get older but never younger. There is a distinct arrow of time pointing in one direction. For nearly 140 years, scientists have tried to rule out the backward flow of time by way of nature’s preference for disorder. Left alone, nature transforms the neat into the messy, a one-way progression that many physicists have used to define time’s direction. But if nature prefers disorder now, it always has. The challenge is figuring out why the universe started out so orderly — thereby allowing disorder to grow and time to march forward — when the early universe should have been messy. Despite many proposals, physicists have not been able to agree on a satisfying explanation. A new paper offers a solution. The secret ingredient, the authors say, is gravity. Using a simple simulation of gravitationally interacting particles, the researchers show that an orderly universe should always arise naturally at one point in time. From there, the universe branches in opposing temporal directions. Within each branch, time flows toward increasing disorder, essentially creating two futures that share one past. “It’s the only clear, simple idea\n\nSOURCE bbc.com (https://www.bbc.com/future/article/20231115-how-did-time-begin-and-how-will-it-end):\n# How did time begin, and how will it end? Edouard Taufenbach/Bastien Pourtout **Most things have a beginning and an end, including time itself. What was the spark that made it begin, and what will one day bring it to an end?** One of the pleasures of a show like Doctor Who that features near-unlimited time travel is that it can go anywhere and anywhen. That includes going to cosmic extremes. On multiple occasions the Doctor has gone billions of years into the future, to the end of the Universe. The Tenth Doctor went to the Universe's dying days in the episode Utopia, and the Twelfth Doctor went there in Season Eight's Listen and Season Nine's Hell Bent. The Doctor has also been into the most extremes of the distant past, for example to the creation of the Earth in The Runaway Bride. And on one occasion he triggered a second Big Bang: the incredibly rapid expansion of matter and energy that cosmologists think marked the birth of the Universe. In reality, the beginning and end of the Universe continue to challenge our understanding. In particular, there is still uncertainty about how time began and what it was like in the early Universe. As for the distant future and whether time will end, that's even harder to say – and it depends partly on what we mean by \"time\". Cosmologists generally agree that the Universe began 13.8 billion years ago in the Big Bang. This is based on decades of observations showing that all the galaxies in the Universe are flying apart: in other words, the Universe is expanding. If you run the tape backwards, it looks like everything in the Universe was originally clumped together. The implication is that, at the very beginning, everything was compressed into an infinitely tiny dot or \"singularity\" – when then expanded astonishingly fast in the Big Bang. Edouard Taufenbach/Bastien Pourtout It's tempting to ask what happened before this, but most physicists will say this is meaningless. \"Time only exists as the Universe exists,\" says astrophysicist Emma Osborne at the University of York in the UK. \"The moment the Universe came into existence is when time started.\" Time: The Ultimate Guide To mark the 60th anniversary of Doctor Who, we're exp\n\nSOURCE quantamagazine.org (https://www.quantamagazine.org/quantum-entanglement-drives-the-arrow-of-time-scientists-say-20140416):\n# Time’s Arrow Traced to Quantum Source Coffee cools, buildings crumble, eggs break and stars fizzle out in a universe that seems destined to degrade into a state of uniform drabness known as thermal equilibrium. The astronomer-philosopher Sir Arthur Eddington in 1927 cited the gradual dispersal of energy as evidence of an irreversible “arrow of time.” But to the bafflement of generations of physicists, the arrow of time does not seem to follow from the underlying laws of physics, which work the same going forward in time as in reverse. By those laws, it seemed that if someone knew the paths of all the particles in the universe and flipped them around, energy would accumulate rather than disperse: Tepid coffee would spontaneously heat up, buildings would rise from their rubble and sunlight would slink back into the sun. “In classical physics, we were struggling,” said Sandu Popescu (opens a new tab), a professor of physics at the University of Bristol in the United Kingdom. “If I knew more, could I reverse the event, put together all the molecules of the egg that broke? Why am I relevant?” Surely, he said, time’s arrow is not steered by human ignorance. And yet, since the birth of thermodynamics in the 1850s, the only known approach for calculating the spread of energy was to formulate statistical distributions of the unknown trajectories of particles, and show that, over time, the ignorance smeared things out. Now, physicists are unmasking a more fundamental source for the arrow of time: Energy disperses and objects equilibrate, they say, because of the way elementary particles become intertwined when they interact — a strange effect called “quantum entanglement.” “Finally, we can understand why a cup of coffee equilibrates in a room,” said Tony Short (opens a new tab), a quantum physicist at Bristol. “Entanglement builds up between the state of the coffee cup and the state of the room.” Popescu, Short and their colleagues Noah Linden (opens a new tab) and Andreas Winter (opens a new tab) reported the discovery (opens a new tab) in the journal Physical Review E in 2009, arguing that objects reach equilibrium, or a state of uniform energy distribution, within an\n\nSOURCE arxiv.org (https://arxiv.org/html/1801.01783v2):\n# Time’s arrow and life’s origin ###### Abstract The thermodynamic arrow-of-time problem is thought to be resolved by the observation that our universe initially was—and still is—far from equilibrium. The psychological arrow-of-time problem is often attributed the same resolution, but the connection has not been thoroughly established. I argue that a compelling explanation of the psychological arrow requires an understanding of the physical conditions necessary for life to emerge from a prebiotic environment. A simple calculation illustrates how life-sustaining energy fluxes from the Sun and the Earth’s interior bias the development of life in the direction of the arrow inherited from cosmic initial conditions. The thermodynamic arrow of time—a symbol of irreversible macroscopic evolution from reversible microscopic laws—is typically traced back to the initial conditions of our universe \\[1, 2, 3, 4, 5, 6, 7]. The arrow, it is said, points from a low-entropy, far-from-equilibrium past toward a higher-entropy, closer-to-equilibrium future. At first glance, the early universe may seem like anything but low entropy: cosmological measurements, after all, suggest that the universe prior to structure formation was exceedingly isotropic and homogeneous. But, the thinking goes, the high thermodynamic entropy of the primordial plasma belies its low gravitational entropy. This latter quantity admittedly has no agreed-upon definition, but the same point can be conveyed in more mundane terms: gravitational systems tend to clump, and the early universe was far from clumpy—ergo far from equilibrium. (For recent divergent approaches, see Refs. \\[8, 9, 10].) The psychological arrow of time, meanwhile, refers to the fact that we perceive time to be flowing unremittingly in one direction \\[11, 12, 13]. Why, to put it one way, do we remember the past but not the future? To many a scientist, this sort of query sounds innocuous, if not downright silly, until they notice that the response “because the future has not happened yet” is not a claim evidenced by science. Yet it would be ill-advised to insist that science should be mute on this topic altogether, since in fact physics has m\n\nSOURCE britannica.com (https://www.britannica.com/video/Sean-Carroll-arrow-property-feature-physics/-204018):\n# Listen to physicist Sean Carroll explaining the connection between entropy and the second law of thermodynamics Physicist Sean Carroll explaining how the arrow of time is not an intrinsic property of physics but rather an emergent feature. © MinutePhysics ( A Britannica Publishing Partner) - Encyclopædia Britannica, Inc.NASA's Artemis program is looking to the Moon—and beyond.Media Editor: Lee Goldstein - Encyclopædia Britannica, Inc.An overview of biodiversity in East Africa's Lake Nyasa (also called Lake Malawi or Lago Niassa), particularly with respect to cichlid fishes. - Encyclopædia Britannica, Inc.The average tornado has a short lifespan—but large potential for destruction. - © Open University (A Britannica Publishing Partner)An overview of six famous paradoxes in philosophy and science. - Contunico © ZDF Studios GmbH, MainzOverview of clocks, with a focus on atomic clocks. - © World Science Festival (A Britannica Publishing Partner)Brian Greene talks time travel—the kind that's written into the laws of physics and understood using the time dilation equation. This video is an episode in his*Daily Equation* series. - © MinutePhysics (A Britannica Publishing Partner)Learn about three simple ways (do nothing, walk, and stand up) and three complicated ways (spin the universe, build an infinite cylinder, and build a wormhole) to time travel. ## Transcript It's perfectly obvious that time has a direction. All we mean by that is that the past is different from the future in lots of different ways. We were younger in the past. We will be older in the future. We remember the past. We don't remember the future. The surprise is that that difference between past and future is nowhere to be found in the deep down laws of physics. Time is actually a lot like space. If you are out in a space suit flying around, there'd be no difference between up, down, left, right. Likewise, there's no intrinsic difference between the past and the future in the laws of physics. Now that's not completely a mystery to us. We know that what actually happens in the real world is that you're not just made of one or two particles bumping into each other. You're a very, very complicated col",
+  "extra_sources": [
+   "https://www.sciencenews.org/article/arrow-time",
+   "https://www.bbc.com/future/article/20231115-how-did-time-begin-and-how-will-it-end",
+   "https://www.quantamagazine.org/quantum-entanglement-drives-the-arrow-of-time-scientists-say-20140416",
+   "https://arxiv.org/html/1801.01783v2",
+   "https://www.britannica.com/video/Sean-Carroll-arrow-property-feature-physics/-204018"
+  ]
+ },
+ "_writer": "gemini"
+}
