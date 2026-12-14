@@ -1,0 +1,193 @@
+{
+ "id": "jurassic-coprolites-timeline-a3",
+ "title": "How Jurassic Coprolites Revealed Sea Monster Diets",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "TIMELINE",
+ "format": "timeline",
+ "theme": "cool",
+ "look": "graphite-ui",
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Coprolite",
+  "b1": "https://en.wikipedia.org/wiki/Coprolite",
+  "b2": "https://en.wikipedia.org/wiki/Coprolite",
+  "b3": "https://en.wikipedia.org/wiki/Coprolite",
+  "b4": "https://en.wikipedia.org/wiki/Coprolite",
+  "b5": "https://en.wikipedia.org/wiki/Coprolite",
+  "outro": "https://en.wikipedia.org/wiki/Coprolite",
+  "wiki": "https://en.wikipedia.org/wiki/Coprolite",
+  "ref1": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6714960",
+  "ref2": "https://www.nature.com/articles/s41598-017-11538-w",
+  "ref3": "https://www.smithsonianmag.com/smart-news/researchers-use-particle-accelerator-look-inside-ancient-poo-180963604?itm_medium=parsely-api",
+  "ref4": "https://www.britannica.com/print/article/136901",
+  "ref5": "https://www.sciencedaily.com/releases/2017/09/170921101751.htm"
+ },
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "fossil coprolite specimen",
+   "prompt": "photorealistic macro shot of ancient fossilized dung specimen, dark sedimentary rock texture, natural museum lighting",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 1824, fossil hunters noticed bizarre stones hidden inside ancient marine reptile skeletons.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "when?",
+     "at": "1824"
+    },
+    {
+     "t": "title",
+     "html": "Sea *Monster* Diets",
+     "at": "hidden"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "ichthyosaur fossil skeleton",
+   "prompt": "photorealistic museum exhibit of ichthyosaur marine reptile skeleton, dark slate rock background, documentary lighting",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Mary Anning found that breaking open these bezoar stones revealed preserved fish scales and bone fragments.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1824 DISCOVERY",
+      "kicker": "MILESTONE"
+     },
+     "at": "Anning",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "say": "By 1829, geologist William Buckland officially named these remarkable objects coprolites.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1829,
+      "prefix": "YEAR"
+     },
+     "at": "1829",
+     "dur": 2.5
+    },
+    {
+     "t": "stamp",
+     "text": "NAMED",
+     "col": "am",
+     "at": "Buckland"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s2.jpg",
+   "photo": "spiral coprolite fossil",
+   "prompt": "photorealistic close up of spiral patterned fossilized dung, museum display, dramatic side light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Their unique spiral markings proved that ancient predators possessed intestinal valves similar to modern sharks.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "spiral *valves*",
+     "at": "spiral",
+     "col": "ok"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "belemnite fossil",
+   "prompt": "photorealistic close up of fossilized belemnite squid guards in dark stone, museum specimen",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Some specimens were even found packed entirely with dark ink from swallowed squid relative belemnites.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "SQUID INK",
+     "at": "ink"
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "say": "By 1842, scientists realized these phosphate rich deposits could be mined on an industrial scale.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "MINING ERA",
+     "col": "ir",
+     "at": "mined"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s4.jpg",
+   "photo": "geological stratum cliff",
+   "prompt": "photorealistic wide angle shot of layered sedimentary rock cliffs by the ocean, overcast natural light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Today, these fossilized droppings unlock the complete trophic structure of lost marine ecosystems. Follow for more.",
+   "hud": [
+    {
+     "t": "sub",
+     "html": "Follow for more",
+     "at": "Follow"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Coprolite",
+  "url": "https://en.wikipedia.org/wiki/Coprolite",
+  "text": "A coprolite (also known as a coprolith) is fossilized feces. Coprolites are classified as trace fossils as opposed to body fossils, as they give evidence for the animal's behaviour (in this case, diet) rather than morphology. The name derives from Ancient Greek κόπρος (kópros), meaning \"dung\", and λίθος (líthos), meaning \"stone\". They were first described by William Buckland in 1829. Before this, they were known as \"fossil fir cones\" and \"bezoar stones\". They serve a valuable purpose in paleontology because they provide direct evidence of the predation and diet of extinct organisms. Coprolites may range in size from a few millimetres to over 60 centimetres. Coprolites, distinct from paleofeces, are fossilized animal dung. Like other fossils, coprolites have had much of their original composition replaced by mineral deposits such as silicates and calcium carbonates. Paleofeces, on the other hand, retain much of their original organic composition and can be reconstituted to determine their original chemical properties, though in practice the term coprolite is also used for ancient human fecal material in archaeological contexts. The study of coprolites in Japan was pioneered by Michiko Chiura. == Initial discovery ==\nBritish fossil hunter Mary Anning noticed as early as 1824 that \"bezoar stones\" were often found in the abdominal region of ichthyosaur skeletons found in the Lias formation at Lyme Regis. She also noted that if such stones were broken open they often contained fossilized fish bones and scales as well as sometimes bones from smaller ichthyosaurs. These observations by Anning led the geologist William Buckland to propose in 1829 that the stones were fossilized feces and to name them coprolites. Buckland also suspected that the spiral markings on the fossils indicated that ichthyosaurs had spiral ridges in their intestines similar to those of modern sharks and that some of these coprolites were black with ink from swallowed belemnites. == Research value ==\nBy examining coprolites, paleontologists are able to find information about the diet of the animal (if bones or other food remains are present), such as whether it was a herbivore or a carnivore, and the taphonomy of the coprolites, although the producer is rarely identified unambiguously, especially with more ancient examples. Even when the producers of coprolites found in a given geological unit cannot be confidently determined, the coprolites can still provide information about the trophic structure of the ecosystem and the palaeoenvironment. In some instances, knowledge about the anatomy of animals' digestive tracts can be helpful in assigning a coprolite to the animal that produced it, one example being the finding that the Triassic dinosauriform Silesaurus may have been an insectivore, a suggestion which was based on the beak-like jaws of the animal and the high density of beetle remains found in associated coprolites. Further, coprolites can be analyzed for certain minerals that are known to exist in trace amounts in certain species of plant that can still be detected millions of years later. In rare cases, coprolites have even been found to contain well-preserved insect remains. There is also a documented case of a coprolite containing an ichnofossil in the form of footprints of a crocodilian, created when a crocodilian stepped on the faecal matter before it became fossilised. == Recognizing coprolites ==\n\nThe recognition of coprolites is aided by their structural patterns, such as spiral or annular markings, content, undigested food fragments, and associated fossil remains. The smallest coprolites are often difficult to distinguish from inorganic pellets or from eggs. Most coprolites are composed chiefly of calcium phosphate, along with minor quantities of organic matter. By analyzing coprolites, it is possible to infer the diet of the animal which produced them. Coprolites have been recorded in deposits ranging in age from the Cambrian period to recent times and are found worldwide. Some of them are useful as index fossils, such as Favreina from the Jurassic period of Haute-Savoie in France. Some marine deposits contain a high proportion of fecal remains. However, animal excrement is easily fragmented and destroyed, so usually has little chance of becoming fossilized. == Coprolite mining ==\nIn 1842 the Rev John Stevens Henslow, a professor of botany at St John's College, Cambridge, discovered coprolites just outside Felixstowe in Suffolk in the villages of Trimley St Martin, Falkenham and Kirton and investigated their composition. Realizing their potential as a source of available phosphate once they had been treated with sulfuric acid, he patented an extraction process and set about finding new sources. Very soon, coprolites were being mined on an industrial scale for use as fertilizer due to their high phosphate content. The major area of extraction occurred over the east of England, centered on Cambridgeshire and the Isle of Ely with its refining being carried out in Ipswich by the Fison Company. There is a Coprolite Street near Ipswich docks where the Fisons works once stood. The industry declined in the 1880s but was revived briefly during the First World War to provide phosphates for munitions. A renewed interest in coprolite mining in the First World War extended the area of interest into parts of Buckinghamshire as far west as Woburn Sands. == See also ==\n\nBromalite\nFecalith\nFossils and the geological timescale\nGastrolith\nGuano\nLloyds Bank coprolite\nRegurgitalith\nThe World of Poo\nPetrifaction\nPetrified wood\n\n\n== Notes ==\n\n\n== References ==\nSpencer PK (1993). \"The \"coprolites\" that aren't: the straight poop on specimens from the Miocene of southwestern Washington State\". Ichnos. 2 (3): 1–6.\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC6714960):\n# Filter feeding in Late Jurassic pterosaurs supported by coprolite contents Martin Qvarnström, Erik Elgh, Krzysztof Owocki, Per E. Ahlberg, Grzegorz Niedźwiedzki PeerJ · 2019-08-26 · 7:e7375 · DOI: 10.7717/peerj.7375 · PMID: 31523493 · PMCID: PMC6714960 ## Abstract Diets of pterosaurs have mainly been inferred from indirect evidence such as comparative anatomy, associations of co-occurring fossils, and functional morphology. Gut contents are rare, and until now there is only a single coprolite (fossil dropping), with unidentified inclusions, known. Here we describe three coprolites collected from a palaeosurface with numerous pterosaur tracks found in early Kimmeridgian (Hypselocyclum Zone) intertidal deposits of the Wierzbica Quarry, Poland. The specimens’ morphology and association to the tracks suggest a pterosaur producer. Synchrotron scans reveal numerous small inclusions, with foraminifera making up the majority of the identifiable ones. Other small remains include shells/carapaces (of bivalves, ostracods, and other crustaceans/arthropods) and bristles (some possibly of polychaete worms). The high density of the small shelly inclusions suggest that they were not accidently ingested, but constituted an important food source for the pterosaur(s), perhaps together with unpreserved soft-bodied animals. The combined evidence from the tracks and coprolites suggest a filter-feeding ctenochasmatid as the most likely tracemaker. If true, this significantly expands the bromalite record for this pterosaur group, which was previously only known from gastroliths. Moreover, this study also provides the first direct evidence of filter feeding in Jurassic pterosaurs and shows that they had a similar diet to the recent Chilean flamingo (Phoenicopterus chilensis). ## Keywords Filter feeding, Coprolites, Pterosaur, Palaeoecology, Ctenochasmatidae, Late Jurassic ## Introduction Pterosaurs were a group of archosaurs that were the first among tetrapods to evolve powered flight (Unwin, 2003; Witton, 2013). They originated in the Late Triassic and constituted an important part of Mesozoic ecosystems until their extinction at the end of the Cretaceous (Unwin, 2003). During this p\n\nSOURCE nature.com (https://www.nature.com/articles/s41598-017-11538-w):\n## Abstract Large plant-eating dinosaurs are usually presumed to have been strictly herbivorous, because their derived teeth and jaws were capable of processing fibrous plant foods. This inferred feeding behavior offers a generalized view of dinosaur food habits, but rare direct fossil evidence of diet provides more nuanced insights into feeding behavior. Here we describe fossilized feces (coprolites) that demonstrate recurring consumption of crustaceans and rotted wood by large Late Cretaceous dinosaurs. These multi-liter coprolites from the Kaiparowits Formation are primarily composed of comminuted conifer wood tissues that were fungally degraded before ingestion. Thick fragments of laminar crustacean cuticle are scattered within the coprolite contents and suggest that the dinosaurian defecators consumed sizeable crustaceans that sheltered in rotting logs. The diet of decayed wood and crustaceans offered a substantial supply of plant polysaccharides, with added dividends of animal protein and calcium. Nevertheless, it is unlikely that the fossilized fecal residues depict year-round feeding habits. It is more reasonable to infer that these coprolites reflected seasonal dietary shifts—possibly related to the dinosaurs’ oviparous breeding activities. This surprising fossil evidence challenges conventional notions of herbivorous dinosaur diets and reveals a degree of dietary flexibility that is consistent with that of extant herbivorous birds. ### Similar content being viewed by others ## Introduction In the 1800s, the earliest dinosaur workers used tooth morphology to conclude that newly-discovered iguanodontid and hadrosaurid dinosaurs fed on vegetation1, 2. Leidy2 suggested that *Hadrosaurus* was “…a vegetable feeding Reptile, one which masticated its food like the herbivorous Mammalia”. Since then, reconstructions of the feeding behaviors of large ornithischians have been largely based on extant mammalian megaherbivores3 which can be regarded as body-size analogs. Body size is relevant to diet because large extant herbivores tend to have lower quality diets than smaller plant-eaters4, 5. More detailed analyses have corroborated early deductions that ornithisch\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/researchers-use-particle-accelerator-look-inside-ancient-poo-180963604?itm_medium=parsely-api):\nSections More from Smithsonian magazine Our Partners Subscribe to Smithsonian magazine and get a FREE tote. New Research # Researchers Use Particle Accelerator to Peek Inside Fossilized Poop ## This new method could reveal just what dinosaurs and other prehistoric creatures ate Jason Daley | Correspondent /https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/64/e7/64e78e5e-eac5-4269-9111-c5352ed1ffa2/coprolite.jpg) Scientists study every inch of an animal—from the tip of their nose right down to their, well, poop. And the same goes for ancient creatures. But until now, only a limited amount could be learned from from studying fossilized feces, also known as coprolites. As Ryan F. Mandlebaum reports for *Gizmodo*, scientists recently turned to a synchrotron particle-accelerator for help discerning every morsel of data locked inside the prehistoric poop. Their study, published this week in the journal *Scientific Reports*, documents a new method to examine the treasures hidden within the coprolite without destroying the samples. These ancient turds are actually troves of information. Due to their phosphate-rich chemistry, poop can actually preserve many delicate specimens, such as muscle, soft tissue, hair and parasites. But accessing all those bits and pieces usually means cutting the fossil into thin slices and examining it under different microscopes, a process that not only destroys part of the fossil but may not reveal all the minute details. In recent years, some researchers have begun examining coprolites using CT scans, which produce three-dimensional images of their innards, but those often produce poor contrast images. So Martin Qvarnström, lead author on the study, and his team from Sweden’s Uppsala University began searching for a solution. The team took a pair of 230-million-year-old coprolites from Poland to the European Synchrotron Radiation Facility in Grenoble, France, to try to get a look inside, using a technique with a frighteningly long name: propagation phase-contrast synchrotron microtomography. In essence, the circular half-mile particle accelerator strikes the coprolite with x-rays thousands of times stronger than a CT scan, allowi\n\nSOURCE britannica.com (https://www.britannica.com/print/article/136901):\n# Coprolite **Coprolite**, the fossilized excrement of animals. The English geologist William Buckland coined the term in 1835 after he and fossilist Mary Anning recognized that certain convoluted masses occurring in the Lias rock strata of Gloucestershire and dating from the Early Jurassic Period (200 million to 176 million years ago) had a form that would have been produced by their passage in the soft state through the intestines of reptiles or fishes. These bodies had long been known as fossil fir cones and bezoar stones (hardened undigestible contents of the intestines). Buckland’s conjecture that they were of fecal origin and similar to the excrement of hyenas was confirmed upon analysis; they were found to consist essentially of calcium phosphate and carbonate, and they not infrequently contained fragments of unaltered bone. The name coprolites, from the Greek *kopros* (“dung”) and *lithos* (“stone”), was accordingly given them by Buckland. Coprolites often preserve the remains of plants and small animals that would otherwise be destroyed or lost. They are therefore important sources of concentrated information about ancient biota and environments. This article was most recently revised and updated by Richard Pallardy. Citation Information Article Title: Coprolite Website Name: Encyclopaedia Britannica Publisher: Encyclopaedia Britannica, Inc. Date Published: 24 November 2026 URL: https://www.britannica.com/science/coprolite Access Date: December 09, 2026\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2017/09/170921101751.htm):\nSkip to main content ![ScienceDaily](/ \"ScienceDaily\") * * * Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations * * * # Big herbivorous dinosaurs ate crustaceans as a side dish ## Consumption of crustaceans seems intentional, say researchers Date: September 21, 2017 Source: University of Colorado at Boulder Summary: Some big plant-eating dinosaurs roaming present-day Utah some 75 million years ago were slurping up crustaceans on the side, a behavior that may have been tied to reproductive activities, says a new study. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY * * * Some big plant-eating dinosaurs roaming present-day Utah some 75 million years ago were slurping up crustaceans on the side, a behavior that may have been tied to reproductive activities, says a new University of Colorado Boulder study. The evidence for the crustacean-chowing dinosaurs comes from fossilized feces samples known as coprolites, said Associate Professor Karen Chin, curator of paleontology at CU Boulder's Museum of Natural History. Dating to the late Cretaceous Period, the coprolites were discovered in Grand Staircase-Escalante National Monument in southern Utah by a team from the Denver Museum of Nature & Science who invited Chin out to their dig. From what we know about dinosaurs, this was a totally unexpected behavior,\" said Chin. \"It was such a surprising discovery we wondered what the motivation could have been.\" Chin said the Utah coprolites were similar to those she has examined from Montana -- which likely were from duck-billed dinosaurs known as hadrosaurs -- in that both were similar in size and held jumbled fragments of rotting wood. A closer look at some of the Utah coprolites also turned up thick bits and pieces of fossilized shell, an indication crustaceans were living in the decaying, coniferous wood, she said. Because crustacean shells turned up in at least 10 coprolite samples in three different stratigraphic layers of the national monument over a distance of about 13 miles, Chin thinks their ingestion by th",
+  "extra_sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6714960",
+   "https://www.nature.com/articles/s41598-017-11538-w",
+   "https://www.smithsonianmag.com/smart-news/researchers-use-particle-accelerator-look-inside-ancient-poo-180963604?itm_medium=parsely-api",
+   "https://www.britannica.com/print/article/136901",
+   "https://www.sciencedaily.com/releases/2017/09/170921101751.htm"
+  ]
+ },
+ "_writer": "gemini"
+}

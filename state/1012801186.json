@@ -1,5 +1,5 @@
 {
- "current": "what-if-star-forged-earth-a1",
+ "current": "jurassic-coprolites-timeline-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1858,6 +1858,25 @@
     "safe_zone": 10
    },
    "run_id": "49068616279"
+  },
+  "jurassic-coprolites-timeline-a3": {
+   "title": "How Jurassic Coprolites Revealed Sea Monster Diets",
+   "base": "jurassic-coprolites-timeline-a3",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 7,
+    "accuracy": 9,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 7,
+    "hierarchy": 7,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "49183296374"
   }
  }
 }
