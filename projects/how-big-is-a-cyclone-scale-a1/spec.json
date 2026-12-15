@@ -1,0 +1,230 @@
+{
+ "id": "how-big-is-a-cyclone-scale-a1",
+ "title": "How Big Is a Cyclone, Really?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "SCALE",
+ "format": "scale",
+ "theme": "mono",
+ "look": "poster-pop",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "b1": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "b2": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "b3": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "b4": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "b5": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "b6": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "outro": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "wiki": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "ref1": "https://kids.britannica.com/students/article/tropical-cyclone/487430",
+  "ref2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813588",
+  "ref3": "https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction/tropical-cyclone-structure",
+  "ref4": "https://www.nature.com/articles/s41612-022-00270-6",
+  "ref5": "https://www.britannica.com/science/tropical-storm"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "tropical cyclone satellite view",
+   "prompt": "photoreal cinematic 9:16 vertical satellite view of a massive swirling hurricane over the dark blue ocean, dense white cloud spirals, high altitude documentary style, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Tropical cyclones grow wider than you can possibly imagine.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how big?",
+     "at": "grow"
+    },
+    {
+     "t": "title",
+     "text": "Storm *Scale*",
+     "at": "wider"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "hurricane spiral clouds space",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "These intense storms typically measure between 100 and 2,000 km across.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "100 km"
+     },
+     "at": "100",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of hurricane spiral clouds space, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "earth curvature storm system",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The entire system dwarfs ordinary weather patterns entirely.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 2000,
+      "suffix": "km"
+     },
+     "at": "system",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of earth curvature storm system, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Heavy rain bands can extend up to 40 km from the coastline.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "40 km from coast",
+      "keyword": "40",
+      "note": "range"
+     },
+     "at": "40",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "ocean hurricane eye aerial",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Winds roar past 120 km/h with unrelenting fury.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "speed",
+      "options": "120 km/h"
+     },
+     "at": "120",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of ocean hurricane eye aerial, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Around 80 named storms form across the globe each year.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "80 storms",
+      "kicker": "annual average"
+     },
+     "at": "80",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "photo": "tropical storm clouds atmosphere",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That is massive scale unfolding right over the open sea.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "massive *scale*",
+     "at": "massive"
+    }
+   ],
+   "prompt": "documentary photograph of tropical storm clouds atmosphere, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s7.jpg",
+   "photo": "cyclone spiral earth orbit",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow for more science explainers.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "FOLLOW",
+     "col": "am",
+     "at": "Follow"
+    }
+   ],
+   "prompt": "documentary photograph of cyclone spiral earth orbit, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "topic fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "Tropical cyclone",
+  "url": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+  "text": "A tropical cyclone is a rapidly rotating storm system with a low-pressure area, a closed low-level atmospheric circulation, strong winds, and a spiral arrangement of thunderstorms that produce heavy rain and squalls. Depending on its location and strength, a tropical cyclone is called a hurricane (), typhoon (), tropical storm, cyclonic storm, tropical depression, or simply cyclone. A hurricane is a strong tropical cyclone that occurs in the Atlantic Ocean or northeastern Pacific Ocean. A typhoon is the same thing which occurs in the northwestern Pacific Ocean. In the Indian Ocean and South Pacific, comparable storms are referred to as \"tropical cyclones\". In modern times, on average around 80 to 90 named tropical cyclones form each year around the world, over half of which develop hurricane-force winds of 65 kn (120 km/h; 75 mph) or more. Tropical cyclones typically form over large bodies of relatively warm water. They derive their energy through the evaporation of water from the ocean surface, which ultimately condenses into clouds and rain when moist air rises and cools to saturation. This energy source differs from that of mid-latitude cyclonic storms, such as nor'easters and European windstorms, which are powered primarily by horizontal temperature contrasts. Tropical cyclones are typically between 100 and 2,000 km (62 and 1,243 mi) in diameter. The strong rotating winds of a tropical cyclone are a result of the conservation of angular momentum imparted by the Earth's rotation as air flows inwards toward the axis of rotation. As a result, cyclones rarely form within 5° of the equator. South Atlantic tropical cyclones are very rare due to consistently strong wind shear and a weak Intertropical Convergence Zone. In contrast, the African easterly jet and areas of atmospheric instability give rise to cyclones in the Atlantic Ocean and Caribbean Sea. Heat energy from the ocean acts as the accelerator for tropical cyclones. This causes inland regions to suffer far less damage from cyclones than coastal regions, although the impacts of flooding are felt across the board. Coastal damage may be caused by strong winds and rain, high waves, storm surges, and tornadoes. Climate change affects tropical cyclones in several ways. Scientists have found that climate change can exacerbate the impact of tropical cyclones by increasing their duration, occurrence, and intensity due to the warming of ocean waters and intensification of the water cycle. Tropical cyclones draw in air from a large area and concentrate the water content of that air into precipitation over a much smaller area. This replenishing of moisture-bearing air after rain may cause multi-hour or multi-day extremely heavy rain up to 40 km (25 mi) from the coastline, far beyond the amount of water that the local atmosphere holds at any one time. This in turn can lead to river flooding, overland flooding, and a general overwhelming of local water control structures across a large area. == Definition and terminology ==\nA tropical cyclone is the generic term for a warm-cored, non-frontal synoptic-scale low-pressure system over tropical or subtropical waters around the world. The systems generally have a well-defined center which is surrounded by deep atmospheric convection and a closed wind circulation at the surface. A tropical cyclone is generally deemed to have formed once mean surface winds in excess of 35 kn (65 km/h; 40 mph) are observed. It is assumed at this stage that a tropical cyclone has become self-sustaining and can continue to intensify without any help from its environment. Depending on its location and strength, a tropical cyclone is referred to by different names, including hurricane, typhoon, tropical storm, cyclonic storm, tropical depression, or simply cyclone. A hurricane is a strong tropical cyclone that occurs in the Atlantic Ocean or northeastern Pacific Ocean, and a typhoon occurs in the northwestern Pacific Ocean. In the Indian Ocean and South Pacific, comparable storms are referred to as \"tropical cyclones\", and such storms in the Indian Ocean can also be called \"severe cyclonic storms\". Tropical refers to the geographical origin of these systems, which form almost exclusively over tropical seas. Cyclone refers to their winds moving in a circle, whirling round their central clear eye, with their surface winds blowing counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere. The opposite direction of circulation is due to the Coriolis effect. == Formation ==\n\nTropical cyclones tend to develop during the summer, but have been noted in nearly every month in most tropical cyclone basins. Tropical cyclones on either side of the Equator generally have their origins in the Intertropical Convergence Zone (ITCZ), where winds blow from either the northeast or southeast. Within this broad area of low-pressure, air is heated over the warm tropical ocean and rises in discrete parcels, which causes towering thunderstorms to form. These showers dissipate quite quickly; however, they can group together into large clusters of thunderstorms. This creates a flow of warm, moist, rapidly rising air, which starts to rotate cyclonically as it interacts with the rotation of the earth. Several factors are required for these thunderstorms to develop further, including sea surface temperatures of around 27 °C (81 °F) and low vertical wind shear surrounding the system, atmospheric instability, high humidity in the lower to middle levels of the troposphere, enough Coriolis force to develop a low-pressure center, and a pre-existing low-level focus or disturbance. There is a limit on tropical cyclone intensity which is strongly related to the water temperatures along its path and upper-level divergence. An average of 86 tropical cyclones of tropical storm intensity form annually worldwide.\n\nSOURCE kids.britannica.com (https://kids.britannica.com/students/article/tropical-cyclone/487430):\n## Introduction National Aeronautics and Space Administration (NASA)(Image Number: ISS008-E-1964... Interactive 0:54Encyclopædia Britannica, Inc. A tropical cyclone, also called a hurricane or typhoon, is an intense circular storm that originates over warm tropical oceans. It is characterized by low atmospheric pressure, high winds, and heavy rain. A tropical cyclone draws energy from the sea surface. It maintains its strength as long as it remains over warm water. Johnson Space Center/NASA Each year the tropical oceans spawn about 80 tropical storms. About two-thirds of those storms become tropical cyclones. The vast majority of tropical cyclones form in a band within 20° north or south of the Equator. The sea surface temperatures farther from the Equator are generally too cool to allow tropical cyclones to form. The Pacific Ocean generates the greatest number of tropical storms and cyclones. The most powerful storms, sometimes called super typhoons, occur in the western Pacific. The Indian Ocean is second in the total number of storms, and the Atlantic Ocean ranks third. Tropical cyclones in both the Northern and Southern Hemispheres tend to move westward and drift slowly poleward. Winds in a tropical cyclone exceed 74 miles (119 kilometers) per hour. In extreme cases winds may exceed 150 miles (240 kilometers) per hour. Accompanying these strong winds are torrential rains. A devastating phenomenon known as the storm surge is also present. A storm surge is an elevation of the sea that can reach 20 feet (6 meters) above normal levels. Such a combination of high winds and water makes cyclones a serious hazard for coastal areas. MODIS Rapid Response Team—Goddard/NASA Tropical cyclones strike every year during warm months, especially from late summer to early fall. Summer begins in June and ends in September in the Northern Hemisphere. In the Southern Hemisphere it begins in December and ends in March. Tropical cyclones occur widely across the world. They hit as far apart as the Gulf Coast of North America, northwestern Australia, and eastern India and Bangladesh. NASA/SSAI, Hal Pierce Tropical cyclones are known by various names in different parts of the world. I\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC8813588):\n# Dataset of outer tropical cyclone size from a radial wind profile Albenis Pérez-Alarcón, Rogert Sorí, José C. Fernández-Alvarez, Raquel Nieto, Luis Gimeno Data in Brief · 2022-01-13 · 40:107825 · DOI: 10.1016/j.dib.2022.107825 · PMID: 35141368 · PMCID: PMC8813588 ## Abstract Pérez-Alarcón et al. [1] developed a comparative climatology of the outer radius of tropical cyclones (TCs) from several radial wind profiles. They showed that the Willoughby et al. (2006) (W06) profile can be used to reproduce the TC tangential wind speed; thus, this profile is skilful for estimating the TC outer radius. Here, we present a database of TC sizes estimated from the W06 radial wind profile in each cyclogenetic basin worldwide. The database incorporates the critical wind radii, where the tangential wind speed is approximately 17.5 ms−1 (R34), 26 ms−1 (R50), 33 ms−1 (R64), and 51 ms−1 (R100), estimated by the W06 profile. The database has a comma-delimited text format with six-hour information on the location, maximum wind speed, central pressure, and the different TC metrics mentioned above. This database has a similar structure to that of the Atlantic Hurricane Database (HURDAT2) of the National Hurricane Center. The database presented here is applicable to studies on TC storm surge risks as well as to the determination of the sources and sinks of atmospheric moisture related to tropical cyclogenesis processes. ## Keywords Tropical cyclone, Tropical cyclones database, Tropical cyclone climatology, Tropical cyclones size ## Specifications Table | Subject | Climatology | |---|---| | Specific subject area | Tropical cyclones size climatology | | Type of data | Text | | How data were acquired | The data were acquired by processing the best-track databases of the National Hurricane Center and the Joint Typhoon Warning Center, which are freely available. | | Data format | Secondary Data (Analyzed) | | Parameters for data collection | For database preparation, the entries with missing maximum wind speed values in the best-track database records were excluded. | | Description of data collection | The database was created from the Willoughby et al. [2] radial wind profile with known t\n\nSOURCE noaa.gov (https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction/tropical-cyclone-structure):\nThe main parts of a tropical cyclone are the rainbands, the eye, and the eyewall. Air spirals in toward the center in a counter-clockwise pattern in the northern hemisphere (clockwise in the southern hemisphere) and out the top in the opposite direction. In the very center of the storm, air sinks, forming an \"eye\" that is mostly cloud-free. ## The Eye The hurricane's center is a relatively calm, generally clear area of sinking air and light winds that usually do not exceed 15 mph (24 km/h) and is typically 20-40 miles (32-64 km) across. An eye will usually develop when the maximum sustained wind speeds go above 74 mph (119 km/h) and is the calmest part of the storm. The cause of eye formation is still not fully understood. It is probably related to the combination of \"the conservation of angular momentum\" and centrifugal force. The conservation of angular momentum means that objects will spin faster as they move toward the center of circulation. In other words, air increases its speed as it heads toward the center of the tropical cyclone. One way of looking at this is watching figure skaters spin. The closer they hold their hands to the body, the faster they spin. Conversely, the farther the hands are from the body the slower they spin. In tropical cyclones, as the air moves toward the center, the speed must increase. However, as the speed increases, an outward-directed force, called the centrifugal force, occurs because the wind's momentum directs the wind in a straight line. This straight line momentum leads to an outward pull against the curve of the wind moving around the center of the tropical cyclone. The sharper the curvature and/or the faster the rotation, the stronger the centrifugal force. Around 74 mph (119 km/h), the strong rotation of air around the cyclone balances inflow to the center, causing air to ascend about 10-20 miles (16-32 km) from the center, forming the eyewall. This strong rotation also creates a vacuum of air at the center, causing some of the air flowing out the top of the eyewall to turn inward and sink, replacing the loss of air mass near the center. This sinking air suppresses cloud formation, creating a pocket of generally clear \n\nSOURCE nature.com (https://www.nature.com/articles/s41612-022-00270-6):\n## Abstract There are simple conceptual models of tropical cyclone intensification and potential intensity. However, such a framework has been lacking to describe the evolution of the outer circulation. An analytic growth model of the tropical cyclone outer size is derived from the angular momentum equation. The growth model fits a full-physics idealized tropical cyclone simulation. The lifecycle composite of the best-track outer size growth shows a strong super-linear nature, which supports an exponential growth as predicted by the growth model. The climatology of outer size growth measured by the radius of gale-force wind in the North Atlantic and Eastern Pacific during the period 2004–2017, can be understood in terms of four growth factors of the model: the initial size, the growth duration, the mean growth latitude, and the mean top-of-boundary-layer effective local inflow angle. All four variables are significantly different between the two basins. The observed lifetime maximum size follows a lognormal distribution, which is in line with the law of the proportionate effect of this exponential growth model. The growth model fits the observed outer size well in global basins. The time constant of the exponential size growth is approximately equal to the product of the Coriolis parameter and the mean effective inflow angle above the boundary layer. Further sensitivity experiments with the growth model suggest that the interannual variability of the global lifetime maximum size is largely driven by the variation of growth duration. ### Similar content being viewed by others ## Introduction It has been challenging to quantify the overall destructive potential of landfalling tropical cyclones (TCs). Especially after Hurricane Katrina (2005) and Sandy (2012), more attention has been paid on the impact of TC size at landfall and the development of new destructive metrics for public warning1,2,3,4. With a similar core intensity, various TC sizes can lead to considerably different destructive potentials5,6,7. After a TC reaches its lifetime maximum intensity, the increase in TC destructive potential can be explained mainly by the expansion of TC size8,9. Understandin\n\nSOURCE britannica.com (https://www.britannica.com/science/tropical-storm):\n**Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. *verified*Cite Tropical Storm Bonnie and Hurricane Charley **12 Aug 2004:**Tropical Storm Bonnie (top) moves over northwest Florida and Hurricane Charley (bottom) swirls across Cuba in this NOAA satellite image. # tropical storm - What is a tropical storm? A tropical storm is an organized center of low pressure that originates over warm tropical oceans. With horizontal dimensions of about 160 km, its maximum sustained surface winds range from 63 to 118 km per hour. Tropical storms are an intermediate stage between tropical depressions and more intense storms, like hurricanes, typhoons, or cyclones, depending on the region. They occur in any ocean basin where tropical cyclones are found. Once wind speeds in a tropical depression reach 63 km per hour, the storm is classified as a tropical storm and named.3 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - How does a tropical storm form? Tropical storms are low-pressure centers that form over warm tropical oceans. They have sustained surface winds ranging from 63 to 118 km (39 to 73 miles) per hour and are an intermediate stage between tropical depressions and more intense storms such as hurricanes, typhoons, or cyclones. Tropical storm formation requires specific conditions, including a warm ocean surface layer of at least 26.5 °C (80 °F) that is at least 50 meters deep, a pre-existing atmospheric circulation, a humid middle atmosphere, and a location at least 500 km from the Equator. The storm begins as a tropical disturbance, which typically occurs when loosely organized cumulonimbus clouds in an easterly wave begin to show signs of a weak circulation. 4 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - Where do tropical storms usually occur? Tropical storms, a phase between tropical depressions and more intense cyclones, occur in any ocean basin where tropical cyclones are found, such as the North Atlantic, northeast Pacific, c",
+  "extra_sources": [
+   "https://kids.britannica.com/students/article/tropical-cyclone/487430",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813588",
+   "https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction/tropical-cyclone-structure",
+   "https://www.nature.com/articles/s41612-022-00270-6",
+   "https://www.britannica.com/science/tropical-storm"
+  ]
+ },
+ "_writer": "gemini"
+}
