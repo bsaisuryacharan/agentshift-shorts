@@ -1,5 +1,5 @@
 {
- "current": "arrow-of-time-mystery-a3",
+ "current": "geminid-meteor-shower-ranked-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1896,6 +1896,25 @@
     "safe_zone": 10
    },
    "run_id": "49208893599"
+  },
+  "geminid-meteor-shower-ranked-a3": {
+   "title": "5 Extreme Facts About the Geminid Meteor Shower",
+   "base": "geminid-meteor-shower",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "49461912502"
   }
  }
 }

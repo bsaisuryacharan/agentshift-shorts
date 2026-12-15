@@ -1,0 +1,196 @@
+{
+ "id": "geminid-meteor-shower-ranked-a3",
+ "title": "5 Extreme Facts About the Geminid Meteor Shower",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "TOP 5",
+ "theme": "earth",
+ "look": "risograph",
+ "format": "ranked",
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Geminids",
+  "b1": "https://en.wikipedia.org/wiki/Geminids",
+  "b2": "https://en.wikipedia.org/wiki/Geminids",
+  "b3": "https://en.wikipedia.org/wiki/Geminids",
+  "b4": "https://en.wikipedia.org/wiki/Geminids",
+  "b5": "https://en.wikipedia.org/wiki/Geminids",
+  "outro": "https://en.wikipedia.org/wiki/Geminids",
+  "wiki": "https://en.wikipedia.org/wiki/Geminids",
+  "ref1": "https://www.nasa.gov/blogs/watch-the-skies/2015/12/07/five-fun-facts-for-the-2015-geminid-meteor-shower",
+  "ref2": "https://www.scientificamerican.com/article/leonid-and-geminid-meteor-showers-bring-bonanza-before-years-end",
+  "ref3": "https://www.sciencenews.org/article/geminid-meteor-shower-december-asteroid-phaethon",
+  "ref4": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+  "ref5": "https://www.bbc.com/future/article/20241213-geminid-meteor-shower-how-the-spectacular-shooting-stars-were-born-in-a-low-speed-explosion"
+ },
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 dark night sky filled with bright meteor trails and stars, no text, no logos",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Here are 5 extreme facts about the Geminid meteor shower starting right now.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "top 5",
+     "at": "5"
+    },
+    {
+     "t": "title",
+     "text": "GEMINID *SHOWER*",
+     "at": "Geminid"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "3200 Phaethon asteroid",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 5. The parent body of the shower is asteroid 3200 Phaethon.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "5",
+     "col": "am",
+     "at": "5"
+    }
+   ],
+   "prompt": "documentary photograph of 3200 Phaethon asteroid, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Parker Solar Probe",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 4. A 2023 study linked the debris stream to a massive breakup.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "2023 study linked debris",
+      "keyword": "2023",
+      "note": "solar probe data"
+     },
+     "at": "2023"
+    }
+   ],
+   "prompt": "documentary photograph of Parker Solar Probe, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 3. Geminid meteors travel at 22 miles per second.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 22,
+      "suffix": "mps",
+      "glow": true
+     },
+     "at": "22"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "photo": "night sky constellation Gemini",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 2. The meteors appear to radiate directly from Gemini.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Gemini radiant",
+     "at": "Gemini"
+    }
+   ],
+   "prompt": "documentary photograph of night sky constellation Gemini, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Number 1. Peak rates reach up to 160 meteors every single hour.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "160 METEORS PER HOUR"
+     },
+     "at": "160"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s4.jpg",
+   "photo": "meteor shower night sky",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The Geminid shower is one of the best celestial events of the year. Follow for more space facts.",
+   "hud": [
+    {
+     "t": "title",
+     "text": "AGENT *SHIFT*",
+     "at": "year"
+    }
+   ],
+   "prompt": "documentary photograph of meteor shower night sky, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "earth_hazard",
+  "why": "topic fit",
+  "lemo_style": [
+   "Satellite Briefing",
+   "Risograph Print",
+   "Chinese Ink Wash"
+  ]
+ },
+ "_facts": {
+  "title": "Geminids",
+  "url": "https://en.wikipedia.org/wiki/Geminids",
+  "text": "The Geminids are a prolific meteor shower, the parent body of which is 3200 Phaethon (which is thought to be an Apollo asteroid with a \"rock comet\" orbit). Because of this, it would make this shower, along with the Quadrantids, the only major meteor showers not originating from a comet. The meteors from this shower are slow; they can be seen in December and usually peak around December 4–16, with the date of highest intensity being the morning of December 14. Current showers produce up to 120–160 meteors per hour under optimal conditions, peaking at around 2:00 or 3:00. Geminids were first observed in 1862, much later than other showers such as the Perseids (36 AD) and Leonids (902 AD). Based on data from the Parker Solar Probe, a 2023 study suggested that the Geminids may have been formed by the catastrophic breakup of a comet that formed asteroids 2005 UD and 1999 YC in addition to Phaethon. == Background ==\nThe Geminid meteor shower is unique among celestial events as it originates not from a comet but from the asteroid 3200 Phaethon, discovered on Oct. 11, 1983, by the Infrared Astronomical Satellite (IRAS). Phaethon's 1.4-year orbit around the Sun and its comet-like elliptical trajectory have led scientists to speculate whether it is a \"dead comet\" or a distinct celestial entity known as a \"rock comet\". Despite its comet-like orbit, Phaethon lacks a cometary tail and exhibits spectra resembling a rocky asteroid. The Geminid meteoroids formed from Phaethon are denser (2–3 g/cm3) than typical cometary dust flakes (0.3 g/cm3). Named after the Greek mythological figure who drove the Sun-god Helios' chariot, Phaethon's discovery was attributed to astronomer Fred Whipple. == Radiant ==\n\nThe meteors in this shower appear to come from the radiant in the constellation Gemini (hence the shower's name). However, they can appear almost anywhere in the night sky, and often appear yellowish in hue. Well north of the equator, the radiant rises about sunset, reaching a usable elevation from the local evening hours onwards. In the southern hemisphere, the radiant appears only around local midnight or so. Observers in the northern hemisphere will see higher Geminid rates as the radiant is higher in the sky. The meteors travel at medium speed in relation to other showers, at about 22 miles per second (35 km/s), making them fairly easy to spot. They usually fall apart while at heights above 24 miles (39 km). == Timeline ==\n\n\n== See also ==\nList of meteor showers\n\n\n== References ==\n\n\n== External links ==\n\nViewing details for the 2015 Geminids Meteor Shower\nViewing information for the 2015 Geminids meteor shower\nNASA Meteor Watch 2012:\nAllsky cameras observed 328 bright Geminids – notice how similar they are to the orbit of the asteroid 3200 Phaethon (purple orbit)\nComposite view of meteors detected in the skies over Marshall Space Flight Center (MSFC)\nSpectacular Geminid, brighter than the Full Moon (video 2012-Dec-14 07:28 UT)\nMeteoroid Environment Office: 53 meteor orbits last night of which 18 were Geminids\n2004 Geminids\n2006 Geminids\nShadowandSubstance.com: Geminids animated for 2010\n\"Weird Geminids,\" NASA, 7 December 2001\nGoogle group search for Geminids, sorted by date\nAmateur observations of the Geminids\nTriangulation of a Geminid Meteor by Crayford Manor House AS\nScienceCasts: Rock Comet Meteor Shower (Science@NASA YouTube channel : Nov 29, 2012)\nGeminids at Constellation Guide\nNASA Astronomy Picture of the Day: When Gemini Send Stars to Paranal (15 December 2012)\n\nSOURCE nasa.gov (https://www.nasa.gov/blogs/watch-the-skies/2015/12/07/five-fun-facts-for-the-2015-geminid-meteor-shower):\n# Five Fun Facts for the 2015 Geminid Meteor Shower #1. The Geminid meteor shower can be seen from both the Northern and Southern hemispheres. Because they are pieces of an asteroid, Geminid meteoroids can penetrate deeper into Earth’s atmosphere than most other meteor showers, creating beautiful long arcs viewable for 1-2 seconds. *Click the image to view a Geminid in action.* Marshall Space Flight Center will host a live Tweet Chat from 10 p.m. Dec. 13, until 2 a.m. on Dec. 14. Meteor experts Dr. Bill Cooke, Danielle Moser and Rhiannon Blaauw, all from NASA’s Meteoroid Environment Office, located at Marshall, will stay up late answering questions via Twitter. NASA followers interested in joining the online conversation can tweet their meteor questions to the Marshall Twitter account, @NASA\\_Marshall, or simply tag their tweets with #askNASA. #2. Geminids are pieces of debris from an object called 3200 Phaethon**.** It was long thought to be an asteroid, but is now classified as an extinct comet. Phaethon’s eccentric orbit around the sun brings it well inside the orbit of Mercury every 1.4 years. Traveling this close to the sun blasts Phaethon with solar heat that may boil jets of dust into the Geminid stream. Of all the debris streams earth passes through each year, the Geminid shower is the most massive. When we add up the amount of dust in this stream, it outweighs other streams by factors of 5 to 500. *Click the image to view a Geminid in action.* #3. Because they are usually bright, many people say Geminid meteors show color. In addition to glowing white, they have been described as appearing yellow, green, or blue. Geminid meteoroids hit earth’s atmosphere traveling 78,000 mph or 35 km/s. That may sound fast, but it is actually somewhat slow compared to other meteor showers. #4. Geminids are named because the meteors seem to radiate from the constellation of Gemini. The shower lasts a couple of weeks, with meteors typically seen Dec. 4-17, peaking near Dec 13-14. *Click the image to view a Geminid in action.* #5. The Geminids started out as a relatively weak meteor shower when first discovered in the early 19th century. Over time, it has grown into the st\n\nSOURCE scientificamerican.com (https://www.scientificamerican.com/article/leonid-and-geminid-meteor-showers-bring-bonanza-before-years-end):\nThe sky is falling—twice! Two of the more interesting meteor showers will occur as the year draws to a close: the Leonid and the Geminid showers, both of which put on a great show. Better yet, for both showers, the thin new crescent moon will slip below the horizon shortly after sunset, ushering in darker nights for better viewing. To see the Leonids, you need to hustle a bit because they will peak on the night of November 17—that is, tonight. You can go out tomorrow and still see them, though. The Geminids will peak on December 14, so you still have time. The Geminid meteor shower is better, anyway. The Leonids can be seen at a rate of about 10 to 15 meteors per hour, while the Geminids are more ostentatious—up to 150 meteors per hour fly through our atmosphere during that shower! ## On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism bysubscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today. Sometimes, though, on a scale of one to 10, the Leonids crank up to 11—metaphorically, at least. Historically, their peak has shown enormous upward variance, and there have been reliable reports of meteor “storms” from the Leonids that reached more than *100,000* meteors per hour! That’s about 30 *per second,* which would be simultaneously very exciting and extremely unsettling. It really would seem as if the sky was falling. The cause of these storms can be traced back to the source of the Leonids themselves: the comet 55P/Tempel-Tuttle. The comet takes about 33 years to orbit the sun on a highly elliptical path that takes it as far out as three billion kilometers—roughly the same distance as Uranus from the sun—down into the inner solar system to just about Earth’s orbital distance. Comets are a mix of ice and rock, and when Tempel-Tuttle drops closer to the sun, the warmth from sunlight vaporizes ice in its nucleus. As this vapor escapes to space, it carries away a fraction of the comet’s material—mostly as tiny grains of rock and dust but also as sizable pebbles of up to about a centimeter in diameter. All th\n\nSOURCE sciencenews.org (https://www.sciencenews.org/article/geminid-meteor-shower-december-asteroid-phaethon):\n# December’s stunning Geminid meteor shower is born from a humble asteroid How does a space rock make such an impressive display of shooting stars? The Geminid meteor shower produces a vivid display of shooting stars every December, but unlike most meteor showers, the show is from an asteroid, not a comet. Jeff Dai On Sunday night, December 13, countless meteors will shoot across the sky as space particles burn up in our atmosphere and meet a fiery end. Most meteor showers occur when Earth slams into debris left behind by a comet. But not this meteor shower, which is likely to be the most spectacular of the year. Known as the Geminid shower, it strikes every December and arises not from a flamboyant comet but from an ordinary asteroid — the first, but not the last, linked to a meteor shower. Although both comets and asteroids are small objects orbiting the sun, icy comets sprout beautiful tails when their ice vaporizes in the heat of the sun. In contrast, asteroids have earned the name “vermin of the skies” for streaking through and ruining photographs of celestial vistas by reflecting the sun’s light. So how can a mere asteroid outdo all of the glamorous comets and spawn a meteor shower that surpasses its rivals? “It remains a mystery,” says David Jewitt, an astronomer at UCLA. It’s akin to an ugly duckling’s offspring usurping the beautiful swan’s to win first place in a beauty contest. Astronomers still don’t know the secret to the asteroid’s success in creating a shower that at its peak normally produces more meteors per hour than any other shower of the year. Three years ago, however, the asteroid swung extra close to Earth and gave scientists their best chance to study the humble space rock. They now look forward to the launch of a spacecraft that will image the asteroid’s surface. ### Sign up for our newsletter We summarize the week's scientific breakthroughs every Thursday. ## Cosmic connections Astronomers first linked a meteor shower to a comet in 1866. They connected the well-known Perseid meteors, visible to most of the world every August, with a comet named Swift-Tuttle that had passed Earth four years earlier. Astronomers later matched most major m\n\nSOURCE science.nasa.gov (https://science.nasa.gov/solar-system/meteors-meteorites/geminids):\n# Geminids Meteor Shower The Geminids meteor shower, which peaks during mid-December each year, is considered to be one of the best and most reliable annual meteor showers. ### Fast Facts | | | |---|---| | **Origin** | 3200 Phaethon (an asteroid or a possible \"rock comet\") | | **Radiant** | Constellation Gemini | | **Active** | Dec. 4 to Dec. 17, 2026 (Peak night Dec. 13-14) | | **Observed Under Dark Skies** | About 150 meteors per hour | | **Meteor Velocity** | 22 miles (35 kilometers) per second | American Meteor Society ## About the Meteor Shower The Geminids meteor shower, which peaks during mid-December each year, is considered to be one of the best and most reliable annual meteor showers. The Geminids did not start out that way. The Geminids first began appearing in the mid-1800s. However, the first showers were not noteworthy with only 10 to 20 meteors seen per hour. Since that time, the Geminids have grown to become one of the major meteor showers of the year. During its peak, 150 Geminids meteors can be seen per hour under perfect conditions. The Geminids are bright and fast meteors and tend to be yellow in color. ## Viewing Tips The Geminids are best viewed during the night and predawn hours and are visible across the globe due to a nearly 24-hour broad maximum. This shower is considered one of the best opportunities for young viewers since this shower starts around 9 or 10 p.m. To view the Geminids, find an area well away from the city lights or street lights. Come prepared for winter temperatures with a sleeping bag, blanket, or lawn chair. Lie flat on your back with your feet facing south and look up, taking in as much of the sky as possible. After about 30 minutes in the dark, your eyes will adapt and you will begin to see meteors. Be patient — the show will last until dawn, so you have plenty of time to catch a glimpse. ## Where Do Meteors Come From? Most meteors come from tiny bits of comets and asteroids. As comets swing close to the Sun, heat releases dust and ice that forms a trail behind the comets. Asteroids don't typically melt, but they get battered by other asteroids, unevenly warmed by the Sun, and stretched by planets and moons. When Ea\n\nSOURCE bbc.com (https://www.bbc.com/future/article/20241213-geminid-meteor-shower-how-the-spectacular-shooting-stars-were-born-in-a-low-speed-explosion):\n# A slow explosion: The violent birth of the Geminid meteor shower Getty Images **The Geminids are one of the astronomical highlights of the year, creating a spectacular show of shooting stars every December. Scientists are now starting to understand where they came from.** It was a time of great upheaval. The Roman Empire was in chaos after the assassination of Emperor Severus Alexander, while China was in turmoil following a string of wars. Far above the heads of these human machinations around 1,800 years ago, however, another dramatic event was unfolding – the effects of which we can still see today. Scientists think that around this time, something catastrophic happened to an asteroid called 3200 Phaethon, causing it to crumble and fling bits of debris into a long ring around the Sun. Every year, our own planet barrels through this cloud of debris, producing one of the most impressive meteor showers – the Geminids. Look up on a clear night in mid-December and you might catch a glimpse of them – streaks of light tracing across our sky. These are particles of this asteroid being vaporised in our atmosphere at speeds of up to 79,000mph (127,000km/h). The Geminids are particularly notable for the range of colours they produce, including yellow, green, and blue, says Tomáš Henych, an astrophysicist at the Czech Academy of Sciences. They are also very bright, with up to 150 meteors visible to the naked eye every hour. \"You usually see nice meteors,\" says Henych. But the Geminids are also unique for another reason – they are the only known meteor shower to originate from an asteroid. All others come from the icy debris emitted by comets as the Sun blasts material off their surfaces. Asteroids, which are mostly rocky, don't normally form tails in this way. Yet, in 1983, astronomers discovered 3200 Phaethon, a blueish asteroid about 3.6 miles (5.8km) wide, that appeared to closely match the path of debris associated with the Geminids, which get their name because they peak towards the constellation Gemini in the sky. This discovery led to the probable conclusion that the meteor shower originates from this object. \"It's highly likely,\" says Henych. This also explains",
+  "extra_sources": [
+   "https://www.nasa.gov/blogs/watch-the-skies/2015/12/07/five-fun-facts-for-the-2015-geminid-meteor-shower",
+   "https://www.scientificamerican.com/article/leonid-and-geminid-meteor-showers-bring-bonanza-before-years-end",
+   "https://www.sciencenews.org/article/geminid-meteor-shower-december-asteroid-phaethon",
+   "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+   "https://www.bbc.com/future/article/20241213-geminid-meteor-shower-how-the-spectacular-shooting-stars-were-born-in-a-low-speed-explosion"
+  ]
+ },
+ "_writer": "gemini"
+}
