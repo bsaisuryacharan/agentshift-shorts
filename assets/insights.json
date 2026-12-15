@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:41:37+00:00",
+ "generated_at": "2026-12-15T23:28:42+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,18 +11,18 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
-  "Sheru bhai Mystery box 🤑",
   "Astonishing Animal Moments That Nobody Expected",
+  "What If Earth Lost These Things? 🌍",
   "Animals That Defy The LAWS OF PHYSICS",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-  "From a Barrel to a Nuclear Submarine",
   "5 Animals That Almost Went Extinct Because of Humans😤",
+  "From a Barrel to a Nuclear Submarine",
   "Cement ki Jagh tharmacol? | Ghotala",
-  "they found rare animals",
-  "How Airbags Saved Khan Sir’s Life? 😱 | Airbag & Seat Belt Science",
-  "Solar System's Biggest Lie!💀☝",
-  "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-  "Fossilized vomit reveals the secret lives of Jurassic sea monsters"
+  "How fast does Jupiter spin? 🪐",
+  "This Impossible Shaolin Trick Is Actually Physics",
+  "A scorpion the size of a coffee table roamed Earth before trees existed",
+  "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+  "A planet up to twice Earth’s mass may be hiding beyond Neptune"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -62,75 +62,75 @@
   ],
   "weakest_dimensions": [
    "visual_quality",
-   "visual_variety",
-   "originality"
+   "originality",
+   "visual_variety"
   ]
  },
  "stage_averages": {
-  "hook": 8.1,
+  "hook": 8.0,
   "story": 8.0,
   "visuals": 7.4,
-  "polish": 7.1,
+  "polish": 7.2,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 39,
+ "trend_signals_on_niche": 43,
  "niche_winners": [
   {
    "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 17970030,
+   "views": 18155323,
    "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
+   "title": "What If Earth Lost These Things? 🌍",
+   "views": 9657539,
+   "url": "https://www.youtube.com/watch?v=T256fMkPZp8"
+  },
+  {
    "title": "Things You Never Heard About Ibex  #shorts",
-   "views": 9214556,
+   "views": 9409272,
    "url": "https://www.youtube.com/watch?v=Qt7JSa2A7EE"
   },
   {
    "title": "Animals That Defy The LAWS OF PHYSICS",
-   "views": 7261743,
+   "views": 7625565,
    "url": "https://www.youtube.com/watch?v=kHtxCVqwxtw"
   },
   {
-   "title": "How Airbags Saved Khan Sir’s Life? 😱 | Airbag & Seat Belt Science #Shorts  #youtubeshorts",
-   "views": 2573483,
-   "url": "https://www.youtube.com/watch?v=RzYMNn9eakU"
-  },
-  {
    "title": "5 Animals That Almost Went Extinct Because of Humans😤",
-   "views": 4226100,
+   "views": 4408258,
    "url": "https://www.youtube.com/watch?v=fHpfX3NdYYE"
   },
   {
    "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
-   "views": 4220359,
+   "views": 4221566,
    "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
   },
   {
-   "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
-   "views": 4657223,
-   "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
+   "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
+   "views": 4853743,
+   "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   },
   {
-   "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 4628576,
-   "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
+   "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
+   "views": 4800377,
+   "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
   }
  ],
  "news": [
+  "A scorpion the size of a coffee table roamed Earth before trees existed",
   "A planet up to twice Earth’s mass may be hiding beyond Neptune",
   "Diamonds aren’t forever at eight times the speed of sound",
   "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
   "45,000-year-old bones reveal we may have had ancient human diets all wrong",
   "Time itself may have a tiny flaw that no clock can escape",
-  "Creatine may help build muscle and strength even without exercise",
-  "Cyclones Spinning in Opposite Directions",
-  "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-  "Record Heat in California’s Coastal Waters",
-  "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-  "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-  "APOD: 2026 December 12 – Phaethon’s Brood"
+  "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+  "Great Egret at NASA Kennedy",
+  "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+  "Hubble Reveals the Darker Side of Star Formation",
+  "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+  "Many Shades of Lake Magadi"
  ]
 }
