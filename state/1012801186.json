@@ -1,5 +1,5 @@
 {
- "current": "how-big-is-a-cyclone-scale-a1",
+ "current": "inside-boeing-737-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1934,6 +1934,25 @@
     "safe_zone": 10
    },
    "run_id": "49473179265"
+  },
+  "inside-boeing-737-a1": {
+   "title": "Inside a Boeing 737: Part by Part",
+   "base": "inside-boeing-737-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 6,
+    "accuracy": 9,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 5,
+    "hierarchy": 6,
+    "consistency": 7,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "49683309587"
   }
  }
 }

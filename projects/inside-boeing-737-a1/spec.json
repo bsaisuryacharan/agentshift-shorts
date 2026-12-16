@@ -1,0 +1,231 @@
+{
+ "id": "inside-boeing-737-a1",
+ "title": "Inside a Boeing 737: Part by Part",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "ANATOMY",
+ "format": "anatomy",
+ "look": "blueprint",
+ "theme": "cool",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Boeing_737",
+  "b1": "https://en.wikipedia.org/wiki/Boeing_737",
+  "b2": "https://en.wikipedia.org/wiki/Boeing_737",
+  "b3": "https://en.wikipedia.org/wiki/Boeing_737",
+  "b4": "https://ntrs.nasa.gov/api/citations/19950022068/downloads/19950022068.pdf",
+  "b5": "https://en.wikipedia.org/wiki/Boeing_737",
+  "b6": "https://en.wikipedia.org/wiki/Boeing_737",
+  "outro": "https://en.wikipedia.org/wiki/Boeing_737",
+  "wiki": "https://en.wikipedia.org/wiki/Boeing_737",
+  "ref1": "https://ntrs.nasa.gov/api/citations/19950022068/downloads/19950022068.pdf",
+  "ref2": "https://apnews.com/article/alaska-airlines-portland-oregon-emergency-landing-5634aca545ac602d1e398497696f83c3",
+  "ref3": "https://arxiv.org/pdf/2405.00044",
+  "ref4": "https://airandspace.si.edu/collection-objects/model-static-boeing-737-frontier-airlines/nasm_A19761535000",
+  "ref5": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351545"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Boeing 737 exterior",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Every traveller knows the Boeing 737, but what lies inside this famous machine?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "inside?",
+     "at": "machine"
+    },
+    {
+     "t": "title",
+     "text": "Boeing 737 *Anatomy*",
+     "at": "traveller"
+    }
+   ],
+   "sfx": [
+    [
+     "machine",
+     "whoosh",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of Boeing 737 exterior, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Envisioned in 1964, engineers designed a brand new narrow body aircraft layout.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1964",
+      "kicker": "ORIGINS"
+     },
+     "at": "1964"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Boeing 737 cabin interior",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "The cabin retained the Boeing 707 fuselage width for six abreast seating.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Seating Width"
+     },
+     "at": "width"
+    }
+   ],
+   "sfx": [
+    [
+     "width",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "documentary photograph of Boeing 737 cabin interior, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "CFM56 turbofan engine",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "Power comes from underwing engines mounted directly to the wing underside.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Underwing engine layout",
+      "keyword": "underwing",
+      "note": "direct mount"
+     },
+     "at": "underwing"
+    }
+   ],
+   "prompt": "documentary photograph of CFM56 turbofan engine, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "composite material structure",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Advanced composite structures were tested for the graphite epoxy horizontal stabilizer.",
+   "hud": [],
+   "prompt": "documentary photograph of composite material structure, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "photo": "Boeing 737 flight deck",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Third generation variants introduced an upgraded glass cockpit for pilots.",
+   "hud": [],
+   "prompt": "documentary photograph of Boeing 737 flight deck, natural light, no text, no people"
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Variants accommodate from 85 to 215 passengers across generations.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 215,
+      "prefix": "Max",
+      "suffix": "seats"
+     },
+     "at": "215"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s7.jpg",
+   "photo": "Boeing 737 in flight",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Millions of flights proved this design. Follow for more.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "COMPLETE",
+     "col": "ok",
+     "at": "flights"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "ding",
+     0.4
+    ]
+   ],
+   "prompt": "documentary photograph of Boeing 737 in flight, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Boeing 737",
+  "url": "https://en.wikipedia.org/wiki/Boeing_737",
+  "text": "The Boeing 737 is an American narrow-body aircraft produced by Boeing at its factories in Washington state. Developed to supplement the Boeing 727 on short and thin routes, the twinjet retained the Boeing 707 fuselage width and six abreast seating but with only two underwing engines. Envisioned in 1964, the Boeing 737-100 made its first flight in April 1967 and entered service in February 1968 with Lufthansa. The more popular lengthened 737-200 entered service in April 1968, and subsequently the 737 evolved through four generations, offering numerous variants for 85 to 215 passengers. The first generation 737-100/200 variants were powered by Pratt & Whitney JT8D low-bypass turbofan engines and offered seating for 85 to 130 passengers. The second generation 737 Classic -300/400/500 variants were launched in 1980 and introduced in 1984, featuring  more fuel-efficient CFM56-3 high-bypass turbofans, and offering 110 to 168 seats. Introduced in 1997, the third generation 737 Next Generation (NG) -600/700/800/900 variants have updated CFM56-7 high-bypass turbofans, a larger wing and an upgraded glass cockpit, and seat 108 to 215 passengers. The fourth and latest generation, the 737 MAX -7/8/9/10 variants, are powered by CFM LEAP-1B high-bypass turbofans and accommodate 138 to 204 people, entering service in 2017. Boeing Business Jet versions have been produced since the 737NG, as well as military models. As of November 2026, 17,840 Boeing 737s have been ordered and 12,804 delivered. It was the best-selling commercial aircraft until being surpassed by the competing Airbus A320 family in October 2019, and maintained the lead in total deliveries over the A320 until September 2025. Initially, its main competitor was the McDonnell Douglas DC-9, followed by its MD-80/MD-90 derivatives. In 2013, the global 737 fleet had completed more than 184 million flights over 264 million block hours since its entry into service. The 737 MAX, designed to compete with the A320neo, was grounded worldwide between March 2019 and November 2020 following two fatal crashes. == Development ==\n\n\n=== Initial design ===\n\nBoeing had been studying short-haul jet aircraft designs, and saw a need for a new aircraft to supplement the 727 on short and thin routes. Preliminary design work began on May 11, 1964, based on research that indicated a market for a fifty to sixty passenger airliner flying routes of 50 to 1,000 miles (100 to 1,600 km). The initial concept featured podded engines on the aft fuselage, a T-tail as with the 727, and five-abreast seating. Engineer Joe Sutter relocated the engines to the wings which lightened the structure and simplified the accommodation of six-abreast seating in the fuselage. The engine nacelles were mounted directly to the underside of the wings, without pylons, allowing the landing gear to be shortened, thus lowering the fuselage to improve baggage and passenger access. Relocating the engines from the aft fuselage also allowed the horizontal stabilizer to be attached to the aft fuselage instead of as a T-tail. Many designs for the engine attachment strut were tested in the wind tunnel and the optimal shape for high speed was found to be one which was relatively thick, filling the narrow channels formed between the wing and the top of the nacelle, particularly on the outboard side. At the time, Boeing was far behind its competitors; the SE 210 Caravelle had been in service since 1959, and the BAC One-Eleven (BAC-111), Douglas DC-9, and Fokker F28 were already into flight certification. To expedite development, Boeing used 60% of the structure and systems of the existing 727, particularly the fuselage, which differs in length only. This 148-inch (3.76 m) wide fuselage cross-section permitted six-abreast seating compared to the rivals' five-abreast. The 727's fuselage was derived from the 707. The proposed wing airfoil sections were based on those of the 707 and 727, but somewhat thicker; altering these sections near the nacelles achieved a substantial drag reduction at high Mach numbers. The engine chosen was the Pratt & Whitney JT8D-1 low-bypass ratio turbofan engine, delivering 14,500 pounds-force (64 kN) of thrust. The concept design was presented in October 1964 at the Air Transport Association maintenance and engineering conference by chief project engineer Jack Steiner, where its elaborate high-lift devices raised concerns about maintenance costs and dispatch reliability. === Major design developments ===\n\nThe original 737 continued to be developed into thirteen passenger, cargo, corporate and military variants. These were later divided into what has become known as the four generations of the Boeing 737 family:\n\nThe first generation \"Original\" series: the 737-100 and -200, also the military T-43 and CT-43, launched February 1965. The second generation \"Classic\" series: 737-300, -400 and -500, launched in 1979. The third generation \"Next Generation\" series: 737-600, -700, -800 and -900, also the military C-40 and P-8, launched late 1993. The fourth generation 737 MAX series: 737-7, -8, -9 and -10, launched August 2011. === Launch ===\nThe launch decision for the $150 million (~$1.17 billion in 2025) development was made by the board on February 1, 1965. The sales pitch was big-jet comfort on short-haul routes. Lufthansa became the launch customer on February 19, 1965, with an order for 21 aircraft, worth $67 million (~$522 million in 2025) after the airline had been assured by Boeing that the 737 project would not be canceled. Consultation with Lufthansa over the previous winter had resulted in the seating capacity being increased to 100. On April 5, 1965, Boeing announced an order by United Airlines for 40 737s. United wanted a slightly larger capacity than the 737-100, so the fuselage was stretched 36 inches (91 cm) ahead of, and 40 inches (102 cm) behind the wing. The longer version was designated the 737-200, with the original short-body aircraft becoming the 737-100.\n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/api/citations/19950022068/downloads/19950022068.pdf):\nN95- 28489 NASA-ACEE/BOEING 737 GRAPHITE-EPOXY HORIZONTAL STABILIZER SERVICE By: J. T. Quinlivan, Ph.D., Program Manager J. A. Kent, Structures Manager D.R. Wilson, Senior Principal Engineer 777 Empennage Structures Boeing Commercial Airplane Group Seattle, Washington 98124 INTRODUCTION The 737 graphite-epoxy horizontal stabilizer was developed by Boeing as part of the NASA-ACEE (Aircraft Energy Efficiency) Advanced Composite Structures Program. NASA-ACEE programs challenged large-transport manufacturers to use graphite material in redesigning existing aircraft components. The goal of the program was to develop the necessary data and technology to achieve production commitments to advanced composites. Boeing designed, fabricated, and certified five shipsets of horizontal stabilizers for the 737-200 airframe. The program was initiated in July 1977 and certification was achieved in August 1982. Schedule highlights are shown in Figure 1. The work performed on this program is reported in NASA technical summaries and final reports, (ref. 1 thru 4). Boeing introduced the stabilizer into commercial operation in 1984, and has maintained surveillance for seven years of in-service evaluation. Outstanding performance has been demonstrated with no service incidents attributed to the graphite-epoxy structure. Boeing will continue to monitor and support these aircraft, adding to the data base of commercial composite experience. Program Authorization Preliminary Design Drawing Release Ancillary Tests Stub Box Tool Fabrication Full Scale Test Fabrication Fabrication, Five Shipsets Flight Test Full-Scale Test FAA Documentation FAA Certification Delivery Into Service In-Service Evaluation 1977 1978 1979 1980 1981 1982 v 1st Flight _\"1_ 1984 _ \"1_ 1991 On-Going V ltlttC ll , Figure 1. Program Schedule __BLAI\"_I._ ;NOT FILMED 1 139 STRUCTURALARRANGEMENT Designandcontractrequirements specified thatthegraphite-epoxy structurewouldbeinter-changeable, bothgeometrically andfunctionallywith theexistingflying hardware.These criteriadefined thestructural interface,stiffness, aerodynamic shape, planform,andelevatorinterface.Thegeneral structuralarrangement is shownin Figure2. Trade-offconsi\n\nSOURCE apnews.com (https://apnews.com/article/alaska-airlines-portland-oregon-emergency-landing-5634aca545ac602d1e398497696f83c3):\n# Airlines say they found loose parts in door panels during inspections of Boeing Max 9 jets PORTLAND, Ore. (AP) — Federal investigators say a door panel slid up before flying off an Alaska Airlines jetliner last week, and they are looking at whether four bolts that were supposed to help hold the panel in place might have been missing when the plane took off. The comments Monday from the National Transportation Safety Board came shortly after Alaska and United Airlines reported separately that they found loose parts in the panels — or door plugs — of some other Boeing 737 Max 9 jets. “Since we began preliminary inspections on Saturday, we have found instances that appear to relate to installation issues in the door plug — for example, bolts that needed additional tightening,” Chicago-based United said. Alaska said that as it began examining its Max 9s, “Initial reports from our technicians indicate some loose hardware was visible on some aircraft.” **What to know** - A door “plug” may provide key information to explain how the blowout happened. - Boeing faces new scrutiny about the safety of its best-selling plane. - This is not the first incident to have raised questions about the safety of some Boeing planes. The findings of investigators and the airlines are ratcheting up pressure on Boeing to address concerns that have grown since the terrifying fuselage blowout Friday night. A plug covering a spot left for an emergency door tore off the plane as it flew 16,000 feet (4,800 meters) above Oregon. Boeing has called an online meeting for all employees Tuesday to discuss safety. The company, which has had problems with various planes over the years, pledged to “help address any and all findings” that airlines make during their inspections of Max 9 jets. Boeing has delivered more than 200 to customers around the world, but 171 of them were grounded by the Federal Aviation Administration on Saturday until the door plugs can be inspected and, if necessary, fixed. The door plugs are inserted where emergency exit doors would be located on Max 9s with more than about 200 seats. Alaska and United have fewer seats in their Max 9s, so they replace heavy doors with the plu\n\nSOURCE arxiv.org (https://arxiv.org/pdf/2405.00044):\nThis article has been accepted for publication in IEEE Aerospace and Electronic Systems Magazine. This is the author's version which has not been fully edited and content may change prior to final publication. Citation information: DOI 10.1109/MAES.2023.3276347 > REPLACE THIS LINE WITH YOUR MANUSCRIPT ID NUMBER (DOUBLE-CLICK HERE TO EDIT) < ## Airbus A32x vs Boeing 737 Safety Occurrences ### Graham Wild, ***Abstract*—Safety is the priority for airlines. Airlines are sensitive to passengers’ perceptions of safety, having randomly** **assigned the Boeing 737 Max to routes and times. Historically,** **Boeing has been considered more reliable and safer than Airbus.** **Hence, it is worth asking the question, are there any differences in** **the safety occurrences of the core narrow-body single-aisle aircraft of Boeing and Airbus; the 737 and A32x families of aircraft.** **Utilizing the International Civil Aviation Organization safety occurrence data, from 2008 to 2019, these aircraft were compared** **in terms of occurrence type, occurrence category, phase of flight,** **injury level, and fatalities. It was found that Boeing had more** **accidents than expected, while Airbus had less (p=0.015). In terms** **of fatalities Boeing has had more than expected, with Airbus less** **(p<0.001). Looking at just accidents, only the number of fatalities was statistically significantly different. In both cases, the increased** **number of fatalities for Boeing appears to be the result of the two** **recent Boeing 737 Max accidents. Looking at the reported fatal** **and hull loss accident rates, it was also found that the annual** **reduction for the Airbus A32x aircraft were better than for the** **Boeing 737 aircraft.** ***Index Terms*— Aerospace accidents, Aerospace safety, Aircraft,** **Air transportation, Risk analysis, Safety management.** # I. INTRODUCTION IR transport globally, in terms of domestic and international travel, is slowly recovering post COVID- # A19. Traffic in 2022 was 68.5% of the revenue passenger kilometers (RPKs) reported in 2019, and up 64.4% compared to 2021 [1]. This suggests that it will take up to half a decade for the airline industry to fully rec\n\nSOURCE airandspace.si.edu (https://airandspace.si.edu/collection-objects/model-static-boeing-737-frontier-airlines/nasm_A19761535000):\nBoeing 737 Introduced in 1967, the 150-seat Boeing 737 was designed to serve short routes. After deregulation, the slow-selling aircraft became a best-seller, thanks to its twin-engine efficiency and low operating costs. Well over 6,000 have been sold, more than any other jetliner. This object is on display in America by Air at the National Air and Space Museum in Washington, DC.\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC7351545):\nAn official website of the United States government Here's how you know **Official websites use .gov** A **.gov** website belongs to an official government organization in the United States. **Secure .gov websites use HTTPS** A **lock** ( ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. * Dashboard * Publications * Account settings * Journal List * User Guide * ## PERMALINK As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice . 2020 Jul 10;26(6):2957–2974. doi: 10.1007/s11948-020-00252-y # The Boeing 737 MAX: Lessons for Engineering Ethics Joseph Herkert ### Joseph Herkert 1North Carolina State University, Raleigh, NC USA Find articles by Joseph Herkert 1,✉, Jason Borenstein ### Jason Borenstein 2Georgia Institute of Technology, Atlanta, GA USA Find articles by Jason Borenstein 2, Keith Miller ### Keith Miller 3University of Missouri – St. Louis, St. Louis, MO USA Find articles by Keith Miller 3 1North Carolina State University, Raleigh, NC USA 2Georgia Institute of Technology, Atlanta, GA USA 3University of Missouri – St. Louis, St. Louis, MO USA ✉ Corresponding author. Received 2020 Mar 26; Accepted 2020 Jun 25; Issue date 2020. © Springer Nature B.V. 2020 This article is made available via the PMC Open Access Subset for unrestricted research re-use and secondary analysis in any form or by any means with acknowledgement of the original source. These permissions are granted for the duration of the World Health Organization (WHO) declaration of COVID-19 as a global pandemic. PMC Copyright notice PMCID: PMC7351545 PMID: 32651773 ## Abstract The crash of two 737 MAX passenger aircraft in late 2018 and early 2019, and subsequent grounding of the entire fleet of 737 MAX jets, turned a global spotlight on Boeing’s practices and culture. Explanations for the crashes include: design flaws within the MAX’s new flight control software system designed to prevent stalls; internal pressure to keep pace",
+  "extra_sources": [
+   "https://ntrs.nasa.gov/api/citations/19950022068/downloads/19950022068.pdf",
+   "https://apnews.com/article/alaska-airlines-portland-oregon-emergency-landing-5634aca545ac602d1e398497696f83c3",
+   "https://arxiv.org/pdf/2405.00044",
+   "https://airandspace.si.edu/collection-objects/model-static-boeing-737-frontier-airlines/nasm_A19761535000",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351545"
+  ]
+ },
+ "_writer": "gemini"
+}
