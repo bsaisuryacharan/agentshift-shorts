@@ -1,5 +1,5 @@
 {
- "current": "inside-boeing-737-a1",
+ "current": "lake-magadi-soda-mirror-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1953,6 +1953,25 @@
     "safe_zone": 10
    },
    "run_id": "49683309587"
+  },
+  "lake-magadi-soda-mirror-a3": {
+   "title": "How Lake Magadi's Soda Mirror Works",
+   "base": "lake-magadi-soda-mirror-a3",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 7,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 7,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "49717090246"
   }
  }
 }

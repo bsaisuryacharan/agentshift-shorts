@@ -1,0 +1,213 @@
+{
+ "id": "lake-magadi-soda-mirror-a3",
+ "title": "How Lake Magadi's Soda Mirror Works",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "b1": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "b2": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "b3": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "b4": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "b5": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "outro": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "wiki": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "ref1": "https://www.britannica.com/place/Why-is-Lake-Magadi-known-as-a-soda-lake",
+  "ref2": "https://www.usgs.gov/publications/gels-composed-sodium-aluminum-silicate-lake-magadi-kenya",
+  "ref3": "https://www.science.org/doi/pdf/10.1126/science.161.3837.160",
+  "ref4": "https://pubmed.ncbi.nlm.nih.gov/35401055",
+  "ref5": "https://kids.britannica.com/scholars/article/Lake-Magadi/49964"
+ },
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Lake Magadi aerial view",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "How does Lake Magadi become 80% covered by solid soda during the dry season?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "How"
+    },
+    {
+     "t": "title",
+     "html": "Lake *Magadi*",
+     "at": "Magadi"
+    }
+   ],
+   "sfx": [
+    [
+     "How",
+     "whoosh",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of Lake Magadi aerial view, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "graphic": true,
+   "say": "The hidden mechanism starts underground where hot springs reach 86 degrees.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 86,
+      "suffix": "C"
+     },
+     "at": "86"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Lake Magadi salt crust",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Deep mineral waters discharge into alkaline lagoons around the basin edges.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Alkaline lagoons"
+     },
+     "at": "alkaline"
+    }
+   ],
+   "prompt": "documentary photograph of Lake Magadi salt crust, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "graphic": true,
+   "say": "Intense evaporation quickly dries the thin rainy season brine layer.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Rapid evaporation leaves white salt",
+      "keyword": "evaporation",
+      "note": "dry season"
+     },
+     "at": "evaporation"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "Lake Magadi salt deposits",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "This process precipitates vast amounts of trona up to 40 metres thick.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Salt layer",
+      "options": "thin,thick,40 metres"
+     },
+     "at": "40"
+    }
+   ],
+   "prompt": "documentary photograph of Lake Magadi salt deposits, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "graphic": true,
+   "say": "The resulting expanse cracks into large polygons creating a massive soda mirror.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "Soda Mirror",
+      "label": "Geology"
+     },
+     "at": "mirror"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "Lake Magadi landscape",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow for more science explainers.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "AGENT SHIFT",
+     "col": "ok",
+     "at": "Follow"
+    }
+   ],
+   "prompt": "documentary photograph of Lake Magadi landscape, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Lake Magadi",
+  "url": "https://en.wikipedia.org/wiki/Lake_Magadi",
+  "text": "Lake Magadi is the southernmost lake in the Kenyan Rift Valley. == Description ==\nLake Magadi is the southernmost lake in the Kenyan Rift Valley, lying in a catchment of faulted volcanic rocks, north of Tanzania's Lake Natron. During the dry season, it is 80% covered by soda. Lake Magadi is a saline, alkaline lake, approximately 100 square kilometres (39 sq mi) in area. It lies in an endorheic basin formed by a graben. The lake is an example of a saline pan. The lake water, which is a dense sodium carbonate brine, precipitates vast quantities of the mineral trona (sodium sesquicarbonate). In places, the salt is up to 40 metres (130 ft) thick. The lake is recharged mainly by saline hot springs (temperatures up to 86 °C) that discharge into alkaline \"lagoons\" around the lake margins, leaving little surface runoff in this region. Most hot springs lie along the northwestern and southern shorelines of the lake. During the rainy season, a thin layer (less than 1 metre (3 ft 3 in)) of brine covers much of the saline pan, but it evaporates rapidly, leaving an expanse of white salt that cracks to produce large polygons. == History ==\nLake Magadi was not always so saline. Several thousand years ago (during the late Pleistocene to mid-Holocene in the African humid period), the Magadi basin held a freshwater lake with many different fish species, whose remains are preserved in the High Magadi Beds, a series of lacustrine and volcaniclastic sediments preserved in various locations around the present shoreline. Evidence also exists for several older Pleistocene precursor lakes that were much larger than the present Lake Magadi. At times, Lake Magadi and Lake Natron were united to form a single larger lake. == Deposits ==\nLake Magadi is known for its deposits of siliceous chert. There are many varieties including bedded cherts that formed in the lake and intrusive dike-like bodies that penetrated through overlying sediments while the silica was soft. The most famous is the \"Magadi-type chert\", which formed from a sodium silicate mineral precursor magadiite that was discovered at the lake in 1967. Magadiite, a rare hydrous sodium-silicate mineral [NaSi7O13(OH)3·4(H2O)], was discovered about 50 years ago in sediments around Lake Magadi, a hypersaline alkaline lake fed by hot springs in the semi-arid southern Kenya Rift Valley. == Native wildlife ==\n\nThe harsh lacustrine environment excludes most organisms. Exceptions are microbial extremophiles, a few invertebrates (mostly insects), and wading birds, including flamingos. A single species of fish, a cichlid Alcolapia grahami, inhabits the hot, highly alkaline waters of the lake basin. It can be seen in some of the hot spring pools around the shoreline, where the water temperature is less than 45 °C. Burrows discovered in outcrops of the High Magadi Beds (~25–9 ka) that predate the modern saline (trona) pan show that beetles and other invertebrates inhabit this extreme environment when conditions are more favorable. === Fossil remains ===\nBurrows (cm-scale) preserved in magadiite in the High Magadi Beds are filled with mud, silt and sand from overlying sediments. Their stratigraphic context reveals upward-shallowing cycles from mud to interlaminated mud-magadiite to magadiite in dm-scale units. The burrows were formed when the lake floor became fresher and oxygenated, after a period when magadiite precipitated in shallow saline waters. The burrows, probably produced by beetles, suggest that trace fossils can provide evidence for short-term (ranging from years to decades) changes in the contemporary environment that might not otherwise be recognized or preserved physically or chemically in the sediment record. == Uses ==\n\nMagadi township lies on the lake's east shore, and is home to the Magadi Soda Company, owned by Tata India since December 2005. This factory produces soda ash, which has a range of industrial uses. The lake is featured in Fernando Meirelles's film The Constant Gardener, which is based on the book of the same name by John le Carré, and is used as a stand-in for Lake Turkana in the north of Kenya, where the book and film are set. A causeway that crosses the lake provides access to the area west of the lake (Nguruman Escarpment). Recently accommodation for tourists is provided in air conditioned canvas tents. == References ==\n\n\n== Further reading ==\nBaccini, P. (2013). Lakes: Chemistry, Geology, Physics. New York: Springer. ISBN 978-1-4757-1152-3. Behr, H.J. 2002.\n\nSOURCE britannica.com (https://www.britannica.com/place/Why-is-Lake-Magadi-known-as-a-soda-lake):\n![Encyclopedia Britannica](/) ![Encyclopedia Britannica](/) SUBSCRIBE SUBSCRIBE Login Subscribe to Britannica Premium SUBSCRIBE TO PREMIUM - Biographies - Animals & Nature - History & Society - Science & Tech - Geography & Travel - Arts & Culture - ProCon - Money <!--THE END--> - Games & Quizzes - Videos - Today in History - Dictionary - New Articles Biographies - Browse Biographies Animals & Nature - Birds, Reptiles & Other Vertebrates - Environment - Fossils & Geologic Time - Insects & Other Invertebrates - Mammals - Plants History & Society - History - Philosophy & Religion - Politics, Law & Government - Society & Social Issues Science & Tech - Health & Medicine - Science - Technology Geography & Travel - Geography & Travel Arts & Culture - Entertainment & Pop Culture - Literature - Sports & Recreation - Visual Arts <!--THE END--> - Image Galleries - Podcasts - Summaries - Top Questions - Lists and Stories <!--THE END--> - Britannica Kids Ask the Chatbot Games & Quizzes History & Society Science & Tech Biographies Animals & Nature Geography & Travel Arts & Culture ProCon Money Videos Britannica Sources used in this answer - Lake Magadi - East African lakes - Geology, climate, and hydrology - Soda Lake Geography & Travel Physical Geography of Water Lakes East African lakes # Why is Lake Magadi known as a soda lake? Created from Britannica articles using AI. AI can make mistakes, so verify using Britannica articles. ![East African mountains and lakes](https://cdn.britannica.com/69/5369-050-24BAC8CF/Mountains-lakes-East-Africa-physical-features-elevation.jpg) East African lakes Mountains and lakes of East Africa. (more) Lake Magadi is classified as a soda lake because its bed consists almost entirely of solid or semisolid soda, and it is fed by streams and springs that are heavily impregnated with sodium carbonate (natron). The primary source of this sodium carbonate appears to be alkaline waters of deep-seated origin.12 The lake, located in the Great Rift Valley of southern Kenya, features a caked crust through which soda water gushes, often dyeing the surrounding waters a vivid pink. Unlike freshwater lakes, which typically have outlets, Lake Magadi is charact\n\nSOURCE usgs.gov (https://www.usgs.gov/publications/gels-composed-sodium-aluminum-silicate-lake-magadi-kenya):\nAn official website of the United States government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock () or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Frequently Asked Questions Sodium-aluminum silicate gels are found in surficial deposits as thick as 5 centimeters in the Magadi area of Kenya. Chemical data indicate they are formed by the interaction of hot alkaline springwaters (67° to 82°C; pH, about 9) with alkali trachyte flows and their detritus, rather than by direct precipitation. In the process, Na2O is added from and silica is released to the saline waters of the springs. Algal mats protect the gels from erosion and act as thermal insulators. The gels are probably yearly accumulates that are washed into the lakes during floods. Crystallization of these gels in the laboratory yields analcite; this fact suggests that some analcite beds in lacustrine deposits may have formed from gels. Textural evidence indicates that cherts of rocks of the Pleistocene chert series in the Magadi area may have formed from soft sodium silicate gels. Similar gels may have acted as substrates for the accumulation and preservation of prebiological organic matter during the Precambrian.\n\nSOURCE science.org (https://www.science.org/doi/pdf/10.1126/science.161.3837.160):\n# Gels Composed of Sodium-Aluminum Silicate, Lake Magadi, Kenya ## Abstract *p*H, about 9) with alkali trachyte flows and their detritus, rather than by direct precipitation. In the process, Na 2O is added from and silica is released to the saline waters of the springs. Algal mats protect the gels from erosion and act as thermal insulators. The gels are probably yearly accumulates that are washed into the lakes during floods. Crystallization of these gels in the laboratory yields analcite; this fact suggests that some analcite beds in lacustrine deposits may have formed from gels. Textural evidence indicates that cherts of rocks of the Pleistocene chert series in the Magadi area may have formed from soft sodium silicate gels. Similar gels may have acted as substrates for the accumulation and preservation of prebiological organic matter during the Precambrian. ## Access the full article View all access options to continue reading this article. ## References *PROCEEDINGS OF THE NATIONAL ACADEMY OF SCIENCES OF THE UNITED STATES OF AMERICA* **: 1365 (1966).** *55* *GEOLOGICAL SURVEY OF KENYA REPORT*42 (1958). *SCIENCE* **: 830 (1967).** *156* *SCIENCE* **: 1177 (1967).** *157* *GEOCHIMICA ET COSMOCHIMICA ACTA* **: 75 (1961).** *22* *U.S. GEOLOGICAL SURVEY WATER SUPPLY PAPER*1535-I 170 (1964). *ADVANCES IN CHEMISTRY* **: 222 (1967).** *67* *SCIENCE* **: 307 (1967).** *157* *GEOLOGICAL SOCIETY OF AMERICA BULLETIN* **: 1191 (1966).** *77* *GEOLOGICAL SOCIETY OF AMERICA SPECIAL PAPERS* **(1966).** *85* *SCIENCE* **: 1310 (1967).** *158* *2 S SALT NO OH GEOL*: 181 (1966). *PACIFIC SCI* **: 477 (1961).** *15* *U.S. GEOLOGICAL SURVEY PROFESSIONAL PAPER*433-D (1965). *ADVANCES IN AGRONOMY* **: 339 (1963).** *15* *ARKANSAS GEOL COMM B* **: 11 (1964).** *21* *AMERICAN JOURNAL OF SCIENCE* **: 767 (1963).** *261* *Clays and Clay Minerals: Proceedings of the 12th National Conference*: 153 (1964). *Clays and Clay Minerals: Proceedings of the 12th National Conference*: 164 (1964). *SCIENCE* **: 1501 (1965).** *149* *PERSONAL COMMUNICATION*(1968). *Lake Magadi and its alkaline springs*(1932). *AMERICAN MINERALOGIST* **: 690 (1967).** *52* *AMERICAN MINERALOGIST* **: 319 (1968).** *\n\nSOURCE pubmed.ncbi.nlm.nih.gov (https://pubmed.ncbi.nlm.nih.gov/35401055):\n# A Comprehensive Methodology for Monitoring Evaporitic Mineral Precipitation and Hydrochemical Evolution of Saline Lakes: The Case of Lake Magadi Soda Brine (East African Rift Valley, Kenya). Melese Getenet, Juan Manuel García-Ruiz, Fermín Otálora, Franziska Emmerling, Dominik Al-Sabbagh, Cristóbal Verdugo-Escamilla Crystal growth & design · 2022-03-03 · 22(4):2307-2317 · DOI: 10.1021/acs.cgd.1c01391 · PMID: 35401055 · PMCID: PMC8991015 Publication type: Journal Article ## Abstract Lake Magadi, East African Rift Valley, is a hyperalkaline and saline soda lake highly enriched in Na+, K+, CO3 2-, Cl-, HCO3 -, and SiO2 and depleted in Ca2+ and Mg2+, where thick evaporite deposits and siliceous sediments have been forming for 100 000 years. The hydrogeochemistry and the evaporite deposits of soda lakes are subjects of growing interest in paleoclimatology, astrobiology, and planetary sciences. In Lake Magadi, different hydrates of sodium carbonate/bicarbonate and other saline minerals precipitate. The precipitation sequence of these minerals is a key for understanding the hydrochemical evolution, the paleoenvironmental conditions of ancient evaporite deposits, and industrial crystallization. However, accurate determination of the precipitation sequence of these minerals was challenging due to the dependency of the different hydrates on temperature, water activity, pH and pCO2, which could induce phase transformation and secondary mineral precipitation during sample handling. Here, we report a comprehensive methodology applied for monitoring the evaporitic mineral precipitation and hydrochemical evolution of Lake Magadi. Evaporation and mineral precipitations were monitored by using in situ video microscopy and synchrotron X-ray diffraction of acoustically levitated droplets. The mineral patterns were characterized by ex situ Raman spectroscopy, X-ray diffraction, and scanning electron microscopy. Experiments were coupled with thermodynamic models to understand the evaporation and precipitation-driven hydrochemical evolution of brines. Our results closely reproduced the mineral assemblages, patterns, and textural relations observed in the natural setting. Alkaline ea\n\nSOURCE kids.britannica.com (https://kids.britannica.com/scholars/article/Lake-Magadi/49964):\nAnimals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology Images & Video Animals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology Biographies Dictionary Compare Countries World Atlas Podcast Switch Level Kids Students Scholars About Us * Kids * Students * Scholars * Fundamentals NEW 7-day free trial ![Britannica Kids logo ](/) * Articles Featured Article ![archaeology archaeology](/scholars/article/archaeology/108623) All Categories Animals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology * Images & Videos Featured Media ![ gorilla](/scholars/assembly/view/212755) All Categories Animals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology * Biographies * Dictionary * Compare Countries * World Atlas * Podcast # Lake Magadi View article for: * Kids * Students * Scholars Subscriber features *Print (Subscriber Feature)* *Email (Subscriber Feature)* *Cite (Subscriber Feature)* *Translate (Subscriber Feature)* *Listen (Subscriber Feature)* ###### **Related resources for this article** * Articles * Primary Sources & E-Books * Websites View search results for: ![](/scholars/article/Lake-Magadi/49964/media?assemblyId=116560) Bogoria/R. Renaut Lake Magadi, lake, in the Great Rift Valley, southern Kenya. Lake Magadi is 20 miles (32 km) long and 2 miles (3 km) wide and is located about 150 miles (240 km) east of Lake Victoria. It occupies the lowest level of a vast depression, and its bed consists almost entirely of solid or semisolid soda. It was explored by Captain E.G. Smith in 1904, who found the outline irregular and traversed by great ridges. Several streams, both cold and hot, the latter heavily impregnated with soda, flow into the lake, while all about ",
+  "extra_sources": [
+   "https://www.britannica.com/place/Why-is-Lake-Magadi-known-as-a-soda-lake",
+   "https://www.usgs.gov/publications/gels-composed-sodium-aluminum-silicate-lake-magadi-kenya",
+   "https://www.science.org/doi/pdf/10.1126/science.161.3837.160",
+   "https://pubmed.ncbi.nlm.nih.gov/35401055",
+   "https://kids.britannica.com/scholars/article/Lake-Magadi/49964"
+  ]
+ },
+ "_writer": "gemini"
+}
