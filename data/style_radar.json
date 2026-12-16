@@ -1,111 +1,111 @@
 {
- "generated_at": "2026-12-09T17:01:03.572587+00:00",
+ "generated_at": "2026-12-16T14:37:35.848886+00:00",
  "status": "ok",
  "takeaways": [
-  "Cut clips to 0.2‑0.4s beats and sync each cut to a percussive audio cue",
-  "Reveal maps or scene layouts with CSS clip‑path expanding from a focal point",
-  "Animate kinetic typography using variable‑font weight, letter‑spacing, and opacity per syllable",
-  "Layer free‑license photos behind animated SVG icons and apply mix‑blend-mode:multiply for depth",
-  "Pop‑in stat cards that slide from opposite edges with translateX and fade‑in, staying ≤3s on screen",
-  "Use bounce‑easing keyframes (cubic‑bezier(.34,1.56,.64,1)) for quick entrances of text or icons",
-  "Shift background gradients (day→night) over 1s to match narrative tone",
-  "Add subtle motion‑blur (filter:blur(1px)) to fast‑moving elements for speed perception"
+  "Animate map routes with CSS keyframe line‑draw (stroke‑dashoffset) synced to a tick sound for 2‑3 s reveals.",
+  "Stagger kinetic typography to the beat: each word slides up (translateY) and fades in over ≤0.8 s, then out with a quick scale‑down.",
+  "Apply 9:16 Ken‑Burns zoom‑pan on free‑licence photos using `transform: scale()` + `translate()` over 3‑5 s per clip for cinematic depth.",
+  "Slide semi‑transparent, colour‑coded stat cards from opposite screen edges, hold 1.2 s, then exit with a fast `scale(0.8)` fade.",
+  "Overlay a duotone filter (e.g., teal‑orange) on all footage via `filter: hue-rotate()` and `saturate()`; toggle hue at each scene change for visual punch.",
+  "Add 0.3 s ‘pop’ bursts on icons or emojis (scale 1.2 → 1) using CSS `animation` to accentuate punchlines without full motion graphics.",
+  "Maintain tight pacing: ≤12 cuts total, each segment 2‑4 s, with 0.2 s cross‑fade (`opacity`) transitions to keep flow brisk.",
+  "Simulate motion‑blur on fast elements with `filter: blur(2px)` combined with `translateX/Y` to convey speed while staying HTML/CSS."
  ],
  "avoid": [
-  "Looping background music that isn’t synced to visual beats",
-  "Heavy 3‑D camera pans that require costly rendering",
-  "Stock footage with visible watermarks or branding",
-  "Title screens that linger longer than 2 seconds"
+  "Overused glitch overlays that obscure content.",
+  "Endless spinning or rotating text blocks.",
+  "Static stock footage without any pan/zoom or filter.",
+  "Long fade‑to‑black transitions that kill momentum."
  ],
  "styles_to_watch": [
-  "Map‑wipe reveal – map sections slide in via clip‑path while narration points",
-  "Hand‑drawn kinetic type – hand‑script fonts animated with stroke‑dashoffset",
-  "Stat‑card burst – rapid succession of infographic cards with staggered delays",
-  "Gradient‑pulse background – pulsing gradient synced to beat for tech explainer vibes"
+  "Dynamic Map‑Trace Reveal – line‑draw routes over satellite images.",
+  "Beat‑Locked Hand‑Drawn Typography – hand‑style fonts animated per beat.",
+  "Stat‑Card Slide‑In Duo – opposing edge slides with duotone backgrounds.",
+  "9:16 Cinematic Ken‑Burns Pan – smooth zoom‑pan on photos for depth."
  ],
  "signals": [
   {
-   "title": "They Kept Erasing Poland… 🇵🇱",
-   "url": "https://www.youtube.com/watch?v=fblETT_nb4A",
-   "views": 4788549,
-   "views_hour": 13189,
-   "query": "map animation shorts"
-  },
-  {
    "title": "Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts",
    "url": "https://www.youtube.com/watch?v=4W_MROLd1pw",
-   "views": 25336819,
-   "views_hour": 11093,
+   "views": 25360391,
+   "views_hour": 10352,
    "query": "map animation shorts"
   },
   {
    "title": "Do Not Steal An Egg (Roblox Animation) #shorts",
    "url": "https://www.youtube.com/watch?v=rPr8jNzV_T0",
-   "views": 20847066,
-   "views_hour": 9673,
+   "views": 20852656,
+   "views_hour": 8985,
    "query": "map animation shorts"
   },
   {
    "title": "Handwritten Animation",
    "url": "https://www.youtube.com/watch?v=_73TP_Fych8",
-   "views": 12306478,
-   "views_hour": 8240,
+   "views": 13027821,
+   "views_hour": 7852,
    "query": "kinetic typography shorts"
   },
   {
-   "title": "Jaldi se aajao 😅#shorts #typography #shyari #shortsfeed #youtubeshorts",
-   "url": "https://www.youtube.com/watch?v=pnFEbprEXvo",
-   "views": 203706,
-   "views_hour": 5298,
-   "query": "kinetic typography shorts"
+   "title": "Divine Journey: Famous Temples Across Indian States 🇮🇳🛕 Map Animation #IndianTemples",
+   "url": "https://www.youtube.com/watch?v=v4HYZVCx-SE",
+   "views": 7089860,
+   "views_hour": 6149,
+   "query": "map animation shorts"
   },
   {
    "title": "fruit fly simulator for @coldones #shorts #comedy #gaming #funny #memes #animation",
    "url": "https://www.youtube.com/watch?v=HF6WQ7A5PCM",
-   "views": 7636668,
-   "views_hour": 3925,
+   "views": 7772233,
+   "views_hour": 3681,
    "query": "map animation shorts"
   },
   {
    "title": "Diwali special rangoli design 😍🪔✨ #shorts #youtubeshorts #diwali #rangoli #festival #youtube #art",
    "url": "https://www.youtube.com/watch?v=YzH7MTzjp_0",
-   "views": 2544684,
-   "views_hour": 3357,
-   "query": "motion graphics youtube shorts"
-  },
-  {
-   "title": "Slideshow | Blender Animation",
-   "url": "https://www.youtube.com/watch?v=p3BVgW0XQls",
-   "views": 4131289,
-   "views_hour": 3302,
+   "views": 2548442,
+   "views_hour": 2759,
    "query": "motion graphics youtube shorts"
   },
   {
    "title": "नेपाल में ऐसी तबाही क्यों आई? 😱 Glacier टूटते ही आया खतरनाक Flash Flood! #shorts #fyp #ai",
    "url": "https://www.youtube.com/watch?v=ig4Xtg96hUA",
-   "views": 5967602,
-   "views_hour": 2433,
+   "views": 5967802,
+   "views_hour": 2279,
    "query": "map animation shorts"
+  },
+  {
+   "title": "My Ordinary Life — The Living Tombstone | Motion Graphics Edit #shorts #song #motiongraphics",
+   "url": "https://www.youtube.com/watch?v=KUgLF4Hd4hA",
+   "views": 92980,
+   "views_hour": 1943,
+   "query": "kinetic typography shorts"
   },
   {
    "title": "Astra - Recreating Craig Federighi as a 3D Character in Blender! #shorts #blender #apple",
    "url": "https://www.youtube.com/watch?v=DRkoNLDzLhc",
-   "views": 3633481,
-   "views_hour": 1594,
+   "views": 3643429,
+   "views_hour": 1490,
+   "query": "motion graphics youtube shorts"
+  },
+  {
+   "title": "Jay Maa Kali ।। Mahakali ।। #youtube  #kali #mahakali #youtubeshorts #animation #shorts #ytshorts",
+   "url": "https://www.youtube.com/watch?v=2ga2Z8JEb5U",
+   "views": 1428418,
+   "views_hour": 1416,
    "query": "motion graphics youtube shorts"
   },
   {
    "title": "How to Create Ghibli Style AI Videos | AI Video Kaise Banaye | AI Se Cartoon Video Kaise Banaye",
    "url": "https://www.youtube.com/watch?v=g3VnWOVFaaM",
-   "views": 2312191,
-   "views_hour": 1067,
+   "views": 2491495,
+   "views_hour": 1069,
    "query": "faceless youtube shorts editing style"
   },
   {
    "title": "Introducing Claude Dashboards and Claude Motion",
    "url": "https://www.youtube.com/watch?v=en0GuyhieQk",
-   "views": 1541828,
-   "views_hour": 1037,
+   "views": 1553077,
+   "views_hour": 940,
    "query": "motion graphics youtube shorts"
   }
  ]

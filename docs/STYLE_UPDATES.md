@@ -1,3 +1,38 @@
+## 2026-12-16 — faceless-Short style radar
+
+- **[apply]** Animate map routes with CSS keyframe line‑draw (stroke‑dashoffset) synced to a tick sound for 2‑3 s reveals.
+- **[apply]** Stagger kinetic typography to the beat: each word slides up (translateY) and fades in over ≤0.8 s, then out with a quick scale‑down.
+- **[apply]** Apply 9:16 Ken‑Burns zoom‑pan on free‑licence photos using `transform: scale()` + `translate()` over 3‑5 s per clip for cinematic depth.
+- **[apply]** Slide semi‑transparent, colour‑coded stat cards from opposite screen edges, hold 1.2 s, then exit with a fast `scale(0.8)` fade.
+- **[apply]** Overlay a duotone filter (e.g., teal‑orange) on all footage via `filter: hue-rotate()` and `saturate()`; toggle hue at each scene change for visual punch.
+- **[apply]** Add 0.3 s ‘pop’ bursts on icons or emojis (scale 1.2 → 1) using CSS `animation` to accentuate punchlines without full motion graphics.
+- **[apply]** Maintain tight pacing: ≤12 cuts total, each segment 2‑4 s, with 0.2 s cross‑fade (`opacity`) transitions to keep flow brisk.
+- **[apply]** Simulate motion‑blur on fast elements with `filter: blur(2px)` combined with `translateX/Y` to convey speed while staying HTML/CSS.
+
+Dial down (overused right now):
+- Overused glitch overlays that obscure content.
+- Endless spinning or rotating text blocks.
+- Static stock footage without any pan/zoom or filter.
+- Long fade‑to‑black transitions that kill momentum.
+
+Styles to watch:
+- Dynamic Map‑Trace Reveal – line‑draw routes over satellite images.
+- Beat‑Locked Hand‑Drawn Typography – hand‑style fonts animated per beat.
+- Stat‑Card Slide‑In Duo – opposing edge slides with duotone backgrounds.
+- 9:16 Cinematic Ken‑Burns Pan – smooth zoom‑pan on photos for depth.
+
+Signals watched (views/hour):
+- [Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts](https://www.youtube.com/watch?v=4W_MROLd1pw) — 25,360,391 views (map animation shorts)
+- [Do Not Steal An Egg (Roblox Animation) #shorts](https://www.youtube.com/watch?v=rPr8jNzV_T0) — 20,852,656 views (map animation shorts)
+- [Handwritten Animation](https://www.youtube.com/watch?v=_73TP_Fych8) — 13,027,821 views (kinetic typography shorts)
+- [Divine Journey: Famous Temples Across Indian States 🇮🇳🛕 Map Animation #IndianTemples](https://www.youtube.com/watch?v=v4HYZVCx-SE) — 7,089,860 views (map animation shorts)
+- [fruit fly simulator for @coldones #shorts #comedy #gaming #funny #memes #animation](https://www.youtube.com/watch?v=HF6WQ7A5PCM) — 7,772,233 views (map animation shorts)
+- [Diwali special rangoli design 😍🪔✨ #shorts #youtubeshorts #diwali #rangoli #festival #youtube #art](https://www.youtube.com/watch?v=YzH7MTzjp_0) — 2,548,442 views (motion graphics youtube shorts)
+- [नेपाल में ऐसी तबाही क्यों आई? 😱 Glacier टूटते ही आया खतरनाक Flash Flood! #shorts #fyp #ai](https://www.youtube.com/watch?v=ig4Xtg96hUA) — 5,967,802 views (map animation shorts)
+- [My Ordinary Life — The Living Tombstone | Motion Graphics Edit #shorts #song #motiongraphics](https://www.youtube.com/watch?v=KUgLF4Hd4hA) — 92,980 views (kinetic typography shorts)
+
+---
+
 ## 2026-12-09 — faceless-Short style radar
 
 - **[apply]** Cut clips to 0.2‑0.4s beats and sync each cut to a percussive audio cue
@@ -169,44 +204,4 @@ Signals watched (views/hour):
 - [The Subway Systems of the World! 😂😂](https://www.youtube.com/watch?v=UMcv1Xo947c) — 8,491,487 views (map animation shorts)
 - [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 9,604,670 views (map animation shorts)
 - [Ha Mujhe Parwaah Hai | Tony & Peter | #shorts #youtubeshorts #shortvideo](https://www.youtube.com/watch?v=GyhjuFc2S8g) — 4,427,600 views (motion graphics youtube shorts)
-
----
-
-## 2026-11-04 — faceless-Short style radar
-
-- **[apply]** Cut to new visual on every 2‑second beat of the background track
-- **[apply]** Use a sliding “map‑wipe” transition that follows a line‑path over the still photo or clip
-- **[apply]** Overlay kinetic type that animates in‑sync with a metronome‑style click (letter‑by‑letter or word‑by‑word)
-- **[apply]** Apply a duotone or high‑contrast colour filter to all assets for instant visual cohesion
-- **[apply]** Introduce a thin, animated border or underline that tracks the cursor‑like path of the map line
-- **[apply]** Layer a semi‑transparent “stat‑card” that slides in from the side, stays 3‑seconds, then snaps out
-- **[apply]** Add a subtle pulse or scale‑pop to key words or icons at the moment of a narrative punchline
-- **[apply]** Keep the aspect ratio 9:16 and use full‑bleed stills; crop any extra space with a vignette to keep focus on the centre action
-
-Dial down (overused right now):
-- Slow cross‑fades longer than 1 second
-- Over‑loading the screen with more than three type layers at once
-- Using stock music without a clear beat to sync cuts
-- Full‑screen static text without any motion or visual cue
-
-Styles to watch:
-- Map‑Line Reveal – a thin animated line that draws routes or outlines while the camera pans across a static map
-- Beat‑Synced Kinetic Typography – type that jumps, rotates or scales exactly on each beat of a tight soundtrack
-- Duotone Split‑Screen – two contrasting colour tones split the screen, each side showing a related still or clip
-- Stat‑Card Pop‑In – a compact info card that slides in, pulses, then exits as the narration hits a key fact
-
-Signals watched (views/hour):
-- [D&D Animated: Where Are We? 😢🤣 #dnd #ttrpg #dnd5e](https://www.youtube.com/watch?v=T24c6-6-sbY) — 9,772,885 views (map animation shorts)
-- [Do Not Steal An Egg (Roblox Animation) #shorts](https://www.youtube.com/watch?v=rPr8jNzV_T0) — 20,716,780 views (map animation shorts)
-- [🤯8D City that even confuses Google Maps #shorts #tamil #news #facts #China #travel #Engineering #fyp](https://www.youtube.com/watch?v=rXqBYdxZBKo) — 9,876,270 views (map animation shorts)
-- [Pehle Mene Tumhe Bachaya | Iron Man | #shorts #youtubeshorts #shortvideo](https://www.youtube.com/watch?v=C4YH3-JWCxk) — 1,162,503 views (motion graphics youtube shorts)
-- [The Subway Systems of the World! 😂😂](https://www.youtube.com/watch?v=UMcv1Xo947c) — 8,034,829 views (map animation shorts)
-- [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 8,622,322 views (map animation shorts)
-- [Introducing Claude Dashboards and Claude Motion](https://www.youtube.com/watch?v=en0GuyhieQk) — 1,400,691 views (motion graphics youtube shorts)
-- [Ha Mujhe Parwaah Hai | Tony & Peter | #shorts #youtubeshorts #shortvideo](https://www.youtube.com/watch?v=GyhjuFc2S8g) — 4,416,769 views (motion graphics youtube shorts)
-
-
-
-
-
 

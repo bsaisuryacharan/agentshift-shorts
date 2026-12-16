@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:28:42+00:00",
+ "generated_at": "2026-12-16T14:37:35+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -12,17 +12,17 @@
  },
  "trending": [
   "Astonishing Animal Moments That Nobody Expected",
-  "What If Earth Lost These Things? 🌍",
   "Animals That Defy The LAWS OF PHYSICS",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
   "5 Animals That Almost Went Extinct Because of Humans😤",
   "From a Barrel to a Nuclear Submarine",
   "Cement ki Jagh tharmacol? | Ghotala",
   "How fast does Jupiter spin? 🪐",
+  "Are Tigers Being Drugged? ft.Vivek Awasthi 🤯",
   "This Impossible Shaolin Trick Is Actually Physics",
+  "146,000-year-old discovery reveals the hidden genius of ancient humans",
   "A scorpion the size of a coffee table roamed Earth before trees existed",
-  "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-  "A planet up to twice Earth’s mass may be hiding beyond Neptune"
+  "Chemistry textbooks may need rewriting after scientists challenge a century-old concept"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -62,75 +62,75 @@
   ],
   "weakest_dimensions": [
    "visual_quality",
-   "originality",
-   "visual_variety"
+   "visual_variety",
+   "originality"
   ]
  },
  "stage_averages": {
   "hook": 8.0,
   "story": 8.0,
-  "visuals": 7.4,
+  "visuals": 7.5,
   "polish": 7.2,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 43,
+ "trend_signals_on_niche": 47,
  "niche_winners": [
   {
    "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 18155323,
+   "views": 18224532,
    "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
   },
   {
-   "title": "What If Earth Lost These Things? 🌍",
-   "views": 9657539,
-   "url": "https://www.youtube.com/watch?v=T256fMkPZp8"
-  },
-  {
    "title": "Things You Never Heard About Ibex  #shorts",
-   "views": 9409272,
+   "views": 9473281,
    "url": "https://www.youtube.com/watch?v=Qt7JSa2A7EE"
   },
   {
    "title": "Animals That Defy The LAWS OF PHYSICS",
-   "views": 7625565,
+   "views": 7783404,
    "url": "https://www.youtube.com/watch?v=kHtxCVqwxtw"
   },
   {
    "title": "5 Animals That Almost Went Extinct Because of Humans😤",
-   "views": 4408258,
+   "views": 4481483,
    "url": "https://www.youtube.com/watch?v=fHpfX3NdYYE"
   },
   {
    "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
-   "views": 4221566,
+   "views": 4222207,
    "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
   },
   {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 4853743,
+   "views": 4961794,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   },
   {
    "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
-   "views": 4800377,
+   "views": 4885710,
    "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
+  },
+  {
+   "title": "From a Barrel to a Nuclear Submarine #howitworks #submarine #science",
+   "views": 4383026,
+   "url": "https://www.youtube.com/watch?v=zNu1wrEnd3A"
   }
  ],
  "news": [
+  "146,000-year-old discovery reveals the hidden genius of ancient humans",
+  "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
   "A scorpion the size of a coffee table roamed Earth before trees existed",
-  "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-  "Diamonds aren’t forever at eight times the speed of sound",
-  "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-  "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-  "Time itself may have a tiny flaw that no clock can escape",
+  "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+  "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+  "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+  "NASA’s Hubble Catches an Exploding Star",
+  "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+  "Aqua Satellite Eyes Punjab Fires",
+  "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
   "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-  "Great Egret at NASA Kennedy",
-  "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-  "Hubble Reveals the Darker Side of Star Formation",
-  "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-  "Many Shades of Lake Magadi"
+  "Great Egret at NASA Kennedy"
  ]
 }
