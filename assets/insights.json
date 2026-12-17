@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:37:35+00:00",
+ "generated_at": "2026-12-17T10:08:02+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,18 +11,18 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
-  "Astonishing Animal Moments That Nobody Expected",
+  "Most Astonishing Animal Encounters Ever",
   "Animals That Defy The LAWS OF PHYSICS",
+  "You Can't Build This Animal",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
   "5 Animals That Almost Went Extinct Because of Humans😤",
-  "From a Barrel to a Nuclear Submarine",
   "Cement ki Jagh tharmacol? | Ghotala",
   "How fast does Jupiter spin? 🪐",
-  "Are Tigers Being Drugged? ft.Vivek Awasthi 🤯",
   "This Impossible Shaolin Trick Is Actually Physics",
-  "146,000-year-old discovery reveals the hidden genius of ancient humans",
-  "A scorpion the size of a coffee table roamed Earth before trees existed",
-  "Chemistry textbooks may need rewriting after scientists challenge a century-old concept"
+  "Visual Credit: Dreamina AI. Physics Explanation & Editing: D Physics",
+  "How a Wind Turbine Actually Works 🤔",
+  "El Niño, Explained",
+  "146,000-year-old discovery reveals the hidden genius of ancient humans"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -76,47 +76,47 @@
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 47,
+ "trend_signals_on_niche": 50,
  "niche_winners": [
   {
-   "title": "Why He Bent A Pipeline Into 1,000 Loops",
-   "views": 18224532,
-   "url": "https://www.youtube.com/watch?v=njqfdJh7R5A"
+   "title": "You Can't Build This Animal",
+   "views": 7013609,
+   "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
+  },
+  {
+   "title": "Most Astonishing Animal Encounters Ever",
+   "views": 9654611,
+   "url": "https://www.youtube.com/watch?v=hp6BM0AavjA"
+  },
+  {
+   "title": "Ostriches Confused by an Upside-Down Human & a Meerkat Hiding From TV",
+   "views": 12602555,
+   "url": "https://www.youtube.com/watch?v=MqBqAoz9Qd8"
   },
   {
    "title": "Things You Never Heard About Ibex  #shorts",
-   "views": 9473281,
+   "views": 9688494,
    "url": "https://www.youtube.com/watch?v=Qt7JSa2A7EE"
   },
   {
    "title": "Animals That Defy The LAWS OF PHYSICS",
-   "views": 7783404,
+   "views": 8269197,
    "url": "https://www.youtube.com/watch?v=kHtxCVqwxtw"
   },
   {
    "title": "5 Animals That Almost Went Extinct Because of Humans😤",
-   "views": 4481483,
+   "views": 4576505,
    "url": "https://www.youtube.com/watch?v=fHpfX3NdYYE"
   },
   {
-   "title": "How Elephants Drink Water! 🐘💦#shorts #facts",
-   "views": 4222207,
-   "url": "https://www.youtube.com/watch?v=_kHBpJBnEfE"
-  },
-  {
-   "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 4961794,
-   "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
-  },
-  {
    "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
-   "views": 4885710,
+   "views": 5143501,
    "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
   },
   {
-   "title": "From a Barrel to a Nuclear Submarine #howitworks #submarine #science",
-   "views": 4383026,
-   "url": "https://www.youtube.com/watch?v=zNu1wrEnd3A"
+   "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
+   "views": 5070448,
+   "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
   }
  ],
  "news": [
@@ -126,11 +126,11 @@
   "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
   "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
   "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-  "NASA’s Hubble Catches an Exploding Star",
-  "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-  "Aqua Satellite Eyes Punjab Fires",
-  "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-  "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-  "Great Egret at NASA Kennedy"
+  "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+  "Terra’s Parting Shot",
+  "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+  "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+  "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+  "OSIRIS-APEX Sees Earth from a Distance"
  ]
 }
