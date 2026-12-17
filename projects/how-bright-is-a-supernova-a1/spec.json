@@ -1,0 +1,219 @@
+{
+ "id": "how-bright-is-a-supernova-a1",
+ "title": "How Bright Is A Supernova",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "SCALE",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "format": "scale",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f",
+  "b1": "https://en.wikipedia.org/wiki/Supernova",
+  "b2": "https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f",
+  "b3": "https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f",
+  "b4": "https://en.wikipedia.org/wiki/Supernova",
+  "b5": "https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f",
+  "outro": "https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f",
+  "wiki": "https://en.wikipedia.org/wiki/Supernova",
+  "ref1": "https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f",
+  "ref2": "https://www.smithsonianmag.com/smart-news/brightest-supernova-ever-observed-tests-limits-physics-180957843",
+  "ref3": "https://www.sciencedaily.com/releases/2014/06/140624215936.htm",
+  "ref4": "https://www.space.com/34994-brightest-supernova-shredded-by-black-hole.html",
+  "ref5": "https://www.sciencenews.org/blog/science-ticker/exploding-star-brightest-supernova-ever-seen"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 deep space stellar nebula blast dark void no text no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A collapsing star can unleash 570 billion times more light than our Sun.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how big?",
+     "at": "star"
+    },
+    {
+     "t": "title",
+     "text": "*570 billion* times",
+     "at": "570"
+    }
+   ],
+   "sfx": [
+    [
+     "570",
+     "impact",
+     "0.8"
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 massive glowing white dwarf star in dark space no text no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "When a massive star reaches its final stage, it creates a blinding burst visible across space.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "STELLAR BLAST",
+      "kicker": "EXPLOSION"
+     },
+     "at": "massive",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic 9:16 distant spiral galaxy glowing in deep space no text no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "At peak intensity, it can easily reach 20 times the luminosity of an entire galaxy.",
+   "graphic": true,
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 20,
+      "suffix": "x"
+     },
+     "at": "20",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 bright glowing stellar remnant nebula gas cloud no text no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Some extreme estimates push that brightness to 50 times brighter than normal stellar systems.",
+   "graphic": true,
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Peak glow",
+      "keyword": "50",
+      "note": "Multiplier"
+     },
+     "at": "50",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "SN 1987A remnant",
+   "footage": "expanding nebula shock wave",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 1987, researchers studied SN 1987A as it expanded outward into the surrounding space.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "1987",
+     "col": "am",
+     "at": "1987"
+    }
+   ],
+   "prompt": "documentary photograph of SN 1987A remnant, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 expanding shock wave gas shell in deep space no text no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "These rare explosions reshape galaxies and scatter heavy elements across the universe.",
+   "graphic": true,
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "SHOCK",
+      "options": "WAVE,SHELL,BLAST"
+     },
+     "at": "explosions",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "prompt": "photoreal cinematic 9:16 vast starry night sky deep space no text no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow for more science stories that rewrite our view of the cosmos.",
+   "hud": [
+    {
+     "t": "sub",
+     "text": "Follow for more",
+     "at": "Follow"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "ding",
+     "0.5"
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "awe_scale",
+  "why": "topic fit",
+  "lemo_style": [
+   "Data Storytelling",
+   "Satellite Briefing",
+   "Time-lapse Symphony"
+  ]
+ },
+ "_facts": {
+  "title": "Supernova",
+  "url": "https://en.wikipedia.org/wiki/Supernova",
+  "text": "A supernova (pl.: supernovae) is a powerful and luminous explosion of a star. A supernova occurs during the last evolutionary stages of a massive star, or when a white dwarf undergoes runaway nuclear fusion. The original object, called the progenitor, can collapse to form a neutron star or a black hole, or it can completely disperse into a diffuse nebula with no stellar remnant. The peak optical luminosity of a supernova can be comparable to that of an entire galaxy before fading over several weeks or months. It is expected that supernovae in our galaxy occur on average once every 61 years, although the last to be observed was Kepler's Supernova in 1604. SN 1987A occurred in the Large Magellanic Cloud, a satellite galaxy of our galaxy, in 1987. Several thousand supernovae are typically seen in distant galaxies every year. Theoretical studies indicate that most supernovae are triggered by one of two basic mechanisms: the sudden re-ignition of nuclear fusion in a white dwarf, or the rapid gravitational collapse of a massive star's core. In the re-ignition of a white dwarf, the object's temperature is raised enough to ignite runaway nuclear fusion, completely disrupting the star. This is thought to be achieved by accretion of material from a binary companion, or by a stellar merger. In the case of a massive star's demise, fusion of heavier elements releases progressively less energy, and the core collapses once radiation pressure no longer balances gravity. The classic example is when a star begins producing iron, but this can also happen during an earlier stage of metal fusion. Supernovae can expel several solar masses of material at speeds up to several percent of the speed of light. This drives an expanding shock wave into the surrounding interstellar medium, sweeping up a shell of gas and dust observed as a supernova remnant. These expanding shock waves can trigger the formation of new stars. Supernovae are a major source of heavier elements in the interstellar medium, from oxygen to rubidium. Supernovae are also a major source of cosmic rays, and may produce gravitational waves. == Occurrence ==\nThe first supernovae to be studied by astronomical methods were Tycho's Supernova in 1572 and Kepler's Supernova in 1604, both of which were in the Milky Way and were visible to the naked eye. Analysis of the historical record suggests that, aside from telescope discoveries, fewer than 10 supernovae have been observed over the last 2,000 years. Observations of recent supernova remnants within the Milky Way, coupled with studies of supernovae in other galaxies, suggest that these powerful stellar explosions occur in our galaxy approximately 1.6 to 4.6 times per century on average. In 1987, the supernova SN 1987A appeared in the Large Magellanic Cloud, a satellite galaxy of the Milky Way in an easily studied part of the sky. Many astronomical observations were made on SN 1987A, including the only measurements of astronomical neutrinos other than the Sun's. The event was attributed to an explosion of a blue supergiant star. == Etymology ==\nThe word supernova has the plural form supernovae () or supernovas and is often abbreviated as SN or SNe. It is derived from the Latin word nova, meaning 'new', which refers to what appears to be a temporary new bright star. Adding the prefix \"super-\" distinguishes supernovae from ordinary novae, which are far less luminous. The word supernova was coined by Walter Baade and Fritz Zwicky, who began using it in astrophysics lectures in 1931. Its first use in a journal article came the following year in a publication by Knut Lundmark, who may have coined it independently. == Observation history ==\n\nSupernovae provide unique observational challenges. Compared to a star's entire lifespan the visual appearance of a supernova is very brief, often spanning weeks to months, so the chances of observing one with the naked eye are slim. Only a tiny fraction of the stars in a typical galaxy have the capacity to become a supernova, being those with sufficient mass or rare kinds of binary star systems with at least one white dwarf. === Early observations ===\nA rock carving in the Burzahama region of Kashmir, dated to 4500±1000 BC showing what might be nova HB9 is the earliest of many claimed but unverifiable records of supernovae by prehistoric people. The first widely recorded supernova was SN 1006, observed in AD 1006 in the constellation of Lupus. This event was described by observers in China, Japan, Iraq, Egypt and Europe. The supernova SN 1054, which produced the Crab Nebula, was recorded by Chinese astronomers in AD 1054. Supernovae SN 1572 and SN 1604, the latest Milky Way supernovae to be observed with the naked eye, had a notable influence on the development of astronomy in Europe because they were used to argue against the Aristotelian idea that the universe beyond the Moon and planets was static and unchanging. Johannes Kepler began observing SN 1604 at its peak on 17 October 1604, and continued to make estimates of its brightness until it faded from naked eye view a year later. It was the second supernova to be observed in a generation, after Tycho Brahe observed SN 1572 in Cassiopeia. There is some evidence that the youngest known supernova in our galaxy, G1.9+0.3, occurred in the late 19th century, considerably more recently than Cassiopeia A from around 1680. Neither was noted at the time.\n\nSOURCE apnews.com (https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f):\n# Scientists spot brightest supernova yet, outshines Milky Way CAPE CANAVERAL, Fla. (AP) — Astronomers have discovered the brightest star explosion ever, a super supernova that easily outshines our entire Milky Way. An international team revealed “the most powerful supernova observed in human history” Thursday in the latest Science journal. The astronomers used a network of telescopes around the world to spot the record-breaking supernova last year. Super luminous supernovas — extra bright stellar explosions — are believed to be rare. The newly discovered supernova is especially rare: It is more than twice as luminous as any supernova observed to date, including the previous record-holders. At its peak intensity, it is believed to be 20 times more luminous than the entire Milky Way. Some estimates put it at 50 times brighter. And try this statistic on for size: It is 570 billion times brighter at its peak than our sun. Lead author Subo Dong of China’s Peking University said when he learned the magnitude of the discovery last summer, he was “too excited to sleep the rest of the night.” Fellow researcher Benjamin Shappee of the Carnegie Institution for Science in Pasadena, California, didn’t believe the results at first, which seemed “surreal.” “Discoveries like this are the reason I am an astronomer,” Shappee said in an email. “Nature is extremely clever and it is often more imaginative than we can be.” Labeled ASASSN-15lh for the All-Sky Automated Survey for SuperNovae and pronounced “assassin,” the mega blast is located in a galaxy perhaps 3.8 billion light-years away. The precise galaxy is unknown. There are other puzzles as well. “The explosion’s mechanism and power source remain shrouded in mystery because all known theories meet serious challenges in explaining the immense amount of energy ASASSN-15lh has radiated,” Dong said in a statement. The next step for scientists is to figure out its incredible power source. Other super supernovas, like this one, could be out there. More observatories are on the case, including some NASA spacecraft. The Hubble Space Telescope will be pressed into service this year as well. Dong said ASASSN-15lh “may lead to new think\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/brightest-supernova-ever-observed-tests-limits-physics-180957843):\n# The Brightest Supernova Ever Observed Tests the Limits of Physics ## This explosion blazes about 570 billion times brighter than our Sun, according to researchers Last summer, astronomers operating two telescopes in Chile spotted an exploding star—a supernova—that is so luminous and so powerful that it \"approaches the limits of what theorists believe is possible for these mighty cosmic outbursts,\" reports Lee Billings for *Scientific American*. The supernova is the brightest humans have ever known. Astronomer Subo Dong, of the Kavli Institute for Astronomy and Astrophysics, and his colleagues first noticed the exploding star on June 14, reports Kate Becker for *Nature*, about nine days after the supernova's peak. The two telescopes they use are operated by the All Sky Automated Survey for SuperNovae (ASASSN) at the Cerro Tololo Inter-American Observatory in Chili. But immediately, the supernova started to seem odd. At first, the team thought that the supernova's spectrum looked unlike any other that they had seen. Then, they realized that it could match another supernova observed in 2010 if the spectrum had red-shifted. This happens because it takes billions of years for light to travel from these distant explosions to Earth. In that time, the expansion of the universe itself stretches the wavelengths out, making them appear redder than they started. But in order for the light this far away to ever reach our lenses, the newly observed supernova had to be incredibly bright. Even so, extreme supernovas aren't unknown. About a dozen superluminous supernova—each roughly 100 times brighter than typical supernova—have been observed in the past decade, Becker writes. This new one, dubbed ASASSN-15lh, was at least twice as the brightest previously observed, the researchers reported at the time of its discovery in *arXIv.org*. Now the team gives more details about the supernova, in a paper recently published in the journal *Science*. ASASSN-15lh flared into magnificence in a galaxy about 3.8 billion light-years away and blazes about 570 billion times brighter than our Sun. It is also hotter than any other supernova observed. \"If it were only as far away as Siruis, whic\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2014/06/140624215936.htm):\n![ScienceDaily](/ \"ScienceDaily\") --- Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations --- # Discovery of exotic supernova sees Dark Energy Survey start off with a bang Date: : June 25, 2014 Source: : Royal Astronomical Society (RAS) Summary: : The first images taken by the Dark Energy Survey (DES) after the survey began in August 2013 have revealed a rare, ‘superluminous’ supernova that erupted in a galaxy 7.8 billion light years away. The stellar explosion, called DES13S2cmm, easily outshines most galaxies in the Universe and could still be seen in the data six months later, at the end of the first of what will be five years of observing by DES. Share: : Facebook Twitter Pinterest LinkedIN Email FULL STORY --- The first images taken by the Dark Energy Survey (DES) after the survey began in August 2013 have revealed a rare, 'superluminous' supernova that erupted in a galaxy 7.8 billion light years away. The stellar explosion, called DES13S2cmm, easily outshines most galaxies in the Universe and could still be seen in the data six months later, at the end of the first of what will be five years of observing by DES. The event was discovered by Andreas Papadopoulos, a postgraduate student from the University of Portsmouth, who will present the discovery at the National Astronomy Meeting 2014 in Portsmouth on Wednesday, 25 June. Supernovae are very bright, shining anywhere from one hundred million to a few billion times brighter than the Sun for weeks on end. Thousands of these brilliant stellar deaths have been discovered over the last two decades, and the word 'supernova' itself was coined 80 years ago. But superluminous supernovae are a recent discovery, only being recognized as a distinct class of objects in the past 5 years. These cosmic explosions are 10-50 times brighter at their peak than the brightest normal type of supernovae and, unlike other supernovae, their explosive origins remain a mystery. \"Fewer than forty such supernovae have ever been found and I never expected to find one in the first DES images\n\nSOURCE space.com (https://www.space.com/34994-brightest-supernova-shredded-by-black-hole.html):\n# 'Brightest Supernova Ever' Was Actually Monster Black Hole's Violent Star Slashing News Charles Q. Choi Follow us An incredibly luminous outburst that astronomers had previously classified as possibly the brightest supernova ever actually might have been caused by the explosive death of a star torn apart by a giant black hole, a new study finds. Supernovas are explosions that can happen when stars die, either after running out of fuel or gaining a sudden influx of new material. These outbursts can briefly outshine all of the other stars in their galaxies. Recently, scientists discovered a very rare class of supernova, known as superluminous supernovas. These explosions are up to 100 times brighter than other supernovas but account for less than one-thousandth of all supernovas. \\[Supernova Photos: Great Images of Star Explosions] In January, astronomers analyzing data from the All-Sky Automated Survey for Supernovae (ASAS-SN) reported discovering an outburst more than twice as bright as any known supernova. The explosion, named ASASSN-15lh, happened about 3.8 billion light-years from Earth, in the sky at the border of the southern constellations Indus and Tucana, and gave off about 570 billion times more light than the sun does at its peak. Initially, scientists classified ASASSN-15lh as a superluminous supernova — indeed, the most luminous seen yet. However, researchers now think this explosion may actually have been the death throes of a star ripped apart by a supermassive black hole up to billions of times the mass of the sun. A number of factors suggested that ASASSN-15lh was not a superluminous supernova. For instance, it occurred in a large, reddish galaxy, \"a location where we should not find superluminous supernovae,\" said lead study author Giorgos Leloudas, an astrophysicist at the Weizmann Institute of Science in Rehovot, Israel, and the Dark Cosmology Centre in Denmark. This kind of galaxy lacks the young massive stars that previous research suggested give rise to superluminous supernovas, he said. Moreover, after gazing at ASASSN-15lh for 10 months of follow-up observations, Leloudas and his colleagues suggest that the way the explosion evolved ove\n\nSOURCE sciencenews.org (https://www.sciencenews.org/blog/science-ticker/exploding-star-brightest-supernova-ever-seen):\nEvery print subscription comes with full digital access ## Recent posts in Humans ### Why more male than female newborns may get the crucial vitamin K shot ### A popular sunscreen ingredient can finally be sold in the United States ### A new method could spot fentanyl variants no one has cataloged yet ## Recent posts in Life ### Songs prep the brains of finches yet to hatch for a hot world ### Measles has no treatments. Changing that may not be easy ### Earth’s stratosphere is a mysterious superhighway for microbes ## Recent posts in Earth ### The North Atlantic’s ‘cold blob’ may signal a major current’s decline ### Otherworldly music albums feature space weather data ### Earth’s stratosphere is a mysterious superhighway for microbes ## Recent posts in Physics ### Here’s what would happen if you tried to break a photon in half ### Clocks made from an atomic nucleus just ticked on for the first time ### Microsoft’s quantum chip got an upgrade. Critics are still skeptical ## Recent posts in Space ### Otherworldly music albums feature space weather data ### NASA declares MAVEN, its Mars atmosphere orbiter, dead ### Even quiet black holes create winds, new Milky Way observations reveal # Exploding star is the brightest supernova ever seen A galaxy 3 billion light years away (left, seen in 2014) blazes with the light (right, seen in 2015) from the brightest known supernova, dubbed ASASSN-15lh. The Dark Energy Survey, B. Shappee and the ASAS-SN team By Christopher Crockett January 14, 2016 at 3:00 pm - More than **2 years ago** ## Share this: The brightest known supernova shines with the light of about 550 billion suns. This stellar explosion is more than two times as bright as the previous record holder, Subo Dong, an astrophysicist at Peking University in Beijing, and colleagues report in the Jan. 15 *Science*. Researchers first reported in June the discovery of supernova ASASSN-15lh, which sits about 3 billion light-years away in the constellation Indus. Further observations have confirmed and refined the nature of ASASSN-15lh, a cosmic cataclysm known as a superluminous supernova. Astronomers aren’t sure what triggers such powerful eruptions. Questions or comments",
+  "extra_sources": [
+   "https://apnews.com/scientists-spot-brightest-supernova-yet-outshines-milky-way-acce517aabc6420dbd1dbf7aae34e65f",
+   "https://www.smithsonianmag.com/smart-news/brightest-supernova-ever-observed-tests-limits-physics-180957843",
+   "https://www.sciencedaily.com/releases/2014/06/140624215936.htm",
+   "https://www.space.com/34994-brightest-supernova-shredded-by-black-hole.html",
+   "https://www.sciencenews.org/blog/science-ticker/exploding-star-brightest-supernova-ever-seen"
+  ]
+ },
+ "_writer": "gemini"
+}
