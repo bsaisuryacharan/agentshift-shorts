@@ -1,5 +1,5 @@
 {
- "current": "how-bright-is-a-supernova-a1",
+ "current": "inside-aqua-satellite-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -1991,6 +1991,25 @@
     "safe_zone": 10
    },
    "run_id": "49974560797"
+  },
+  "inside-aqua-satellite-a1": {
+   "title": "Inside Aqua Satellite",
+   "base": "inside-aqua-satellite-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 7,
+    "hierarchy": 7,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "50013682340"
   }
  }
 }

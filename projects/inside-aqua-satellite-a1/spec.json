@@ -1,0 +1,226 @@
+{
+ "id": "inside-aqua-satellite-a1",
+ "title": "Inside Aqua Satellite",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "ANATOMY",
+ "format": "anatomy",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "b1": "https://aqua.gsfc.nasa.gov/sites/default/files/references/Aqua_brochure.pdf",
+  "b2": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "b3": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "b4": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "b5": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "b6": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "outro": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "wiki": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "ref1": "https://aqua.gsfc.nasa.gov/sites/default/files/references/Aqua_brochure.pdf",
+  "ref2": "https://assets.science.nasa.gov/content/dam/science/missions/aqua/references/Aqua_brochure.pdf?emrc=6add165239f2f",
+  "ref3": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787362",
+  "ref4": "https://science.nasa.gov/svs/aqua-satellite-and-modis-swath",
+  "ref5": "https://www.newscientist.com/article/1913666-aqua-satellite-cleared-for-launch"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Aqua satellite TRW 2001",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ever wonder what is inside the Aqua satellite powering *20 years* of water data?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "inside?",
+     "at": "inside"
+    },
+    {
+     "t": "title",
+     "text": "Aqua *Satellite*",
+     "at": "Aqua",
+     "fx": "shine"
+    }
+   ],
+   "prompt": "documentary photograph of Aqua satellite TRW 2001, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Launched on May *4*, *2002*, this massive observatory keeps a constant watch on Earth.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "ORBITAL LAB",
+      "kicker": "SYSTEM",
+      "label": "2002"
+     },
+     "at": "Launched",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Aqua satellite thermal vacuum",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "First is the solar array powering the bus with *132* total strings of cells.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 132,
+      "prefix": "cells"
+     },
+     "at": "132",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Aqua satellite thermal vacuum, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Inside the core, *6* key interdisciplinary science focus areas drive every single measurement.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Core science focus areas",
+      "keyword": "6",
+      "note": "active"
+     },
+     "at": "6",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "Aqua spacecraft integration",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The radiometer carried a heavy spinning mass of over *480* pounds.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "weight",
+      "options": "mass,spin,load"
+     },
+     "at": "480",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Aqua spacecraft integration, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Thermal sensors and calibration units maintain strict accuracy across the payload.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Strict thermal control"
+     },
+     "at": "Thermal",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "photo": "Aqua satellite testing",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Even after anomalies, analysis shows a *96.9%* probability it functions through *2026*.",
+   "hud": [],
+   "prompt": "documentary photograph of Aqua satellite testing, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s7.jpg",
+   "photo": "Aqua EOS PM 1",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow for more engineering breakdowns like this.",
+   "hud": [
+    {
+     "t": "title",
+     "text": "Follow *Agent Shift*",
+     "at": "Follow",
+     "fx": "shine"
+    }
+   ],
+   "prompt": "documentary photograph of Aqua EOS PM 1, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Aqua (satellite)",
+  "url": "https://en.wikipedia.org/wiki/Aqua_%28satellite%29",
+  "text": "Aqua (EOS PM-1) is a NASA scientific research satellite in orbit around the Earth, studying the precipitation, evaporation, and cycling of water. It is the second major component of the Earth Observing System (EOS) preceded by Terra (launched 1999) and followed by Aura (launched 2004). The name \"Aqua\" comes from the Latin word for water. The satellite was launched from Vandenberg Air Force Base on May 4, 2002, aboard a Delta II rocket. Aqua operated in a Sun-synchronous orbit as the third in the satellite formation called the \"A Train\" with several other satellites (OCO-2, the Japanese GCOM W1, PARASOL, CALIPSO, CloudSat, and Aura) for most of its first 20 years; but in January 2022 Aqua left the A-Train (as Cloud Sat, CALIPSO and PARASOL had already done) when, due to its fuel limitations, it transitioned to a free-drift mode, wherein its equatorial crossing time is slowly drifting to later times, from its tightly controlled orbit. == Mission ==\nAqua is one of NASA's missions for Earth science operating in the A-Train constellation. It has demonstrated a very high level of precision in making the primary long-term measurements of the mission. These highly calibrated climate quality measurements of radiance, reflectance, and backscatter have been used to cross-calibrate past and present sensors launched by NASA, as well as a variety of sensors launched from other agencies and the international community. Thousands of scientists and operational users from around the world have made use of the Aqua data to address NASA's 6 interdisciplinary Earth science focus areas: Atmospheric Composition, Weather, Carbon Cycle and Ecosystems, Water and Energy Cycle, Climate Variability and Change, and Earth Surface and Interior. Aqua has experienced some minor, non-mission ending anomalies. Because of a 2007 anomaly with the Solid State Recorder (SSR) it can only hold two orbits worth of data. A series of solar array and array regulator electronics anomalies starting in 2010 has led to the loss of 23 strings of solar cells out of a total of 132 strings by 2022 and another 10 were lost on ARE-1A on August 29, 2024. A 2005 short circuit within a battery cell led to a partial loss of cell capacity. On September 8, 2007, the Dual Thruster Module (DTM-2) Heater experienced an anomaly. In 2009, a solar panel thermistor failed and an error in the Solar Array offset was detected. The offset issue has been corrected periodically since then. On August 16, 2020, The Formatter Multiplexer Unit (FMU) experienced an anomaly, corrupting some data in the SSR and stopping all data streams until it was recovered on September 2, 2020. On February 22, 2022 the FMU/SSR suffered a sub-module failure from which it recovered on March 23, 2022. A few days later in 2022, a single event upset while in the South Atlantic Anomaly resulted in a switch from Power Controller-A to B and an entry to Earth Point Mode. A full recovery was completed on April 15, 2022. Aqua completed the last of its drag makeup maneuvers, mandated by fuel limitations, in December 2021 and the next month it entered a free-drift mode, slowly descending below the A-Train and drifting to later equatorial crossing times, and lower altitudes. It exceeded its desired mean local time in February of 2023. For a time Aqua was a candidate for a life-extending re-fueling mission, but that was never attempted. In August 2025, the end of mission plan was to shut down instruments on August 26, 2026, perigee lowering maneuvers in September and October and begin passivation of the spacecraft in November, though a January 2025 analysis determined there was a 96.9% probability that the spacecraft could function through the end of 2026. By June 2026, they were predicting it would operate into September. In 2019, the worst-case scenario would result in a re-entry by 2046. == Instruments ==\nAqua carries six instruments for studies of water on the Earth's surface and in the atmosphere, of which four are still operating:\n\nAdvanced Microwave Scanning Radiometer-EOS (AMSR-E) — measures cloud properties, sea surface temperature, near-surface wind speed, radiative energy flux, surface water, ice and snow. Furnished by the National Space Development Agency of Japan. The AMSR-E instrument had over 480 pounds of spinning mass, and the lubricant in the bearing assembly gradually deteriorated over the course of the mission. By 2007, there was a noticeable increase in motor current. This led to the development of new contingency procedures in case of high current or torque, which were put in place in 2011. In October 2011, the instrument began to cause yaw vibrations in the spacecraft that exceeded torque limits and on October 4, 2011, was automatically slowed to 4 rpm from the normal 40 rpm and then, because it could not maintain 4 rpm, was slowed to a stop. A recovery procedure was developed and tested through 2012, culminating with a December 4, 2012 successful acceleration to 2.0767 rpm to allow for cross-calibration with the AMSR-2 instrument launched in 2012 aboard the GCOM-W1 satellite. On December 4, 2015, AMSR-E was slowed to a stop and then on March 3, 2016, it was turned off. Moderate Resolution Imaging Spectroradiometer (MODIS) — also measures cloud properties and radiative energy flux, also aerosol properties; land cover and land use change, fires and  volcanoes. An identical MODIS instrument is also aboard Terra. As of 2017, some degradation of channels in the MODIS short wave visible bands has been observed by the Ocean Biology Processing Group (OBPG). Spectoradiometric calibration lamps #2, #3 and #4 failed prematurely leaving just one lamp. Advanced Microwave Sounding Unit (AMSU-A) — measures atmospheric temperature and humidity. Since launch, AMSU has lost 5 of 15 channels and a 6th is slowly degrading.\n\nSOURCE aqua.gsfc.nasa.gov (https://aqua.gsfc.nasa.gov/sites/default/files/references/Aqua_brochure.pdf):\nAqua at TRW, August 2001, being positioned for lowering into the thermal vacuum chamber. (Photo by Sally Aristei.) Front cover: The computer rendering of the Aqua spacecraft was done by Reto Stöckli, based on earlier versions by TRW. Aqua Overview Issues of climate and climate change have considerable relevance to all species of life on Earth. Furthermore, they have received much publicity over the past many years, particularly because of the real-ization that humans could be having unintended and perhaps detri-mental impacts. Nonetheless, the understanding of the Earth/atmosphere sys-tem remains inadequate to sort out with certainty human from non-human impacts on long-term climate or to predict with high confidence the likely course of climate changes over the next several decades. Aqua is a satellite mission aimed at improving our understanding of the Earth/atmosphere system, along with changes occurring within it, through the monitoring and analysis of dozens of Earth variables from a space-based plat-form orbiting the Earth. Aqua is part of the Earth Observing System (EOS), an international Earth-focused satellite program centered at the United States (U.S.) National Aeronautics and Space Administration (NASA). “Aqua” being Latin for “water”, the Aqua mission is named for the large amount of information it will collect about the Earth’s water cycle, including ocean surface water, evaporation from the oceans, water vapor in the atmos-phere, clouds, precipitation, soil moisture, sea ice, land ice, and snow cover on the land and ice. Additional variables also being measured by Aqua include radiative energy fluxes, atmospheric aerosols, vegetation cover on the land, phytoplankton and dissolved organic matter in the oceans, and air, land, and water temperatures. One particularly exciting benefit anticipated from Aqua is an improvement in weather forecasting resulting from the Aqua atmospheric temperature and water vapor profiles. Monitoring the Earth’s Water Cycle and Associated Variables from the Vantage of Space Photos of the Aqua spacecraft at TRW in Redondo Beach, California, with all instru-ments on board. After launch, the solar array will be unfurled, ins\n\nSOURCE assets.science.nasa.gov (https://assets.science.nasa.gov/content/dam/science/missions/aqua/references/Aqua_brochure.pdf?emrc=6add165239f2f):\nAqua at TRW, August 2001, being positioned for lowering into the thermal vacuum chamber. (Photo by Sally Aristei.) Front cover: The computer rendering of the Aqua spacecraft was done by Reto Stöckli, based on earlier versions by TRW. # Monitoring the Earth’s Water Cycle and Associated Variables # from the Vantage of Space ## Aqua Overview Issues of climate and climate change have considerable relevance to all species of life on Earth. Furthermore, they have received much publicity over the past many years, particularly because of the real- ization that humans could be having unintended and perhaps detri- mental impacts. Nonetheless, the understanding of the Earth/atmosphere sys- tem remains inadequate to sort out with certainty human from non-human impacts on long-term climate or to predict with high confidence the likely course of climate changes over the next several decades. Aqua is a satellite mission aimed at improving our understanding of the Earth/atmosphere system, along with changes occurring within it, through the monitoring and analysis of dozens of Earth variables from a space-based plat- form orbiting the Earth. Aqua is part of the Earth Observing System (EOS), an international Earth-focused satellite program centered at the United States (U.S.) National Aeronautics and Space Administration (NASA). “Aqua” being Latin for “water”, the Aqua mission is named for the large amount of information it will collect about the Earth’s water cycle, including ocean surface water, evaporation from the oceans, water vapor in the atmos- phere, clouds, precipitation, soil moisture, sea ice, land ice, and snow cover on the land and ice. Additional variables also being measured by Aqua include radiative energy fluxes, atmospheric aerosols, vegetation cover on the land, phytoplankton and dissolved organic matter in the oceans, and air, land, and water temperatures. One particularly exciting benefit anticipated from Aqua is an improvement in weather forecasting resulting from the Aqua atmospheric ##### temperature and water vapor profiles. Photos of the Aqua spacecraft at TRW in Redondo Beach, California, with all instruments on board. After launch, the solar array will\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC9787362):\n# The Earth‐Observing Aqua Satellite Mission: 20 Years and Counting Claire L. Parkinson Earth and Space Science (Hoboken, N.j.) · 2022-09-23 · 9(9):e2022EA002481 · DOI: 10.1029/2022EA002481 · PMID: 36582462 · PMCID: PMC9787362 ## Abstract The Earth‐observing Aqua spacecraft was launched on 4 May 2002 and has now completed 20 years of collecting and transmitting data regarding the Earth's radiation budget, atmosphere, oceans, land, and ice. Although launched with a design life of 6 years, four of its instruments continue to operate and provide high‐quality data streams more than 20 years after launch. The Aqua data are readily available to users worldwide and have been used in thousands of scientific publications and in numerous practical applications, including weather forecasting, air‐quality assessments, and monitoring of forest fires, dust storms, volcanic ash plumes, oil spills, and crop yields. ## Key Points - The Aqua satellite has collected 20 years of data on the Earth's radiation budget, atmosphere, oceans, land, and ice - Aqua data have been used in thousands of scientific publications presenting details and insights about the Earth system and changes in it - Aqua data have also been used in numerous practical applications, from weather forecasting to monitoring forest fires and crop yields ## Keywords remote sensing, Aqua satellite, Earth observing system, satellite Earth observations ## 1 Introduction The National Aeronautics and Space Administration's (NASA's) Aqua spacecraft was launched on 4 May 2002, with a design life of 6 years. It has now been in orbit for 20 years, during which time it has orbited the Earth over 106,000 times and collected data that have been used in over 20,000 scientific publications and in numerous practical applications. For most of its first 20 years after launch, Aqua has been in a carefully controlled sun‐synchronous orbit at an altitude of ∼705 km, orbiting the Earth every 98.8 min and crossing the equator going north at approximately 1:35 p.m. local time and going south at approximately 1:35 a.m. local time. Throughout these 20 years on orbit, Aqua has been collecting and transmitting data on the Earth's radiation bu\n\nSOURCE science.nasa.gov (https://science.nasa.gov/svs/aqua-satellite-and-modis-swath):\n**Visualizations by:** Horace Mitchell View full credits NASA's Aqua satellite was launched on May 4, 2002 with six Earth-observing instruments on board. Aqua circles the Earth every 99 minutes and is in a polar orbit, passing within ten degrees of each pole on every orbit. The orbit is sun-synchronous, meaning that the satellite always passes over a particular part of the Earth at about the same local time each day. Aqua always crosses the equator from south to north at about 1:30 PM local time. One of the instruments on Aqua, MODIS, measures 36 spectral frequencies of light reflected off the Earth in a 2300-kilometer wide swath along this orbit, so that MODIS measures almost the entire surface of the Earth every day. The first animation shows the Aqua satellite orbiting for one day, August 27, 2005, showing a set of MODIS measurements taken that day that have been processed to look like a a true-color image of the Earth. Notice that MODIS only takes data during the dayside part of the orbit because it measures reflected light from the Sun, and that there is a bright band of reflected sunlight in the center of swaths over the ocean. Also visible in this animation are Hurricane Katrina, just to the west of Florida in the Gulf of Mexico, and Typhoon Talim, in the western Pacific between Japan and New Guinea. The second animation spans five days of Aqua orbits, from August 27, 2005 through August 31, 2005. For this animation, the orbits and data are shown over an Earth image that shows the day and night parts of the Earth at each time of the animation. The daylight part of the Earth is a cloud-free MODIS composite, while the nighttime regions show the 'city lights', the Earth's stable light sources. During the first day, August 27, the Aqua satellite is shown with a red line indicating the orbit of the satellite. Since the Earth's surface is stationary in this animation, the satellite orbit moves westward with the sun. During the second day, August 28, the most recent observation swath is shown in addition to the satellite orbit line. In this way , the drift of th orbit relative to the observations is illustrated. Starting with the third day, August 29, the orbit \n\nSOURCE newscientist.com (https://www.newscientist.com/article/1913666-aqua-satellite-cleared-for-launch):\nEngineers performed last-minute repairs to an electrical glitch with NASA’s Aqua satellite on Friday enabling the spacecraft to launch only two days behind schedule on 4 May. The satellite’s key task will be to monitor the Earth’s water systems. Its creators say it could improve weather predictions and aid global climate studies. The launch was placed in doubt when final checks by engineers revealed a problem with the electrical cables that would connect the spacecraft to its Boeing Delta launch rocket. Advertisement · Scroll to continue The connections have now been repaired and a NASA spokeswoman says: “We’re very confident that everything is safe for launch.” The satellite is set to take off from the Vandenberg Air Force Base in California. ## Water watch Once in orbit, Aqua will focus in on the planet using six onboard instruments. Some will study infrared and visible parts of the light spectrum to determine cloud properties, sea surface temperatures and ocean colour. Others will use microwaves to determine atmospheric temperature and humidity. “Aqua will provide unprecedented information on the global water cycle,” says Ghassem Asrar, Associate Administrator for NASA’s Earth Science Enterprise. NASA built four of Aqua’s six instruments while Japan’s National Space Development Agency and the National Institute for Space Research in Brazil constructed the other two. Aqua will perform a similar job to Envisat, another Earth-monitoring satellite launched by the European Space Agency on 1 March. This satellite has already begun returning environmental data to scientists. Aqua comprises one part of a NASA’s Earth Observing System (EOS), a three-satellite mission to closely monitor Earth’s land, sea and atmosphere. The first of these spacecraft named Terra was launched in December 1999 and has focused on the planet’s surface. A satellite named Aura is set to study Earth’s atmosphere from orbit in January 2004.",
+  "extra_sources": [
+   "https://aqua.gsfc.nasa.gov/sites/default/files/references/Aqua_brochure.pdf",
+   "https://assets.science.nasa.gov/content/dam/science/missions/aqua/references/Aqua_brochure.pdf?emrc=6add165239f2f",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787362",
+   "https://science.nasa.gov/svs/aqua-satellite-and-modis-swath",
+   "https://www.newscientist.com/article/1913666-aqua-satellite-cleared-for-launch"
+  ]
+ },
+ "_writer": "gemini"
+}
