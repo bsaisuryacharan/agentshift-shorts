@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:08:02+00:00",
+ "generated_at": "2026-12-18T09:51:37+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -11,18 +11,18 @@
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
+  "Sheru bhai Mystery box 🤑",
+  "You Can't Build This Animal",
   "Most Astonishing Animal Encounters Ever",
   "Animals That Defy The LAWS OF PHYSICS",
-  "You Can't Build This Animal",
   "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
   "5 Animals That Almost Went Extinct Because of Humans😤",
   "Cement ki Jagh tharmacol? | Ghotala",
-  "How fast does Jupiter spin? 🪐",
-  "This Impossible Shaolin Trick Is Actually Physics",
   "Visual Credit: Dreamina AI. Physics Explanation & Editing: D Physics",
   "How a Wind Turbine Actually Works 🤔",
+  "Is this the world's toughest animal? 🐻",
   "El Niño, Explained",
-  "146,000-year-old discovery reveals the hidden genius of ancient humans"
+  "How Does Single Cylinder Engine Works?"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -55,8 +55,8 @@
     "weakest": "visual_variety"
    },
    {
-    "title": "Inside a GPS Satellite: 5 Parts",
-    "avg": 7.2,
+    "title": "The 'Dragon Ball' Inside a Deep-Sea Worm",
+    "avg": 7.3,
     "weakest": "visual_variety"
    }
   ],
@@ -69,68 +69,68 @@
  "stage_averages": {
   "hook": 8.0,
   "story": 8.0,
-  "visuals": 7.5,
+  "visuals": 7.4,
   "polish": 7.2,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 50,
+ "trend_signals_on_niche": 45,
  "niche_winners": [
   {
    "title": "You Can't Build This Animal",
-   "views": 7013609,
+   "views": 14550090,
    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
   },
   {
    "title": "Most Astonishing Animal Encounters Ever",
-   "views": 9654611,
+   "views": 11054791,
    "url": "https://www.youtube.com/watch?v=hp6BM0AavjA"
   },
   {
-   "title": "Ostriches Confused by an Upside-Down Human & a Meerkat Hiding From TV",
-   "views": 12602555,
-   "url": "https://www.youtube.com/watch?v=MqBqAoz9Qd8"
-  },
-  {
    "title": "Things You Never Heard About Ibex  #shorts",
-   "views": 9688494,
+   "views": 10028194,
    "url": "https://www.youtube.com/watch?v=Qt7JSa2A7EE"
   },
   {
    "title": "Animals That Defy The LAWS OF PHYSICS",
-   "views": 8269197,
+   "views": 8796106,
    "url": "https://www.youtube.com/watch?v=kHtxCVqwxtw"
   },
   {
    "title": "5 Animals That Almost Went Extinct Because of Humans😤",
-   "views": 4576505,
+   "views": 4722700,
    "url": "https://www.youtube.com/watch?v=fHpfX3NdYYE"
   },
   {
    "title": "The Cute Deer Eating Away India's Island Forests #facts #education",
-   "views": 5143501,
+   "views": 5519529,
    "url": "https://www.youtube.com/watch?v=EqgmUX-grgo"
   },
   {
    "title": "What Happens When a Train Travels at 320 km/h? 🚄 | Explained",
-   "views": 5070448,
+   "views": 5228874,
    "url": "https://www.youtube.com/watch?v=4F-XwPa0FQQ"
+  },
+  {
+   "title": "Is this the world's toughest animal? 🐻 #waterbear #superpower #shorts",
+   "views": 1150279,
+   "url": "https://www.youtube.com/watch?v=5lo9wmP47V8"
   }
  ],
  "news": [
+  "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+  "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+  "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+  "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
   "146,000-year-old discovery reveals the hidden genius of ancient humans",
   "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
   "A scorpion the size of a coffee table roamed Earth before trees existed",
-  "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-  "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-  "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-  "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-  "Terra’s Parting Shot",
-  "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-  "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-  "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-  "OSIRIS-APEX Sees Earth from a Distance"
+  "Perseverance Update: The Martian Graffiti Artist",
+  "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+  "A Gold View of the Blue Planet",
+  "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+  "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles"
  ]
 }
