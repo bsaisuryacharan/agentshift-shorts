@@ -1,5 +1,5 @@
 {
- "current": "inside-aqua-satellite-a1",
+ "current": "satellites-track-biodiversity-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2010,6 +2010,25 @@
     "safe_zone": 10
    },
    "run_id": "50013682340"
+  },
+  "satellites-track-biodiversity-a1": {
+   "title": "The Truth About Satellites And Biodiversity",
+   "base": "satellites-track-biodiversity-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 6,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 5,
+    "polish": 5,
+    "hierarchy": 6,
+    "consistency": 7,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "50223607421"
   }
  }
 }

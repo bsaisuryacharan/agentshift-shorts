@@ -1,0 +1,230 @@
+{
+ "id": "satellites-track-biodiversity-a1",
+ "title": "The Truth About Satellites And Biodiversity",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "MYTH VS FACT",
+ "format": "myth_vs_fact",
+ "theme": "mono",
+ "look": "swiss-kinetic",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "b1": "https://science.nasa.gov/earth/climate-change/a-global-biodiversity-crisis-how-nasa-satellites-help-track-changes-to-life-on-earth",
+  "b2": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "b3": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "b4": "https://science.nasa.gov/earth/climate-change/a-global-biodiversity-crisis-how-nasa-satellites-help-track-changes-to-life-on-earth",
+  "b5": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "b6": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "outro": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "wiki": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "ref1": "https://science.nasa.gov/earth/climate-change/a-global-biodiversity-crisis-how-nasa-satellites-help-track-changes-to-life-on-earth",
+  "ref2": "https://phys.org/news/2026-07-satellites-biodiversity-global-nature-major.html",
+  "ref3": "https://www.science.org/content/article/satellites-offer-new-ways-study-ecosystems-maybe-even-save-them",
+  "ref4": "https://www.sciencedaily.com/releases/2016/03/160331142523.htm",
+  "ref5": "https://www.smithsonianmag.com/smart-news/satellites-make-measuring-biodiversity-look-easy-180956294"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 vertical wide view of earth orbit satellite above green forests, documentary look, natural light",
+   "photo": "satellite orbit earth",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Satellites can track every single animal from orbit, right? That is actually a myth.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "true?",
+     "at": "right"
+    },
+    {
+     "t": "title",
+     "html": "*MYTH* VS FACT",
+     "at": "myth"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "say": "People believe orbital cameras possess the resolution to spot individual wildlife species anywhere.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "COMMON BELIEF",
+     "col": "am",
+     "at": "resolution"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 vertical top-down view of dense green canopy amazon basin, documentary look",
+   "photo": "amazon basin forest aerial",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Since 1988, programs like Landsat have mapped vast ecosystems without touching the ground.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "LANDSAT",
+      "kicker": "1988",
+      "rule": "show"
+     },
+     "at": "1988",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "say": "Passive sensors record reflected sunlight across visible and infrared spectrums from space.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "PASSIVE SENSORS",
+      "accent": "blue"
+     },
+     "at": "Passive",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic 9:16 vertical wide shot of radar antenna instrument array pointing upward, macro detail",
+   "photo": "radar instrument array",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "Active radar systems bounce signals off targets to measure structural changes below.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Active radar systems bounce signals",
+      "keyword": "Active",
+      "note": "radar pulse"
+     },
+     "at": "Active",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "pop",
+     0.2
+    ]
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "say": "A 2019 study showed North America lost 3 billion wild birds since 1970.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 3,
+      "suffix": "billion",
+      "glow": true
+     },
+     "at": "3",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 vertical silhouette of research station tower against bright sky, documentary look",
+   "photo": "research station tower",
+   "focal": [
+    0.5,
+    0.3
+   ],
+   "say": "Satellites monitor habitat change and ecosystem health rather than counting every animal.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "HABITAT MAPPING",
+     "at": "habitat"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "graphic": true,
+   "say": "Remote sensing tracks the crisis from above. Follow for more science truth.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "VERIFIED",
+     "col": "ok",
+     "at": "Remote"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "ding",
+     0.4
+    ]
+   ],
+   "prompt": "graphic ground"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "topic fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "Remote sensing",
+  "url": "https://en.wikipedia.org/wiki/Remote_sensing",
+  "text": "Remote sensing is the acquisition of information about an object or area from a distance, without touching it, as opposed to measuring it on-site observation. The term often refers to observing Earth from satellites or aircraft, but also covers studies of other planets and some ship- or ground-based methods, such as sonar. Remote sensing produces the satellite views in online maps and the cloud imagery shown in weather forecasts. Remote sensing is used in numerous fields, including geophysics, geography, land surveying and most Earth science disciplines (e.g. exploration geophysics, hydrology, ecology, meteorology, oceanography, glaciology, geology). It also has military, intelligence, commercial, economic, planning, and humanitarian applications, among others. In current usage, the term remote sensing generally refers to the use of satellite- or airborne-based sensor technologies to detect and classify objects on Earth. It includes the surface and the atmosphere and oceans, based on propagated signals (e.g. electromagnetic radiation). It may be split into \"active\" remote sensing (when a signal is emitted by a sensor mounted on a satellite or aircraft to the object and its reflection is detected by the sensor) and \"passive\" remote sensing (when the reflection of sunlight is detected by the sensor). == Overview ==\n\nRemote sensing methods are generally classed as passive or active. Passive sensors record natural energy that an object or scene emits or reflects;  sunlight reflected by the surface is the source they most often measure. Common passive instruments include photography, both film and digital, as well as radiometers and spectrometers. These often operate in the visible, infrared, thermal infrared and microwave bands. Active sensors supply their own energy: they direct radiation at a target, and then detect and measure what is reflected or scattered back from the target. Radar and lidar are active systems that time the interval between sending a pulse and receiving its return, which can give the distance to the target. Repeated or Doppler measurements can establish a target's speed and direction. Remote sensing allows data to be gathered from areas that are dangerous or difficult to reach. In polar regions for example, large distances and low temperatures hamper ground studies of glaciers, ice shelves and ice sheets, so researchers rely on airborne and satellite measurements. Brazil's National Institute for Space Research has measured deforestation in the Amazon Basin every year since 1988 using Landsat-class imagery. Shallow coastal waters can be surveyed with airborne bathymetric lidar, which is safer and more efficient then sending survey crews out by boat, and remote sensing has been used to map the topography of the ocean floor. During the Cold War, most American aerial reconnaissance was flown along the borders and casts of the Soviet Union at a distance, rather than over its territory. More generally, remote sensing can replace slower and most expensive fieldwork without disturbing the area or object being studied. Orbital platforms (i.e. satellites) collect and transmit data across different parts of the electromagnetic spectrum. Combined with aircraft, ship and ground-based measurement, these data enable researchers to study natural phenomena over short and long timescales. El Niño for example is tracked by merging satellite altimetry with readings from moored buoys in the tropical Pacific. Other uses include natural resource management, mapping wildlife habitat for conservation, greenhouse gas monitoring, oil spill detection and monitoring, and national security. == Data acquisition ==\nThe basis for multispectral collection and analysis is that of examined areas or objects that reflect or emit radiation that stand out from surrounding areas. For a summary of major remote sensing satellite systems see the overview table. === Applications of remote sensing ===\n\n\n==== Radar ====\n\nConventional radar is mostly associated with air traffic control, early warning, and certain large-scale meteorological data. Doppler radar is used by local law enforcements' monitoring of speed limits and in enhanced meteorological collection such as wind speed and direction within weather systems in addition to precipitation location and intensity. Other types of active collection includes plasmas in the ionosphere. Interferometric synthetic aperture radar is used to produce precise digital elevation models of large scale terrain (See RADARSAT, TerraSAR-X, Magellan). Laser and radar altimeters on satellites have provided a wide range of data. By measuring the bulges of water caused by gravity, they map features on the seafloor to a resolution of a mile or so. By measuring the height and wavelength of ocean waves, the altimeters measure wind speeds and direction, and surface ocean currents and directions. Ultrasound (acoustic) and radar tide gauges are used to measure sea level, tides and wave direction in coastal and offshore tide gauges. ==== Light detection and ranging (LiDAR) ====\nLight detection and ranging (LiDAR) is used for weapon ranging, laser illuminated homing of projectiles, and to detect and measure the concentration of various chemicals in the atmosphere while airborne LiDAR can be used to measure the heights of objects and features on the ground more accurately than radar technology. LiDAR can be used to detect ground surface changes typically by creating Digital Surface Models (DSMs) or Digital Elevation Models (DEMs).\n\nSOURCE science.nasa.gov (https://science.nasa.gov/earth/climate-change/a-global-biodiversity-crisis-how-nasa-satellites-help-track-changes-to-life-on-earth):\n**By Angela Colbert, Ph.D., NASA’s Jet Propulsion Laboratory** ## *In Brief:* *Climate change plays an increasing role in the global decline of biodiversity—the variety of life on Earth. Scientists use NASA data to track ecosystem changes and to develop tools for conserving life on land, in our ocean, and in freshwater ecosystems.* Many of us associate the sound of a singing bird with the beauty of nature. In recent years, though, fewer chirps, tweets, and birdsong have been heard. It isn’t because birds have stopped singing, but because there are fewer of them. A 2019 study from Cornell’s Lab of Ornithology estimated that we’ve lost about 3 billion wild birds in North America, leaving 29% fewer than in 1970. Human actions are the principal reason. It's not just the birds. A report from the Intergovernmental Platform on Biodiversity and Ecosystem Services estimates that about one million plant and animal species are threatened with extinction. Woody Turner, program scientist for NASA's Biological Diversity Research Program, stated: “We are really at a global biodiversity crisis, losing not only entire species but also seeing decreases in the number of plants and animals that are important for natural ecosystems.” A biodiverse planet means life has many different ways to survive and thrive. But human actions are affecting the natural balance of life on Earth. This includes habitat loss from deforestation, land use changes, and climate change. Rising global temperatures, a more acidic ocean, and extreme weather events — from heat waves and droughts to floods and wildfires — are rapidly changing global ecosystems. Larger organisms often take thousands to millions of years to evolve and adapt to new climates. Earth’s climate is now changing faster than many species can handle. NASA is working with partners worldwide to monitor biodiversity changes in near real-time, linking satellite data to on-the-ground measurements. Through these measurements, scientists are working swiftly to learn what is happening and its impact on the planet. ## Satellites Have Tracked Changes to Life on Earth for Decades NASA’s Goddard Space Flight Center How do we know what is happening to \n\nSOURCE phys.org (https://phys.org/news/2026-07-satellites-biodiversity-global-nature-major.html):\n### Science X Account Sign in with Forget Password? Learn more share this! Share Tweet Share Email July 8, 2026 # Satellites are transforming biodiversity monitoring for global nature targets, but major gaps remain by University of Oxford edited by Sadie Harley, reviewed by Andrew Zinin ##### Sadie Harley Scientific Editor ##### Andrew Zinin Chief Editor This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked peer-reviewed publication trusted source proofread A new scientific review outlines how satellites and other remote sensing technologies are increasingly shaping how biodiversity and ecosystem health can be monitored at scale—offering new opportunities for countries reporting under international nature targets, while also underscoring important limitations. Published in *Nature Reviews Biodiversity*, the study synthesizes current knowledge on the use of satellite-based Earth observation, LiDAR, radar and airborne sensing to track changes in ecosystems across the planet. The review focuses on a central challenge for the Kunming–Montreal Global Biodiversity Framework (GBF): how countries can consistently measure and report on the state of biodiversity across large and often inaccessible regions. Tropical forests are highlighted as a critical case study. They contain a disproportionate share of global biodiversity, deliver essential nature contributions to people, and are increasingly affected by climate change, land-use change and disturbance. ## What satellites can already track The authors show that remote sensing is becoming increasingly important for monitoring aspects of forest structure, biomass, canopy traits and ecosystem functioning. These data allow researchers to assess how forests resist, recover from and adapt to environmental change—key components of ecosystem resilience. The review also notes that satellite data can provide indirect indicators, or \"proxies,\" for different dimensions of biodiversity, including functional and taxonomic diversity, and to a more limited extent phylogenetic and genetic diversity. T\n\nSOURCE science.org (https://www.science.org/content/article/satellites-offer-new-ways-study-ecosystems-maybe-even-save-them):\nDownload PDF Jeannine Cavender-Bares began her scientific career with her hands in the dirt. Now, she has her eyes in the sky. As a teenager she helped her biologist dad dig deep into the leaf litter of Florida oak forests to catalog the diversity of slime molds, protists best known for uniting into unsightly blobs that creep across the landscape. But it was the oaks overhead that really fascinated her and became the focus of high school science fair entries and her graduate school research. In forest plots across the southeastern United States, she planted acorns to study how local conditions affect photosynthesis and growth of different oak species. She froze the seedlings’ stems to study how they transport water to leaves and climbed into the forest canopy to measure gases emitted by mature trees. But such studies could only provide a snapshot of one forest at a time. To get the big picture of forests around the world, Cavender-Bares has sought a higher vantage. Now a plant ecologist at the University of Minnesota, Twin Cities, Cavender-Bares has devised ways to translate light measured by spectrometers flown over forests into insights about their health and resilience. She and others have found this light, captured from an airplane or satellite, holds clues to intimate details such as photosynthesis levels, the genetic diversity of the trees, and even the microbial inhabitants of the soil they grow in. Such remote sensing methods are not only revolutionizing how scientists such as Cavender-Bares study ecosystems, they’re also poised to become powerful new tools in the fight to protect them. Over the past year scientists have gathered to revise the most important international treaty aimed at conservation, the Convention on Biological Diversity (CBD). With the loss of plant and animal species accelerating, some researchers say conservation efforts should turn to remote sensing to monitor biodiversity in near–real time across wide swaths of the globe—and help policymakers prioritize the most critical areas. Historically, researchers had to venture out to jungles, deserts, and mountaintops to document the flora and fauna. But species distributions and abundance\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2016/03/160331142523.htm):\n# Want to know where threatened species live? Look to the clouds Date: April 1, 2016 Source: University at Buffalo Summary: A new study analyzes cloud cover around the world over 15 years. It finds that variations in cloud cover can help researchers predict where different species live -- information that could aid conservation and management efforts. Share: Much of our planet's biodiversity is concentrated in hotspots, such as tropical mountains, where knowledge about the habitats and distributions of species remains too uncertain to guide management and conservation. Scientists increasingly look to satellite remote sensing as a way to address this quandary, and a new study by University at Buffalo and Yale University scientists has now demonstrated the utility of an unconventional source of information: clouds. The research, to be published on March 31 in *PLOS Biology*, examines 15 years of data from NASA's Terra and Aqua satellites, which orbit and study the Earth. The comprehensive observations enabled the scientists to build a database containing two images per day of cloud cover for nearly every square kilometer of the planet from 2000 to 2014. While clouds might seem an odd thing to probe when it comes to mapping species, these sky-bound entities influence factors such as rain, sunlight, surface temperature and leaf wetness that dictate where plants and animals can survive. The study found that variations in cloud cover sharply delineated the boundaries of ecological biomes, including tropical cloud forests that harbor many species not found anywhere else in the world. \"When we visualized the data, it was remarkable how clearly you could see many different biomes on Earth based on the frequency and timing of cloudy days over the past 15 years,\" says lead scientist Adam Wilson, who conducted the majority of the research at Yale University and is now an assistant professor of geography in the UB College of Arts and Sciences. \"As you cross from one ecosystem into another, those transitions show up very clearly, and the exciting thing is that these data allow you to directly observe those patterns at 1-kilometer resolution.\" Cloud cover also helped the resea\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/satellites-make-measuring-biodiversity-look-easy-180956294):\nSections More from Smithsonian magazine Our Partners Subscribe to Smithsonian magazine and get a FREE tote. Cool Finds # Why Satellites Are a Biologist’s Best Friend ## From tracking penguins to coral reefs, satellites are changing the way scientists study ecology /https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/accounts/headshot/Screen_Shot_2014-01-27_at_12.05.16_PM.png) Helen Thompson /https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/79/02/7902affa-0491-4535-8f48-0d6adfeea38b/northern_italy_edit.jpg) Typically, measuring biodiversity entails going out into the field, traipsing through a forest or a swamp, and tallying and documenting the plants or animals that live there. It’s usually an arduous and expensive process. But that's changing thanks to something in the skies, Rebecca Harrington writes for *Popular Science*: satellites. Rather than rely on costly, complicated field work, writes Harrington, satellites do the hard part from space. For remote animals like whales, satellites provide a much-needed means of keeping track of populations, especially threatened ones, as *Smithsonian*’s Rachel Nuwer wrote back in 2014. A project called WhaleWatch combines satellite data with GPS data to track humpback whales and prevent collisions with human ships, Harrington explains. Other satellite biodiversity projects include counting penguins in the Southern Ocean, tracking condor migrations, picking up on long term changes in coral reefs and keeping tabs on California’s wildfires. Some of these projects have been going on for years, but scientists are getting to a point where they need to come up with some general rules about how to measure biodiversity from space, Harrington explains. Last month, a group of ecologist writing in *Nature* suggested using ten universal variables that both space agencies and biodiversity researchers could follow. Ironing out these specifics could help researchers better determine whether governments have actually met biodiversity goals in the future. In the meantime, the scientific applications of satellites aren’t limited to biodiversity. Some archaeologists use them to find undiscovered ancient sites, while anthropolo",
+  "extra_sources": [
+   "https://science.nasa.gov/earth/climate-change/a-global-biodiversity-crisis-how-nasa-satellites-help-track-changes-to-life-on-earth",
+   "https://phys.org/news/2026-07-satellites-biodiversity-global-nature-major.html",
+   "https://www.science.org/content/article/satellites-offer-new-ways-study-ecosystems-maybe-even-save-them",
+   "https://www.sciencedaily.com/releases/2016/03/160331142523.htm",
+   "https://www.smithsonianmag.com/smart-news/satellites-make-measuring-biodiversity-look-easy-180956294"
+  ]
+ },
+ "_writer": "gemini"
+}
