@@ -1,0 +1,20 @@
+{
+ "s0.jpg": {
+  "file": "Earth Atmosphere Observations taken by the Expedition 35 Crew",
+  "license": "NASA media (public domain)",
+  "artist": "JSC",
+  "url": "https://images.nasa.gov/details/iss035e014335"
+ },
+ "s1.jpg": {
+  "file": "File:Satellite image of New Zealand in December 2002.jpg",
+  "license": "Public domain",
+  "artist": "Jacques Descloitres, MODIS Land Rapid Response Team at NASA GSFC",
+  "url": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_New_Zealand_in_December_2002.jpg"
+ },
+ "s3.jpg": {
+  "file": "File:Insturment package, Satellite, Pioneer IV - DPLA - 9877062998b3d811d07de69be7a4b26f (page 3).jpg",
+  "license": "CC0",
+  "artist": "Space Technology Laboratories (STL)",
+  "url": "https://commons.wikimedia.org/wiki/File:Insturment_package,_Satellite,_Pioneer_IV_-_DPLA_-_9877062998b3d811d07de69be7a4b26f_(page_3).jpg"
+ }
+}

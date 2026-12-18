@@ -1,0 +1,270 @@
+{
+ "id": "how-terra-satellite-works-a1",
+ "title": "Inside NASA's Terra Satellite",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "look": "explainer-diagram",
+ "theme": "cool",
+ "format": "how_it_works",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://earthdata.nasa.gov/news/feature-articles/terra-hardest-working-satellite-earth-orbit",
+  "b1": "https://earthdata.nasa.gov/news/feature-articles/terra-hardest-working-satellite-earth-orbit",
+  "b2": "https://en.wikipedia.org/wiki/Terra_%28satellite%29",
+  "b3": "https://en.wikipedia.org/wiki/Terra_%28satellite%29",
+  "b4": "https://en.wikipedia.org/wiki/Terra_%28satellite%29",
+  "b5": "https://earthdata.nasa.gov/news/feature-articles/terra-hardest-working-satellite-earth-orbit",
+  "b6": "https://en.wikipedia.org/wiki/Terra_%28satellite%29",
+  "outro": "https://en.wikipedia.org/wiki/Terra_%28satellite%29",
+  "wiki": "https://en.wikipedia.org/wiki/Terra_%28satellite%29",
+  "ref1": "https://earthdata.nasa.gov/news/feature-articles/terra-hardest-working-satellite-earth-orbit",
+  "ref2": "http://terra.nasa.gov/About",
+  "ref3": "https://climatekids.nasa.gov/mission-terra",
+  "ref4": "https://science.nasa.gov/svs/terra-satellite-20-year-anniversary-instruments-and-applications",
+  "ref5": "https://phys.org/news/2024-12-image-nasa-terra-satellite-captures.html"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "morning earth atmosphere",
+   "prompt": "photoreal cinematic 9:16 aerial view of the Earth's horizon at sunrise, sunlight filtering through the thin blue atmosphere, deep space background, no text",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "How do we see the whole planet breathing every single morning at 10 am?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "morning"
+    },
+    {
+     "t": "title",
+     "html": "*Morning* Eye",
+     "at": "morning"
+    }
+   ],
+   "sfx": [
+    [
+     "morning",
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "Terra satellite NASA",
+   "prompt": "photoreal cinematic 9:16 image of the Terra satellite, a large scientific spacecraft with gold insulation and multiple instruments, orbiting Earth, no text, no people, natural space lighting",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Meet Terra, the flagship of NASA Earth science launched in 1999.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "TERRA",
+      "label": "EOS AM-1"
+     },
+     "at": "NASA"
+    }
+   ],
+   "motion": "lens-flare"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "It orbits at 705 km, crossing the equator every morning to monitor our changing world.",
+   "hud": [
+    {
+     "t": "rows",
+     "items": [
+      [
+       "Altitude",
+       "705",
+       "",
+       "cy"
+      ],
+      [
+       "Orbit",
+       "Morning",
+       "",
+       "cy"
+      ]
+     ],
+     "at": "705"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "satellite sensor instrument",
+   "prompt": "photoreal cinematic 9:16 macro shot of high-tech optical sensors and thermal cameras on a satellite bus, intricate wiring and metallic components, documentary style",
+   "focal": [
+    0.4,
+    0.6
+   ],
+   "say": "Inside, multi-spectral sensors scan the land, air, and sea simultaneously.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "Land",
+       "ASTER"
+      ],
+      [
+       "Air",
+       "MOPITT"
+      ],
+      [
+       "Radiant",
+       "CERES"
+      ]
+     ],
+     "at": "sensors"
+    }
+   ],
+   "motion": "plasma"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "But the mission was hard; radiation caused 14 false shutdowns every single month.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 14,
+      "suffix": "shutdowns"
+     },
+     "at": "14"
+    }
+   ],
+   "sfx": [
+    [
+     "14",
+     "pop",
+     0.8
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "footage": "satellite earth orbit",
+   "prompt": "photoreal cinematic 9:16 wide shot of a satellite passing over the blue Earth, clouds and continents visible below, practical sunlight, high detail",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Engineers automated the recovery to secure a 15 year global data set.",
+   "hud": [
+    {
+     "t": "ring",
+     "pct": 100,
+     "label": "15 Years",
+     "col": "ok",
+     "at": "15",
+     "fx": "shine"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "photo": "satellite space drift",
+   "prompt": "photoreal cinematic 9:16 silhouette of a satellite drifting away from its orbital path against the blackness of space, Earth visible in the background, cinematic lighting",
+   "focal": [
+    0.6,
+    0.4
+   ],
+   "say": "Now, after decades in space, its fuel is gone and its orbit is drifting.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "The orbit is drifting",
+      "keyword": "drifting",
+      "note": "Low Fuel"
+     },
+     "at": "drifting"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s7.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "On December 1, 2026, this legendary eye finally closes. SUBSCRIBE for more like this.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "2026",
+     "col": "ir",
+     "at": "2026"
+    }
+   ],
+   "sfx": [
+    [
+     "2026",
+     "impact",
+     0.9
+    ]
+   ],
+   "prompt": "graphic ground"
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Terra (satellite)",
+  "url": "https://en.wikipedia.org/wiki/Terra_%28satellite%29",
+  "text": "Terra (EOS AM-1) is a decommissioned multi-national scientific research satellite operated by NASA in a Sun-synchronous orbit around the Earth. It took simultaneous measurements of Earth's atmosphere, land, and water to understand how Earth is changing and to identify the consequences for life on Earth. It was the flagship of the Earth Observing System (EOS) and the first satellite of the system which was followed by Aqua (launched in 2002) and Aura (launched in 2004). Terra was launched in 1999, and was decommissioned on December 1, 2026. The name \"Terra\" comes from the Latin word for Earth. A naming contest was held by NASA among U.S. high school students. The winning essay was submitted by Sasha Jones of Brentwood, Missouri. Prior to this it was called \"AM-1\", which refers to its orbit, passing over the equator in the morning (~10am) and the fact that, originally, it was to be one of a series of similar satellites. The program was de-scaled before ever building an AM-2. Aqua was originally known as \"PM-1\" because it was to pass over the equator in the afternoon (~2pm). == Launch ==\nThe satellite was launched from Vandenberg Air Force Base on December 18th, 1999, aboard an Atlas IIAS vehicle and began collecting data on February 24th, 2000. It was placed into a near-polar, sun-synchronous orbit at an altitude of 705 km (438 mi), with a 10:30am descending node. == Instruments ==\n\nTerra carries a payload of five remote sensors designed to monitor the state of Earth's environment and ongoing changes in its climate system:\n\nASTER (Advanced Spaceborne Thermal Emission and Reflection Radiometer) ASTER was provided by Japan's Ministry of Economy, Trade, and Industry. It creates high-resolution images of clouds, ice, water and the land surface using 3 different sensor subsystems: the Shortwave Infrared (SWIR); Thermal Infrared (TIR); and Visible and Near Infrared (VNIR). They cover 14 multi-spectral bands from visible to the thermal infrared. The SWIR stopped working in 2008. CERES (Clouds and the Earth's Radiant Energy System) Consisted of FM1 and FM2. The FM2 instrument was shut down in 2025. MISR (Multi-angle Imaging SpectroRadiometer)\nMODIS (Moderate-resolution Imaging Spectroradiometer)\nMOPITT (Measurements of Pollution in the Troposphere) The MOPITT was turned off in 2025. Data from the satellite helps scientists better understand the spread of pollution around the globe. Studies have used instruments on Terra to examine trends in global carbon monoxide and aerosol pollution. The data collected by Terra will ultimately become a new, 15-year global data set. == Operations ==\nAfter launch, operators observed that high energy protons like those found over the South Atlantic Anomaly or the poles could induce single-event upsets that would cause the Motor Drive Assembly (MDA) Built-In Test Equipment (BITE) to turn off the MDA. These false shut-downs occurred 12–14 times a month and eventually the operations team automated the recovery to reduce the impact of these shut-downs. Starting in 2007, increased thermal resistance in the SWIR cryocooler of the ASTER instrument caused the temperature to gradually increase. By 2008, despite frequent attempts to recycle the cryocooler, the data began to significantly degrade and on January 12, 2009, ASTER managers declared the SWIR no longer functional due to anomalously high SWIR detector temperatures. Data gathered after April 2008 was declared not usable. On October 13, 2009, Terra suffered a single battery cell failure anomaly and a battery heater control anomaly likely the result of a Micrometeoroid or Orbital Debris (MMOD) strike. On February 27, 2020, the Terra flight operations team conducted Terra's last inclination adjust maneuver due to the satellite's limited remaining fuel. With no more such maneuvers, Terra's mean local time began to drift starting in April 2021 and with it, its data quality began to decrease. By October of 2022, Terra had started to exceed a 10:15 AM MLT crossing and so on October 12th and October 19th Terra's flight operators performed Constellation Exit Maneuvers to lower Terra's orbit to 694km and exit the constellation. Despite earlier indications that this would lead to decommissioning, operations continued with only minor adjustments. == Decommissioning ==\nDecommissioning began in 2025. In January the CERES(FM2) instrument was turned off due to battery constraints. On February 1 the MOPITT instrument was switched to safe mode and then turned off on April 9, 2025, also for power conservation reasons. Power constraints continued to become more limiting and on January 16, 2026 the ASTER Thermal Infrared instrument was shut off to maintain power margins. On February 3, 2026 the ASTER TIR thermal control system was turned off too. Doing so allowed operations of the ASTER Visible and Near Infrared instrument to resume on February 9th. On December 1, 2026 Terra ceased new observations, with NASA citing age and drifting orbit (due to low fuel) as the causes.\n\nSOURCE earthdata.nasa.gov (https://earthdata.nasa.gov/news/feature-articles/terra-hardest-working-satellite-earth-orbit):\nAny great voyage of discovery begins with a first step. Or, in the case of a satellite mission, a successful launch. For NASA’s Terra Earth observing satellite, this journey began on December 18, 1999, with its launch into a sunny sky over Vandenberg Air Force Base on the California coast northwest of Santa Barbara. # Terra: The Hardest Working Satellite in Earth Orbit On October 6, 2018, after nearly 19 years in space, Terra completed its 100,000th orbit. During its journey, Terra has traveled about 2.5 billion miles (that’s more than 450,000 round-trip flights between New York City and San Francisco, CA). Even more significantly, all major spacecraft systems are working fine and its five instruments continue to send back a steady stream of science-quality data. The story of how the Terra spacecraft made it to this milestone and the challenges of keeping its 20th century systems operating is well-told in an article by the Terra team. This article tells the other half of the Terra story: the story of how Terra instrument data are brought back to Earth and turned into data products that constitute one of the longest continuous data records of our planet ever recorded from space. “To have this much technology still operating after so much time in space is incredible,” says Greg Dell, the NASA Earth Science Mission Operations (ESMO) Project Deputy Director-Operations. “And the data are still relevant; it’s not like we’ve gotten leaps and bounds better quality data or next-generation spacecraft that have made Terra obsolete. People still want these data.” ## **The Flagship Mission of NASA’s Earth Observing System (EOS)** Terra was the first mission in NASA’s Earth Observing System (EOS). Conceived in the 1980s and implemented in the 1990s, the EOS comprises an integrated collection of satellites, a science component, and a data system. The overall EOS objective is to provide a better understanding of the total Earth system and the effects of natural and human-induced changes on the environment through long-term global observations. “Terra was the first of what was supposed to be three satellites,” says Eric Moyer, the ESMO Project Deputy Director-Technical. “The pla\n\nSOURCE terra.nasa.gov (http://terra.nasa.gov/About):\n### About Terra ### Features # About Terra Approximately the size of a small school bus, the Terra satellite carries five instruments that take coincident measurements of the Earth system: Terra is in a circular sun-synchronous polar orbit that takes it from north to south (on the daylight side of the Earth) every 99 minutes. ##### **Spacecraft Quick Facts:** ##### **Orbit Quick Facts:** #### **Terra Status:** #### Key dates of Drift Passivation dates are not yet determined, but passivation is expected to take place due to signal to noise limits from lower solar zenith angles, limited battery power from changing solar angle on the solar panels, or programmatic funding limits. \\*Dates are subject to change.\n\nSOURCE climatekids.nasa.gov (https://climatekids.nasa.gov/mission-terra):\n# Mission: Terra Reto Stockli, NASA Earth Observatory ## When did Terra launch? December 18, 1999 ## Where is Terra? 438 miles (705 kilometers) above Earth’s surface ## What does Terra do? The Terra satellite has five instruments that work together to observe Earth. Terra keeps a close watch on Earth's atmosphere, ocean, land, snow, and ice. Terra's instruments provide information about Earth’s water, carbon, and energy cycles, and also provides important information about natural disasters. Learn more about NASA’s Terra satellite.\n\nSOURCE science.nasa.gov (https://science.nasa.gov/svs/terra-satellite-20-year-anniversary-instruments-and-applications):\n**Produced by:** Liz Wilk **Support:** Tassia Owen View full credits Terra, the flagship Earth observing satellite launched December 18, 1999. Having exceeded its expected design life of six years, Terra is an amazing feat of engineering. Terra is the longest continuously operating satellite to capture simultaneous measurements of Earth from five different sensors. Many of the climate data records produced by Terra's instruments are the longest ever produced by a single satellite mission. Terra's five sensors ASTER, CERES, MISR, MODIS, and MOPITT record data about land surface, water, atmosphere, snow and ice, and Earth's energy budget. ## For More Information ## Credits **Producer** - Liz Wilk (USRA) **Project support** - Tassia Owen (Global Science and Technology, Inc.) **Visualizer** - Stuart Levy (AVL NCSA/University of Illinois) - Robert Patterson (AVL NCSA/University of Illinois) - AJ Christensen (AVL NCSA/University of Illinois) **Technical support** - Aaron E. Lepsch (ADNET Systems, Inc.) ## Missions - Terra *This page was originally published on the NASA Scientific Visualization Studio website as visualization ID **#13493**.*\n\nSOURCE phys.org (https://phys.org/news/2024-12-image-nasa-terra-satellite-captures.html):\n# Image: NASA's Terra satellite captures 2015 eclipse shadow This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked trusted source proofread During the morning of March 20, 2015, a total solar eclipse was visible from parts of Europe, and a partial solar eclipse from northern Africa and northern Asia. NASA's Terra satellite passed over the Arctic Ocean on March 20 at 10:45 UTC (6:45 a.m. EDT) and captured the eclipse's shadow over the clouds in the Arctic Ocean. Terra launched 25 years ago on Dec. 18, 1999. Approximately the size of a small school bus, the Terra satellite carries five instruments that take coincident measurements of the Earth system: Advanced Spaceborne Thermal Emission and Reflection Radiometer (ASTER), Clouds and Earth's Radiant Energy System (CERES), Multi-angle Imaging Spectroradiometer (MISR), Measurements of Pollution in the Troposphere (MOPITT), and Moderate Resolution Imaging Spectroradiometer (MODIS). On Nov. 28, 2024, one of Terra's power-transmitting shunt units failed. A response team reviewed Terra's status and discussed potential impacts and options. Consequently, the team placed ASTER into Safe Mode. As a result, ASTER data are not currently being collected. All other instruments continue uninterrupted. ###### Key concepts **Remote sensing** Provided by NASA **Citation**: Image: NASA's Terra satellite captures 2015 eclipse shadow (2024, December 25) retrieved 16 December 2026 from https://phys.org/news/2024-12-image-nasa-terra-satellite-captures.html",
+  "extra_sources": [
+   "https://earthdata.nasa.gov/news/feature-articles/terra-hardest-working-satellite-earth-orbit",
+   "http://terra.nasa.gov/About",
+   "https://climatekids.nasa.gov/mission-terra",
+   "https://science.nasa.gov/svs/terra-satellite-20-year-anniversary-instruments-and-applications",
+   "https://phys.org/news/2024-12-image-nasa-terra-satellite-captures.html"
+  ]
+ },
+ "_writer": "gemini"
+}
