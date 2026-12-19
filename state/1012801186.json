@@ -1,5 +1,5 @@
 {
- "current": "how-terra-satellite-works-a1",
+ "current": "dunkleosteus-vs-sharks-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2048,6 +2048,25 @@
     "safe_zone": 10
    },
    "run_id": "50260047312"
+  },
+  "dunkleosteus-vs-sharks-a2": {
+   "title": "Dunkleosteus versus Modern Sharks",
+   "base": "dunkleosteus-vs-sharks-a2",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 7,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "50442449972"
   }
  }
 }

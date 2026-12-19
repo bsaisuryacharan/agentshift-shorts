@@ -1,0 +1,189 @@
+{
+ "id": "dunkleosteus-vs-sharks-a2",
+ "title": "Dunkleosteus versus Modern Sharks",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "VERSUS",
+ "format": "versus",
+ "theme": "warm",
+ "look": "time-travel",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "b1": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "b2": "http://www.sciencedaily.com/releases/2023/03/230301141116.htm",
+  "b3": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "b4": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "b5": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "outro": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "wiki": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "ref1": "http://www.sciencedaily.com/releases/2023/03/230301141116.htm",
+  "ref2": "https://phys.org/news/2025-11-cleveland-famous-sea-monster-scientific.html",
+  "ref3": "https://www.scientificamerican.com/article/ancient-megafish-had-firs",
+  "ref4": "https://www.sciencenews.org/article/ancient-fish-killer-bite",
+  "ref5": "https://www.smithsonianmag.com/smithsonian-institution/ten-exquisite-creatures-once-roamed-earth-180976462"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Dunkleosteus fossil skull",
+   "prompt": "photoreal cinematic vertical 9:16 museum fossil skull of ancient armored fish, dramatic moody lighting, neutral dark slate background, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Meet the ultimate bone-shielded terror of ancient seas, dating back 382 million years.",
+   "hud": [
+    {
+     "t": "bubble",
+     "at": "Meet",
+     "text": "vs"
+    },
+    {
+     "t": "title",
+     "at": "ancient",
+     "text": "ANCIENT *ARMOR*"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "photo": "Dunkleosteus terrelli fossil",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Side one, Dunkleosteus, an apex predator of the Late Devonian period from 382 to 358 million years ago.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "DUNKLEOSTEUS",
+      "kicker": "SIDE ONE",
+      "rule": "show"
+     },
+     "at": "Side",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Dunkleosteus terrelli fossil, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "Cleveland Museum of Natural History Dunkleosteus",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Recent studies suggest typical adults reached a length of 3.4 metres.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 3.4,
+      "suffix": "m"
+     },
+     "at": "3.4",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "documentary photograph of Cleveland Museum of Natural History Dunkleosteus, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "great white shark underwater",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Side two, modern sharks rule today with agile cartilage skeletons and streamlined speed.",
+   "hud": [],
+   "prompt": "documentary photograph of great white shark underwater, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Fossils discovered in 1867 show armor plates instead of fragile bone.",
+   "hud": [],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The verdict, Dunkleosteus relied on heavy head shields while modern sharks rely on speed.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Heavy plates versus speed",
+      "keyword": "plates",
+      "note": "Devonian"
+     },
+     "at": "verdict",
+     "dur": 2.5
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "Cleveland Museum of Natural History exhibit",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The catch is scientists now know it was shorter and stouter than once believed. Follow for more.",
+   "hud": [
+    {
+     "t": "stamp",
+     "at": "Follow",
+     "text": "FOLLOW",
+     "col": "ok"
+    }
+   ],
+   "prompt": "documentary photograph of Cleveland Museum of Natural History exhibit, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "history_event",
+  "why": "topic fit",
+  "lemo_style": [
+   "1920s Newsreel",
+   "Archive Light Table",
+   "Transit Map"
+  ]
+ },
+ "_facts": {
+  "title": "Dunkleosteus",
+  "url": "https://en.wikipedia.org/wiki/Dunkleosteus",
+  "text": "Dunkleosteus is an extinct genus of large arthrodire (\"jointed-neck\") fish that existed during the Late Devonian period, about 382–358 million years ago. It was a pelagic fish inhabiting open waters, and one of the first vertebrate apex predators of any ecosystem. Fossils of Dunkleosteus have been found in the United States, Canada, Poland, Belgium, Morocco, Russia, and Latvia. Dunkleosteus consists of ten species, some of which are among the largest placoderms (\"plate-skinned\") to have ever lived: D. terrelli, D. belgicus, D. denisoni, D. marsaisi, D. magnificus, D. missouriensis, D. newberryi, D. amblyodoratus, D. raveri, and D. tuderensis. However, the validity of several of these species is unclear. The largest and best known species is D. terrelli, the type species. Since body shape is not known, various methods of estimation put the living total length of the largest known specimen of D. terrelli between 4.1 to 10 m (13 to 33 ft) long and its weight around 1–4 t (1.1–4.4 short tons). However, current evidence suggests length of less than 5 metres (16 ft) was more likely, with the most recent and extensive studies on the body shape and size of D. terrelli producing estimated lengths of approximately 3.4 metres (11 ft) for typical adults and 4.1 metres (13 ft) for exceptionally large individuals of this species. It has been suggested that Dunkleosteus could quickly open and close its jaw, possibly creating suction like modern-day suction feeders, and had an extremely high bite force, but both claims have recently been questioned. == Discovery ==\nDunkleosteus fossils were first discovered in 1867 by Jay Terrell, a hotel owner and amateur paleontologist who collected fossils in the cliffs along Lake Erie near his home of Sheffield Lake, Ohio (due west of Cleveland), United States. Terrell donated his fossils to John Strong Newberry and the Ohio Geological Survey, who in 1873 described all the material as belonging to a single new genus and species: Dinichthys herzeri. However, with later fossil discoveries, by 1875 it became apparent multiple large fish species were present in the Ohio Shale. Dinichthys herzeri came from the lowermost layer, the Huron Shale, whereas most of the fossils were coming from the younger Cleveland Shale and represented a distinct species. Newberry named this more common species \"Dinichthys\" terrelli, after Terrell. Most of Terrell's original collection does not survive, having been destroyed by a fire in Elyria, Ohio, in 1873. The largest collection of Dunkleosteus fossils in the world is housed at the Cleveland Museum of Natural History, with smaller collections (in descending order of size) held at the American Museum of Natural History, Smithsonian National Museum of Natural History, Yale Peabody Museum, the Natural History Museum in London, and the Cincinnati Museum Center. Specimens of Dunkleosteus are on display in many museums throughout the world (see table below), most of which are casts of the same specimen: CMNH 5768, the largest well-preserved individual of D. terrelli. The original CMNH 5768 is on display in the Cleveland Museum of Natural History. == Taxonomy ==\nDunkleosteus was named by Jean-Pierre Lehman in 1956 to honour David Dunkle (1911–1984), former curator of vertebrate paleontology at the Cleveland Museum of Natural History. The genus name Dunkleosteus combines David Dunkle's surname with the Greek word ὀστέον (ostéon 'bone'), literally meaning \"Dunkle's bone\". Originally thought to be a member of the genus Dinichthys, Dunkleosteus was later recognized as belonging to its own genus in 1956. It was thought to be closely related to Dinichthys, and they were grouped together in the family Dinichthyidae. However, in the phylogenetic analysis of Carr and Hlavin (2010), Dunkleosteus and Dinichthys were found to belong to separate clades of arthrodires: Dunkleosteus belonged to a group called the Dunkleosteoidea while Dinichthys belonged to the distantly related Aspinothoracidi. Carr & Hlavin resurrected the family Dunkleosteidae and placed Dunkleosteus, Eastmanosteus, and a few other genera from Dinichthyidae within it. Dinichthyidae, in turn, is left a monospecific family, though closely related to arthrodires like Gorgonichthys and Heintzichthys. The cladogram below from the study of Zhu & Zhu (2013) shows the placement of Dunkleosteus within Dunkleosteidae and Dinichthys within the separate clade Aspinothoracidi:\n\nAlternatively, the subsequent study by Zhu et al.\n\nSOURCE sciencedaily.com (http://www.sciencedaily.com/releases/2023/03/230301141116.htm):\n![ScienceDaily](/ \"ScienceDaily\") --- Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations --- # Prehistoric sea monster may have been shorter, stouter, than once believed Date: : March 10, 2023 Source: : Case Western Reserve University Summary: : A big fish story? Maybe so: The greatest sea monster of the Devonian Period (Dunkleosteus terrelli) may be getting downsized. A new article contents that the famous sea monster of the Age of Fishes may not have neared 30-feet in length, as long believed, but topped off at maybe 13 feet. The new assertion brings attention to a famously fierce looking armored fish from 360 million years ago -- and maybe a new debate. Share: : Facebook Twitter Pinterest LinkedIN Email FULL STORY --- About 360 million years ago, in the shallow subtropical waters above what is now the city of Cleveland, an armor-plated fish many believed to be up to 30 feet long ruled the seas. The species *Dunkleosteus terrelli* was Earth's first vertebrate \"superpredator\" and lived during the Age of Fishes (Devonian Period) -- when North America was near the latitude of what is now Rio de Janeiro. But in nearly 150 years of research since fossilized remains of the prehistoric big fish were discovered on the shores of Lake Erie in 1867, scientists may have made some incorrect assumptions about *Dunkleosteus'* size and shark-like shape. In research published this month, a Case Western Reserve University scientist suggests the length of this prehistoric predator may have been greatly exaggerated -- that it was much shorter and chunkier. **Cleveland mascot and Ohio's top fossil fish** \"*Dunkleosteus* is already a strange fish, but it turns out the old size estimates resulted in us overlooking a lot of features that made this fish even stranger, like a very tuna-like torso,\" said Russell Engelman, a Case Western Reserve PhD student in biology and lead author on a study published in the journal *Diversity* in February. \"Some colleagues have been calling it 'Chunky Dunk' or 'Chunkleosteus' after seeing my research.\" \n\nSOURCE phys.org (https://phys.org/news/2025-11-cleveland-famous-sea-monster-scientific.html):\n# Cleveland's famous sea monster gets a scientific update ##### Sadie Harley Scientific Editor ##### Robert Egan Associate Editor This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked trusted source proofread and overall jaw anatomy of Dunkleosteus terrelli (center), compared to a more typical arthrodire (left). Credit: Russell Engelman/Case Western Reserve University\") About 360 million years ago, the shallow sea above present-day Cleveland was home to a fearsome apex predator: Dunkleosteus terrelli. This 14-foot armored fish ruled the Late Devonian seas with razor-sharp bone blades instead of teeth, making it among the largest and most ferocious arthrodires—an extinct group of shark-like fishes covered in bony armor across their head and torso. Since its discovery in the 1860s, Dunkleosteus has captivated scientists and the public alike, becoming one of the most recognizable prehistoric animals. Casts of its bony-plated skull and imposing mouthparts can be seen on display in museums around the world. Despite its fame, this ancient predator has remained scientifically neglected for nearly a century. Now an international team of researchers led by Case Western Reserve University has published a detailed study of Dunkleosteus in *The Anatomical Record*, revealing a new understanding of the ancient armored predator. Despite being the literal \"poster child\" for the arthrodire group, Dunkleosteus actually was not like most of its kin, and was, in fact, a bit of an oddball. ## Filling a 90-year knowledge gap \"The last major work examining the jaw anatomy of Dunkleosteus in detail was published in 1932, when arthrodire anatomy was still poorly understood,\" said Russell Engelman, a graduate student in biology at Case Western Reserve and lead author. \"Most of the work at that time focused on just figuring out how the bones fit back together.\" Arthrodire fossils can be difficult to work with. Their remains are often crushed and flattened and had bodies mostly made of cartilage; only their bony head and torso armor are regularly preser\n\nSOURCE scientificamerican.com (https://www.scientificamerican.com/article/ancient-megafish-had-firs):\nDid someone say \"jaws\"? Forget the great white shark: a 400-million-year-old, multiton fish may have had a bite powerful enough to chop a shark--or just about anything else--clean in two. To determine its strength, researchers reconstructed the ancient creature's jaw muscles from the grooves of a well-preserved fossil. A well-known denizen of museum displays, *Dunkleosteus terrelli* could have exerted up to 1,200 pounds of force with its bite, the investigators estimate. When applied along its jagged snapping-turtle-like jaws, such a force would translate to about 8,000 pounds of pressure per square inch, the researchers find. \"It was probably the first vertebrate that was able to fragment its prey before swallowing,\" says zoologist Mark Westneat of the Field Museum in Chicago. *Dunkleosteus* grew up to 33 feet long and was the largest of a group of armor-plated predatory fish, the placoderms. The top ocean predator of the time, its prey could have included early sharks, large nautiluslike mollusks, arthropods and other placoderms, Westneat says. ## On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today. A strong bite would have helped the \"Dunk\" contend with such armored fare, says paleontologist Gregory Erickson of Florida State University, who was not involved in the research. \"You had to crack fairly thick pieces of shell or thick pieces of bony armor,\" he says. The estimated bite force of *Dunkleosteus* is comparable to that of a hyena or lion, and is probably stronger than that of a shark, he notes. \"It'll go right through bone,\" he says of such a bite. \"It's like a hot knife through butter.\" To reconstruct the size of the Dunk's jaw muscles, Westneat and his colleague Philip Anderson, a graduate student at the University of Chicago, made foam rubber casts of the muscle cavities in a *Dunkleosteus* skull replica. The length and cross section of each muscle allowed them to calculate maximum contraction forces based on the typical strength of \n\nSOURCE sciencenews.org (https://www.sciencenews.org/article/ancient-fish-killer-bite):\n# Ancient fish with killer bite Dunkleosteus clamped down on prey with three-quarters-of-a-ton force An ancient, 1-metric-ton fish nearly as long as a school bus had a bite more powerful than nearly everything alive today, a new study reveals. The 10-meter-long *Dunkleosteus terrelli* cruised Devonian seas about 360 million years ago, says Philip Anderson, a vertebrate paleontologist at the University of Bristol in England. *Dunkleosteus* sported bony armor on its head and the front part of its body, but the anatomy of its skull was even more unusual: When the creature opened its mouth, it simultaneously lifted its upper jaw and dropped its lower jaw. Most creatures just drop the lower jaw. Anderson and colleague Mark Westneat of Chicago’s Field Museum analyzed five relatively complete *Dunkleosteus* fossils and noted the position of 33 landmarks, such as muscle attachments, on each specimen’s skull and jaws. Then, the researchers developed a computer model that allowed them to estimate the forces generated when a *Dunkleosteus* clamped down on its prey. As *Dunkleosteus* slammed its jaws shut, the fanglike projections at the front of the creature’s mouth exerted a force of 6,170 newtons, the researchers report in the spring *Paleobiology*. At the rear of the bladelike jaws, bite forces approached 7,495 newtons, about three-quarters of a ton or half the weight of a VW Beetle. Among modern animals, only the great white shark and some alligators have a stronger bite force, Anderson says. Although *Dunkleosteus* may have been the clamp-down champ of its era, the fish generated only about half the bite force of the dinosaur *Tyrannosaurus rex*, he notes.\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smithsonian-institution/ten-exquisite-creatures-once-roamed-earth-180976462):\n# Ten Exquisite Creatures That Once Roamed the Earth ## From Smithsonian Books, comes a magnificent tome to highlight evolution’s greatest hits *Lost Animals: Extinct, Endangered and Rediscovered Species*by John Whitfield is just out from Smithsonian Books. Science Photo Library, Smithsonian Books Over 99 percent of all species that have ever existed are extinct. Some are celebrated, like the ferociously famous dinosaur *Tyrannosaurus rex*. Others, like an ancient set of stacked cones called *Cloudina*, are more obscure. But as life has continued spinning off more “endless forms most beautiful and most wonderful,” extinction has acted as the flipside to evolution as our planet’s biota continually reshapes itself. John Whitfield’s *Lost Animals: Extinct, Endangered, and Rediscovered Species* from Smithsonian Books is a tribute to the vast menagerie of long-gone creatures, from pancake-like organisms that seem to defy classification to the endangered Bermuda petrel, a bird that may soon join Whitfield’s list. From this gorgeously illustrated compendium, here are ten creatures to be found on its pages, many of which are unlike any species alive today. ### Lost Animals: Extinct, Endangered, and Rediscovered Species *Lost Animals* brings back to life some of the most charismatic creatures to inhabit the planet. It captures the imagination with more than 200 incredible photographs, artworks of fossils, and scientific drawings of charming creatures like dodos, paraceratherium (the largest land mammal), spinosaurus (the biggest carnivorous dinosaur), placeoderm fishes (the sharks of their day), and more. ## A Four-Foot-Wide Frilly Rug *Dickinsonia*in the Ediacara Hills of South Australia. Auscape/UIG, Smithsonian Books More than 560 million years ago, in the days of *Dickinsonia*, animal life was new. And strange. In life, Whitfield writes, *Dickinsonia* resembles “a frilly rug” that could reach over four feet across. These creatures were also successful, given how often they’re found among Australia’s Ediacara Hills. But what *were* they? A few clues—such as preserved remnants of biological compounds—indicate that *Dickinsonia* was indeed an early animal, but scientist",
+  "extra_sources": [
+   "http://www.sciencedaily.com/releases/2023/03/230301141116.htm",
+   "https://phys.org/news/2025-11-cleveland-famous-sea-monster-scientific.html",
+   "https://www.scientificamerican.com/article/ancient-megafish-had-firs",
+   "https://www.sciencenews.org/article/ancient-fish-killer-bite",
+   "https://www.smithsonianmag.com/smithsonian-institution/ten-exquisite-creatures-once-roamed-earth-180976462"
+  ]
+ },
+ "_writer": "gemini"
+}
