@@ -1,0 +1,212 @@
+{
+ "id": "pristine-galaxy-metal-scale-a1",
+ "title": "How metal-poor is the pristine galaxy, really?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series__label": "SCALE",
+ "series_label": "SCALE",
+ "format": "scale",
+ "theme": "mono",
+ "look": "explainer-diagram",
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/List_of_galaxies",
+  "b1": "https://en.wikipedia.org/wiki/List_of_galaxies",
+  "b2": "https://en.wikipedia.org/wiki/List_of_galaxies",
+  "b3": "https://en.wikipedia.org/wiki/List_of_galaxies",
+  "b4": "https://en.wikipedia.org/wiki/List_of_galaxies",
+  "b5": "https://arxiv.org/abs/1807.10655v1",
+  "b6": "https://arxiv.org/abs/1807.10655v1",
+  "outro": "https://arxiv.org/abs/1807.10655v1",
+  "wiki": "https://en.wikipedia.org/wiki/List_of_galaxies",
+  "ref1": "https://arxiv.org/abs/1807.10655v1",
+  "ref2": "https://ar5iv.labs.arxiv.org/html/2611.05487"
+ },
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 deep space field of distant spiral galaxies, no text, no logos, no real people",
+   "photo": "Hubble deep field galaxies",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "An estimated 2 trillion galaxies fill the observable universe.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how big?",
+     "at": "trillion"
+    },
+    {
+     "t": "title",
+     "text": "universe *scale*",
+     "at": "fill"
+    }
+   ],
+   "sfx": [
+    [
+     "trillion",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 dense cluster of luminous galaxies in space, no text, no logos, no real people",
+   "photo": "Local Supercluster galaxy cluster",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "On the order of 100,000 galaxies make up the Local Supercluster.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Local Supercluster"
+     },
+     "at": "100,000"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic 9:16 small compact group of bright spiral galaxies, no text, no logos, no real people",
+   "photo": "Local Group galaxies",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "About 51 galaxies are in the Local Group.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "Local Group",
+     "col": "am",
+     "at": "51"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "say": "The first systematic catalogues of galaxies were made in the 1960s.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Catalogues in",
+      "options": "1960"
+     },
+     "at": "1960s"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "say": "The catalogue listed 29,418 galaxies and galaxy clusters.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 29418,
+      "suffix": "systems"
+     },
+     "at": "29,418"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 faint dwarf galaxy against black space, no text, no logos, no real people",
+   "photo": "Draco II satellite galaxy",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Launched in July 2007, Galaxy Zoo has classified over one million galaxy images.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Galaxy Zoo project",
+     "at": "2007"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "graphic": true,
+   "say": "MACS0647 was discovered in 2012 with a high redshift value.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "MACS0647 red shift",
+      "keyword": "MACS0647",
+      "note": "2012 discovery"
+     },
+     "at": "2012"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "prompt": "photoreal cinematic 9:16 distant galaxy redshift spectrum lines, no text, no logos, no real people",
+   "photo": "MACS0647-JD galaxy deep field",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Follow for more deep space scales.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "AGENT SHIFT",
+      "label": "Follow for more"
+     },
+     "at": "Follow"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "exploring a fresh fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "List of galaxies",
+  "url": "https://en.wikipedia.org/wiki/List_of_galaxies",
+  "text": "An estimated 2 trillion+  galaxies occupy the observable universe. On the order of 100,000 galaxies make up the Local Supercluster, and about 51 galaxies are in the Local Group (see list of nearest galaxies for a complete list). The first attempts at systematic catalogues of galaxies were made in the 1960s, with the Catalogue of Galaxies and Clusters of Galaxies listing 29,418 galaxies and galaxy clusters, and with the Morphological Catalogue of Galaxies, a putatively complete list of galaxies with photographic magnitude above 15, listing 30,642. In the 1980s, the Lyons Groups of Galaxies listed 485 galaxy groups with 3,933 member galaxies. Galaxy Zoo is a project aiming at a more comprehensive list: launched in July 2007, it has classified over one million galaxy images from The Sloan Digital Sky Survey, The Hubble Space Telescope and the Cosmic Assembly Near-Infrared Deep Extragalactic Legacy Survey. == Named galaxies ==\n\nThis is a list of galaxies that are well known by something other than an entry in a catalog or list, or a set of coordinates, or a systematic designation. == Naked-eye galaxies ==\nThis is a list of galaxies that are visible to the naked eye, for at the very least, keen-eyed observers in a very dark-sky environment that is high in altitude, during clear and stable weather. Sagittarius Dwarf Spheroidal Galaxy is not listed, because it is not discernible as being a separate galaxy in the sky. == Observational firsts ==\n\n\n== Prototypes ==\nThis is a list of galaxies that became prototypes for a class of galaxies. == Closest and most distant-known galaxies by type ==\n\n\n=== Closest galaxies ===\n\n\n=== Most distant galaxies ===\n\n\n==== Timeline notes ====\nMACS0647-JD, discovered in 2012, with z=10.7, does not appear on this list because it has not been confirmed with a spectroscopic redshift. UDFy-38135539, discovered in 2009, with z=8.6, does not appear on this list because its claimed redshift is disputed. Follow-up observations have failed to replicate the cited redshift measurement. A1689-zD1, discovered in 2008, with z=7.6, does not appear on this list because it has not been confirmed with a spectroscopic redshift. Abell 68 c1 and Abell 2219 c1, discovered in 2007, with z=9, do not appear on this list because they have not been confirmed. IOK4 and IOK5, discovered in 2007, with z=7, do not appear on this list because they have not been confirmed with a spectroscopic redshift. Abell 1835 IR1916, discovered in 2004, with z=10.0, does not appear on this list because its claimed redshift is disputed. Some follow-up observations have failed to find the object at all. STIS 123627+621755, discovered in 1999, with z=6.68, does not appear on this list because its redshift was based on an erroneous interpretation of an oxygen emission line as a hydrogen emission line. BR1202-0725 LAE, discovered in 1998 at z=5.64 does not appear on the list because it was not definitively pinned. BR1202-0725 (QSO 1202-07) refers to a quasar that the Lyman alpha emitting galaxy is near. The quasar itself lies at z=4.6947\nBR2237-0607 LA1 and BR2237-0607 LA2 were found at z=4.55 while investigating around the quasar BR2237-0607 in 1996. Neither of these appear on the list because they were not definitively pinned down at the time. The quasar itself lies at z=4.558\nTwo absorption dropouts in the spectrum of quasar BR 1202-07 (QSO 1202-0725, BRI 1202-0725, BRI1202-07) were found, one in early 1996, another later in 1996. Neither of these appear on the list because they were not definitively pinned down at the time. The early one was at z=4.38, the later one at z=4.687, the quasar itself lies at z=4.695\nIn 1986, a gravitationally lensed galaxy forming a blue arc was found lensed by galaxy cluster CL 2224-02 (C12224 in some references). However, its redshift was only determined in 1991, at z=2.237, by which time, it would no longer be the most distant galaxy known. An absorption drop was discovered in 1985 in the light spectrum of quasar PKS 1614+051 at z=3.21 This does not appear on the list because it was not definitively fixed down. At the time, it was claimed to be the first non-QSO galaxy found beyond redshift 3. The quasar itself is at z=3.197\nIn 1975, 3C 123 was incorrectly determined to lie at z=0.637 (actually z=0.218). From 1964 to 1997, the title of most distant object in the universe was held by a succession of quasars. That list is available at list of quasars. In 1958, clusters Cl 0024+1654 and Cl 1447+2619 were estimated to have redshifts of z=0.29 and z=0.35, respectively. However, no galaxy was spectroscopically determined. == Galaxies by brightness and power ==\n\n\n== Galaxies by mass and density ==\n\n\n== Galaxies by size ==\n\n\n== Interacting galaxies ==\n\n\n=== Galaxy mergers ===\n\n\n== Galaxies with some other notable feature ==\n\n\n== See also ==\n\n\n=== Lists of galaxies ===\n\n\n== Notes ==\n\n\n== References ==\n\n\n== External links ==\nWolfram Research: Scientific Astronomer Documentations – Brightest Galaxies\n1956 Catalogue of Galaxy Redshifts: Redshifts and magnitudes of extragalactic nebulae by Milton L. Humason, Nicholas U. Mayall, Allan Sandage\n1936 Catalogue of Galaxy Redshifts: The Apparent Radial Velocities of 100 Extra-Galactic Nebulae by Milton L. Humason\n1925 Catalogue of Galaxy Redshifts: [ ] by Vesto Slipher\n(1917) First Catalogue of Galaxy Redshifts: Nebulae by Vesto Slipher\nInteractive Map of the Visible Universe with Galaxies: Deep Space Map\n\nSOURCE arxiv.org (https://arxiv.org/abs/1807.10655v1):\nSkip to main content ![archive](https://arxiv.org/) Search Submit Donate Log in Search arXiv Press Enter to search · Advanced search # Astrophysics &gt; Astrophysics of Galaxies **arXiv:1807.10655v1** (astro-ph) \\Submitted on 27 Jul 2018 (this version), *latest version 6 Aug 2018* ([v2)] # Title:Pristine Dwarf-Galaxy Survey I: A detailed photometric and spectroscopic study of the very metal-poor Draco II satellite Authors:Nicolas Longeard, Nicolas Martin, Else Starkenburg, Rodrigo A. Ibata, Michelle L. M. Collins, Marla Geha, Benjamin P. M. Laevens, R. Michael Rich, David S. Aguado, Anke Arentsen, Raymond G. Carlberg, Patrick Côté, Vanessa Hill, Pascale Jablonka, Jonay I. González Hernández, Julio F. Navarro, Rubén Sánchez-Janssen, Eline Tolstoy, Kim A. Venn, Kris Youakim View a PDF of the paper titled Pristine Dwarf-Galaxy Survey I: A detailed photometric and spectroscopic study of the very metal-poor Draco II satellite, by Nicolas Longeard and 19 other authors View PDF HTML (experimental) > Abstract:We present a detailed study of the faint Milky Way satellite Draco II (Dra II) from deep CFHT/MegaCam broadband $g$ and $i$ photometry and narrow-band metallicity-sensitive CaHK observations, along with follow-up Keck II/DEIMOS multi-object spectroscopy. Forward modeling of the deep photometry allows us to refine the structural and photometric properties of Dra II: the distribution of stars in colour-magnitude space implies Dra II is old (13.5 $ \\\\pm 0.5 $ Gyr), very metal poor, very faint ($ L\\_V = 180 ^{+124}\\_{-72} L\\_\\\\odot $), and at a distance $d = 21.5 \\\\pm 0.4$ kpc. The narrow-band, metallicity-sensitive CaHK Pristine photometry confirms this very low metallicity (\\[Fe/H]$ = -2.7 \\\\pm 0.1$ dex). Even though our study benefits from a doubling of the spectroscopic sample size compared to previous investigations, the velocity dispersion of the system is still only marginally resolved ($\\\\sigma\\_{vr}&lt;5.9$ km s$^{-1}$ at the 95 per cent confidence level) and confirms that Dra II is a dynamically cold stellar system with a large recessional velocity ($\\\\langle v\\_{r}\\\\rangle = -342.5^{+1.1}\\_{-1.2} $ km s$^{-1}$). We further show that the spectroscopically con\n\nSOURCE ar5iv.labs.arxiv.org (https://ar5iv.labs.arxiv.org/html/2611.05487):\n# A pocket of oxygen in a near-pristine galaxy at z=4.2: chemical inhomogeneity at 10-parsec scales in LAP2 M. Messa E-mail: matteo.messa@inaf.it Affiliation: INAF – OAS, Osservatorio di Astrofisica e Scienza dello Spazio di Bologna, via Gobetti 93/3, I-40129 Bologna, Italy E. Vanzella Affiliation: INAF – OAS, Osservatorio di Astrofisica e Scienza dello Spazio di Bologna, via Gobetti 93/3, I-40129 Bologna, Italy S. Rojas-Ruiz Affiliation: Department of Physics and Astronomy, University of California, Los Angeles, 430 Portola Plaza, Los Angeles, CA 90095, USA T. Treu Affiliation: Department of Physics and Astronomy, University of California, Los Angeles, 430 Portola Plaza, Los Angeles, CA 90095, USA P. Bergamini Affiliation: INAF – OAS, Osservatorio di Astrofisica e Scienza dello Spazio di Bologna, via Gobetti 93/3, I-40129 Bologna, Italy G. Di Rosa Affiliation: INAF – OAS, Osservatorio di Astrofisica e Scienza dello Spazio di Bologna, via Gobetti 93/3, I-40129 Bologna, Italy Affiliation: Dipartimento di Fisica e Scienze della Terra, Università degli Studi di Ferrara, Via Saragat 1, I-44122 Ferrara, Italy M. Lombardi Affiliation: Dipartimento di Fisica, Università degli Studi di Milano, Via Celoria 16, I-20133 Milano, Italy P. Rosati Affiliation: INAF – OAS, Osservatorio di Astrofisica e Scienza dello Spazio di Bologna, via Gobetti 93/3, I-40129 Bologna, Italy Affiliation: Dipartimento di Fisica e Scienze della Terra, Università degli Studi di Ferrara, Via Saragat 1, I-44122 Ferrara, Italy A. Zanella Affiliation: INAF – OAS, Osservatorio di Astrofisica e Scienza dello Spazio di Bologna, via Gobetti 93/3, I-40129 Bologna, Italy A. Adamo Affiliation: Department of Astronomy, Oskar Klein Centre, Stockholm University, AlbaNova University Center, SE-106 91, Sweden A. Bolamperti Affiliation: Max-Planck-Institut für Astrophysik, Karl-Schwarzschild-Str. 1, D-85748 Garching, Germany Affiliation: INAF – IASF Milano, via A. Corti 12, I-20133 Milano, Italy F. Calura Affiliation: INAF – OAS, Osservatorio di Astrofisica e Scienza dello Spazio di Bologna, via Gobetti 93/3, I-40129 Bologna, Italy M. Castellano Affiliation: INAF – Osservatorio Astronomico di Roma, Via Frascati 33",
+  "extra_sources": [
+   "https://arxiv.org/abs/1807.10655v1",
+   "https://ar5iv.labs.arxiv.org/html/2611.05487"
+  ]
+ },
+ "_writer": "gemini"
+}

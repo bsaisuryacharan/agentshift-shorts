@@ -1,5 +1,5 @@
 {
- "current": "dunkleosteus-vs-sharks-a2",
+ "current": "pristine-galaxy-metal-scale-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2067,6 +2067,25 @@
     "safe_zone": 10
    },
    "run_id": "50442449972"
+  },
+  "pristine-galaxy-metal-scale-a1": {
+   "title": "How metal-poor is the pristine galaxy, really?",
+   "base": "pristine-galaxy-metal-scale-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 6,
+    "polish": 7,
+    "hierarchy": 7,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "50467133945"
   }
  }
 }
