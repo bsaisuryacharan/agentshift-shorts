@@ -1,0 +1,207 @@
+{
+ "id": "cubesat-how-it-works-a1",
+ "title": "How it works: CubeSat – the 10-cm box that powers the new space age",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/CubeSat",
+  "b1": "https://en.wikipedia.org/wiki/CubeSat",
+  "b2": "https://en.wikipedia.org/wiki/CubeSat",
+  "b3": "https://en.wikipedia.org/wiki/CubeSat",
+  "b4": "https://en.wikipedia.org/wiki/CubeSat",
+  "b5": "https://en.wikipedia.org/wiki/CubeSat",
+  "outro": "https://en.wikipedia.org/wiki/CubeSat",
+  "wiki": "https://en.wikipedia.org/wiki/CubeSat",
+  "ref1": "https://www.nasa.gov/wp-content/uploads/2018/01/cubesatdesignspecificationrev14_12022-02-09.pdf",
+  "ref2": "https://www.space.com/cubesats-changing-how-we-explore-the-solar-system",
+  "ref3": "https://www.swpc.noaa.gov/sites/default/files/images/u33/%281040%29%20Woods_Nanosatellite_Talk_public.pdf",
+  "ref4": "https://spectrum.ieee.org/new-antennas-will-take-cubesats-to-mars-and-beyond",
+  "ref5": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/CubeSats"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "CubeSat deployed from International Space Station",
+   "prompt": "photoreal cinematic 9:16 vertical shot of a small cubic satellite drifting above Earth limb, sharp industrial metal panels, no text, no faces",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Over 4000 tiny satellites have changed orbit since 1998, and this 10 centimeter box started the entire revolution.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "box"
+    },
+    {
+     "t": "title",
+     "text": "The *CubeSat* Puzzle",
+     "at": "revolution"
+    }
+   ],
+   "sfx": [
+    [
+     "box",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 1999, professors developed simple specifications to make building small spacecraft practical for universities.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1999 DESIGN",
+      "label": "CAL POLY"
+     },
+     "at": "1999"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "satellite solar panels deployment",
+   "prompt": "photoreal cinematic 9:16 top down view of modular electronics board and aluminum frame, engineering lab, no text, no faces",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Each unit limits mass to 2 kg while using commercial off the shelf parts to cut heavy costs.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 2,
+      "suffix": "kg"
+     },
+     "at": "2"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "footage": "rocket launch ascending into sky",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "They launch as secondary payloads on large rockets or deploy directly from the space station.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "ORBIT DEPLOY",
+     "col": "am",
+     "at": "space"
+    }
+   ],
+   "prompt": "documentary photograph of rocket launch ascending into sky, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "satellite electronics assembly",
+   "prompt": "photoreal cinematic 9:16 macro view of microchip circuitry and gold connectors, clean room, no text, no faces",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "By 2014, commercial missions overtook academia, proving tiny frames handle serious science.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Commercial takeover in 2014",
+      "keyword": "2014",
+      "note": "shift"
+     },
+     "at": "2014"
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Records show 2973 units launched out of over 3200 total nanosatellites built for low Earth orbit.",
+   "hud": [],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "deep space satellite antenna array",
+   "prompt": "photoreal cinematic 9:16 silhouette of deep space probe against starfield, no text, no faces",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Deep space missions now use them too. Follow for more space engineering breakdowns.",
+   "hud": [
+    {
+     "t": "sub",
+     "text": "Follow for more",
+     "at": "Follow"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "ding",
+     0.6
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "CubeSat",
+  "url": "https://en.wikipedia.org/wiki/CubeSat",
+  "text": "A CubeSat is a class of small satellite with a form factor of 10 cm (3.9 in) cubes. CubeSats have a mass of no more than 2 kg (4.4 lb) per unit, and often use commercial off-the-shelf (COTS) components for their electronics and structure. CubeSats are deployed into orbit from the International Space Station, or launched as secondary payloads on a launch vehicle. As of January 2026, the Nanosatellite & CubeSat Database records 2,973 CubeSats launched, out of more than 3,200 nanosatellites launched since 1998. Jonathan McDowell's Jonathan's Space Report independently catalogues more than 3,200 CubeSats launched in total. In 1999, Jordi Puig-Suari, a professor at California Polytechnic State University, San Luis Obispo (Cal Poly) and Bob Twiggs, a professor at Stanford University Space Systems Development Laboratory, developed the CubeSat specifications to promote and develop the skills necessary for the design, manufacture, and testing of small satellites intended for low Earth orbit (LEO) that perform scientific research and explore new space technologies. Academia accounted for the majority of CubeSat launches until 2013, when more than half of launches were for non-academic purposes, and by 2014 most newly deployed CubeSats were for commercial or amateur projects. Functions typically involve experiments that can be miniaturized or serve purposes such as Earth observation or amateur radio. CubeSats are employed to demonstrate spacecraft technologies intended for small satellites or that present questionable feasibility and are unlikely to justify the cost of a larger satellite. Scientific experiments with unproven underlying theory may also find themselves aboard CubeSats, because their low cost can justify higher risks. Biological research payloads have been flown on several missions, with more planned. Several missions to the Moon and beyond are planning to use CubeSats. The first CubeSats in deep space were flown in the MarCO mission, where two CubeSats were launched towards Mars in May 2018 alongside the successful InSight mission. Some CubeSats have become countries' first-ever satellites, launched either by universities, state-owned, or private companies. The searchable Nanosatellite and CubeSat Database lists over 4,000 CubeSats that have been or are planned to be launched since 1998. == History ==\n\nProfessors Jordi Puig-Suari of California Polytechnic State University and Bob Twiggs of Stanford University proposed the CubeSat reference design in 1999 with the aim of enabling graduate students to design, build, test and operate in space a spacecraft with capabilities similar to that of the first spacecraft, Sputnik. The CubeSat, as initially proposed, did not set out to become a standard; rather, it became a standard over time by a process of emergence. The first CubeSats launched in June 2003 on a Russian Eurockot, and approximately 75 CubeSats had entered orbit by 2012. Among that first group was CUTE-I, a 1 kg, 10 cm satellite developed by the Tokyo Institute of Technology Laboratory for Space Systems. The need for such a small-factor satellite became apparent in 1998 as a result of work done at Stanford University's Space System Development Laboratory. At SSDL, students had been working on the OPAL (Orbiting Picosatellite Automatic Launcher) microsatellite since 1995. OPAL's mission to deploy daughter-ship \"picosatellites\" had resulted in the development of a launcher system that was \"hopelessly complicated\" and could only be made to work \"most of the time\". With the project's delays mounting, Twiggs sought DARPA funding that resulted in the redesign of the launching mechanism into a simple pusher-plate concept with the satellites held in place by a spring-loaded door. Desiring to shorten the development cycle experienced on OPAL and inspired by the picosatellites OPAL carried, Twiggs set out to find \"how much could you reduce the size and still have a practical satellite\". The picosatellites on OPAL were 10.1 cm × 7.6 cm × 2.5 cm (4 in × 3 in × 1 in), a size that was not conducive to covering all sides of the spacecraft with solar cells. Inspired by a 4 in (10 cm) cubic plastic box used to display Beanie Babies in stores, Twiggs first settled on the larger ten-centimeter cube as a guideline for the new CubeSat concept. A model of a launcher was developed for the new satellite using the same pusher-plate concept that had been used in the modified OPAL launcher. Twiggs presented the idea to Puig-Suari in the summer of 1999 and then at the Japan–U.S. Science, Technology and Space Applications Program (JUSTSAP) conference in November 1999. The term \"CubeSat\" was coined to denote nanosatellites that adhere to the standards described in the CubeSat design specification. Cal Poly published the standard in an effort led by aerospace engineering professor Jordi Puig-Suari. Bob Twiggs, of the Department of Aeronautics & Astronautics at Stanford University, and currently a member of the space science faculty at Morehead State University in Kentucky, has contributed to the CubeSat community. His efforts have focused on CubeSats from educational institutions. The specification does not apply to other cube-like nanosatellites such as the NASA \"MEPSI\" nanosatellite, which is slightly larger than a CubeSat. GeneSat-1 was NASA's first fully automated, self-contained biological spaceflight experiment on a satellite of its size. It was also the first U.S.-launched CubeSat. This work, led by John Hines at NASA Ames Research, became the catalyst for the entire NASA CubeSat program. In 2017, this standardization effort led to the publication of ISO 17770:2017 by the International Organization for Standardization. This standard defines specifications for CubeSats including their physical, mechanical, electrical, and operational requirements. It also provides a specification for the interface between the CubeSat and its launch vehicle, which lists the capabilities required to survive the environmental conditions during and after launch and describes the standard deployment interface used to release the satellites.\n\nSOURCE nasa.gov (https://www.nasa.gov/wp-content/uploads/2018/01/cubesatdesignspecificationrev14_12022-02-09.pdf):\n**CubeSat Design Specification Rev. 14.1** **The CubeSat Program, Cal Poly SLO** Document Classification <u>X</u> Public Domain ## CubeSat Design Specification (1U – 12U) REV 14.1 CP-CDS-R14.1 ##### Cal Poly – San Luis Obispo, CA ||CubeSat Design Specification Rev. 14.1||2| |---|---|---|---| ||The CubeSat Program, Cal Poly SLO||REV14 CHANGE SUMMARY| |Effective Date|Revision|Author|Description of Changes| |July 2020|14|Alicia Johnstone|CDS Rev 14 supersedes CDS Rev 13 and 6U CDS Rev 1.0. For Revision 14, the CDS was updated to reflect current industry standards as well as include standards for 6U and 12U CubeSats. Previous versions of the CDS were presented as a set of requirements, many of the specifications in Rev 14 have been revised to serve more as guidelines than hard requirements in an effort to make the CDS into a useful tool for CubeSat Developers. Sections were added with information on available CubeSat dispensers. Appendix drawings were also updated. See Appendix A for the full Change History Log and detailed revision history.| |February 2022|14.1|Alicia Johnstone|Removed DRAFT and published as official Rev 14.1. Added and updated dispenser information in Sections 4 and 5. Added clarifying language to Sections 2 and 3. See Appendix A for the full Change History Log and detailed revision history.| **The CubeSat Program, Cal Poly SLO** ##### TABLE OF CONTENTS **1. INTRODUCTION............................................................................................ 7** **1.1 Overview........................................................................................................................................... 7** **1.2 Purpose............................................................................................................................................. 8** **1.3 Mission Requirements..................................................................................................................... 8** **1.4 Non-compliance with CDS.............................................................................................................. 9** **1.5 Definitions.....................................................................\n\nSOURCE space.com (https://www.space.com/cubesats-changing-how-we-explore-the-solar-system):\n# Cubesats, the tiniest of satellites, are changing the way we explore the solar system News Mustafa Aksoy Whether discovering exoplanets or measuring the size of an asteroid, cubesats are affordable throughout the space community, even to small startup, private companies and university laboratories. Follow us Most cubesats weigh less than a bowling ball, and some are small enough to hold in your hand. But the impact these instruments are having on space exploration is gigantic. Cubesats — miniature, agile and cheap satellites — are revolutionizing how scientists study the cosmos. A standard-size cubesat is tiny, about 4 pounds (roughly 2 kilograms). Some are larger, maybe four times the standard size, but others are no more than a pound. As a professor of electrical and computer engineering who works with new space technologies, I can tell you that cubesats are a simpler and far less costly way to reach other worlds. Rather than carry many instruments with a vast array of purposes, these Lilliputian-size satellites typically focus on a single, specific scientific goal — whether discovering exoplanets or measuring the size of an asteroid. They are affordable throughout the space community, even to small startup, private companies and university laboratories. **Related: Cubesats: Tiny, versatile spacecraft explained (infographic)** ## Tiny satellites, big advantages Cubesats’ advantages over larger satellites are significant. Cubesats are cheaper to develop and test. The savings of time and money means more frequent and diverse missions along with less risk. That alone increases the pace of discovery and space exploration. Cubesats don’t travel under their own power. Instead, they hitch a ride; they become part of the payload of a larger spacecraft. Stuffed into containers, they’re ejected into space by a spring mechanism attached to their dispensers. Once in space, they power on. Cubesats usually conclude their missions by burning up as they enter the atmosphere after their orbits slowly decay. Case in point: A team of students at Brown University built a cubesat in under 18 months for less than US$10,000. The satellite, about the size of a loaf of bread and dev\n\nSOURCE swpc.noaa.gov (https://www.swpc.noaa.gov/sites/default/files/images/u33/%281040%29%20Woods_Nanosatellite_Talk_public.pdf):\n1 Woods – Nanosatellite Technology – SpWxWeek 2017 Advanced Technology in Small Packages Enables Space Weather Nanosatellites Tom Woods University of Colorado Laboratory for Atmospheric and Space Physics tom.woods@lasp.colorado.edu 2 Woods – Nanosatellite Technology – SpWxWeek 2017 Outline • NRC 2016 Report about CubeSats • Achieving Science with CubeSats: Thinking Inside the Box • Nanosatellite Technology is mature • Nanosatellite: 1-10 kg satellite • CubeSat Unit (1U): 10cm x 10cm x 10cm • Most NSF/NASA Science CubeSats are 3U (4 kg) or 6U (12kg) • Example: CU’s MinXSS CubeSat • MinXSS overview • Solar science with MinXSS • Space weather studies with MinXSS • Compact Instrument for Space Weather Operations 3 Woods – Nanosatellite Technology – SpWxWeek 2017 What is a Nanosatellite / CubeSat? 1U 6U 3U • Nanosatellite is in the mass range of 1 to 10 kg. The CubeSat is a special case. • CubeSat “unit” of 1 liter (10 cm x 10 cm x 10 cm) was defined by Cal Poly (Jordi Puig-Suari) & Stanford (Bob Twiggs) in 1999 • Dispenser encapsulates satellite to ease interface to launcher • The Unit (U) is scalable with standard 3U, 6U, 12U, & 27U dispensers • Commercial parts are used to enable fast, low-cost development for a short-life mission http://www.cubesat.org 4 Woods – Nanosatellite Technology – SpWxWeek 2017 2016 NRC Report • The time is right for science from CubeSats ! 1999 CubeSat concept started 2003 First CubeSat launch 2006 NASA First Technology CubeSat 2008 NSF Geoscience CubeSat program starts 2010 NSF First CubeSat launch 2014 NASA Science CubeSat program starts 2016 NASA First Science CubeSat deployed (MinXSS-1) Book is now available at Target 5 Woods – Nanosatellite Technology – SpWxWeek 2017 CubeSats are Disruptive Technology • Has poor performance at start • Is cheaper than status quo • Targets underserved users • Has rapid growth at low cost • Advances with new technology From Achieving Science With CubeSats Smart Phones as Mobile Internet & Digital Camera 3D Printers CubeSats 6 Woods – Nanosatellite Technology – SpWxWeek 2017 Number of CubeSat Missions • As of April 2017, there have been 614 CubeSats launched • NRC Report: 92% of science CubeSats have be\n\nSOURCE spectrum.ieee.org (https://spectrum.ieee.org/new-antennas-will-take-cubesats-to-mars-and-beyond):\n# New Antennas Will Take CubeSats to Mars and Beyond ## By packing big antennas into tiny satellites, JPL engineers are making space science cheap One morning in November 2014, Kamal Oudrhiri, a colleague of mine at the Jet Propulsion Laboratory (JPL), in Pasadena, Calif., burst into my office with an intriguing proposition. A first-of-its-kind satellite was headed for Mars. The satellite would fly alongside NASA’s InSight Mars Lander, relaying data in real time back to Earth during the lander’s critical entry, descent, and landing. “We have to achieve 8 kilobits per second, and we’re limited in terms of power. Our only hope is a large antenna,” Oudrhiri explained. “Oh, and the satellite itself will be only about the size of a briefcase.” Nothing as diminutive as the Mars satellite—which belongs to a class called CubeSats—had ever gone farther than low Earth orbit. The antenna would be stowed during launch, occupying only about 830 cubic centimeters. Shortly thereafter, it would unfurl to a size three times as large as the satellite itself. It would have to survive the 160-million-kilometer flight to the Red Planet, including the intense vibration of launch and the radiation and extreme temperatures of deep space. How hard could that be? Fortunately, my colleagues and I love a challenge, and we welcomed the chance to push CubeSat technology to its limits. These tiny spacecraft have become the go-to vessel for researchers and startups doing Earth imaging and monitoring. Compared with traditional satellites, they are relatively inexpensive and small, weighing just a few kilograms, and they can be ready to launch in a matter of months, rather than the years it typically takes to prepare a standard spacecraft. Over time, the onboard sensors and processing that CubeSats can carry have been the beneficiaries of Moore’s Law advancements in electronics, growing more powerful and sophisticated, lighter in weight, and energy efficient. But a CubeSat’s small size can be a huge liability when it comes to communications. In particular, it’s been too difficult to outfit the satellites with antennas big enough to achieve high data rates or high-resolution radar. And so the tin\n\nSOURCE esa.int (https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/CubeSats):\n![ESA logo](/) ![](/ESA_Multimedia/Images/2018/10/CubeSats_at_ESA) Enabling & Support # CubeSats 63189 views 42 likes ESA / Enabling & Support / Preparing for the Future / Discovery and Preparation We tend to think of satellites as huge spacecraft that tower over the engineers who build them. Consider Envisat, SOHO and GOCE – all ESA satellites similar in size to a small bus. But over the last 25 years, miniature satellites called CubeSats have been shaking up the space industry, making accessing space easier and cheaper for those who could previously only dream of it. CubeSats are typically built up from standard cubic units each measuring 10 cm x 10 cm x 10 cm – just a bit bigger than a Rubik’s cube! The number of units depends on the CubeSat’s mission, but tends to be between 2 and 16, resulting in a mass of just 3–32 kg. These little satellites have a fraction of the mass, and cost, of more traditional satellites. Having initially been developed as educational tools, CubeSats are increasingly being put to active use in orbit for technology demonstration, scientific studies, and even commercial purposes. And just like typical satellites, they are custom built to fulfil the specific requirements of their mission. ![](/ESA_Multimedia/Images/2016/04/CubeSats_orbiting_Earth) CubeSats tend to hitch a ride into space using extra space available on rockets, meaning lots of launch opportunities and low launch costs. They are packed in a standard-sized container which, at the push of a button, ejects them into space via a spring system. A similar technique is used to deploy CubeSats from the International Space Station (ISS), where they are launched out of the Japanese module, Kibo. These small satellites provide affordable access to space for small companies, research institutes and universities. Their modular design means that subsystems are available off-the-shelf from different suppliers and can be stacked together according to the needs of the mission. This allows CubeSat projects to be readied for flight extremely quickly – typically within one or two years. CubeSats are now commonly used in low-Earth orbit for applications such as remote sensing, space weather ",
+  "extra_sources": [
+   "https://www.nasa.gov/wp-content/uploads/2018/01/cubesatdesignspecificationrev14_12022-02-09.pdf",
+   "https://www.space.com/cubesats-changing-how-we-explore-the-solar-system",
+   "https://www.swpc.noaa.gov/sites/default/files/images/u33/%281040%29%20Woods_Nanosatellite_Talk_public.pdf",
+   "https://spectrum.ieee.org/new-antennas-will-take-cubesats-to-mars-and-beyond",
+   "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/CubeSats"
+  ]
+ },
+ "_writer": "gemini"
+}
