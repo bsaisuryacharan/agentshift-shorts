@@ -1,5 +1,5 @@
 {
- "current": "cubesat-how-it-works-a1",
+ "current": "truth-about-honeybee-drones-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2105,6 +2105,25 @@
     "safe_zone": 10
    },
    "run_id": "50580008030"
+  },
+  "truth-about-honeybee-drones-a1": {
+   "title": "The truth about honeybee drones",
+   "base": "truth-about-honeybee-drones-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 7,
+    "accuracy": 9,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 7,
+    "hierarchy": 8,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "50603775452"
   }
  }
 }

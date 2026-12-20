@@ -1,0 +1,206 @@
+{
+ "id": "truth-about-honeybee-drones-a1",
+ "title": "The truth about honeybee drones",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "MYTH VS FACT",
+ "format": "myth_vs_fact",
+ "theme": "mono",
+ "look": "swiss-kinetic",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Drone_%28bee%29",
+  "b1": "https://en.wikipedia.org/wiki/Drone_%28bee%29",
+  "b2": "https://en.wikipedia.org/wiki/Drone_%28bee%29",
+  "b3": "https://en.wikipedia.org/wiki/Drone_%28bee%29",
+  "b4": "https://www.smithsonianmag.com/science-nature/key-honey-bee-conservation-bee-semen-180969676",
+  "b5": "https://www.smithsonianmag.com/science-nature/key-honey-bee-conservation-bee-semen-180969676",
+  "outro": "https://www.smithsonianmag.com/science-nature/key-honey-bee-conservation-bee-semen-180969676",
+  "wiki": "https://en.wikipedia.org/wiki/Drone_%28bee%29",
+  "ref1": "https://www.smithsonianmag.com/science-nature/key-honey-bee-conservation-bee-semen-180969676",
+  "ref2": "https://www.nationalgeographic.com/animals/article/honey-bee-sex-mating-pesticides-humans-news",
+  "ref3": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6358831",
+  "ref4": "https://blogs.scientificamerican.com/brainwaves/more-than-honey-a-new-documentary-offers-spectacular-close-ups-of-bees-mid-flight-and-perspective-on-the-worldwide-honey-bee-crisis",
+  "ref5": "https://www.sciencedaily.com/releases/2021/05/210520133916.htm"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "honey bee drone",
+   "footage": "honey bee crawling",
+   "prompt": "photoreal cinematic 9:16 macro shot of a single honey bee drone on a wooden honeycomb frame, documentary lighting, natural earth tones",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Most people think honey bee drones do all the heavy work, but that is completely wrong.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "true?",
+     "at": "think"
+    },
+    {
+     "t": "title",
+     "html": "Drone *Myth*",
+     "at": "wrong"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The myth is they gather nectar and pollen just like the female workers do every day.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Gathering Myth",
+     "at": "myth"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "honey bee hive interior",
+   "footage": "bees inside honeycomb",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In reality, a drone has no stinger and cannot even feed itself without worker assistance.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "No Stinger",
+      "kicker": "Anatomy"
+     },
+     "at": "stinger"
+    }
+   ],
+   "prompt": "documentary photograph of honey bee hive interior, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Genetically, they hatch from unfertilized eggs and carry 16 chromosomes from the mother.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Haploid cells have 16 chromosomes",
+      "keyword": "16",
+      "note": "from mother"
+     },
+     "at": "16"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "microscope bee research lab",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Their true biological role is to produce some 10 million male sperm cells for the queen.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 10000000,
+      "prefix": "",
+      "suffix": "sperm"
+     },
+     "at": "10"
+    }
+   ],
+   "prompt": "documentary photograph of microscope bee research lab, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "photo": "laboratory bee sample tube",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Scientists collect this valuable fluid by processing 300 to 500 drones in about 1 hour.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "300 to 500 drones"
+     },
+     "at": "300"
+    }
+   ],
+   "prompt": "documentary photograph of laboratory bee sample tube, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "photo": "apiary research facility",
+   "footage": "science laboratory equipment",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Freezing this genetic material helps save pollinators. Follow for more science truth.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "SAVE BEES",
+     "col": "ok",
+     "at": "pollinators"
+    }
+   ],
+   "prompt": "documentary photograph of apiary research facility, natural light, no text, no people"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "topic fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "Drone (bee)",
+  "url": "https://en.wikipedia.org/wiki/Drone_%28bee%29",
+  "text": "A drone is a male honey bee. Unlike the female worker bee, a drone has no stinger. It does not gather nectar or pollen and cannot feed without assistance from worker bees. Its only role is to mate with a maiden queen in nuptial flight, and often dies after doing so. == Genetics ==\n\nDrones carry only one type of allele at each chromosomal position, because they are haploid (containing only one set of chromosomes from the mother). During the development of eggs within a queen, a diploid cell with 32 chromosomes divides to generate haploid cells called gametes with 16 chromosomes. The result is a haploid egg, with chromosomes having a new combination of alleles at the various loci. This process is called arrhenotokous parthenogenesis or simply arrhenotoky. Because the male bee technically has only a mother, and no father, their genealogical tree is unusual. The first generation has one member (the male). One generation back also has one member (the mother). Two generations back are two members (the mother and father of the mother). Three generations back are three members. Four back are five members. This sequence – 1, 1, 2, 3, 5, 8, and so on – is the Fibonacci sequence. Much debate and controversy exists in scientific literature about the dynamics and apparent benefit of the combined forms of reproduction in honey bees and other social insects, known as the haplodiploid sex-determination system. The drones have two reproductive functions: each drone grows from the queen's unfertilized haploid egg and produces some 10 million male sperm cells, each genetically identical to the egg. Drones also serve as a vehicle to mate with a new queen to fertilize her eggs. Female worker bees develop from fertilized eggs and are diploid in origin, which means that the sperm from a father provides a second set of 16 chromosomes for a total of 32: one set from each parent. Since all the sperm cells produced by a particular drone are genetically identical, full sisters are more closely related than full sisters of other animals where the sperm is not genetically identical. A laying worker bee exclusively produces totally unfertilized eggs, which develop into drones. As an exception to this rule, laying worker bees in some subspecies of honey bees may also produce diploid (and therefore female) fertile offspring in a process called thelytoky, in which the second set of chromosomes comes not from sperm, but from one of the three polar bodies during anaphase II of meiosis. In honey bees, the genetics of offspring can best be controlled by artificially inseminating (referred to in beekeeping as \"instrumental insemination\") a queen with drones collected from a single hive, where the drones' mother is known. In the natural mating process, a queen mates with multiple drones, which may not come from the same hive. Therefore, batches of female offspring have fathers of completely different genetic origin. == Anatomy ==\nA drone is characterized by eyes that are twice the size of those of worker bees and queens, and a body size greater than that of worker bees, though usually smaller than the queen bee. His abdomen is stouter than the abdomen of workers or queen. Although heavy bodied, the drone must be able to fly fast enough to accompany the queen in flight. The average flight time for a drone is about 20 minutes. An Apis cerana colony has about 200 drones during high summer peak time. Drones depend on worker bees to feed them. Drones die off or are ejected from the hive by the worker bees, which can include the workers clipping the drones' wings, in late autumn, dying from exposure and the inability to protect or feed themselves, and do not reappear in the bee hive until late spring. The worker bees evict them as the drones would deplete the hive's resources too quickly if they were allowed to stay. == Role ==\nThe drones' main function is to be ready to fertilize a receptive queen. Drones in a hive do not usually mate with a virgin queen of the same hive because the queen flies further to a drone congregation area than the drones do. Mating generally takes place in or near drone congregation areas. How these areas are selected is not understood, but they do exist. When a drone mates with a queen of the same hive, the resultant queen will have a spotty brood pattern (numerous empty cells on a brood frame) due to the removal of diploid drone larvae by nurse bees (i.e., a fertilized egg with two identical sex genes will develop into a drone instead of a worker). The worker bees remove the inbred brood and consume it to recycle the protein. Mating occurs in flight, which accounts for drones needing better vision, which is provided by their large eyes.\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/science-nature/key-honey-bee-conservation-bee-semen-180969676):\n# Is the Key to Saving Pollinators … Honey Bee Semen? ## In the hopes of preserving their genetic diversity, entomologists are collecting and freezing this valuable fluid The first question everyone wants to know is: *how?* “I’m surprised it took you so long to ask,” Brandon Hopkins says with a laugh. The 35-year-old entomologist is preparing samples to be sent to the USDA Agricultural Research Service National Laboratory for Genetic Resources Preservation in Fort Collins, Colorado, a facility dedicated to securing our food supply by collecting genetic material from agricultural species. “You pretty much just squeeze them, and the stuff pops out,” he says. Hopkins is the apiary and lab manager of Washington State University’s Apiary Program, and the “stuff” he’s referring to is honey bee semen. Yes, semen. Hopkins spends a lot of his time visiting beekeepers and collecting seminal fluid from drones, the male honey bees that exist primarily to impregnate queen bees. Or, as Hopkins puts it: “They’re flying genitalia. They don’t collect nectar; they don’t collect pollen. The only thing they do is mate.” He prefers to capture drones during flight, when they are on their way back from their daily attempts to mate with a queen. Between 1 and 5 p.m.—their flight time—he sets mesh screens in front of the entrances to hives. Worker bees are small enough to get through the screens and back into their dwelling, but drones can’t. As they cling to the dividers, Hopkins springs into action, gathering the stinger-less bees in cages and placing them, one by one, under the microscope. He explains his process: “When you squeeze a male, if he’s mature, his genitalia pops out. And then, floating on a bit of mucus, is about one microliter of semen.” Sadly, in nature, drones put so much blood and energy into reproduction that they die after successful mating. And this is what Hopkins mimics in the lab: “We squeeze them to the point where they die,” he says. It takes Hopkins about an hour to process 300-500 drones and fill a single 100-microliter tube with their reproductive fluid. The follow-up question, of course, is: *why?* That is: why in the world are scientists collecting bee se\n\nSOURCE nationalgeographic.com (https://www.nationalgeographic.com/animals/article/honey-bee-sex-mating-pesticides-humans-news):\n# How Humans Are Messing Up Bee Sex From pesticides to land development to electromagnetic pollution, humans often harm the ability of honeybees to reproduce. Fly fast and die young: That’s a male honeybee’s lot in life. With less than a one percent chance of successful reproduction, and a 100 percent chance of dying after mating, male honeybees have it tough. But recent evidence suggests that human activity—including land development, electromagnetic pollution, and use of neonicotinoid pesticides—is making it even harder for honeybees to reproduce, to the peril of the species. Every spring these males, also known as drones, fly out to congregation areas, mid-air ballrooms where thousands of young bees gather from miles around to show their stuff. Each seeks to mate with a virgin queen, a week-old female destined from birth to found her own hive. During these females' \"nuptial flights\" at these events, the queens gather the genetic material they’ll use to inseminate eggs for the rest of their lives. Queens can lay 2,000 eggs on a good day. Each queen will mate with about twelve of her suitors, fewer than one percent of the males in attendance. Eager males hurtle through the sky behind a virgin queen like a comet’s trail, jockeying for position. When a lucky drone reaches one of the queens, he mounts her and flexes his abs to extend his endophallus, the bee equivalent of a penis, into the queen’s sting chamber. He releases his semen with such speed and force that there’s said to be an audible pop. This is the climax of a male’s life—and it’s rapidly downhill from there. The drone’s endophallus stays behind with the queen, and he falls to the ground paralyzed to await his end. “Probably not such a great death,” says Geoff Williams, an entomologist at Auburn University and an expert on honeybee reproduction. “But hopefully he’s passed on his genes.” (Related: What happens if honeybees disappear?) The surviving bachelors buzz from one congregation area to another until they die at about six weeks of age—or until the arrival of fall, when resources grow scarce and worker bees decide to permanently evict their deadweight brothers. Drone corpses litter the ground outsi\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC6358831):\n## Abstract In the face of high proportions of yearly colony losses, queen health and fecundity has been a major focus of industry and research. Much of the reproductive quality of the queen, though, is a function of the mating success and quality of the drones (males). Many environmental factors can negatively impact drone semen quality, but little is known about factors that impact the drones’ ability to successfully mate and deliver that semen, or how widely drones vary. In our study, we observed the daily variation in honey bee drone reproductive quality over time, along with a number of morphological traits. Drones were reared in cages in bank colonies, and 20 individuals were dissected and measured daily. The number of viable spermatozoa in the seminal vesicles was zero at emergence and reached an average maximum of 7.39 ± 0.19 million around 20 days of life. Decline in spermatozoa count occurred after day 30, though viability was constant throughout life, when controlling for count. Older drones had smaller wet weights, head widths, and wing lengths. We predict that this is likely due to sampling bias due to a differential lifespan among larger, more reproductively developed drones. Our study shows that drones are more highly variable than previously suggested and that they have a significant variation in reproductive physiology as a function of age. **Keywords:** *Apis mellifera*, drone, sperm viability, senescence, aging, reproduction, spermatozoa, honey bee ## 1. Introduction ### 1.1. Pollinator Decline The past half-century has seen a major decline in the numbers of managed honey bee colonies \\[1,2,3,4] and, more recently, there has been documentation of severe colony losses, first gaining wide notice as colony collapse disorder in 2007 \\[5]. Colony losses have continued in subsequent years, with US beekeepers reporting an average of 40.5% of their colonies lost every year \\[6,7]. These trends of increased mortality also occur more widely in other insect pollinator taxa \\[8,9,10]. Although the number of managed colonies of honey bees has largely remained stable over the past decade, the population is sustained by the continual need of beekeepers to re\n\nSOURCE blogs.scientificamerican.com (https://blogs.scientificamerican.com/brainwaves/more-than-honey-a-new-documentary-offers-spectacular-close-ups-of-bees-mid-flight-and-perspective-on-the-worldwide-honey-bee-crisis):\nJune 19, 2013 # More Than Honey: A New Documentary Offers Spectacular Close-Ups of Bees Mid-Flight and Perspective on the Worldwide Honeybee Crisis More Than Honey: A New Documentary Offers Spectacular Close-Ups of Bees Mid-Flight and Perspective on the Worldwide Honeybee Crisis By Ferris Jabr Join Our Community of Science Lovers! *This article was published in Scientific American’s former blog network and reflects the views of the author, not necessarily those of Scientific American* A male honey bee is essentially a winged penis doomed to die immediately after losing his virginity. On summer afternoons, male bees—known as drones—emerge from many different hives and gather in a small swarm. No one is sure exactly how drones pick their “congregation areas” or why they are often in exactly the same place year after year, but the answer likely has something to do with fragrant chemical messages known as pheromones. The drones wait for a virgin queen from a nearby colony to make an appearance and compete for the chance to mate with her mid-flight, crashing into one another as they race after her alluring perfume. If a drone is successful, the act of copulation rips his penis and entrails from his abdomen, so he falls to the ground and dies. The queen mates with as many as 20 drones in a single flight and stores millions of their sperm in an internal pouch called a spermatheca—sufficient supplies for a lifetime of egg-laying. Imagining what a mating flight might look like is all well and good; watching it happen as though you were a drone flying alongside the queen is so much better. The fascinating and gorgeous new documentary “More Than Honey” offers just such a bee’s-eye view. ## On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today. To capture the 36 breathtaking seconds of high-definition macro footage, director Markus Imhoof, cinematographers Jörg Jeshel and Attila Boa and their teammates visited a drone congregation site in Austria near hives \n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2021/05/210520133916.htm):\nSkip to main content ![ScienceDaily](/ \"ScienceDaily\") * * * Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations * * * # Radar tracking uncovers mystery of where honeybee drones have sex Date: May 22, 2021 Source: Queen Mary University of London Summary: Scientists have used radar technology to track male honeybees, called drones, and reveal the secrets of their mating behaviors. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY * * * Scientists from Queen Mary University of London and Rothamsted Research have used radar technology to track male honeybees, called drones, and reveal the secrets of their mating behaviours. The study suggests that male bees swarm together in specific aerial locations to find and attempt to mate with queens. The researchers found that drones also move between different congregation areas during a single flight. Drones have one main purpose in life, to mate with queens in mid-air. Beekeepers and some scientists have long believed that drones gather in huge numbers of up to 10,000 in locations known as 'drone congregation areas'. Previous research has used pheromone lures to attract drones, raising concerns that these lures could have inadvertently caused these congregations. This new study is the first ever attempt to track the flight paths of individual drones and observe them in the absence of lures. Similar mating sites, in which large numbers of males gather, have been observed in other animals but this is the first time males have been observed to move between multiple locations, hinting at the discovery of a new type of animal mating system. The research is published today in the journal *iScience* and coincides with the UN designated World Bee Day (20 May), which aims to raise awareness of the importance of pollinators, the threats they face and their contribution to sustainable development. To track the flight paths of drones, researchers attached a small antenna-like electronic device, known as a transponder, to the back of individual honeybees. When the transponder re",
+  "extra_sources": [
+   "https://www.smithsonianmag.com/science-nature/key-honey-bee-conservation-bee-semen-180969676",
+   "https://www.nationalgeographic.com/animals/article/honey-bee-sex-mating-pesticides-humans-news",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6358831",
+   "https://blogs.scientificamerican.com/brainwaves/more-than-honey-a-new-documentary-offers-spectacular-close-ups-of-bees-mid-flight-and-perspective-on-the-worldwide-honey-bee-crisis",
+   "https://www.sciencedaily.com/releases/2021/05/210520133916.htm"
+  ]
+ },
+ "_writer": "gemini"
+}
