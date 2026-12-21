@@ -1,5 +1,5 @@
 {
- "current": "truth-about-honeybee-drones-a1",
+ "current": "tiltwing-aircraft-anatomy-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2124,6 +2124,25 @@
     "safe_zone": 10
    },
    "run_id": "50603775452"
+  },
+  "tiltwing-aircraft-anatomy-a1": {
+   "title": "Inside a Tiltwing Aircraft",
+   "base": "tiltwing-aircraft-anatomy-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 7,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 5,
+    "polish": 6,
+    "hierarchy": 7,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "50727062749"
   }
  }
 }

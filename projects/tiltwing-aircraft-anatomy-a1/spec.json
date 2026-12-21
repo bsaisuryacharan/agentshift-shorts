@@ -1,0 +1,255 @@
+{
+ "id": "tiltwing-aircraft-anatomy-a1",
+ "title": "Inside a Tiltwing Aircraft",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "ANATOMY",
+ "format": "anatomy",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Tiltwing",
+  "b1": "https://en.wikipedia.org/wiki/Tiltwing",
+  "b2": "https://en.wikipedia.org/wiki/Tiltwing",
+  "b3": "https://en.wikipedia.org/wiki/Tiltwing",
+  "b4": "https://en.wikipedia.org/wiki/Tiltwing",
+  "b5": "https://en.wikipedia.org/wiki/Tiltwing",
+  "b6": "https://en.wikipedia.org/wiki/Tiltwing",
+  "outro": "https://en.wikipedia.org/wiki/Tiltwing",
+  "wiki": "https://en.wikipedia.org/wiki/Tiltwing",
+  "ref1": "https://ntrs.nasa.gov/api/citations/20240005261/downloads/Paper_VFS2024_Garcia.pdf",
+  "ref2": "https://www.britannica.com/technology/tilt-wing-aircraft",
+  "ref3": "https://arxiv.org/pdf/1903.10623",
+  "ref4": "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-uses-wind-tunnel-to-test-advanced-air-mobility-aircraft-wing",
+  "ref5": "https://ar5iv.labs.arxiv.org/html/1903.10623"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "Canadair CL-84",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Meet the Canadair CL-84 Dynavert, a radical aircraft built with a rotating wing.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "inside?",
+     "at": "Meet"
+    },
+    {
+     "t": "title",
+     "text": "Tiltwing *Anatomy*",
+     "at": "Canadair"
+    }
+   ],
+   "sfx": [
+    [
+     "Meet",
+     "whoosh",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of Canadair CL-84, natural light, no text, no people"
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Built in 1965, the aircraft could take off vertically like a helicopter.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "1965",
+     "col": "cy",
+     "at": "1965"
+    }
+   ],
+   "graphic": true,
+   "sfx": [
+    [
+     "1965",
+     "pop",
+     0.4
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "NASA GL-10 Greased Lightning",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The main assembly is the tilting wing, rotating completely for vertical flight.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "WING",
+      "kicker": "ASSEMBLY",
+      "rule": "show"
+     },
+     "at": "wing"
+    }
+   ],
+   "prompt": "documentary photograph of NASA GL-10 Greased Lightning, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Unlike a tiltrotor, the entire wing surface tilts to catch the slipstream.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Slipstream angles",
+      "keyword": "angles",
+      "note": "direct lift"
+     },
+     "at": "surface"
+    }
+   ],
+   "graphic": true,
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "Vertol VZ-2",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "It accelerates rapidly, reaching 100 knots in 8 seconds.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 8,
+      "suffix": "s"
+     },
+     "at": "8"
+    }
+   ],
+   "sfx": [
+    [
+     "8",
+     "ding",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of Vertol VZ-2, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The surprising part is that crosswinds in VTOL mode push against that huge vertical wing area.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "wind force",
+     "col": "am",
+     "at": "crosswinds"
+    }
+   ],
+   "graphic": true,
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "photo": "LTV XC-142",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "As of 2014, newer designs like the 10-rotor hybrid continue testing this layout.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "2014",
+     "col": "ok",
+     "at": "2014"
+    }
+   ],
+   "sfx": [
+    [
+     "2014",
+     "pop",
+     0.4
+    ]
+   ],
+   "prompt": "documentary photograph of LTV XC-142, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "photo": "Canadair CL-84",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Engineering marvels change how we fly. Follow for more.",
+   "hud": [
+    {
+     "t": "kinetic",
+     "text": "Follow for more",
+     "at": "Follow"
+    }
+   ],
+   "sfx": [
+    [
+     "Follow",
+     "whoosh",
+     0.5
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "topic fit",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Tiltwing",
+  "url": "https://en.wikipedia.org/wiki/Tiltwing",
+  "text": "A tiltwing aircraft features a wing that is horizontal for conventional forward flight and rotates up for vertical takeoff and landing. It is similar to the tiltrotor design where only the propeller and engine rotate. Tiltwing aircraft are typically fully capable of VTOL operations. The tiltwing design offers certain advantages in vertical flight relative to a tiltrotor. Because the slipstream from the rotor strikes the wing on its smallest dimension, the tiltwing is able to apply more of its engine power to lifting the aircraft. For comparison, the V-22 Osprey tiltrotor loses about 10% of its thrust to interference from the wings. Another advantage of tiltwing aircraft is the ease of transition between VTOL and horizontal flight modes. A tiltrotor must first fly forwards like a helicopter, building airspeed until wing lift is sufficient to allow the nacelles to begin tilting down. As a note, the MV-22 Osprey's stall speed in airplane mode is 110 knots (204 km/h; 127 mph). Conversely, a tiltwing aircraft can begin the transition from helicopter to airplane at zero forward airspeed. Because of this, the Canadair CL-84 Dynavert was able to take off vertically, then accelerate from zero airspeed to 100 knots (185 km/h; 115 mph) in 8 seconds. However, the fixed wing of a tiltrotor aircraft offers a superior angle of attack—thus more lift and a shorter takeoff roll—when performing STOL/STOVL operations. The main drawbacks of tiltwing aircraft are susceptibility to wind gusts in VTOL mode and lower hover efficiency. The wing tilted vertically represents a large surface area for crosswinds to push against. Tiltrotors generally have better hover efficiency than tiltwings, but less than helicopters. This is due to the difference in rotor disk loading. As of 2014, NASA is testing a diesel-electric hybrid 10-foot 10-rotor tiltwing called the GL-10 Greased Lightning, with most propellers folding during horizontal flight. == List of tiltwing aircraft ==\nTiltwing designs with rocket, jet, or propeller propulsion\n\nAvión Torpedo (1902)\nWeserflug P.1003 (1938)\nVertol VZ-2 (1957)\nHiller X-18 (1959)\nKaman K-16B (1959)\nLTV XC-142 (1964)\nCanadair CL-84 Dynavert (1965)\nNASA GL-10 Greased Lightning (2014)\nAirbus A³ Vahana (2018)\nPterodynamics Transwing\n\n\n== See also ==\nThrust vectoring\nTailsitter\nTiltrotor\nTiltjet\nColeopter\nPTOL\nVTOL\nVariable-incidence wing\n\n\n== References ==\n\nSOURCE ntrs.nasa.gov (https://ntrs.nasa.gov/api/citations/20240005261/downloads/Paper_VFS2024_Garcia.pdf):\nTiltwing Transition Flight Analysis Using High-Fidelity CFD David Garcia Perez* Patricia Ventura Diaz Anthony Sanguinetti Science and Technology Corporation NASA Ames Research Center Moffett Field, California, USA Seokkwan Yoon NASA Advanced Supercomputing Division NASA Ames Research Center Moffett Field, California, USA ABSTRACT Transition from hover to forward ﬂight and vice versa represents the most critical ﬂight phase of tiltwing aircraft. Despite its importance to ensure a safe operation, the aerodynamics of this maneuver are not sufﬁciently understood. This paper focuses on the study of transition ﬂight for NASA’s six-passenger tiltwing air taxi by means of high-ﬁdelity computational ﬂuid dynamics simulations. On the basis of a static trim solution, four points within the transition corridor are analyzed: transition mode at wing tilt angles of 60◦and 44◦, and airplane mode at airspeeds of 110 kt and 155 kt. We investigate the balance of forces and moments for rotor-borne and wing-borne regimes, and how rotor-on-rotor and rotor-on-wing interactions affect performance. The simulations indicate that during the early stages of transition, the vortices remain in close proximity to the proprotors, inducing large ﬂuctuations on the order of the mean blade loading. Additionally, the blowing and swirling effects of the proprotor wakes delay ﬂow separation over a portion of the wing. The mid-transition conditions appear to be critical, with extensive regions of separated ﬂow over the wing. In airplane mode, proprotor-wing slipstream effects can be exploited to enhance lift generation. The results of this paper contribute to a deeper understanding of the complex aerodynamic interactions during transition ﬂight to enable a safer and more efﬁcient operation of tiltwing aircraft. NOTATION Greek symbols Symbol Description a Angle of attack de Elevator deﬂection df Flap deﬂection µ Advance ratio W Rotor rotational speed y Azimuth angle r Air density Q Airframe pitch angle q0 Rotor collective pitch angle Roman symbols Symbol Description a Air speed of sound b Wing span bh Horizontal tail span c Local blade chord D Aerodynamic drag force *Corresponding author: david.garcia\n\nSOURCE britannica.com (https://www.britannica.com/technology/tilt-wing-aircraft):\n# tilt-wing aircraft aeronautics ## **Learn about this topic** in these articles: - helicopterConvertiplanes The second type is the tilt wing. In these aircraft, the wing is rotated to point the propellers vertically for takeoff and landing, then adjusted for horizontal flight by bringing the wing to a normal angle of attack. The third is the tilt duct, in which propellers shrouded in ducts… Read More The second type is the tilt wing. In these aircraft, the wing is rotated to point the propellers vertically for takeoff and landing, then adjusted for horizontal flight by bringing the wing to a normal angle of attack. The third is the tilt duct, in which propellers shrouded in ducts… Read More\n\nSOURCE arxiv.org (https://arxiv.org/pdf/1903.10623):\n© 2019 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works. arXiv:1903.10623v2 [cs.SY] 4 May 2019 IEEE ROBOTICS AND AUTOMATION LETTERS. PREPRINT VERSION. ACCEPTED 04, 2019 1 Attitude- and Cruise Control of a VTOL Tiltwing UAV David Rohr, Thomas Stastny, Sebastian Verling and Roland Siegwart Abstract—This paper presents the mathematical modeling, controller design, and ﬂight-testing of an over-actuated Vertical Take-off and Landing (VTOL) tiltwing Unmanned Aerial Vehicle (UAV). Based on simpliﬁed aerodynamics and ﬁrst-principles, a dynamical model of the UAV is developed which captures key aerodynamic effects including propeller slipstream on the wing and post-stall characteristics of the airfoils. The model-based steady-state ﬂight envelope and the corresponding trim-actuation is analyzed and the overactuation of the UAV solved by optimizing for, e.g., power-optimal trims. The developed control system is composed of two controllers: First, a low-level attitude controller based on dynamic inversion and a daisy-chaining approach to handle allocation of redundant actuators. Secondly, a higher-level cruise controller to track a desired vertical velocity. It is based on a linearization of the system and look-up tables to determine the strong and nonlinear variation of the trims throughout the ﬂight-envelope. We demonstrate the performance of the control-system for all ﬂight phases (hover, transition, cruise) in extensive ﬂight-tests. Index Terms—Aerial Systems: Mechanics and Control, Motion Control, Hybrid UAV, Over-Actuation I. INTRODUCTION U NMANNED aerial vehicles (UAVs) are extensively in-vestigated in the robotics community. Over the last decades, various designs evolved to meet the requirements of speciﬁc mission proﬁles. Fixed-wing aircraft designs offer high endurance, large range, and high speeds while rotary-wing platforms such as the popu\n\nSOURCE nasa.gov (https://www.nasa.gov/centers-and-facilities/armstrong/nasa-uses-wind-tunnel-to-test-advanced-air-mobility-aircraft-wing):\nThe advanced air mobility industry is currently working to produce novel aircraft ranging from air taxis to autonomous cargo drones, and all of those designs will require extensive testing – which is why NASA is working to give them a head-start by studying a special kind of model wing. The wing is a scale model of a design used in a type of aircraft called a “tiltwing,” which can swing its wing and rotors from vertical to horizontal. This allows the aircraft to take off, hover, and land like a helicopter, or fly like a fixed-wing airplane. This design enables versatility in a range of operating environments. Several companies are working on tiltwings, but NASA’s research into the scale wing will also impact nearly all types of advanced air mobility aircraft designs. “NASA research supporting advanced air mobility demonstrates the agency’s commitment to supporting this rapidly growing industry,” said Brandon Litherland, principal investigator for the test at NASA’s Langley Research Center in Hampton, Virginia. “Tool improvements in these areas will greatly improve our ability to accurately predict the performance of new advanced air mobility aircraft, which supports the adoption of promising designs. Gaining confidence through testing ensures we can identify safe operating conditions for these new aircraft.” In May and June, NASA tested a 7-foot wing model with multiple propellers in the 14-by-22-Foot Subsonic Wind Tunnel at Langley. The model is a “semispan,” or the right half of a complete wing. Understanding how multiple propellers and the wing interact under various speeds and conditions provides valuable insight for the advanced air mobility industry. This information supports improved aircraft designs and enhances the analysis tools used to assess the safety of future designs. This work is managed by the Revolutionary Vertical Lift Technology project under NASA’s Advanced Air Vehicles Program in support of NASA’s Advanced Air Mobility mission, which seeks to deliver data to guide the industry’s development of electric air taxis and drones. “This tiltwing test provides a unique database to validate the next generation of design tools for use by the broader \n\nSOURCE ar5iv.labs.arxiv.org (https://ar5iv.labs.arxiv.org/html/1903.10623):\n# Attitude- and Cruise Control of a VTOL Tiltwing UAVManuscript received: 02, 24, 2019; Revised -; Accepted 04, 14, 2019.This paper was recommended for publication by Editor Jonathan Roberts upon evaluation of the Associate Editor and Reviewers’ comments. The authors would like to thank Dufour Aerospace (https://dufour.aero) for initiating and supporting this project.The authors are with the Autonomous Systems Lab, ETH Zurich, Leonhardstrasse 21, 8092 Zurich, Switzerland, &lt;firstname.lastname&gt;@mavt.ethz.chDigital Object Identifier (DOI): see top of this page. David Rohr Thomas Stastny Sebastian Verling Roland Siegwart ###### Abstract This paper presents the mathematical modeling, controller design, and flight-testing of an over-actuated Vertical Take-off and Landing (VTOL) tiltwing Unmanned Aerial Vehicle (UAV). Based on simplified aerodynamics and first-principles, a dynamical model of the UAV is developed which captures key aerodynamic effects including propeller slipstream on the wing and post-stall characteristics of the airfoils. The model-based steady-state flight envelope and the corresponding trim-actuation is analyzed and the overactuation of the UAV solved by optimizing for, e.g., power-optimal trims. The developed control system is composed of two controllers: First, a low-level attitude controller based on dynamic inversion and a daisy-chaining approach to handle allocation of redundant actuators. Secondly, a higher-level cruise controller to track a desired vertical velocity. It is based on a linearization of the system and look-up tables to determine the strong and nonlinear variation of the trims throughout the flight-envelope. We demonstrate the performance of the control-system for all flight phases (hover, transition, cruise) in extensive flight-tests. ###### Index Terms: Aerial Systems: Mechanics and Control, Motion Control, Hybrid UAV, Over-Actuation ## I. INTRODUCTION Unmanned aerial vehicles (UAVs) are extensively investigated in the robotics community. Over the last decades, various designs evolved to meet the requirements of specific mission profiles. Fixed-wing aircraft designs offer high endurance, large range, and high speeds whil",
+  "extra_sources": [
+   "https://ntrs.nasa.gov/api/citations/20240005261/downloads/Paper_VFS2024_Garcia.pdf",
+   "https://www.britannica.com/technology/tilt-wing-aircraft",
+   "https://arxiv.org/pdf/1903.10623",
+   "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-uses-wind-tunnel-to-test-advanced-air-mobility-aircraft-wing",
+   "https://ar5iv.labs.arxiv.org/html/1903.10623"
+  ]
+ },
+ "_writer": "gemini"
+}
