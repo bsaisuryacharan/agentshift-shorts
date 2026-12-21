@@ -258,3 +258,29 @@ def test_autopost_uploads_a_delivered_short_once(monkeypatch, tmp_path):
     monkeypatch.setenv("AUTO_POST", "false")
     o.autopost_cli()
     assert calls == []
+
+
+def test_autopost_retries_approved_short_and_fails_honestly(env, tmp_path, monkeypatch):
+    from app import upload
+    _prep_upload(tmp_path, status="delivered")
+    monkeypatch.delenv("AUTO_POST", raising=False)
+    monkeypatch.setattr(upload, "fetch_video", lambda *a: tmp_path / "v.mp4")
+    monkeypatch.setattr(upload, "upload", lambda *a: (_ for _ in ()).throw(upload.UploadError("expired login")))
+    assert o.autopost_cli() == 1
+    assert o._state("42")["projects"]["demo-a1"]["status"] == "approved"
+    monkeypatch.setattr(upload, "upload", lambda *a: {"id": "zz", "url": "u", "privacy": "public", "wanted": "public"})
+    assert o.autopost_cli() == 0
+    assert o._state("42")["projects"]["demo-a1"]["uploaded"]["id"] == "zz"
+
+
+def test_telegram_outage_cannot_prevent_or_duplicate_upload(env, tmp_path, monkeypatch):
+    from app import upload
+    _prep_upload(tmp_path, status="delivered")
+    monkeypatch.delenv("AUTO_POST", raising=False)
+    monkeypatch.setattr(auto, "telegram", lambda *a, **kw: (_ for _ in ()).throw(OSError("network reset")))
+    monkeypatch.setattr(upload, "fetch_video", lambda *a: tmp_path / "v.mp4")
+    calls = []
+    monkeypatch.setattr(upload, "upload", lambda *a: calls.append(1) or {"id": "zz", "url": "u", "privacy": "public", "wanted": "public"})
+    assert o.autopost_cli() == 0
+    assert o.autopost_cli() == 0
+    assert calls == [1]
