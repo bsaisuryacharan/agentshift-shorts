@@ -84,13 +84,14 @@ def test_cinematic_renders_video_and_motion_shots(tmp_path):
 
 def test_insights_hint_is_advisory_and_bounded(tmp_path, monkeypatch):
     from app import insights
-    (tmp_path / "latest_channel_analytics.json").write_text(json.dumps({"status": "ok", "current_period": {"start": "a", "end": "b", "short_rows": 1,
+    (tmp_path / "latest_channel_analytics.json").write_text(json.dumps({"status": "ok", "current_period": {"start": "a", "end": insights.datetime.now(insights.UTC).date().isoformat(), "short_rows": 1,
         "summary": {"views": 10, "averageViewDuration": 20, "averageViewPercentage": 61.0, "netSubscribers": 2}}}))
     (tmp_path / "latest_trend_report.json").write_text(json.dumps({"region": "US", "signals": [{"title": "Black holes #shorts", "metric": 5}, {"title": "பிளாக்", "metric": 9}]}))
     d = insights.build(tmp_path)
     assert d["trending"] == ["Black holes"] and d["channel"]["caveat"].startswith("all Shorts")
     monkeypatch.setattr(insights, "OUT", tmp_path / "i.json")
     (tmp_path / "i.json").write_text(json.dumps(d))
+    monkeypatch.setattr("app.strategy.hint", lambda *a, **k: "")
     monkeypatch.setattr("app.vidiq.hint", lambda *a, **k: "")          # the vidIQ snapshot has its own budget and test
     monkeypatch.setattr("app.ideabank.hint", lambda *a, **k: "")       # so does the idea bank
     monkeypatch.setattr("app.refs.hint", lambda *a, **k: "")           # and the saved references
