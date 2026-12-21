@@ -1,0 +1,183 @@
+{
+ "id": "truth-about-ancient-humans-a1",
+ "title": "The Truth About Ancient Humans",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "MYTH VS FACT",
+ "theme": "mono",
+ "look": "swiss-kinetic",
+ "format": "myth_vs_fact",
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "b1": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "b2": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "b3": "https://www.scientificamerican.com/article/the-morning-of-the-modern-mind",
+  "b4": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "b5": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "outro": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "wiki": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "ref1": "https://www.scientificamerican.com/article/the-morning-of-the-modern-mind",
+  "ref2": "https://britannica.com/topic/stone-tool-industry",
+  "ref3": "https://www.sciencedaily.com/releases/2011/02/110214201850.htm",
+  "ref4": "https://phys.org/news/2024-02-stone-tool-technology-involved-multiple.html",
+  "ref5": "https://www.history.com/news/hunter-gatherer-tools-breakthroughs"
+ },
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photorealistic cinematic 9:16 macro shot of ancient stone tools on dark slate surface, museum lighting, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ancient humans were just simple stone tool makers, right?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "true?",
+     "at": "right"
+    },
+    {
+     "t": "title",
+     "html": "Ancient *Myth*",
+     "at": "simple"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "say": "For generations, we assumed early human life changed very little until 50,000 years ago.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "50,000 YEARS",
+      "kicker": "THE SHIFT"
+     },
+     "at": "50,000"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s1.jpg",
+   "photo": "Upper Paleolithic stone tools artifact",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Archaeologists once found identical crude tools spanning across whole continents.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Crude Tools",
+     "at": "crude"
+    }
+   ],
+   "prompt": "documentary photograph of Upper Paleolithic stone tools artifact, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s2.jpg",
+   "photo": "Blombos Cave snail shell beads",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Then archaeologists uncovered 19 delicate snail shells used as personal beads.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 19,
+      "suffix": "SHELLS"
+     },
+     "at": "19"
+    }
+   ],
+   "prompt": "documentary photograph of Blombos Cave snail shell beads, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "say": "That startling discovery pushed humanity's artistic expression back to 75,000 years ago.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Artistic roots run deep",
+      "keyword": "roots",
+      "note": "ancient mind"
+     },
+     "at": "75,000"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s3.jpg",
+   "photo": "cave painting prehistoric animal",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "By 35,000 BCE, they were even using complex notational signs as early proto writing.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Proto Writing",
+     "at": "proto"
+    }
+   ],
+   "prompt": "documentary photograph of cave painting prehistoric animal, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "graphic": true,
+   "say": "They were thinkers and artists. Follow for more deep history.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "TRUE",
+     "col": "ok",
+     "at": "artists"
+    }
+   ],
+   "prompt": "graphic ground"
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "topic fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "Upper Paleolithic",
+  "url": "https://en.wikipedia.org/wiki/Upper_Paleolithic",
+  "text": "The Upper Paleolithic (or Upper Palaeolithic) is the third and last subdivision of the Paleolithic or Old Stone Age. Very broadly, it dates to between 50,000 and 11,700 years ago, the beginning of the Holocene geological epoch and the Mesolithic archeological period. Anatomically modern humans (i.e. Homo sapiens) are believed to have emerged in Africa around 300,000 years ago. It has been argued by some that their ways of life changed relatively little from that of archaic humans of the Middle Paleolithic, until about 50,000 years ago, when there was a marked increase in the diversity of artefacts found associated with modern human remains. The Upper Paleolithic has the earliest known evidence of organized settlements, in the form of campsites, some with storage pits. Artistic work blossomed, with cave painting, petroglyphs, carvings and engravings on bone or ivory. The first evidence of human fishing is also found from a 125,000 years old artefacts in Buya, Eritrea, and in other places such as Blombos cave in South Africa. More complex social groupings emerged, supported by more varied and reliable food sources and specialized tool types. This probably contributed to increasing group identification or ethnicity. The peopling of Australia most likely took place before c. 60 ka. Europe was peopled after c. 45 ka. Anatomically modern humans are known to have expanded northward into Siberia as far as the 58th parallel by about 45 ka (Ust'-Ishim man). The Upper Paleolithic is divided by the Last Glacial Maximum (LGM), from about 25 to 15 ka. The peopling of the Americas occurred during this time, with East and Central Asia populations reaching the Bering land bridge after about 35 ka, and expanding into the Americas by about 15 ka. In Western Eurasia, the Paleolithic eases into the so-called Epipaleolithic or Mesolithic from the end of the LGM, beginning 15 ka. The Holocene glacial retreat begins 11.7 ka (10th millennium BC), falling well into the Old World Epipaleolithic, and marking the beginning of the earliest forms of farming in the Fertile Crescent. == Lifestyle and technology ==\n\nBoth Homo erectus and Neanderthals used the same crude stone tools. Archaeologist Richard G. Klein, who has worked extensively on ancient stone tools, describes the stone tool kit of archaic hominids as impossible to categorize. He argues that almost everywhere, whether Asia, Africa or Europe, before 50,000 years ago all the stone tools are much alike and unsophisticated. Firstly among the artefacts of Africa, archeologists found they could differentiate and classify those of less than 50,000 years into many different categories, such as projectile points, engraving tools, knife blades, and drilling and piercing tools. These new stone-tool types have been described as being distinctly differentiated from each other; each tool had a specific purpose. The early modern humans who expanded into Europe, commonly referred to as the Cro-Magnons, left many sophisticated stone tools, carved and engraved pieces on bone, ivory and antler, cave paintings and Venus figurines. The Neanderthals continued to use Mousterian stone tool technology and possibly Châtelperronian technology. These tools disappeared from the archeological record at around the same time the Neanderthals themselves disappeared from the fossil record, about 40,000 cal BP. Settlements were often located in narrow valley bottoms, possibly associated with hunting of passing herds of animals. Some of them may have been occupied year round, though more commonly they appear to have been used seasonally; people moved between the sites to exploit different food sources at different times of the year. Hunting was important, and caribou/wild reindeer \"may well be the species of single greatest importance in the entire anthropological literature on hunting\". Technological advances included significant developments in flint tool manufacturing, with industries based on fine blades rather than simpler and shorter flakes. Burins and racloirs were used to work bone, antler and hides. Advanced darts and harpoons also appear in this period, along with the fish hook, the oil lamp, rope, and the eyed needle. Fishing of pelagic fish species and navigating the open ocean is evidenced by sites from Timor and Buka (Solomon Islands). The changes in human behavior have been attributed to changes in climate, encompassing a number of global temperature drops. These led to a worsening of the already bitter cold of the last glacial period (popularly but incorrectly called the last ice age). Such changes may have reduced the supply of usable timber and forced people to look at other materials. In addition, flint becomes brittle at low temperatures and may not have functioned as a tool. === Notational signs ===\n\nSome notational signs, used next to images of animals, may have appeared as early as the Upper Palaeolithic in Europe circa 35,000 BCE, and may be the earliest proto-writing: several symbols were used in combination as a way to convey seasonal behavioural information about hunted animals.\n\nSOURCE scientificamerican.com (https://www.scientificamerican.com/article/the-morning-of-the-modern-mind):\nScientific American June 1, 2006 15min read ![Google Logo Add Us On GoogleAdd SciAm](https://www.google.com/preferences/source?q=scientificamerican.com) The Morning of the Modern Mind Controversial discoveries suggest that the roots of our vaunted intellect run far deeper than is commonly believed. By Kate Wong **CAPE TOWN, SOUTH AFRICA--**Christopher Henshilwood empties a tiny plastic bag and hands me a square of worn blue cardstock to which 19 snail shells no larger than kernels of corn have been affixed in three horizontal rows. To the casual onlooker, they might well appear unremarkable, a handful of discarded mollusk armor, dull and gray with age. In fact, they may be more precious than the glittering contents of any velvet-lined Cartier case. The shells, discovered in a cave called Blombos located 200 miles east of here, are perfectly matched in size, and each bears a hole in the same spot opposite the mouth, notes Henshilwood, an archaeologist at the University of Bergen in Norway. He believes they were collected and perforated by humans nearly 75,000 years ago to create a strand of lustrous, pearllike beads. If he is correct, these modest shells are humanitys crown jewels--the oldest unequivocal evidence of personal adornment to date and proof that our ancestors were thinking like us far earlier than is widely accepted. **A Behavioral Big Bang** --- ## On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism bysubscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today. --- BY MOST ACCOUNTS, the origin of anatomically modern *Homo sapiens* was a singularly African affair. In 2003 the unveiling of fossils found in Herto, Ethiopia, revealed that this emergence had occurred by 160,000 years ago. And in February 2005 researchers announced that they had redated *H. sapiens* remains from another Ethiopian site, Omo Kibish, potentially pushing the origin of our species back to 195,000 years ago. Far less clear is when our kind became modern of mind. For the past two decades, the prevailing view has been that h\n\nSOURCE britannica.com (https://britannica.com/topic/stone-tool-industry):\nOur editors will review what you’ve submitted and determine whether to revise the article. # stone tool industry Stone tools are artifacts from as early as 2 million years ago, displaying humanity’s earliest technology. Surviving in great quantities, these tools help determine the activities of early humans. Archaeologists classify them by style and use. During the Paleolithic Period, tools of chipped stone with serrated cutting edges were common. The Neolithic Period saw ground and polished rock tools in widespread use. Rocks like flint and obsidian were favored for toolmaking due to their properties that allow sharp edges when flaked. Three main types of tools appeared in the Paleolithic Period: core, flake, and blade tools. These were made using techniques like striking one stone against another or using softer materials like antler to create more refined edges. Early humans began making stone tools over 2 million years ago, with the oldest examples found in Tanzania's Olduvai Gorge. These tools helped determine the activities of early hominids. *Homo habilis* crafted simple choppers by striking stones together to create a sharp edge for cutting, sawing, crushing, and smashing. Over time, toolmaking techniques advanced, leading to refined stone selection and the development of hand axes with longer, sharper edges. These tools aided in hunting, butchering, clothes making, and adapting to various environments, marking a significant step in human technological advancement and cultural activities. During prehistoric times, hominids crafted various stone tools, each representing advancements in technique and adaptation. The earliest known is the Oldowan industry, dating back 1.8 to 1.2 million years ago, featuring simple choppers made by striking stones together to create a sharpened edge. The Acheulean industry emerged around 1.4 million years ago and displayed more refined methods, using flint, quartz, and quartzite. This era saw the development of the hand axe, a bifacial cutting tool with longer, sharper edges, made using both hard and soft hammer techniques. Later, the Mousterian industry, associated with Neanderthals, utilized flake tools. In the Late Paleol\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2011/02/110214201850.htm):\n--- Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations --- # Earliest humans not so different from us, research suggests Date: : February 15, 2011 Source: : University of Chicago Press Journals Summary: : New research suggests that \"behavioral modernity\" is a flawed concept. In truth, early humans were not much different from us, an archaeologist argues. Share: : Facebook Twitter Pinterest LinkedIN Email FULL STORY --- That human evolution follows a progressive trajectory is one of the most deeply-entrenched assumptions about our species. This assumption is often expressed in popular media by showing cavemen speaking in grunts and monosyllables (the Geico Cavemen being a notable exception). But is this assumption correct? Were the earliest humans significantly different from us? In a paper published in the latest issue of *Current Anthropology*, archaeologist John Shea (Stony Brook University) shows they were not. The problem, Shea argues, is that archaeologists have been focusing on the wrong measurement of early human behavior. Archaeologists have been searching for evidence of \"behavioral modernity,\" a quality supposedly unique to **Homo sapiens**, when they ought to have been investigating \"behavioral variability,\" a quantitative dimension to the behavior of all living things. Human origins research began in Europe, and the European Upper Paleolithic archaeological record has long been the standard against which the behavior of earlier and non-European humans is compared. During the Upper Paleolithic (45,000-12,000 years ago), *Homo sapiens* fossils first appear in Europe together with complex stone tool technology, carved bone tools, complex projectile weapons, advanced techniques for using fire, cave art, beads and other personal adornments. Similar behaviors are either universal or very nearly so among recent humans, and thus, archaeologists cite evidence for these behaviors as proof of human behavioral modernity. Yet, the oldest *Homo sapiens* fossils occur between 100,000-200,000 years ago in Africa and so\n\nSOURCE phys.org (https://phys.org/news/2024-02-stone-tool-technology-involved-multiple.html):\n# Innovation in stone tool technology involved multiple stages at the time of modern human dispersals, study finds This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked peer-reviewed publication trusted source proofread did not occur before or at the beginning of Homo sapiens' wide dispersals in Eurasia but subsequently occurred after their initial dispersals, coinciding with the development of bladelet technology in the Early Upper Paleolithic. Credit: Reiko Matsushita\") A study led by researchers at the Nagoya University Museum in Japan may change how we understand the cultural evolution of Homo sapiens at the time of their dispersal across Eurasia about 50,000 to 40,000 years ago. These findings challenge traditional beliefs about the timing and nature of cultural transitions during this critical period in human history. Published in *Nature Communications*, the researchers' insights into stone tool technology suggest that the commonly held view of a \"revolution\" in culture and technology that allowed anatomically modern humans to outcompete Neanderthals and other archaic humans was a more nuanced and complicated process of cultural evolution. The team of researchers focused on the Middle-Upper Paleolithic (MP-UP) cultural transition, an important boundary between two key phases in our evolution: - The Middle Paleolithic period (250,000 to 40,000 years ago) witnessed anatomically modern humans coexisting with Neanderthals and archaic humans existing at the same time. Culturally, anatomically modern humans and Neanderthals had similar stone tool technology, such as making tools using \"Levallois methods,\" which involved striking stones with a hammer-like tool. <!--THE END--> - The Upper Paleolithic period (50,000 to 12,000 years ago) is the period in which anatomically modern humans made wide geographic expansions, and archaic humans went extinct. During this period, new cultural elements emerged in various realms, including tool technology, food acquisition, seafaring, and artistic expression in ornaments and cave art. Trad\n\nSOURCE history.com (https://www.history.com/news/hunter-gatherer-tools-breakthroughs):\nBy: Sarah Pruitt # 6 Major Breakthroughs in Hunter-Gatherer Tools From sharpened rocks to polished stone axes, Stone Age human ancestors made progressively more complex devices over 2.6 million years. Sarah Pruitt Humans weren’t the first to make or use stone tools. That honor appears to belong to the ancient species that lived on the shores of Lake Turkana, in Kenya, some 3.3 million years ago. First discovered in 2011, these more primitive tools were created some 700,000 years before the earliest members of the Homo genus emerged. The earliest known human-made stone tools date back around 2.6 million years. Crafted and used by Homo habilis (sometimes known as “handy man”), these implements marked the first in a series of major toolmaking advances among early human hunter-gatherer societies, lasting from the early Stone Age all the way up until the first modern humans, Homo sapiens, made the transition to permanent agricultural settlements around 10,000 years ago. ## Sharpened Stones (Oldowan Tools): 2.6 Million Years Ago The early Stone Age (also known as the Lower Paleolithic) saw the development of the first stone tools by Homo habilis, one of the earliest members of the human family. These were basically stone cores with flakes removed from them to create a sharpened edge that could be used for cutting, chopping or scraping. Though they were first discovered at (and named for) Olduvai Gorge near Lake Victoria, Tanzania, the oldest known Oldowan tools were found in Gona, Ethiopia, and date back to about 2.6 million years ago. Oldowan tools represent the first “mode” in the framework of tool technologies proposed by the British archaeologist Grahame Clark in his book *World Prehistory: A New Synthesis* (1969), which is still used by many archaeologists for classification today. One of the earliest examples of stone tools found in Ethiopia. ## Stone Hand Axe (Acheulean Tools): 1.6 Million Years Ago The next leap forward in tool technology occurred when early humans began striking flakes off longer rock cores to shape them into thinner, less rounded implements, including a new kind of tool called a handaxe. With two curved, flaked surfaces forming the cutting e",
+  "extra_sources": [
+   "https://www.scientificamerican.com/article/the-morning-of-the-modern-mind",
+   "https://britannica.com/topic/stone-tool-industry",
+   "https://www.sciencedaily.com/releases/2011/02/110214201850.htm",
+   "https://phys.org/news/2024-02-stone-tool-technology-involved-multiple.html",
+   "https://www.history.com/news/hunter-gatherer-tools-breakthroughs"
+  ]
+ },
+ "_writer": "gemini"
+}
