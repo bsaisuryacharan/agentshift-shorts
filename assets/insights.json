@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:34:41+00:00",
+ "generated_at": "2026-12-21T10:54:51+00:00",
  "channel": {
   "period": "2026-10-14..2026-11-12",
   "views": 10876.0,
@@ -13,16 +13,16 @@
  "trending": [
   "Sheru bhai Mystery box 🤑",
   "You Can't Build This Animal",
-  "When cameras captured the most unexpected animal moments",
   "When cameras caught the most unbelievable animal moments",
-  "Most Astonishing Animal Encounters Ever",
+  "When cameras captured the most unexpected animal moments",
   "Sheru bhai mystery box part 2 🤑",
-  "10 Incredible Animal Moments That Reveal How Smart They Are 😱",
-  "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+  "Most Astonishing Animal Encounters Ever",
+  "EXTINCT ANIMALS COMING BACK SOON",
+  "5 Animals That Almost Went Extinct Because of Humans😤",
   "Is this the world's toughest animal? 🐻",
-  "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-  "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-  "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant"
+  "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+  "Can Sugar Really Burn Like Fuel? Shocking Science Experiment Explained",
+  "Ancient “penis worms” hold genetic secrets from the dawn of animal life"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -68,55 +68,55 @@
  },
  "stage_averages": {
   "hook": 8.0,
-  "story": 8.0,
-  "visuals": 7.5,
-  "polish": 7.2,
+  "story": 7.9,
+  "visuals": 7.4,
+  "polish": 7.1,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 45,
+ "trend_signals_on_niche": 47,
  "niche_winners": [
   {
    "title": "You Can't Build This Animal",
-   "views": 20658548,
+   "views": 22517223,
    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
   },
   {
    "title": "Most Astonishing Animal Encounters Ever",
-   "views": 11487602,
+   "views": 11493335,
    "url": "https://www.youtube.com/watch?v=hp6BM0AavjA"
   },
   {
+   "title": "EXTINCT ANIMALS COMING BACK SOON",
+   "views": 8855925,
+   "url": "https://www.youtube.com/watch?v=07QjKoy4WNk"
+  },
+  {
    "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 5578074,
+   "views": 6335771,
    "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
   },
   {
-   "title": "Things You Never Heard About Ibex  #shorts",
-   "views": 10377181,
-   "url": "https://www.youtube.com/watch?v=Qt7JSa2A7EE"
-  },
-  {
    "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-   "views": 2223954,
+   "views": 2436799,
    "url": "https://www.youtube.com/watch?v=9nO69XrA5Hk"
   },
   {
-   "title": "What If an Unbreakable Sword Hit a Tree at Full Speed?",
-   "views": 1473958,
-   "url": "https://www.youtube.com/watch?v=mipA-P16lr4"
-  },
-  {
    "title": "Is this the world's toughest animal? 🐻 #waterbear #superpower #shorts",
-   "views": 2179774,
+   "views": 2829297,
    "url": "https://www.youtube.com/watch?v=5lo9wmP47V8"
   },
   {
-   "title": "Meteor Shower India: Everyone Says 13 December, But the Peak Is 14",
-   "views": 2331491,
-   "url": "https://www.youtube.com/watch?v=V3R849IIoC0"
+   "title": "5 Animals That Almost Went Extinct Because of Humans😤",
+   "views": 5010315,
+   "url": "https://www.youtube.com/watch?v=fHpfX3NdYYE"
+  },
+  {
+   "title": "What If an Unbreakable Sword Hit a Tree at Full Speed?",
+   "views": 1561564,
+   "url": "https://www.youtube.com/watch?v=mipA-P16lr4"
   }
  ],
  "news": [
@@ -128,9 +128,9 @@
   "146,000-year-old discovery reveals the hidden genius of ancient humans",
   "This australian frog has a hidden color-shifting superpower",
   "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+  "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
   "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
   "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-  "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-  "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released"
+  "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data"
  ]
 }

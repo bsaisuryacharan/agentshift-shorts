@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:34+00:00",
+ "updated": "2026-12-21T10:54+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 15435,
-  "gained": 9654,
+  "channel_views": 15446,
+  "gained": 9665,
   "pct": 0.97,
   "pace_per_day": 8,
-  "needed_per_day": 990346,
-  "projected": 9654,
+  "needed_per_day": 990335,
+  "projected": 9665,
   "on_track": false,
   "subs": 18
  },
@@ -160,7 +160,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 9654
+   "now": 9665
   }
  ],
  "focus_words": [
