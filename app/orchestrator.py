@@ -213,6 +213,14 @@ def target_report(insights_path: Path | None = None) -> str:
     return "\n".join(lines)
 
 
+def upload_notice(chat: str, text: str) -> None:
+    """A Telegram outage must not block YouTube or lose an upload result."""
+    try:
+        say(chat, text)
+    except Exception as e:
+        print(f"::warning::Telegram upload notification failed ({type(e).__name__})", flush=True)
+
+
 def do_upload(chat: str, st: dict, video: Path | None = None) -> None:
     """upload the current Short: only after /approve, once. Public by default (UPLOAD_VISIBILITY); /approve calls this by itself, /upload retries it."""
     from . import pack, upload
@@ -230,13 +238,14 @@ def do_upload(chat: str, st: dict, video: Path | None = None) -> None:
         spec = json.loads((PROJ / cur / "spec.json").read_text())
         parts = pack.parts(spec, [PROJ / cur / "img" / "credits.json", PROJ / cur / "vid" / "credits.json"])
         try:
-            say(chat, "Uploading to YouTube (public)...")
+            upload_notice(chat, "Uploading to YouTube (public)...")
             video = video if video and video.exists() else upload.fetch_video(p["run_id"], cur)
             res = upload.upload(video, parts)
         except upload.UploadError as e:
-            say(chat, f"Upload did not happen: {e}")
+            upload_notice(chat, f"Upload did not happen: {e}")
             return
         p["uploaded"] = res
+        _save(chat, st)  # record the YouTube ID before notifying Telegram
         priv = res.get("privacy") or "unknown"
         if res.get("wanted") == "public" and priv != "public":
             note = (f"YouTube kept it {priv} (this happens for API projects that have not passed Google's audit). Set it to Public in YouTube Studio now: "
@@ -245,7 +254,7 @@ def do_upload(chat: str, st: dict, video: Path | None = None) -> None:
             note = "It is public now."
         else:
             note = f"Visibility: {priv}" + (f", goes public {res['publish_at']}." if res.get("publish_at") else ".")
-        say(chat, f"Uploaded: {res['url']}\n{note}\nPinned comment to add:\n" + parts["pinned"])
+        upload_notice(chat, f"Uploaded: {res['url']}\n{note}\nPinned comment to add:\n" + parts["pinned"])
 
 
 def handle(chat: str, text: str) -> int:
@@ -363,14 +372,15 @@ def autopost_cli() -> int:
     st = _state(chat)
     cur = st.get("current")
     p = st["projects"].get(cur) if cur else None
-    if not p or p.get("status") != "delivered" or p.get("uploaded"):
+    if not p or p.get("status") not in ("delivered", "approved") or p.get("uploaded"):
         print("nothing to auto-post:", cur, p and p.get("status"))
         return 0
     p["status"] = "approved"
+    _save(chat, st)  # keep approval even if network or upload fails
     do_upload(chat, st, OUT / cur / "telegram.mp4")
     _save(chat, st)
-    print("auto-posted" if p.get("uploaded") else "auto-post failed (see Telegram)")
-    return 0
+    print("auto-posted" if p.get("uploaded") else "::error::YouTube auto-post failed (see Telegram/job log); will retry on next daily run")
+    return 0 if p.get("uploaded") else 1
 
 
 def register_cli() -> int:
