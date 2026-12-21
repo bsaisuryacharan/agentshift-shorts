@@ -126,8 +126,15 @@ def _relevant(path: Path, query: str) -> bool | None:
     Offline guards run first and always: no identifiable person, no on-screen text/labels. Then a vision model must confirm the subject."""
     from . import stills
     cap = cv2.VideoCapture(str(path))
-    cap.set(cv2.CAP_PROP_POS_FRAMES, int(cap.get(cv2.CAP_PROP_FRAME_COUNT) * 0.5))
-    ok, f = cap.read()
+    samples = []
+    for fraction in (.12, .50, .88):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(cap.get(cv2.CAP_PROP_FRAME_COUNT) * fraction))
+        ok, f = cap.read()
+        if not ok or stills.has_face(f) or stills.has_text(f):
+            cap.release()
+            return False
+        samples.append(cv2.resize(f, (225, 400)))
+    strip = np.hstack(samples)
     cap.release()
     if not ok:
         return False
@@ -139,13 +146,13 @@ def _relevant(path: Path, query: str) -> bool | None:
         if stills._VISION["dead"] or stills._VISION["calls"] >= 14:
             raise RuntimeError("vision unavailable")
         stills._VISION["calls"] += 1
-        jpg = cv2.imencode(".jpg", cv2.resize(f, (270, 480)), [cv2.IMWRITE_JPEG_QUALITY, 80])[1].tobytes()
+        jpg = cv2.imencode(".jpg", strip, [cv2.IMWRITE_JPEG_QUALITY, 80])[1].tobytes()
         out, _ = auto.ask('You check stock footage for a science explainer. Reply ONLY JSON {"relevant": true|false, "person": true|false, "text": true|false, "shows": "<=8 words"}. '
-                          "relevant=true only if the frame clearly shows (or is an obviously fitting illustration of) the requested subject; people, interiors, aircraft cockpits, "
+                          "relevant=true only if all three frames clearly show (or is an obviously fitting illustration of) the requested subject; people, interiors, aircraft cockpits, "
                           "streets and unrelated objects are NOT relevant unless requested. person=true if a real face/body is prominent; text=true if readable captions/labels are prominent.",
                           f"REQUESTED SUBJECT: {query}", image=jpg, wait=False)
         print(f"  footage check {query!r}: {out}", flush=True)
-        return bool(out.get("relevant")) and not out.get("person") and not out.get("text")
+        return out.get("relevant") is True and not out.get("person") and not out.get("text")
     except Exception as e:
         if "429" in repr(e) or "Timeout" in repr(e):
             stills._VISION["dead"] = True
@@ -186,14 +193,14 @@ def stock_candidates(query: str, client=httpx) -> list[dict]:
                     out.append({"url": m["url"], "id": f"pixabay-{h['id']}", "title": h.get("user", "Pixabay"), "tags": (h.get("tags") or "").lower(),
                                 "license": "Pixabay licence (free to use)", "source": h.get("pageURL", "https://pixabay.com")})
         except (httpx.HTTPError, ValueError, KeyError) as e:
-            print(f"  pixabay {query!r}: {e!r}", flush=True)
+            print(f"  pixabay unavailable: {type(e).__name__}", flush=True)
     return out
 
 
 def _cut(url: str, dest: Path, start: float) -> bool:
     try:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.2f}", "-t", str(SEG_S), "-i", url, "-an",
-                        "-vf", "scale=-2:1120,crop=540:960:(iw-540)/2:0,fps=24", "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", str(dest)],
+                        "-vf", "scale=540:960:force_original_aspect_ratio=increase,crop=540:960,fps=24", "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", str(dest)],
                        check=True, timeout=180)
         return dest.exists()
     except (subprocess.SubprocessError, OSError):
@@ -208,7 +215,7 @@ def fetch_stock(query: str, dest: Path) -> dict | None:
             continue
         verdict = _relevant(dest, query) if _usable(dest) else False
         if verdict is None:                           # no vision answer: stock is keyword-searched, so a clip with no person/text is accepted
-            verdict = True
+            verdict = bool(_terms(query)) and all(w in item.get("tags", "") for w in _terms(query))
         if verdict:
             USED.add(item["id"])
             return {"file": dest.name, "id": item["id"], "title": item["title"][:80], "center": "stock", "license": item["license"], "source": item["source"]}
@@ -223,7 +230,7 @@ def fetch(query: str, dest: Path) -> dict | None:
     if len(cands) < 3:
         seen = {c["id"] for c in cands}
         cands += [i for i in search(query) if i["hits"] >= weak and i["id"] not in seen]
-    for item in cands[:6]:
+    for item in [c for c in cands if c["id"] not in USED][:4]:
         url = _medium_url(item["id"])
         if not url:
             continue
@@ -233,7 +240,7 @@ def fetch(query: str, dest: Path) -> dict | None:
         start = max(0.0, min(dur * 0.3, dur - SEG_S - 0.5))
         try:
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.2f}", "-t", str(SEG_S), "-i", url, "-an",
-                            "-vf", "scale=-2:1120,crop=540:960:(iw-540)/2:0,fps=24", "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", str(dest)],
+                            "-vf", "scale=540:960:force_original_aspect_ratio=increase,crop=540:960,fps=24", "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", str(dest)],
                            check=True, timeout=180)
         except (subprocess.SubprocessError, OSError):
             continue
@@ -244,39 +251,50 @@ def fetch(query: str, dest: Path) -> dict | None:
             return {"file": dest.name, "id": item["id"], "title": item["title"][:80], "center": item["center"], "license": "NASA media (public domain)",
                     "source": f"https://images.nasa.gov/details/{item['id']}"}
         dest.unlink(missing_ok=True)
-    return fetch_stock(query, dest)
+    return None
 
 
 def ensure(spec: dict, run_dir: Path, need_pictures: dict[str, str] | None = None) -> dict[str, str]:
-    """fetch footage for beats that ask for it (max 2 per Short), plus beats in need_pictures {key: subject} whose still could not be
-    sourced (then real footage is the picture, up to 4 in total). Never raises: no footage -> the still is used."""
+    """Prioritize the hook and proof, then fill other beats within a bounded search budget."""
+    from .mechanisms import cutaway
     vid = run_dir / "vid"
+    vid.mkdir(parents=True, exist_ok=True)
+    cj = vid / "credits.json"
+    prior = json.loads(cj.read_text()) if cj.exists() else {}
     got, credits = {}, {}
     USED.clear()
-    cj = vid / "credits.json"
-    if cj.exists():
-        credits = json.loads(cj.read_text())
-    need_pictures = need_pictures or {}
-    for b in spec["beats"]:
-        q = b.get("footage") or need_pictures.get(b["key"])
-        if not q or len(got) >= (4 if need_pictures else 3 if (os.environ.get("PEXELS_API_KEY") or os.environ.get("PIXABAY_API_KEY")) else 2):
+    needs = need_pictures or {}
+    beats = [b for b in spec["beats"] if not b.get("graphic")]
+    priority = beats[:1] + [b for b in beats if b["key"] in needs] + beats[-1:] + [b for b in beats if b.get("footage")] + beats
+    tried = set()
+    for b in priority:
+        key = b["key"]
+        q = b.get("footage") or b.get("photo") or needs.get(key)
+        if not isinstance(q, str) or not q.strip() or key in got or not re.fullmatch(r"[A-Za-z0-9_-]+", key):
             continue
-        vid.mkdir(parents=True, exist_ok=True)
-        dest = vid / f"{b['key']}.mp4"
-        try:
-            if dest.exists() and _usable(dest) and credits.get(dest.name):
-                meta = credits.get(dest.name)
-            else:
-                meta = fetch(str(q), dest)
-        except (httpx.HTTPError, KeyError, ValueError, OSError) as e:
-            print(f"  footage {b['key']}: {e!r}; keeping still", flush=True)
+        q = q.strip()[:60]
+        if q.lower() in tried:
+            continue
+        if len(got) >= 4 or len(tried) >= 6:
+            break
+        tried.add(q.lower())
+        dest = vid / f"{key}.mp4"
+        meta = prior.get(dest.name)
+        if not (meta and meta.get("query") == q and meta.get("id") not in USED and dest.exists() and _usable(dest)):
             meta = None
-        if meta:
-            got[b["key"]] = f"vid/{dest.name}"
-            credits[dest.name] = meta
-            print(f"  footage {b['key']}: {meta['id']}", flush=True)
-        else:
-            print(f"  footage {b['key']}: none for {q!r}; keeping still", flush=True)
-    if credits:
-        cj.write_text(json.dumps(credits, indent=1))
+            space = bool(re.search(r"space|moon|sun|planet|solar|earth|galax|orbit|rocket|nasa|nebula|webb|telescope|mars|asteroid|satellite", q, re.I))
+            sources = (cutaway, fetch, fetch_stock) if space else (cutaway, fetch_stock)
+            for source in sources:
+                try:
+                    meta = source(q, dest)
+                except (httpx.HTTPError, KeyError, ValueError, OSError, subprocess.SubprocessError, cv2.error) as exc:
+                    print(f"  footage {key}: {source.__name__} unavailable ({type(exc).__name__})", flush=True)
+                if meta:
+                    break
+        if meta and not any(c["id"] == meta["id"] for c in credits.values()):
+            got[key] = f"vid/{dest.name}"
+            USED.add(meta["id"])
+            credits[dest.name] = {**meta, "query": q}
+    cj.write_text(json.dumps(credits, indent=1))
+    print(f"  moving subjects: {len(got)} clips from {len(tried)} queries", flush=True)
     return got

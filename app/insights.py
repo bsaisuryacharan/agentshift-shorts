@@ -40,6 +40,14 @@ def _ascii_ratio(s: str) -> float:
     return sum(c.isascii() for c in s) / max(len(s), 1)
 
 
+def fresh_channel(channel):
+    try:
+        end = datetime.fromisoformat(channel["period"].split("..")[-1]).date()
+        return 0 <= (datetime.now(UTC).date() - end).days <= 7
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return False
+
+
 def build(data: Path = ROOT / "data") -> dict:
     out: dict = {"generated_at": datetime.now(UTC).isoformat(timespec="seconds"), "channel": {}, "trending": []}
     ca = data / "latest_channel_analytics.json"
@@ -51,6 +59,9 @@ def build(data: Path = ROOT / "data") -> dict:
                               "views": cur.get("views"), "avg_view_seconds": cur.get("averageViewDuration"), "avg_view_pct": cur.get("averageViewPercentage"),
                               "net_subscribers": cur.get("netSubscribers"), "likes": cur.get("likes"), "shares": cur.get("shares"),
                               "caveat": "all Shorts on the channel, last 30 days"}
+    if out["channel"] and not fresh_channel(out["channel"]):
+        out["analytics_warning"] = "stale report: " + out["channel"]["period"]
+        out["channel"] = {}
     # what the pipeline itself has learned: every delivered Short's judge scores live in the ledger the cloud commits daily
     hist = data / "history.jsonl"
     if hist.exists():
@@ -95,7 +106,7 @@ def build(data: Path = ROOT / "data") -> dict:
         yt = [s for s in t.get("signals", []) if s.get("format") == "niche_short" and s.get("title") and good_winner(s["title"])]
         out["niche_winners"] = [{"title": s["title"][:90], "views": s.get("metric"), "url": s.get("url")} for s in yt[:8]]
         out["news"] = [re.sub(r"\s+[-|]\s+[^-|]{3,60}$", "", s["title"]).strip()[:110] for s in news[:12]]      # drop the " - Publisher" tail
-        out["trending"] = [re.sub(r"#\w+", "", s["title"]).strip(" |-!") for s in rows[:12]]
+        out["trending"] = [re.sub(r"#\w+", "", s["title"]).strip(" |-!") for s in [row for row in rows if good_winner(row["title"])][:12]]
     return out
 
 
@@ -121,7 +132,7 @@ def hint(max_chars: int = 1500) -> str:
     i = load()
     parts = []
     c = i.get("channel") or {}
-    if c.get("avg_view_pct") is not None:
+    if fresh_channel(c) and c.get("avg_view_pct") is not None:
         parts.append(f"Channel Shorts ({c['period']}, {c['caveat']}): {c['views']:.0f} views, average viewed {c['avg_view_pct']:.0f}% "
                      f"({c['avg_view_seconds']:.0f}s), {c['net_subscribers']:.0f} net subs. Keep hooks fast and Shorts tight.")
     l = i.get("learned") or {}

@@ -263,8 +263,8 @@ def pick_topic(deliver_chat: str | None = None, fmt: str | None = None) -> tuple
     fmt = fmt or formats.choose(recent_formats(), boost=_format_boost())   # a bandit over the formats, weighted by how each did on the channel
     out = {}
     for attempt in range(3):
-        out, _ = ask("You choose the next topic for 'Agent Shift', a YouTube Shorts channel of 35-45 s science/tech/history/nature explainers in rotating formats. "
-                     "From the CANDIDATES pick ONE that is explainable in 40 s with a surprising angle, factual and policy-safe (no tragedies, politics, celebrities, sports results, "
+        out, _ = ask("You choose the next topic for 'Agent Shift', a YouTube Shorts channel of 25-35 s science/tech/history/nature explainers in rotating formats. "
+                     "Prefer a visible change with a filmable before, mechanism and after. For each pitch identify the exact opening action and reveal in why. From the CANDIDATES pick ONE that is explainable in 30 s with a surprising angle, factual and policy-safe (no tragedies, politics, celebrities, sports results, "
                      "medical advice). The channel makes curiosity explainers: science, space, nature, the brain, history, tech and engineering (how things work), and big tech news explained (what it is, how it works, why it matters). Never shopping content: product reviews, deals, unboxings or how-to-use tutorials. Items marked OWNER'S IDEA come from Shorts the owner saved as inspiration: prefer one when its subject is real and filmable (the idea is the shape, e.g. taking a machine apart part by part). Prefer timeless science/space/history ideas that connect to something people search for; items marked IN THE NEWS are current science/tech headlines: when one fits, choose the timeless topic that explains it (a news hook gets views) but never a tragedy or politics; use CHANNEL INSIGHTS to favour what has worked "
                      "and avoid what has scored badly. Prefer subjects that have REAL photographs or footage (actual spacecraft, telescopes, natural phenomena, places, historical events, animals) over purely hypothetical future technology, because real pictures make the better Short. It must have a real English Wikipedia article. "
                      'The FORMAT below decides the framing of the title (it is NOT always a what-if). Return ONLY JSON {"options":[{"topic":"a title framing that fits the FORMAT","wiki":"exact Wikipedia article title","why":"...","subjects":["3-4 concrete filmable things the Short would show, 1-3 words each, e.g. lava flow, Voyager probe, aurora"]}, ...three different options, best first]}. Never pick or closely resemble anything in PAST TITLES or ALREADY USED.',
@@ -272,7 +272,7 @@ def pick_topic(deliver_chat: str | None = None, fmt: str | None = None) -> tuple
                      prefer=["opencode", "groq", "gemini", "openrouter"])
         opts = out.get("options") if isinstance(out.get("options"), list) else [out]
         opts = [o for o in opts if not (isinstance(o, dict) and tracker.repeat_of(str(o.get("wiki", "")), str(o.get("topic", ""))))]      # never a covered subject
-        best = picker.best_option(opts, used, _norm_topic, min_coverage=0.5 if attempt < 2 else 0.0)   # best of three: the one with the most real pictures available wins
+        best = picker.best_option(opts, used, _norm_topic, min_coverage=0.5 if attempt < 2 else 0.25)   # best of three: the one with the most real pictures available wins
         if best:
             try:
                 w = wiki_facts(best["wiki"])["title"]   # proves the article exists and is fetchable; use its canonical title
@@ -307,7 +307,7 @@ try:
     MOTION_CLIPS = ", ".join(c["name"] for c in _mb.manifest() if c.get("role", "ambient") != "object")
 except Exception:                                   # the bank is optional
     MOTION_CLIPS = "none"
-SYSTEM = f"""You write 35-45 second YouTube Shorts for the channel Agent Shift (brand AGENT SHIFT: science, tech, history and nature explainers in rotating formats). Output ONLY JSON.
+SYSTEM = f"""You write 25-35 second YouTube Shorts for the channel Agent Shift (brand AGENT SHIFT: science, tech, history and nature explainers in rotating formats). Output ONLY JSON.
 Spec schema (JSON object): id (slug), title, voice "en-US-AndrewNeural", rate "+10%", brand "AGENT SHIFT", series_label (short upper-case tag),
 Beats about something REAL that has been photographed (a named spacecraft, telescope, instrument, rocket, place, event, or an actual phenomenon such as a solar flare or an aurora) should add "photo":"<2-3 word search term for the subject, most specific first>" - a real free-licence photo (NASA / Wikimedia Commons) is used instead of generating one, which is free, credible and preferred; use it on at least 3 beats when the topic allows; keep the prompt as the fallback (the prompt must still describe the same subject with no people). Image prompts: no text/letters/numbers, NO people or faces at all (generated faces look uncanny and real people must never be generated: show an object, instrument, place, diagram-like scene or a silhouette from behind instead), documentary look with natural/practical light and real materials (no golden glow, no glowing orbs, no neon), and every beat a DIFFERENT shot type (macro, aerial, top-down, wide, silhouette). TOP-LEVEL key theme: one of "cool" (space/tech), "warm" (history/people/desert), "mono" (archival/serious), "earth" (nature/climate) - every picture is graded to it so the Short looks like one film. TOP-LEVEL key subscribe {{"title":"SUBSCRIBE","sub":"for more like this"}} (never a hud element), sources {{beat_key: "citation incl. URL"}}, beats[].
 beat: key ("hook","b1".."b6","outro"), img ("s0.jpg"... unique per picture; reuse a name only to show the SAME picture again),
@@ -330,9 +330,17 @@ Moving-picture layers (optional, they make a still feel like video): beat "foota
 over the picture: {MOTION_CLIPS}; omit it and one is chosen from the mood. Do not stack two big elements in one beat (max ~1100px tall total).
 EVERY hud element needs "at": a word that appears in that beat's "say" (exact word) - the element appears when it is spoken.
 GOAL: every Short is built to earn: the channel's target is 1,000,000 views per Short and YouTube Partner Programme eligibility. Retention decides reach, so: a hook that promises something concrete in the first 2 seconds, a new fact or twist every beat, no filler, a last line that makes viewers replay or follow. Follow CHANNEL INSIGHTS (lessons, weakest stage, target progress) when they exist.
-Hook = first beat: a surprising promise in <=2 seconds, with a bubble (the text the FORMAT gives) and a title. Last beat: payoff + a short 'Follow for more' line.
+Hook = first beat: a surprising promise in <=2 seconds, with a bubble (the text the FORMAT gives) and a title. Last beat: resolve the opening with visible proof. End on a return to the opening shot with new meaning. No generic follow line.
+DIRECT THE FILM before writing. Choose a single observable puzzle and a surprising mechanism. Plan the visual proof first.
+Start mid-action on a specific object, with the surprise visible on mute. First spoken sentence <=7 words. Show a first answer by beat two.
+Build from wide context to a close detail to cause and effect. Match the direction of movement across cuts. Favor a reveal, cutaway,
+side-by-side demonstration or measured comparison over a list. Each beat must add new visible information. No decorative filler.
+For ball bearing mechanics use the exact footage query "ball bearing cage" for an original animated cutaway.
+Use footage on the opening, mechanism and reveal where possible, with different exact subject searches. Use diagrams for invisible processes.
+Use one focal point per frame, short labels clear of the subject, sparse sound cues with numeric gain 0-1. Avoid repeating the narration in HUD.
+Make the final title a specific question or unexpected fact. Do not disguise generated imagery as evidence.
 Facts: use ONLY the supplied FACTS. Every number you write (digits in hud text or numbers in say) must be present in FACTS. Never invent statistics.
-7-9 beats total, ~90-108 spoken words (hard max 112; the video must be under 45 s). Keep each hud text short (<=28 chars), written with digits not spelled numbers, as a complete short noun phrase (<=4 words, never a sentence fragment). No claims about real private individuals."""
+7-9 beats total, ~72-84 spoken words (hard max 112; the video must be under 45 s). Keep each hud text short (<=28 chars), written with digits not spelled numbers, as a complete short noun phrase (<=4 words, never a sentence fragment). No claims about real private individuals."""
 
 
 WORDNUM = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
@@ -629,8 +637,8 @@ def write_spec(topic: str, facts: dict, notes: list[str] | None = None, fmt: str
     for n in range(5):
         spec, prov = ask(SYSTEM, user, prefer=order[n // 2 % 3])      # a model that keeps failing the schema is swapped out
         errs = validate_spec(spec, facts["text"])
-        if not errs and n < 3:
-            errs = audit_claims(spec, facts["text"])             # unsupported claims are fixed before any render is spent; later attempts skip it (the judge still gates accuracy)
+        if not errs:
+            errs = audit_claims(spec, facts["text"])             # unsupported claims are fixed before any render is spent; every attempt is checked (the judge still gates accuracy)
             if errs:
                 print("   claims audit:", "; ".join(errs)[:300], flush=True)
         if not errs:
@@ -656,7 +664,9 @@ policy (nothing misleading or against YouTube rules), visual_variety (different 
 no clipped text), hierarchy (one focal point, legible type), consistency (one visual language), payoff (last frame closes the loop).
 Also list concrete fixes. Return JSON {{"scores":{{"hook":n,"visual_quality":n,"accuracy":n,"originality":n,"policy":n,"visual_variety":n,
 "polish":n,"hierarchy":n,"consistency":n,"payoff":n}},"fixes":["beat key: change"],"failing_part":"script|images|voice|none"}}.
-Pass marks: {PASS}. Be harsh: generic AI-looking stock is 4-6."""
+Pass marks: {PASS}. Score visual_quality <=6 for a wrong subject, misleading reconstruction or imagery unrelated to the claim.
+Score visual_variety <=6 for repeated assets disguised by zooms or changing captions. Score hook <=6 if the opening needs sound to make sense.
+Score payoff <=6 unless the closing resolves the promise. Give a beat-specific replacement visual for every weak shot."""
 
 
 SOFT = ("originality", "visual_variety")           # the harshest, most subjective dimensions: low scores there lower the average but do not block
@@ -677,8 +687,14 @@ def judge(run: Path, spec: dict, writer: str) -> dict:
     facts = (spec.get("_facts") or {}).get("text", "")[:12000]          # the judge can only check accuracy if it sees what the Short is based on
     out, prov = ask(JUDGE, f"NARRATION: {narr}\nSOURCES: {json.dumps(spec['sources'])[:600]}\nFACTS (the only allowed source; any number or claim on screen or in the "
                            f"narration that these FACTS do not say, or say about something else, is an accuracy error):\n{facts}", image=sheet, exclude=writer)
-    s = out.get("scores", {})
-    ok = review_bar(s)
+    raw = out.get("scores")
+    floors = {**PASS, "visual_variety": 7, "polish": 7, "hierarchy": 7, "consistency": 7, "payoff": 7}
+    s = {k: v for k, v in raw.items() if k in floors and type(v) in (int, float) and 1 <= v <= 10} if isinstance(raw, dict) else {}
+    if len(s) != len(floors):
+        raise RuntimeError("incomplete frame review")
+    weak = [f"{k}: scored {s[k]}, need {v}" for k, v in floors.items() if s[k] < v]
+    ok = review_bar(s) and not weak
+    out["fixes"] = weak + [str(f) for f in (out.get("fixes") or []) if isinstance(f, str)]
     # safe_zone is measured by code (qa_v2.safe_zone_overlay), not opinion: it is only recorded here as passing because the hard gate passed first
     (run / "vision.json").write_text(json.dumps({"scores": {**s, "safe_zone": 10}, "verdict": "approve" if ok else "revise",
                                                  "fixes": out.get("fixes", []), "judge": prov}, indent=1))
@@ -712,7 +728,7 @@ def telegram(text: str, video: Path | None = None, chat: str | None = None) -> b
 
 def caption(spec: dict, j: dict) -> str:
     return (f"{spec['title'][:60]} #shorts\n\nJudge {j['judge']}: {j['scores']}\nSources: {json.dumps(spec['sources'], ensure_ascii=False)[:600]}\n"
-            "Approved by the automatic review. The upload pack follows; upload it yourself (private first).")
+            "Approved by the automatic review. The upload pack follows; check the upload notification for publication status.")
 
 
 # ---------------------------------------------------------------- the loop -------------------------------------------------
@@ -769,7 +785,7 @@ def finish(spec: dict, writer: str, out: Path, deliver: bool, chat: str | None) 
         return True, [], run_dir, j
     fixes = ([card["fix_first"]] if card.get("fix_first") else []) + [f"guideline check failed: {c['check']} ({c['note']})" for c in bad_policy] + (j["fixes"] or [])
     sc = j["scores"]
-    if min(sc.get("visual_quality", 0), sc.get("polish", 0), sc.get("consistency", 0)) >= 8:       # the look works: change the claims, not the visuals
+    if sc.get("accuracy", 0) < 9 and sc.get("visual_variety", 0) >= 7 and min(sc.get("visual_quality", 0), sc.get("polish", 0), sc.get("consistency", 0)) >= 8:       # the look works: change the claims, not the visuals
         fixes = ["KEEP exactly the same look, graphic beats, layout and visual style; they scored 8+ for visuals, polish and consistency. Change ONLY the wording that FACTS do not support."] + \
                 [f for f in fixes if not re.search(r"visual|image|picture|photo|footage|render|variety|text size|legib|font", f, re.I)]
     return False, fixes or ["raise visual quality and accuracy"], run_dir, j

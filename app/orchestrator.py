@@ -377,7 +377,8 @@ def autopost_cli() -> int:
         return 0
     p["status"] = "approved"
     _save(chat, st)  # keep approval even if network or upload fails
-    do_upload(chat, st, OUT / cur / "telegram.mp4")
+    master = OUT / cur / "final.mp4"
+    do_upload(chat, st, master if master.is_file() and master.stat().st_size else OUT / cur / "telegram.mp4")
     _save(chat, st)
     print("auto-posted" if p.get("uploaded") else "::error::YouTube auto-post failed (see Telegram/job log); will retry on next daily run")
     return 0 if p.get("uploaded") else 1

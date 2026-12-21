@@ -89,20 +89,20 @@ def visual_coverage(subjects: list[str]) -> float:
     """share of a topic's subjects that have real moving pictures available (NASA clip index, then Pixabay/Pexels stock), 0-1.
     Cheap: the NASA index is a local file and stock is one search per subject. AI images of real objects are what the judge rejects most."""
     from . import footage
-    subjects = [s for s in subjects if isinstance(s, str) and s.strip()][:4]
+    subjects = list(dict.fromkeys(s.strip().lower() for s in subjects if isinstance(s, str) and s.strip()))[:4] if isinstance(subjects, list) else []
     if not subjects:
         return 0.0
     hit = 0
     for s in subjects:
         try:
             words = footage._terms(s)
-            nasa = any(i["hits"] >= max(1, len(words) - 1) for i in footage.search_index(s, limit=6))   # NASA media is all real science: the distinctive word is enough
+            nasa = any(i["hits"] >= max(1, len(words)) for i in footage.search_index(s, limit=6))   # NASA media is all real science: the distinctive word is enough
             stock = any(words and all(w in c.get("tags", "") for w in words) for c in footage.stock_candidates(s)) if not nasa else False
             if nasa or stock:                        # every word of the subject must be in the clip's title or tags: "brain" alone is not a Boltzmann brain
                 hit += 1
         except Exception as e:                       # a probe failure must not stop the pick
             print(f"   coverage probe {s!r}: {type(e).__name__}", flush=True)
-    return hit / len(subjects)
+    return hit / max(3, len(subjects))
 
 
 def best_option(options: list[dict], used: set[str], norm, min_coverage: float = 0.5) -> dict | None:
@@ -117,7 +117,8 @@ def best_option(options: list[dict], used: set[str], norm, min_coverage: float =
         boost = topicscore.topic_boost(o["topic"] + " " + o["wiki"], live)       # would a stranger click it, and how has this kind of topic done here
         o["coverage"], o["score"], o["curiosity"] = round(cov, 2), round(2 * cov + niche + boost, 2), boost
         print(f"   option: {o['topic']!r} coverage {cov:.2f} curiosity {boost:+.1f} class {topicscore.topic_class(o['topic'] + ' ' + o['wiki'])} score {o['score']}", flush=True)
-        scored.append(o)
+        if cov >= min_coverage:
+            scored.append(o)
     best = max(scored, key=lambda o: o["score"]) if scored else None
     if best and best["coverage"] < min_coverage:
         print(f"   best option has too few real pictures ({best['coverage']:.0%}); asking for more filmable topics", flush=True)

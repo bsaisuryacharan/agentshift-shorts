@@ -39,7 +39,7 @@ def parts(spec: dict, credit_files: list[Path]) -> dict:
                     line = f"- {what} by {str(v['artist'])[:50]}, {v['license']} ({v['url']})"
                 else:
                     who = v.get("title", v.get("file")) if v.get("center") != "stock" else f"video by {v.get('title')}"
-                    line = f"- {who} - {v.get('center', 'NASA') if v.get('center') != 'stock' else 'Pixabay'}, {v.get('license', '')} ({v.get('source', '')})"
+                    line = f"- {who} - {v.get('center', 'NASA') if v.get('center') != 'stock' else ('Pexels' if 'pexels' in str(v.get('license', '')).lower() else 'Pixabay')}, {v.get('license', '')} ({v.get('source', '')})"
                 if line not in cred:
                     cred.append(line)
         except (OSError, ValueError):

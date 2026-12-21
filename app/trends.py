@@ -82,7 +82,7 @@ def _youtube_niche_signals(settings: Settings, client=httpx, days: int = 14) -> 
         published = datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
         age_h = max(1.0, (now - published).total_seconds() / 3600)
         views = int(st.get("viewCount", 0))
-        if views < 20000 or not _in_scope(sn["title"]):
+        if (views < 20000 and not (age_h <= 36 and views >= 3000 and views / age_h >= 500)) or not _in_scope(sn["title"]):
             continue
         found.append(TrendSignal(source="youtube", format="niche_short", title=html.unescape(sn["title"]), url=f"https://www.youtube.com/watch?v={v['id']}", observed_at=now,
                                  published_at=published, metric=views, short_form_confidence=0.8,

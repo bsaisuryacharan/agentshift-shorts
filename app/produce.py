@@ -49,7 +49,7 @@ def shotlist(spec: dict, timing: dict, total: float, vids: dict | None = None) -
         for v in b.get("vfx", []):
             bursts.append({"t": voice.word_time(timing, b["key"], v["at"], v.get("nth", 0)), "x": v.get("x", .5), "y": v.get("y", .5),
                            "n": v.get("n", 220), "speed": v.get("speed", 1000), "life": v.get("life", [0.8, 1.6])})
-    return {"total": round(total, 3), "audio": "mix.wav", "overlay_dir": "ovl", "overlay_step": 2, "shots": shots, "bursts": bursts,
+    return {"fade_in": 0, "total": round(total, 3), "audio": "mix.wav", "overlay_dir": "ovl", "overlay_step": 2, "shots": shots, "bursts": bursts,
             "theme": spec.get("theme")}
 
 
@@ -74,16 +74,13 @@ def run(spec_path: Path, out_root: Path, workers: int | None = None) -> dict:
     t0 = T = time.time()
     print(f"[{spec['id']}] producing", flush=True)
 
+    stills.TEXTURED_FILES.clear()
     stills.ensure(spec, run_dir); t0 = _timed(m, "stills", t0)
     # beats whose still is only a texture (free image quota gone) get real footage as their picture instead
     need = {b["key"]: stills.keywords(stills.TEXTURED_FILES[b["img"]], 3) for b in spec["beats"] if b.get("img") in stills.TEXTURED_FILES}
     vids = footage.ensure(spec, run_dir, need); t0 = _timed(m, "footage", t0)
-    # a beat that still has no real picture gets a moving motion-bank background instead of a frozen texture (passes the motion gates, reads as intentional)
-    left = [b for b in spec["beats"] if b.get("img") in stills.TEXTURED_FILES and b["key"] not in vids]
-    for b, path in zip(left, motionbank.texture_clips([stills.TEXTURED_FILES[b["img"]] for b in left])):
-        vids[b["key"]] = path
-    if left:
-        print(f"  {len(left)} beat(s) use a motion-bank background: {[b['key'] for b in left]}", flush=True)
+    if left_keys := [key for key in need if key not in vids]:
+        return {"checks": {"missing_subject": "fail: replace unavailable images with specific photos or explanatory diagrams: " + ", ".join(left_keys)}}
     timing = asyncio.run(voice.synth(spec, run_dir)); t0 = _timed(m, "voice", t0)
     last = max(w["e"] for s in timing["segments"] for w in s["words"])
     total = round(last + TAIL_S, 2)
@@ -91,6 +88,9 @@ def run(spec_path: Path, out_root: Path, workers: int | None = None) -> dict:
     page = hud.write(spec, timing, total, run_dir / "page.html"); t0 = _timed(m, "hud", t0)
     sl = shotlist(spec, timing, total, vids)
     (run_dir / "shotlist.json").write_text(json.dumps(sl, indent=1))
+    issues = qa_v2.source_checks(sl, run_dir)
+    if issues:
+        return {"checks": issues}
     asyncio.run(overlay.render(page, total, run_dir / "ovl", step=2, pages=3)); t0 = _timed(m, "overlay", t0)
     final = run_dir / "final.mp4"
     cinematic.Cinematic(sl, run_dir).encode(final, run_dir / "mix.wav", workers); t0 = _timed(m, "composite", t0)
