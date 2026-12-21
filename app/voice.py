@@ -10,6 +10,7 @@ from __future__ import annotations
 import asyncio
 import random
 import json
+import math
 import os
 import re
 import subprocess
@@ -107,13 +108,31 @@ def _sfx(out: Path) -> Path:
     return d
 
 
+def _sfx_volume(value: object) -> float:
+    """Convert model-generated gain to a finite, bounded FFmpeg scalar."""
+    aliases = {"low": 0.3, "soft": 0.3, "medium": 0.6, "normal": 0.6, "high": 0.9, "loud": 0.9}
+    if isinstance(value, str):
+        value = aliases.get(value.strip().lower(), value)
+    try:
+        gain = float(value)
+    except (TypeError, ValueError, OverflowError):
+        return 0.6
+    return max(0.0, min(1.0, gain)) if math.isfinite(gain) else 0.6
+
+
 def mix(spec: dict, timing: dict, out: Path, total: float, bed: Path | None = None) -> Path:
     """voice + ducked music bed + SFX, EBU R128 normalised to -14 LUFS (single pass, TP -1.5)."""
     sfx = _sfx(out)
     hits = [(s["start"] - 0.12, "whoosh", 0.8) for s in timing["segments"][1:]]
     for b in spec["beats"]:
-        for word, kind, vol in b.get("sfx", []):
-            hits.append((word_time(timing, b["key"], word, default=next(s["start"] for s in timing["segments"] if s["key"] == b["key"])), kind, vol))
+        cues = b.get("sfx")
+        for cue in cues if isinstance(cues, list) else []:
+            if not isinstance(cue, (list, tuple)) or len(cue) != 3:
+                continue
+            word, kind, vol = cue
+            if not isinstance(word, str) or not isinstance(kind, str) or kind not in {"whoosh", "impact", "ding", "pop"}:
+                continue
+            hits.append((word_time(timing, b["key"], word, default=next(s["start"] for s in timing["segments"] if s["key"] == b["key"])), kind, _sfx_volume(vol)))
     inputs = ["-i", str(out / "narration.wav"), "-stream_loop", "-1", "-i", str(bed or ASSETS / "bed01.wav")]
     filt = ["[0:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,apad,atrim=0:%.2f,asplit=2[vo][sc]" % total,
             f"[1:a]aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=0:{total:.2f},volume=0.30,afade=t=out:st={total-1.2:.2f}:d=1.2[mus]",
