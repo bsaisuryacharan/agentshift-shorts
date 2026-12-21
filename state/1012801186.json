@@ -2161,7 +2161,14 @@
     "payoff": 8,
     "safe_zone": 10
    },
-   "run_id": "50794657590"
+   "run_id": "50794657590",
+   "uploaded": {
+    "id": "rpo7mmOv5n0",
+    "url": "https://youtube.com/watch?v=rpo7mmOv5n0",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
   }
  }
 }
