@@ -1,0 +1,197 @@
+{
+ "id": "noise-cancelling-headphones-how-it-works-a1",
+ "title": "Why Noise-Cancelling Headphones Quiet Engines But Let Voices Through",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "sources": {
+  "hook": "https://www.sony.com/electronics/support/articles/00203389",
+  "b1": "https://spectrum.ieee.org/quiet-on-demand",
+  "b2": "https://www.sony.com/electronics/support/articles/00203389",
+  "b3": "https://spectrum.ieee.org/quiet-on-demand",
+  "b4": "https://www.newscientist.com/article/2248486-noise-cancelling-windows-halve-traffic-sounds-even-when-theyre-open",
+  "b5": "https://spectrum.ieee.org/quiet-on-demand",
+  "b6": "https://www.sony.com/electronics/support/articles/00203389",
+  "outro": "https://www.sony.com/electronics/support/articles/00203389",
+  "wiki": "https://www.sony.com/electronics/support/articles/00203389",
+  "ref1": "https://spectrum.ieee.org/quiet-on-demand",
+  "ref2": "https://www.newscientist.com/article/2248486-noise-cancelling-windows-halve-traffic-sounds-even-when-theyre-open",
+  "ref3": "https://www.technologyreview.com/2024/05/23/1092832/noise-canceling-headphones-use-ai-to-let-a-single-voice-through",
+  "ref4": "https://www.sciencedaily.com/releases/2019/03/190301101757.htm"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 vertical shot of modern over-ear headphones resting on a dark airplane seat tray, documentary look, natural cabin light, no people",
+   "photo": "over-ear headphones airplane cabin",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "How do headphones silence jet engines while voices slip right through?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "How"
+    },
+    {
+     "t": "title",
+     "text": "*Engine* noise",
+     "at": "silence"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of a miniature microphone grille on a sleek headphone ear cup, shallow depth of field, natural practical light, no people",
+   "photo": "headphone microphone exterior",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Built-in microphones continuously monitor the surrounding soundscape.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "external sound"
+     },
+     "at": "monitor"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "over ear headphones",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The internal processor generates an opposing sound wave to fight incoming noise.",
+   "hud": [],
+   "prompt": "Over ear headphones on a desk",
+   "footage": "anti noise waves",
+   "graphic": false,
+   "cuts": []
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 studio shot of an electronic circuit board with audio processor chips, macro view, clean technical lighting, no people",
+   "photo": "audio processor circuit board",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A single AAA battery provides about 50 hours of operation for the circuitry.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 50,
+      "suffix": "hours"
+     },
+     "at": "50"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "airplane engine cowling",
+   "footage": "airplane engine cowling",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Active cancellation works especially well for steady low-frequency airplane engines.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "airplane engines",
+      "keyword": "engines",
+      "note": "steady drone"
+     },
+     "at": "engines"
+    }
+   ],
+   "prompt": "documentary photograph of airplane engine cowling, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 top-down view of an open briefcase with a travel headset packed flat, neat arrangement, natural light, no people",
+   "photo": "portable travel headphones briefcase",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Some classic models like the Jabra headset sell for 200 dollars.",
+   "hud": []
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "prompt": "photoreal cinematic 9:16 side profile of noise-cancelling headphones resting on an empty chair, documentary style, soft daylight, no people",
+   "photo": "headphone ear cup close-up",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Unlike steady drone frequencies, a nearby voice can remain audible.",
+   "hud": []
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That is why unpredictable words cut through while engine roars vanish.",
+   "hud": [
+    {
+     "t": "title",
+     "text": "*Agent* Shift",
+     "at": "roars"
+    }
+   ]
+  }
+ ],
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "style_map": {
+  "class": "general",
+  "why": "topic fit",
+  "lemo_style": [
+   "Data Storytelling",
+   "Swiss Motion Graphics"
+  ]
+ },
+ "_facts": {
+  "title": "Noise-cancelling headphones",
+  "url": "https://www.sony.com/electronics/support/articles/00203389",
+  "text": "Noise-cancelling headphones pick up surrounding noise with a microphone. The headphones generate an opposing sound wave. When the sounds combine at the ear, the unwanted sound is reduced, not completely removed. Active noise cancellation works especially well for steady low-frequency sounds such as airplane engines and train rumble. A nearby voice can remain audible. A proper fit helps noise cancellation.\n\nSOURCE spectrum.ieee.org (https://spectrum.ieee.org/quiet-on-demand):\nPortable music and video players such as the iPod allow us to while away otherwise interminable journeys on planes and trains. Unfortunately, planes and trains are pretty noisy places and can drown out quieter music entirely. You’re either left to listen to your rock collection for 4 hours or you have to jack up the volume way past the level that Mozart would have tolerated. Ballerup, Denmarkbased GN Mobile’s Jabra brand has another solution. Its set of lightweight noise-canceling headphones, the Jabra C820s, uses built-in microphones to pick up external sounds. Its little brain then analyzes the incoming waves and generates counterwaves that are exactly out of phase; the waves and counterwaves then cancel each other out. The technology works best on sounds with slowly varying frequencies—unlike, say, voices—but this is exactly what is required to neutralize the drone of an airplane engine or the rumble of a train, while still allowing you to hear the flight attendant ask if you want chicken or beef. Noise-canceling headphones have been around for a while, notably from Bose Corp., in Framingham, Mass. However, at US $200, the Jabra headset sells for around $100 less than Bose’s cheapest noise-canceling model. Jabra’s lightweight headphones are powered by a single AAA battery, which provides about 50 hours of operation. When the battery runs out, the headphones can still be used to listen to music, albeit without the noise-cancellation feature. The adjustable headphones accommodate heads of different sizes, but they can be packed flat with a twist of the earphones for easy portability inside a briefcase or carry-on bag. A minor design feature I liked is that the headset cord is not hardwired into the headset; instead there is a standard minijack socket and a separate cord. This setup eliminates one of my greatest annoyances about headsets that have to suffer the wear and tear of travel: sooner or later, the cord gets frayed internally—usually at the point of greatest stress, where it enters the headset housing—and you have to replace the entire headset. With the C820s, however, you can just replace the cord and continue on. Jabra’s intent is also to let you use t\n\nSOURCE newscientist.com (https://www.newscientist.com/article/2248486-noise-cancelling-windows-halve-traffic-sounds-even-when-theyre-open):\nSkip to content Sign in Subscribe now Subscribe now Subscribe now #### Technology # Noise-cancelling windows halve traffic sounds even when they're open By Donna Lu 9 July 2020 People living in cities with warm climates face a problem during summer months: keeping windows open for ventilation means letting in traffic sounds. A noise-cancelling device could solve this dilemma. Bhan Lam at the Nanyang Technological University in Singapore and his colleagues have created a device that can halve the noisiness of urban traffic, reducing the sound coming through an open window by up to 10 decibels. To cancel out road noise, the researchers used 24 small loudspeakers and fixed these to the security grilles of a typical window in Singapore in an 8×3 grid. These grilles are a common feature across South-East Asia, says Lam. He adds that the spacing of the speakers was dependent on the frequency of the noise that they wanted to cancel out. Advertisement The team placed the window in a replica room and played road traffic, train and aircraft noise from another loudspeaker 2 metres away. The frequency of most of the noise from traffic and passing aircraft ranges from 200 to 1000 hertz. Large trucks and motorcycles tend to generate sounds on the lower end of the range, while the majority of the sound from motorways is around 1000 Hz. #### Read more: Living near noisy roads could make it harder to get pregnant The researchers spaced each speaker 12.5 centimetres apart facing outwards and programmed them to emit sounds at the same frequency of noise detected by a sensor placed outside the window. The device was most successful at cancelling noise between frequencies of 300 and 1000 Hz, with up to a 50 per cent reduction in loudness for sounds within this range. It isn’t optimised for the noise from human voices, which have higher frequencies. The effect is similar to the technology used in noise-cancelling headphones, which are often tuned specifically to cancel out the hum of aircraft engines, says Lam. The speakers the team used were only 4.5 centimetres in diameter – too small to cancel out noise at frequencies below 300 Hz. “A speaker needs to move a huge volume of air for\n\nSOURCE technologyreview.com (https://www.technologyreview.com/2024/05/23/1092832/noise-canceling-headphones-use-ai-to-let-a-single-voice-through):\nSkip to Content Menu MIT Technology Review MIT Technology Review - The Big Story - Artificial intelligence - Biotech & health - Climate & energy - 10 Breakthrough Technologies - AI Hype Index - The Impossible issue Menu MIT Technology Review MIT Technology Review - The Big Story - Artificial intelligence - Biotech & health - Climate & energy - 10 Breakthrough Technologies - AI Hype Index - The Impossible issue Artificial intelligence # Noise-canceling headphones use AI to let a single voice through They could help wearers focus on specific voices in noisy environments, such as a friend in a crowd or a tour guide amid the urban hubbub. By - Rhiannon Williamsarchive page May 23, 2024 Stephanie Arnett/MITTR | Public Domain, Envato Modern life is noisy. If you don’t like it, noise-canceling headphones can reduce the sounds in your environment. But they muffle sounds indiscriminately, so you can easily end up missing something you actually want to hear. A new prototype AI system for such headphones aims to solve this. Called Target Speech Hearing, the system gives users the ability to select a person whose voice will remain audible even when all other sounds are canceled out. Although the technology is currently a proof of concept, its creators say they are in talks to embed it in popular brands of noise-canceling earbuds and are also working to make it available for hearing aids. “Listening to specific people is such a fundamental aspect of how we communicate and how we interact in the world with other humans,” says Shyam Gollakota, a professor at the University of Washington, who worked on the project. “But it can get really challenging, even if you don’t have any hearing loss issues, to focus on specific people when it comes to noisy situations.” The same researchers previously managed to train a neural network to recognize and filter out certain sounds, such as babies crying, birds tweeting, or alarms ringing. But separating out human voices is a tougher challenge, requiring much more complex neural networks. ## Related Story Noise-canceling headphones could let you pick and choose the sounds you want to hear Read next That complexity is a problem when AI models \n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2019/03/190301101757.htm):\nSkip to main content ![ScienceDaily](/ \"ScienceDaily\") * * * Your source for the latest research news Follow: *Facebook* *X/Twitter* Subscribe: *RSS Feeds* *Newsletter* **New!** Sign up for our free **email newsletter**. Science News from research organizations * * * # Supercomputing enables sound prediction model for controlling noise ## Method could simplify process of designing Helmholtz resonators Date: March 1, 2019 Source: Gauss Centre for Supercomputing Summary: Combining principles from computational fluid dynamics and acoustics, researchers have developed an analytical model that could simplify the process of designing Helmholtz resonators, a type of noise cancelling structure used in airplanes, ships, and ventilation systems. The model can predict a potential Helmholtz cavity's sound spectrum as turbulent air flows over it, and could potentially be used to tune Helmholtz resonators to cancel or avoid any frequency of interest. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY * * * Noise-cancelling headphones have become a popular accessory for frequent flyers. By analyzing the background frequencies produced by an airplane in flight and generating an \"anti-noise\" sound wave that is perfectly out of phase, such headphones eliminate disturbing background sounds. Although the headphones can't do anything about the cramped seating, they can make watching a film or listening to music in flight nearly as enjoyable as at home. To minimize the disturbing noise caused by loud machines like cars, ships, and airplanes, acoustic engineers use many strategies. One technology, called a Helmholtz cavity, is based on a similar concept to that used in noise-cancelling headphones. Here, engineers build a resonating box that opens to a slit on one side. As air passes over the slit, the box vibrates like a church organ pipe, producing a tone. By adjusting the size and shape of the cavity and its slit, acoustic engineers can tune it to produce a specific tone that -- like the headphones -- cancels a dominant, irritating sound produced by machinery. Historically, the process of tuning a Helmholtz resonator was a brute force undertaking involving costly and time-c",
+  "extra_sources": [
+   "https://spectrum.ieee.org/quiet-on-demand",
+   "https://www.newscientist.com/article/2248486-noise-cancelling-windows-halve-traffic-sounds-even-when-theyre-open",
+   "https://www.technologyreview.com/2024/05/23/1092832/noise-canceling-headphones-use-ai-to-let-a-single-voice-through",
+   "https://www.sciencedaily.com/releases/2019/03/190301101757.htm"
+  ]
+ },
+ "_writer": "gemini"
+}

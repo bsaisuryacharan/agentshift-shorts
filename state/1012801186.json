@@ -1,5 +1,5 @@
 {
- "current": "barred-spiral-galaxies-truth-a1",
+ "current": "noise-cancelling-headphones-how-it-works-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2217,6 +2217,32 @@
    "uploaded": {
     "id": "3WlWV7qQnLw",
     "url": "https://youtube.com/watch?v=3WlWV7qQnLw",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
+  },
+  "noise-cancelling-headphones-how-it-works-a1": {
+   "title": "Why Noise-Cancelling Headphones Quiet Engines But Let Voices Through",
+   "base": "noise-cancelling-headphones-how-it-works-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 10,
+    "visual_quality": 10,
+    "accuracy": 10,
+    "originality": 9,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 10,
+    "hierarchy": 10,
+    "consistency": 10,
+    "payoff": 10,
+    "safe_zone": 10
+   },
+   "run_id": "51041826727",
+   "uploaded": {
+    "id": "jL_jWJEdliY",
+    "url": "https://youtube.com/watch?v=jL_jWJEdliY",
     "privacy": "public",
     "wanted": "public",
     "publish_at": null
