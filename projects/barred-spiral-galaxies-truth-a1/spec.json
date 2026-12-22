@@ -1,0 +1,217 @@
+{
+ "id": "barred-spiral-galaxies-truth-a1",
+ "title": "The truth about barred spiral galaxies",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "MYTH VS FACT",
+ "format": "myth_vs_fact",
+ "theme": "mono",
+ "look": "swiss-kinetic",
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/NGC_1365",
+  "b1": "https://en.wikipedia.org/wiki/NGC_1365",
+  "b2": "https://en.wikipedia.org/wiki/NGC_1365",
+  "b3": "https://en.wikipedia.org/wiki/NGC_1365",
+  "b4": "https://en.wikipedia.org/wiki/NGC_1365",
+  "b5": "https://en.wikipedia.org/wiki/NGC_1365",
+  "b6": "https://en.wikipedia.org/wiki/NGC_1365",
+  "outro": "https://en.wikipedia.org/wiki/NGC_1365",
+  "wiki": "https://en.wikipedia.org/wiki/NGC_1365",
+  "ref1": "https://arxiv.org/html/astro-ph/9705032v1",
+  "ref2": "http://antwrp.gsfc.nasa.gov/apod/ap970519.html",
+  "ref3": "https://apod.nasa.gov/apod/ap030413.html",
+  "ref4": "https://science.nasa.gov/image-article/apod-1999-june-24-ngc-1365-a-nearby-barred-spiral-galaxy",
+  "ref5": "https://sci.esa.int/web/hubble/-/16067-galaxy-ngc-1365"
+ },
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "photo": "NGC 1365",
+   "prompt": "photoreal cinematic 9:16 vertical space telescope view of a massive grand barred spiral galaxy, deep cosmos background, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "People think all spiral galaxies are simple pinwheels spinning in space.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "true?",
+     "at": "think"
+    },
+    {
+     "t": "title",
+     "text": "Spiral *Myth*",
+     "at": "spiral"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "That simple view is wrong because 2/3 of them hide a massive bar.",
+   "graphic": true,
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 2,
+      "prefix": "",
+      "suffix": "/3"
+     },
+     "at": "2/3"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "photo": "NGC 1365 barred structure",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "NGC 1365 shines brightly across a staggering distance of 56 million light-years away.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "56M light-years",
+     "col": "am",
+     "at": "56"
+    }
+   ],
+   "prompt": "documentary photograph of NGC 1365 barred structure, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "photo": "NGC 1365 spiral arms",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "Its outer spiral arms spread across a vast span of 300,000 light-years.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "300,000 span",
+     "col": "ok",
+     "at": "300,000"
+    }
+   ],
+   "prompt": "documentary photograph of NGC 1365 spiral arms, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "NGC 1365 core",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Deep inside the center lies a supermassive black hole with a mass of 2 million solar masses.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Black hole mass",
+      "keyword": "2 million",
+      "note": "solar masses"
+     },
+     "at": "2"
+    }
+   ],
+   "prompt": "documentary photograph of NGC 1365 core, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "photo": "NGC 1365 bar rotation",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The outer parts of the bar complete one circuit in about 350 million years.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "350M years",
+     "col": "cy",
+     "at": "350"
+    }
+   ],
+   "prompt": "documentary photograph of NGC 1365 bar rotation, natural light, no text, no people"
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "photo": "NGC 1365 wide field",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Astronomer James Dunlop discovered this cosmic giant on 2 September 1826.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "1826 discovery",
+     "col": "ir",
+     "at": "1826"
+    }
+   ],
+   "prompt": "documentary photograph of NGC 1365 wide field, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "photo": "NGC 1365",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Not all spirals are simple pinwheels.",
+   "hud": [
+    {
+     "t": "title",
+     "text": "Barred *Realities*",
+     "at": "pinwheels"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "myth_fact",
+  "why": "topic fit",
+  "lemo_style": [
+   "Caption News",
+   "Swiss Motion Graphics",
+   "Visual Investigation"
+  ]
+ },
+ "_facts": {
+  "title": "NGC 1365",
+  "url": "https://en.wikipedia.org/wiki/NGC_1365",
+  "text": "NGC 1365, also known as the Fornax Propeller Galaxy or the Great Barred Spiral Galaxy, is a double-barred spiral galaxy about 56 million light-years away in the constellation Fornax. It was discovered by Scottish astronomer James Dunlop on 2 September 1826. == Characteristics ==\nNGC 1365 is a large barred spiral galaxy in the Fornax Cluster. Within the larger long bar stretching across the center of the galaxy appears to be a smaller bar that comprises the core, with an apparent size of about 50″ × 40″. This second bar is more prominent in infrared images of the central region of the galaxy, and likely arises from a combination of dynamical instabilities of stellar orbits in the region, along with gravity, density waves, and the overall rotation of the disc. The inner bar structure likely rotates as a whole more rapidly than the larger long bar, creating the diagonal shape seen in images. The spiral arms extend in a wide curve north and south from the ends of the east–west bar and form an almost ring-like Z-shaped halo. Astronomers think NGC 1365's prominent bar plays a crucial role in the galaxy's evolution, drawing gas and dust into a star-forming maelstrom and ultimately feeding material into the central black hole. NGC 1365, including its two outer spiral arms, spreads over around 300,000 light-years. Different parts of the galaxy take different times to make a full rotation around the core of the galaxy, with the outer parts of the bar completing one circuit in about 350 million years. NGC 1365 and other galaxies of its type have come to more prominence in recent years with new observations indicating that the Milky Way could also be a barred spiral galaxy. Such galaxies are quite common — two thirds of spiral galaxies are barred according to recent estimates, and studying others can help astronomers understand our own galactic home. == Supernovae ==\nFour supernovae have been observed in NGC 1365:\n\nSN 1957C (type unknown, mag. 16.5) was discovered by Howard S. Gates on 19 October 1957. SN 1983V (Type Ic, mag. 13.5) was discovered by Robert Evans on November 25, 1983, and independently discovered by P. O. Lindblad and P. Grosbol on 27 November 1983. SN 2001du (Type II, mag. 14) was discovered by Robert Evans on 24 August 2001. SN 2012fr (Type Ia, mag. 14.7) was discovered by Alain Klotz on 27 October 2012. == Supermassive black hole ==\nThe central supermassive black hole in the active nucleus, which has a mass of about 2 million solar masses or half the mass of the Milky Way's central black hole Sagittarius A*, rotates at close to the speed of light. These observations, announced in February 2013, were made using the X-ray telescope satellite NuSTAR. == The location of NGC 1365 in the sky ==\nAs seen from Earth, the location of NGC 1365 is one and a half degrees eastward of Philip S. Harrington's STAR 2 which is a telescopic asterism in the shape of a triangle, composed of the stars χ (Chi) 1-2-3 Fornacis. == See also ==\nNGC 1300\nNGC 1097\nList of NGC objects (1001–2000)\n\n\n== References ==\n\n\n== External links ==\n\nAn Elegant Galaxy in an Unusual Light — ESO press release 22 September 2010\nThe Great Barred Spiral Galaxy\nFine Details in a Barred Galaxy — ESO press release 27 February 1999\nStarry Bulges Yield Secrets to Galaxy Growth — Hubble Space Telescope press release October 6, 1999 01:00 PM (EDT)\nStarry bulges yield secrets to galaxy growth Lars Lindberg Christensen, ESA/Hubble news release 6 October 1999\nSupermassive Black Hole Spins Super-Fast (Release No.: 2013-07 : February 27, 2013)\nNASA's NuSTAR Helps Solve Riddle of Black Hole Spin NuSTAR Feb 27, 2013\nEXTREME X-RAY VARIABILITY AND ABSORPTION IN NGC 1365 Archived 2014-12-18 at the Wayback Machine XMM-Newton\n\"NGC 1365\". SIMBAD. Harvard–Smithsonian Center for Astrophysics. Retrieved 2013-03-06. NGC 1365 at Constellation Guide\n\nSOURCE arxiv.org (https://arxiv.org/html/astro-ph/9705032v1):\n##### Report GitHub Issue Content selection saved. Describe the issue below: # The Abundance Gradient of NGC 1365: Evidence for a Recently Formed Bar in an Archetype Barred Spiral Galaxy? ###### Abstract Emission-line optical spectrophotometry for 55 H ii regions in the prominent southern barred spiral galaxy NGC 1365 is presented. Nebular diagnostic diagrams such as [N ii]/[O ii] and [S ii]/[O ii] versus ([O ii] + [O iii])/Hβ\\beta show that the H ii regions of the barred galaxy have the same range of physical conditions as found in non-barred late-type galaxies. Extinction is moderately high across the disc and there is evidence for a slight trend of extinction with galactocentric distance; the logarithmic extinction at Hβ\\beta falls from about cc(Hβ\\beta) = 1.2 in the centre to 0.6 – 0.8 in the outer regions. The global O/H distribution has a moderate gradient of ∼−0.5\\sim-0.5 dex ρ0\\rho\\_{0}-1 (∼−0.02\\sim-0.02 dex kpc-1) consistent with the known trend between the slope of the abundance gradient and the strength of the bar. A break is seen in the O/H gradient just beyond the -4/1 resonance, the gradient being moderately steep at ∼−0.8\\sim-0.8 dex ρ0−1\\rho\\_{0}^{-1} (–0.05 dex/kpc) inside this resonance, and flat beyond ρ/ρ0\\rho/\\rho\\_{0} ≥\\geq 0.55. The abundance distribution is compared with another barred spiral galaxy, NGC 3359, and with that of two well-sampled normal spiral galaxies, NGC 2997 and M 101. The possibility that the bar formed recently in NGC 1365 is considered. The difficulties encountered in doing spectrophotometry with fibre optics are discussed and shown not to be insurmountable. ###### Keywords: ## 1 Introduction Bars, or non-axisymmetric central light distributions, are found in about 2/3 of the disc galaxies in the present-day universe (Sellwood & Wilkinson [Sellwood & Wilkinson 1993]). Mechanisms for bar formation have been explored quite extensively (Noguchi [Noguchi 1988], [Noguchi 1996a], [Noguchi 1996b], Shlosman & Noguchi [Shlosman & Noguchi1993]). As a result of cooling, gas discs are subject to gravitational instability and bars can arise spontaneously. In galaxies of earlier types, due the stabilizing effect of the growing bul\n\nSOURCE antwrp.gsfc.nasa.gov (http://antwrp.gsfc.nasa.gov/apod/ap970519.html):\nAPOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. # Barred Spiral Galaxy NGC 1365 **Explanation:** Many spiral galaxies have bars across their centers. Even our own Milky Way Galaxy is thought to have a bar , but perhaps not so prominent as the one in NGC 1365, shown above. The persistence and motion of the bar imply relatively massive spiral arms . The placements of bright young blue stars and dark dust lanes also indicate a strong rotating density wave of star formation. NGC 1365 is a member of the Fornax Cluster of Galaxies . Because NGC 1365 is relatively nearby, simultaneous measurements of its speed and distance are possible, which help astronomers estimate how fast our universe is expanding . | Date | May 19, 1997 | |---|---| | Credit | Credit and Copyright: D. Malin (AAO), AATB | | Authors & editors: | Robert Nemiroff (MTU) & Jerry Bonnell (UMCP) | | A service of: | ASD at NASA / GSFC,NASA Science Activation & Michigan Tech. U. |\n\nSOURCE apod.nasa.gov (https://apod.nasa.gov/apod/ap030413.html):\nAPOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. # NGC 1365: A Nearby Barred Spiral Galaxy **Explanation:** Many spiral galaxies have bars across their centers. Even our own Milky Way Galaxy is thought to have a bar , but perhaps not so prominent as the one in NGC 1365, shown above . The persistence and motion of the bar imply relatively massive spiral arms . The placements of bright young blue stars and dark dust lanes also indicate a strong rotating density wave of star formation. NGC 1365 is a member of the Fornax Cluster of Galaxies . Because NGC 1365 is relatively nearby, simultaneous measurements of its speed and distance are possible, which help astronomers estimate how fast our universe is expanding . | Date | April 13, 2003 | |---|---| | Credit | Credit: FORS Team , 8.2-meter VLT Antu , ESO | | Authors & editors: | Robert Nemiroff (MTU) & Jerry Bonnell (UMCP) | | A service of: | ASD at NASA / GSFC,NASA Science Activation & Michigan Tech. U. |\n\nSOURCE science.nasa.gov (https://science.nasa.gov/image-article/apod-1999-june-24-ngc-1365-a-nearby-barred-spiral-galaxy):\n![NASA Logo](https://www.nasa.gov) - Explore Search ![NASA Logo](https://www.nasa.gov) - News & Events - **News & Events** - Recently Published - Video Series on NASA+ - Podcasts & Audio - Blogs - Newsletters - Social Media - Media Resources - Multimedia - **Multimedia** - NASA+ - Images - NASA Live - NASA Apps - Podcasts - Image of the Day - e-Books - 3D Resources - Interactives - STEM Multimedia - NASA Brand & Usage Guidelines - NASA+ Search ## Suggested Searches - Artemis - ISS - Roman - Webb - Quesst - Moon Base - View All Topics A-Z <!--THE END--> - Home - Missions - Humans in Space - Earth - The Solar System - The Universe - Science - Aeronautics - Technology - Learning Resources - About NASA - Español * * * - News & Events - Multimedia - NASA+ ### Highlights ![NASA Releases First Images From Nancy Grace Roman Space Telescope \\ 7 min read \\ **NASA Releases First Images From Nancy Grace Roman Space Telescope** \\ article11 hours ago](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/) ![NASA’s Europa Clipper Successfully Completes Earth Gravity Assist \\ 1 min read \\ **NASA’s Europa Clipper Successfully Completes Earth Gravity Assist** \\ article4 days ago](https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/) ![NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution \\ 5 min read \\ **NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution** \\ article2 weeks ago](https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/) Back * * * **Missions** - Search All NASA Missions - A to Z List of Missions - Upcoming Launches and Landings - Spaceships and Rockets - Communicating with Missions - Artemis - James Webb Space Telescope - Hubble Space Telescope - International Space Station - OSIRIS-REx **Humans in Space** - Why Go to Space - Astronauts - Commercial Space - Destinations - Spaceships and Rockets - Living in Space **Earth** - Explore Earth Science - Climate Change - Earth, Our Planet - Earth Science in Action - Earth Multimedia - Earth Data - Earth Science Researchers **The Solar System*\n\nSOURCE sci.esa.int (https://sci.esa.int/web/hubble/-/16067-galaxy-ngc-1365):\n## Galaxy NGC 1365 Depicts: NGC 1365, IRAS 03317-3618 Copyright: W. Freedman (Carnegie Observatories), the Hubble Space Telescope Key Project team, and NASA A barred spiral galaxy is characterized by a \"bar\" of stars, dust and gas across its center. The black and white photograph from a ground-based telescope shows the entire galaxy, which is visible from the Southern Hemisphere. Last Update: 1 September 2019",
+  "extra_sources": [
+   "https://arxiv.org/html/astro-ph/9705032v1",
+   "http://antwrp.gsfc.nasa.gov/apod/ap970519.html",
+   "https://apod.nasa.gov/apod/ap030413.html",
+   "https://science.nasa.gov/image-article/apod-1999-june-24-ngc-1365-a-nearby-barred-spiral-galaxy",
+   "https://sci.esa.int/web/hubble/-/16067-galaxy-ngc-1365"
+  ]
+ },
+ "_writer": "gemini"
+}

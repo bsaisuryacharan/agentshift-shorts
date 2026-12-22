@@ -1,5 +1,5 @@
 {
- "current": "animal-breathe-plant-a1",
+ "current": "barred-spiral-galaxies-truth-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2191,6 +2191,32 @@
    "uploaded": {
     "id": "ihC7d0LNPRU",
     "url": "https://youtube.com/watch?v=ihC7d0LNPRU",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
+  },
+  "barred-spiral-galaxies-truth-a1": {
+   "title": "The truth about barred spiral galaxies",
+   "base": "barred-spiral-galaxies-truth-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 8,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "51014532664",
+   "uploaded": {
+    "id": "3WlWV7qQnLw",
+    "url": "https://youtube.com/watch?v=3WlWV7qQnLw",
     "privacy": "public",
     "wanted": "public",
     "publish_at": null
