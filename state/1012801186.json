@@ -1,5 +1,5 @@
 {
- "current": "truth-about-ancient-humans-a1",
+ "current": "animal-breathe-plant-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2165,6 +2165,32 @@
    "uploaded": {
     "id": "rpo7mmOv5n0",
     "url": "https://youtube.com/watch?v=rpo7mmOv5n0",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
+  },
+  "animal-breathe-plant-a1": {
+   "title": "What If An Animal Could Breathe Like A Plant",
+   "base": "animal-breathe-plant-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 9,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "50970754294",
+   "uploaded": {
+    "id": "ihC7d0LNPRU",
+    "url": "https://youtube.com/watch?v=ihC7d0LNPRU",
     "privacy": "public",
     "wanted": "public",
     "publish_at": null

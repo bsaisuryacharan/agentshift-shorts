@@ -1,0 +1,205 @@
+{
+ "id": "animal-breathe-plant-a1",
+ "title": "What If An Animal Could Breathe Like A Plant",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "WHAT IF",
+ "format": "what_if",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Mixotroph",
+  "b1": "https://www.scientificamerican.com/article/tiny-creatures-part-plant-and-part-animal-may-control-the-fate-of-the-planet",
+  "b2": "https://en.wikipedia.org/wiki/Mixotroph",
+  "b3": "https://en.wikipedia.org/wiki/Mixotroph",
+  "b4": "https://en.wikipedia.org/wiki/Mixotroph",
+  "b5": "https://en.wikipedia.org/wiki/Mixotroph",
+  "outro": "https://en.wikipedia.org/wiki/Mixotroph",
+  "wiki": "https://en.wikipedia.org/wiki/Mixotroph",
+  "ref1": "https://www.scientificamerican.com/article/tiny-creatures-part-plant-and-part-animal-may-control-the-fate-of-the-planet",
+  "ref2": "https://www.britannica.com/science/mixotroph",
+  "ref3": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2794545",
+  "ref4": "https://repository.library.noaa.gov/view/noaa/62103/noaa_62103_DS1.pdf",
+  "ref5": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5563798"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of microscopic marine plankton in deep blue water, documentary look, natural light, no text, no people",
+   "photo": "microscopic marine plankton",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "What if an animal could make food from sunlight?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "what if?",
+     "at": "What"
+    },
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "SUNLIGHT ANIMAL",
+      "kicker": "HYPOTHESIS"
+     },
+     "at": "sunlight",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of microscopic marine organism Dinophysis in water, scientific documentary style, no text, no people",
+   "photo": "Dinophysis plankton",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In the open ocean, tiny creatures hunt like animals and grow like plants.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "PLANT AND ANIMAL"
+     },
+     "at": "plants",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic 9:16 macro view of marine organism Mesodinium in blue water, scientific documentary look, no text, no people",
+   "photo": "Mesodinium",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "One creature called Mesodinium reaches 22 microns across.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "22 microns size",
+     "at": "22"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 macro view of microscopic algae cells in water, scientific research style, no text, no people",
+   "photo": "green algae cells",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "These organisms use a mix of different energy sources instead of one trophic mode.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "MIXED ENERGY SOURCES",
+      "keyword": "ENERGY",
+      "note": "dual mode"
+     },
+     "at": "energy",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "prompt": "photoreal cinematic 9:16 macro view of spotted salamander cell structure with algae, scientific lab look, no text, no people",
+   "photo": "Ambystoma maculatum cell",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Vertebrates can do this too, like the spotted salamander hosting algae inside cells.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "HOSTING",
+      "options": "ALGAE, PLANTS, CELLS"
+     },
+     "at": "salamander",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 macro view of coral reef polyps underwater, natural blue light, documentary style, no text, no people",
+   "photo": "reef building corals",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Reef building corals also host microalgae within their living structures.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "CORAL ALGAE",
+     "col": "am",
+     "at": "corals"
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Nature blurs the line between hunter and plant.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "VERDICT",
+     "col": "ok",
+     "at": "blurs"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "what_if",
+  "why": "topic fit",
+  "lemo_style": [
+   "Sci-fi Hologram HUD",
+   "Isometric Infographic",
+   "Sports Telestrator"
+  ]
+ },
+ "_facts": {
+  "title": "Mixotroph",
+  "url": "https://en.wikipedia.org/wiki/Mixotroph",
+  "text": "A mixotroph is an organism that uses a mix of different sources of energy and carbon, instead of having a single trophic mode. Mixotrophs are situated somewhere on the continuum from complete autotrophy to complete heterotrophy. It is estimated that mixotrophs comprise more than half of all microscopic plankton. There are two types of eukaryotic mixotrophs. There are those with their own chloroplasts – including those with endosymbionts providing the chloroplasts. And there are those that acquire them through kleptoplasty, or through symbiotic associations with prey, or through 'enslavement' of the prey's organelles. Possible combinations include photo- and chemotrophy, besides litho- and organotrophy, the latter including osmotrophy, phagotrophy and myzocytosis. Mixotrophs can be either eukaryotic or prokaryotic. Mixotrophs can take advantage of different environmental conditions. A given trophic mode of a mixotroph organism is called obligate when it is indispensable for its growth and maintenance; a trophic mode is facultative when used as a supplemental source. Some organisms have incomplete Calvin cycles, so that they are incapable of fixing carbon dioxide and must use organic carbon sources. == Obligate or facultative ==\nOrganisms may employ mixotrophy obligately or facultatively. Obligate mixotrophy: To support growth and maintenance, an organism must utilize both heterotrophic and autotrophic means. Obligate autotrophy with facultative heterotrophy: Autotrophy alone is sufficient for growth and maintenance, but heterotrophy may be used as a supplementary strategy when autotrophic energy is not enough, for example, when light intensity is low. Facultative autotrophy with obligate heterotrophy: Heterotrophy is sufficient for growth and maintenance, but autotrophy may be used to supplement, for example, when prey availability is very low. Facultative mixotrophy: Maintenance and growth may be obtained by heterotrophic or autotrophic means alone, and mixotrophy is used only when necessary. == Plants ==\n\nAmongst plants, mixotrophy classically applies to carnivorous, hemi-parasitic and myco-heterotrophic species. However, this characterisation as mixotrophic could be extended to a higher number of clades as research demonstrates that organic forms of nitrogen and phosphorus—such as DNA, proteins, amino-acids or carbohydrates—are also part of the nutrient supplies of a number of plant species. Mycoheterotrophic plants form symbiotic relationships with mycorrhizal fungi, which provide them with organic carbon and nutrients from nearby photosynthetic plants or soil. They often lack chlorophyll or have reduced photosynthetic capacity. An example is Indian pipe, a white, non-photosynthetic plant that relies heavily on fungal networks for nutrients. Pinesap also taps into fungal networks for sustenance, similar to Indian pipe. Certain orchids, such as Corallorhiza, depend on fungi for carbon and nutrients while developing photosynthetic capabilities (especially in their early stages). Carnivorous plants are plants that derive some or most of their nutrients from trapping and consuming animals or protozoans, typically insects and other arthropods, and occasionally small mammals and birds. They have adapted to grow in waterlogged sunny places where the soil is thin or poor in nutrients, especially nitrogen, such as acidic bogs. Hemiparasitic plants are partially parasitic, attaching to the roots or stems of host plants to extract water, nutrients, or organic compounds while still performing photosynthesis. Examples are mistletoe (absorbs water and nutrients from host trees but also photosynthesizes), Indian paintbrush (connects to the roots of other plants for nutrients while maintaining photosynthetic leaves), and Yellow rattle (a root parasite that supplements its nutrition by tapping into host plants). Some epiphytic plants, which are plants that grow on other plants, absorb organic matter, such as decaying debris or animal waste, through specialized structures while still photosynthesizing. For example, some bromeliads have tank-like leaf structures that collect water and organic debris, absorbing nutrients through their leaves. Also, some epiphytic orchids absorb nutrients from organic matter caught in their aerial roots. Some plants incorporate algae or cyanobacteria, which provide photosynthetically derived carbon, while the plant also absorbs external nutrients. For example, Azolla filiculoides, is a floating fern that hosts the nitrogen-fixing cyanobacteria Anabaena in its leaves, supplementing nutrient intake while photosynthesizing. This has led to the plant being dubbed a \"super-plant\", as it can readily colonise areas of freshwater, and grow at great speed - doubling its biomass in as little as 1.9 days. == Animals ==\nMixotrophy is less common among animals than among plants and microbes, but there are many examples of mixotrophic invertebrates and at least one example of a mixotrophic vertebrate. The spotted salamander, Ambystoma maculatum, also hosts microalgae within its cells. Its embryos have been found to have symbiotic algae living inside them, the only known example of vertebrate cells hosting an endosymbiont microbe (unless mitochondria is considered). Zoochlorella is a nomen rejiciendum for a genus of green algae assigned to Chlorella. The term zoochlorella (plural zoochlorellae) is sometimes used to refer to any green algae that lives symbiotically within the body of a freshwater or marine invertebrate or protozoan. Reef-building corals (Scleractinia), like many other cnidarians (e.g. jellyfish, anemones), host endosymbiotic microalgae within their cells, thus making them mixotrophs.\n\nSOURCE scientificamerican.com (https://www.scientificamerican.com/article/tiny-creatures-part-plant-and-part-animal-may-control-the-fate-of-the-planet):\nScientific American SubscribeSign In Read the November Issue: Social Media Addiction April 1, 2018 12min read ![Google Logo Add Us On GoogleAdd SciAm](https://www.google.com/preferences/source?q=scientificamerican.com) Tiny Creatures, Part Plant and Part Animal, May Control the Fate of the Planet Mixotrophs, tiny sea creatures that hunt like animals but grow like plants, can change everything from fish populations to rates of global warming By Aditee Mitra **SUCKER PUNCH:** One mixotroph, *Dinophysis* (*right*), sucks photosynthesizing organs from another, *Mesodinium.* *Mark Ross Studios* Summer sunlight flickers through warm waters off the coast of Spain. The sea looks calm and peaceful. Near the surface, invisible to the naked eye, a swarm of microscopic plankton, some orange-pink and others dark green, swims in lazy circles, capturing the sun’s rays and using the solar energy to make nutrients through photosynthesis. Suddenly, a tentacled creature called *Mesodinium*—at 22 microns, a giant next to some of the three-micron sun-gathering plankton—comes zigzagging through the waters, drawn by sugars and amino acids leaking from the smaller organisms. Its tentacles shoot out and engulf the hapless green prey, or nanoflagellates, which are completely consumed and digested. The predator is pickier, though equally brutal, with its pink-colored prey, called cryptophytes. While it digests and destroys most pieces, the attacker takes in the organelles responsible for photosynthesis whole. Within minutes the pale *Mesodinium* starts to turn darker red as it fills its body with the stolen parts—chloroplasts and nucleosomes—which remain intact and functional. *Mesodinium* is not able to take in and use carbon dioxide as true photosynthesizers are, so it relies on its victims’ chloroplasts to accomplish that task. The creature’s dual strategy of hunting for food like an animal and photosynthesizing like a plant is known as mixotrophy. *Mesodinium* does not, however, get to hold onto its loot for long. Nearby lurks yet another mixotroph, slightly larger and with different hunting skills: the dinoflagellate *Dinophysis*. It starts circling the other creature and then shoots\n\nSOURCE britannica.com (https://www.britannica.com/science/mixotroph):\n# mixotroph ## Quick Summary Mixotrophs are organisms that can derive nourishment through both autotrophic and heterotrophic mechanisms. This means they can produce their own food, like plants do through photosynthesis, and also ingest other organisms for nutrients, similar to animals.12 Many protozoans, which are single-celled organisms, exhibit mixotrophy. Some combine photosynthesis with the ingestion of food sources such as bacteria, algae, or other protozoans. This dual strategy is often an adaptation to environments where food is scarce, allowing them to supplement their energy intake. For instance, some planktonic mixotrophs primarily photosynthesize but also consume bacteria to obtain essential nutrients like phosphorus and nitrogen.23 using AI. AI can make mistakes, so verify using Britannica articles. Ask Britannica AI about this topic Britannica doesn't have a full article on this topic, so we've curated a list of our relevant coverage. - protozoan/ Mixotrophy All protozoans engage in heterotrophy, but not all protozoans are exclusive heterotrophs. Those that combine autotrophy (self-sustaining food production from a carbon source and inorganic nitrogen) and heterotrophy (ingesting other organisms to acquire carbon) are known as mixotrophs. The degree of mixotrophy in a… Read More All protozoans engage in heterotrophy, but not all protozoans are exclusive heterotrophs. Those that combine autotrophy (self-sustaining food production from a carbon source and inorganic nitrogen) and heterotrophy (ingesting other organisms to acquire carbon) are known as mixotrophs. The degree of mixotrophy in a… Read More - protozoan/ Symbiotic mixotrophy Mixotrophy is a common phenomenon among free-living protozoans, which usually obtain the capability of photosynthesis from symbionts that are acquired with each new generation (i.e., the photosynthetic machinery is not inherited). Symbiotic mixotrophy, however, is not “true” mixotrophy, since the combined metabolism results from a… Read More Mixotrophy is a common phenomenon among free-living protozoans, which usually obtain the capability of photosynthesis from symbionts that are acquired with each new generation (i.e.,\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC2794545):\n# Reverse Evolution: Driving Forces Behind the Loss of Acquired Photosynthetic Traits Francisco de Castro, Ursula Gaedke, Jens Boenigk PLoS ONE · 2009-12-29 · 4(12):e8465 · DOI: 10.1371/journal.pone.0008465 · PMID: 20041159 · PMCID: PMC2794545 ## Abstract ### Background The loss of photosynthesis has occurred often in eukaryotic evolution, even more than its acquisition, which occurred at least nine times independently and which generated the evolution of the supergroups Archaeplastida, Rhizaria, Chromalveolata and Excavata. This secondary loss of autotrophic capability is essential to explain the evolution of eukaryotes and the high diversity of protists, which has been severely underestimated until recently. However, the ecological and evolutionary scenarios behind this evolutionary “step back” are still largely unknown. ### Methodology/Principal Findings Using a dynamic model of heterotrophic and mixotrophic flagellates and two types of prey, large bacteria and ultramicrobacteria, we examine the influence of DOC concentration, mixotroph's photosynthetic growth rate, and external limitations of photosynthesis on the coexistence of both types of flagellates. Our key premises are: large bacteria grow faster than small ones at high DOC concentrations, and vice versa; and heterotrophic flagellates are more efficient than the mixotrophs grazing small bacteria (both empirically supported). We show that differential efficiency in bacteria grazing, which strongly depends on cell size, is a key factor to explain the loss of photosynthesis in mixotrophs (which combine photosynthesis and bacterivory) leading to purely heterotrophic lineages. Further, we show in what conditions an heterotroph mutant can coexist, or even out-compete, its mixotrophic ancestor, suggesting that bacterivory and cell size reduction may have been major triggers for the diversification of eukaryotes. ### Conclusions/Significance Our results suggest that, provided the mixotroph's photosynthetic advantage is not too large, the (small) heterotroph will also dominate in nutrient-poor environments and will readily invade a community of mixotrophs and bacteria, due to its higher efficiency exploiting t\n\nSOURCE repository.library.noaa.gov (https://repository.library.noaa.gov/view/noaa/62103/noaa_62103_DS1.pdf):\nReceived: 24 July 2023 | Accepted: 15 November 2023 DOI: 10.1111/jpy.13418 <u>RESEARCH ARTICLE</u> # Environment-dependent metabolic investments in the **mixotrophic chrysophyte** ## Gina S. Barbaglia¹ | ¹Department of Ecology, Evolution, and Marine Biology, University of California— Santa Barbara, Santa Barbara, California, USA ²Biology Department, Woods Hole Oceanographic Institution, Woods Hole, Massachusetts, USA ³Washington Sea Grant, University of Washington, Seattle, Washington, USA **Correspondence** Gina Barbaglia and Holly Moeller, Department of Ecology, Evolution, and Marine Biology, University of California— Santa Barbara, Santa Barbara, CA 93106, USA. Email: barbaglia@ucsb.edu and holly.moeller@lifesci.ucsb.edu **Funding information** Division of Ocean Sciences, Grant/ Award Number: OCE- 1851194; Simons Foundation, Grant/Award Number: Award 689265 **Editor:** M. Roleda # Ochromonas ## | Meredith Honig¹ | **1,3** **Bui** ### Abstract Mixotrophic protists combine photosynthesis and phagotrophy to obtain energy and nutrients. Because mixotrophs can act as either primary pro- ducers or consumers, they have a complex role in marine food webs and biogeochemical cycles. Many mixotrophs are also phenotypically plastic and can adjust their metabolic investments in response to resource availability. Thus, a single species's ecological role may vary with environmental conditions. Here, we quantified how light and food availability impacted the growth rates, energy acquisition rates, and metabolic investment strategies of eight strains of the mixotrophic chrysophyte, *Ochromonas*. All eight *Ochromonas* strains photoacclimated by decreasing chlorophyll content as light intensity increased. Some strains were obligate phototrophs that required light for growth, while other strains showed stronger metabolic responses to prey availability. When prey availability was high, all eight strains exhibited accel- erated growth rates and decreased their investments in both photosynthesis and phagotrophy. Photosynthesis and phagotrophy generally produced additive benefits: In low-prey environments, *Ochromonas* growth rates increased to maximum, light-saturated rates with i\n\nSOURCE ncbi.nlm.nih.gov (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5563798):\nAn official website of the United States government Here's how you know **Official websites use .gov** A **.gov** website belongs to an official government organization in the United States. **Secure .gov websites use HTTPS** A **lock** ( ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. ![NCBI home page](https://www.ncbi.nlm.nih.gov/) * Dashboard * Publications * Account settings * Journal List * User Guide * ![View on publisher site icon](https://doi.org/10.1098/rspb.2017.0664 \"View on publisher site\") * ![Download PDF icon](pdf/rspb20170664.pdf \"Download PDF\") * ## PERMALINK As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice . 2017 Aug 2;284(1860):20170664. doi: 10.1098/rspb.2017.0664 # Oceanic protists with different forms of acquired phototrophy display contrasting biogeographies and abundance S G Leles ### S G Leles 1Biosciences, Swansea University, Singleton Park, Swansea SA2 8PP, UK Find articles by S G Leles 1, A Mitra ### A Mitra 1Biosciences, Swansea University, Singleton Park, Swansea SA2 8PP, UK Find articles by A Mitra 1,✉, K J Flynn ### K J Flynn 1Biosciences, Swansea University, Singleton Park, Swansea SA2 8PP, UK Find articles by K J Flynn 1, D K Stoecker ### D K Stoecker 2Horn Point Laboratory, University of Maryland Center for Environmental Science, Cambridge, MD 21613, USA Find articles by D K Stoecker 2, P J Hansen ### P J Hansen 3Marine Biological Section, University of Copenhagen, 3000 Helsingør, Denmark Find articles by P J Hansen 3, A Calbet ### A Calbet 4Institut de Ciències del Mar, CSIC. Pg Marítim de la Barceloneta 37-49, 08003, Barcelona, Spain Find articles by A Calbet 4, G B McManus ### G B McManus 5Department of Marine Sciences, University of Connecticut, Groton CT, 06340, USA Find articles by G B McManus 5, R W Sanders ### R W Sanders 6Department of Biology, Temple University, Philadelphia, PA 19122, USA Find articles by R W Sanders 6, D A Caron ### D A Ca",
+  "extra_sources": [
+   "https://www.scientificamerican.com/article/tiny-creatures-part-plant-and-part-animal-may-control-the-fate-of-the-planet",
+   "https://www.britannica.com/science/mixotroph",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2794545",
+   "https://repository.library.noaa.gov/view/noaa/62103/noaa_62103_DS1.pdf",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5563798"
+  ]
+ },
+ "_writer": "gemini"
+}
