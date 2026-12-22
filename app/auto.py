@@ -452,6 +452,15 @@ def validate_spec(spec: dict, facts_text: str) -> list[str]:
                         if alt in e:
                             e["t"] = e.pop(alt)
                             break
+                if isinstance(e, dict) and e.get("t") in ("title", "sub"):
+                    if not isinstance(e.get("html"), str) or not e["html"].strip():
+                        from html import escape
+                        for field in ("text", "title", "label", "sub"):
+                            if isinstance(e.get(field), str) and e[field].strip():
+                                e["html"] = escape(e.pop(field).strip(), quote=False)
+                                break
+                        else:
+                            errs.append(f"{b.get('key')}: {e['t']} needs visible text in html")
                 if isinstance(e, dict) and e.get("t") in gallery_hf.names():       # {"t":"titlecard-lockup", ...} -> {"t":"hf","name":"titlecard-lockup","vars":{...}}
                     name = e.pop("t")
                     given = e.pop("vars", None) if isinstance(e.get("vars"), dict) else {}
