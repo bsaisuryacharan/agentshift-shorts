@@ -662,7 +662,8 @@ Score 1-10: hook (do the first frames make a clear, surprising promise), visual_
 extra fingers, soft/blurry pictures), accuracy (every claim and number on screen and in the narration is stated by the FACTS for that same thing - e.g. '22 crewed descents' does not support '22 humans'; score 5 or less for any such error), originality (new angle, not a re-cut),
 policy (nothing misleading or against YouTube rules), visual_variety (different picture/camera every ~3-5 s), polish (lighting, no AI artefacts,
 no clipped text), hierarchy (one focal point, legible type), consistency (one visual language), payoff (last frame closes the loop).
-Also list concrete fixes. Return JSON {{"scores":{{"hook":n,"visual_quality":n,"accuracy":n,"originality":n,"policy":n,"visual_variety":n,
+List wrong or generic stand-ins for specific subjects in visual_mismatches as beat and corrective action strings. Return an empty array when all subjects match.
+Also list concrete fixes. Return JSON {{"visual_mismatches":[],"scores":{{"hook":n,"visual_quality":n,"accuracy":n,"originality":n,"policy":n,"visual_variety":n,
 "polish":n,"hierarchy":n,"consistency":n,"payoff":n}},"fixes":["beat key: change"],"failing_part":"script|images|voice|none"}}.
 Pass marks: {PASS}. Score visual_quality <=6 for a wrong subject, misleading reconstruction or imagery unrelated to the claim.
 Score visual_variety <=6 for repeated assets disguised by zooms or changing captions. Score hook <=6 if the opening needs sound to make sense.
@@ -693,8 +694,19 @@ def judge(run: Path, spec: dict, writer: str) -> dict:
     if len(s) != len(floors):
         raise RuntimeError("incomplete frame review")
     weak = [f"{k}: scored {s[k]}, need {v}" for k, v in floors.items() if s[k] < v]
+    mismatches = out.get("visual_mismatches", [])
+    if not isinstance(mismatches, list):
+        raise RuntimeError("invalid visual mismatch review")
+    weak.extend("Replace mismatched subject: " + str(note)[:250] for note in mismatches[:5])
+    fixes = out.get("fixes") or []
+    if not isinstance(fixes, list):
+        fixes = [str(fixes)]
+    # Legacy reviewers sometimes report a mismatch only in their prose.
+    for note in fixes:
+        if re.search(r"generic (?:microscopic |stock )?(?:stock|landscape|image|photo|footage|clip)|wrong (?:species|animal|subject)|unrelated (?:image|photo|clip|footage)", str(note), re.I):
+            weak.append("Replace mismatched subject: " + str(note)[:250])
     ok = review_bar(s) and not weak
-    out["fixes"] = weak + [str(f) for f in (out.get("fixes") or []) if isinstance(f, str)]
+    out["fixes"] = weak + [str(f) for f in fixes if isinstance(f, str)]
     # safe_zone is measured by code (qa_v2.safe_zone_overlay), not opinion: it is only recorded here as passing because the hard gate passed first
     (run / "vision.json").write_text(json.dumps({"scores": {**s, "safe_zone": 10}, "verdict": "approve" if ok else "revise",
                                                  "fixes": out.get("fixes", []), "judge": prov}, indent=1))

@@ -79,6 +79,11 @@ def run(spec_path: Path, out_root: Path, workers: int | None = None) -> dict:
     # beats whose still is only a texture (free image quota gone) get real footage as their picture instead
     need = {b["key"]: stills.keywords(stills.TEXTURED_FILES[b["img"]], 3) for b in spec["beats"] if b.get("img") in stills.TEXTURED_FILES}
     vids = footage.ensure(spec, run_dir, need); t0 = _timed(m, "footage", t0)
+    if not vids:
+        diagrams = [b["key"] for b in spec["beats"] if any(
+            h.get("t") in {"bars", "line", "ring", "chain", "delta"} for h in b.get("hud", []) if isinstance(h, dict))]
+        if len(diagrams) < 2:
+            return {"checks": {"visual_proof": "fail: no moving clips. Use different specific footage queries or add two explanatory diagrams (chain, bars, line, ring or delta) grounded in facts. Never invent data."}}
     if left_keys := [key for key in need if key not in vids]:
         return {"checks": {"missing_subject": "fail: replace unavailable images with specific photos or explanatory diagrams: " + ", ".join(left_keys)}}
     timing = asyncio.run(voice.synth(spec, run_dir)); t0 = _timed(m, "voice", t0)
