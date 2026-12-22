@@ -585,6 +585,17 @@ def screen_text(spec: dict) -> str:
     return "\n".join(out)
 
 
+def device_focus(spec: dict) -> list[str]:
+    """Keep product listing details out of mechanism explainers, even if sourced."""
+    text = str(spec.get("title", "")) + " " + screen_text(spec)
+    errors = []
+    if re.search(r"[$€£₹]\s*\d|\b(?:dollars?|rupees?|euros?|USD|INR|MSRP|retails? for|sells? for)\b", text, re.I):
+        errors.append("Remove product prices. Use that beat to explain the mechanism or show its practical effect.")
+    if re.search(r"\b(?:battery|batteries|charge|runtime|operation)\b[^.!?\n]{0,85}\b\d+\s*(?:hours?|hrs?)\b|\b\d+\s*(?:hours?|hrs?)\b[^.!?\n]{0,60}\b(?:battery|batteries|operation|playback|per charge)\b", text, re.I):
+        errors.append("Remove model-specific battery runtime. Demonstrate what changes for the viewer instead.")
+    return errors
+
+
 def audit_claims(spec: dict, facts_text: str) -> list[str]:
     """before a render is spent: every claim the script makes (spoken or on screen) must be stated or directly implied by FACTS. The judge fails the Short
     for accuracy otherwise (the writer adds materials, causes and quantities from its own knowledge). One cheap text call; skipped if the free LLMs are busy."""
@@ -634,7 +645,7 @@ def write_spec(topic: str, facts: dict, notes: list[str] | None = None, fmt: str
     fmt = fmt if fmt in formats.FORMATS else formats.choose(recent_formats())
     user = f"TOPIC: {topic}\n{formats.prompt_block(fmt)}\nFACTS (source {facts['url']}):\n{facts['text'][:WRITER_FACTS]}\n"
     if topic in PITCHES.values():
-        user += "Focus on one familiar device, a visible mechanism and one practical implication. Ignore unrelated topic suggestions. No sales pitch.\n"
+        user += "Focus on one familiar device, a visible mechanism and one practical implication. Each beat must help answer the opening question. Show a practical takeaway. Omit prices, brand comparisons, model-specific specifications and battery runtimes. Do not exaggerate partial effects into total results.\n"
     if topic == PITCHES[HEADPHONES]:
         user += "Show over-ear headphones and an airplane cabin. Contrast steady engine hum and a nearby voice. Explain the microphone and opposing sound, never promise total silence. On the anti-noise beat use footage query 'anti noise waves', no graphic flag, no cuts and minimal HUD.\n"
     nums = allowed_numbers(facts["text"])
@@ -661,6 +672,8 @@ def write_spec(topic: str, facts: dict, notes: list[str] | None = None, fmt: str
     for n in range(5):
         spec, prov = ask(SYSTEM, user, prefer=order[n // 2 % 3])      # a model that keeps failing the schema is swapped out
         errs = validate_spec(spec, facts["text"])
+        if not errs and fmt == "how_it_works":
+            errs.extend(device_focus(spec))
         if not errs:
             errs = audit_claims(spec, facts["text"])             # unsupported claims are fixed before any render is spent; every attempt is checked (the judge still gates accuracy)
             if errs:
@@ -877,7 +890,8 @@ def facts_for(topic: str, wiki: str | None, facts_file: Path | None, deliver: bo
 def run(topic: str, wiki: str | None, out: Path, deliver: bool = True, facts_file: Path | None = None, chat: str | None = None, fmt: str | None = None) -> int:
     facts = facts_for(topic, wiki, facts_file, deliver, chat)
     from . import research
-    facts = research.enrich(facts, topic, facts.get("title") or wiki)        # + trusted web sources when a TAVILY_API_KEY is set
+    if not (wiki == HEADPHONES and topic == PITCHES[HEADPHONES] and not facts_file):
+        facts = research.enrich(facts, topic, facts.get("title") or wiki)        # + trusted web sources when a TAVILY_API_KEY is set
     (out / "_last.facts.json").parent.mkdir(parents=True, exist_ok=True)
     wiki_title = facts.get("title") or wiki or topic
     fmt = fmt if fmt in formats.FORMATS else formats.choose(recent_formats())
