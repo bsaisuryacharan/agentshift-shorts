@@ -1,10 +1,12 @@
 import json
-from datetime import date
+from datetime import UTC, date, datetime
 
 from app import insights, vidiq
 
 
-def snap(tmp_path, fetched="2026-10-25"):
+def snap(tmp_path, fetched=None):
+    if fetched is None:
+        fetched = datetime.now(UTC).date().isoformat()
     p = tmp_path / "vidiq.json"
     p.write_text(json.dumps({"fetched": fetched, "patterns": ["Short questions win."],
                              "keywords": [{"term": "space fun facts", "monthly": 14669, "competition": 45, "growth_pct": 25.8},

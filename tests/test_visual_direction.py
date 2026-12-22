@@ -39,3 +39,21 @@ def test_weak_visuals_cannot_auto_publish(tmp_path,monkeypatch):
     monkeypatch.setattr(auto,'ask',lambda *a,**kw: ({'scores':scores},'vision'))
     review = auto.judge(tmp_path,{'beats':[], 'sources':{}},'writer')
     assert not review['approved'] and 'visual_variety' in review['fixes'][0]
+
+
+def test_generic_subject_feedback_overrides_high_average(tmp_path,monkeypatch):
+    (tmp_path/'sheet.jpg').write_bytes(b'x')
+    scores = dict(hook=9, visual_quality=9, accuracy=9, originality=9, policy=10, visual_variety=9, polish=9, hierarchy=9, consistency=9, payoff=9)
+    for issue in [{'visual_mismatches':['b2: incorrect species']}, {'fixes':['change the generic microscopic stock to an exact micrograph']}]:
+        monkeypatch.setattr(auto,'ask',lambda *a,**kw: ({'scores':scores,**issue},'vision'))
+        assert not auto.judge(tmp_path,{'beats':[], 'sources':{}},'writer')['approved']
+
+
+def test_missing_motion_requires_explanation(tmp_path,monkeypatch):
+    from app import produce
+    import json
+    spec = tmp_path/'draft.json'
+    spec.write_text(json.dumps({'id':'demo','beats':[{'key':'hook','hud':[]}]}))
+    monkeypatch.setattr(produce.stills,'ensure',lambda *a: [])
+    monkeypatch.setattr(footage,'ensure',lambda *a: {})
+    assert 'visual_proof' in produce.run(spec,tmp_path)['checks']
