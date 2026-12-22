@@ -265,7 +265,7 @@ def ensure(spec: dict, run_dir: Path, need_pictures: dict[str, str] | None = Non
     USED.clear()
     needs = need_pictures or {}
     beats = [b for b in spec["beats"] if not b.get("graphic")]
-    priority = beats[:1] + [b for b in beats if b["key"] in needs] + beats[-1:] + [b for b in beats if b.get("footage")] + beats
+    priority = [b for b in beats if b.get("footage") == "anti noise waves"] + beats[:1] + [b for b in beats if b["key"] in needs] + beats[-1:] + [b for b in beats if b.get("footage")] + beats
     tried = set()
     for b in priority:
         key = b["key"]

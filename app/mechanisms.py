@@ -80,15 +80,41 @@ def point(a,r):
     return 270+round(r*math.cos(a)),480+round(r*math.sin(a))
 
 
+def interference(t):
+    """Illustrative pressure at the ear, with imperfect cancellation."""
+    frame = np.full((960, 540, 3), (42, 28, 19), np.uint8)
+    x = np.arange(46, 469)
+    hum = 48*np.sin((x-46)*math.pi/78 - 5*t)
+    anti = -hum*.89*smooth((t-.22)/.97)
+    rows = [('ENGINE HUM', hum, (248, 222, 64)),
+            ('ANTI-NOISE', anti, (72, 151, 255)),
+            ('AT YOUR EAR', hum + anti, (154, 248, 174))]
+    for i, (label, signal, color) in enumerate(rows):
+        y = 282 + i*166
+        cv2.putText(frame, label, (46, y-67), cv2.FONT_HERSHEY_DUPLEX,
+                    .82, color, 2, cv2.LINE_AA)
+        for grid in range(46, 469, 39):
+            cv2.line(frame, (grid, y-51), (grid, y+51), (64, 46, 34))
+        cv2.line(frame, (46, y), (468, y), (99, 78, 61))
+        pts = np.column_stack((x, np.rint(y-signal))).astype(np.int32)
+        cv2.polylines(frame, [pts], False, tuple(v//3 for v in color), 11, cv2.LINE_AA)
+        cv2.polylines(frame, [pts], False, color, 4, cv2.LINE_AA)
+        cv2.circle(frame, tuple(pts[195]), 7, (255, 255, 255), -1, cv2.LINE_AA)
+    return frame
+
+
 def cutaway(query, dest):
-    if query.lower().strip() not in ('ball bearing', 'ball bearings', 'ball bearing cage'):
+    wave = query.lower().strip() == 'anti noise waves'
+    if not wave and query.lower().strip() not in ('ball bearing', 'ball bearings', 'ball bearing cage'):
         return None
     with subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','540x960','-r','24','-i','-',
                            '-c:v','libx264','-crf','16','-pix_fmt','yuv420p',str(dest)], stdin=subprocess.PIPE) as process:
         for n in range(144):
-            process.stdin.write(bearing(n/24, 1+1.15*(1-smooth(n/55))).tobytes())
+            frame = interference(n/24) if wave else bearing(n/24, 1+1.15*(1-smooth(n/55)))
+            process.stdin.write(frame.tobytes())
         process.stdin.close()
     if process.returncode:
         return None
-    return dict(file=dest.name, id='bearing-cutaway', title='Ball bearing cutaway', center='Agent Shift',
+    return dict(file=dest.name, id='anc-wave' if wave else 'bearing-cutaway',
+                title='Active noise cancellation' if wave else 'Ball bearing cutaway', center='Agent Shift',
                 license='Original illustration', source='Original animation by Agent Shift')

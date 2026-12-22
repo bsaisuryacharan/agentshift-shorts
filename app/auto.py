@@ -153,16 +153,51 @@ def trend_topics(geo: str = "US", n: int = 15) -> list[str]:
     return re.findall(r"<title>(?!Daily Search Trends)([^<]+)</title>", r.text)[:n]
 
 
-EVERGREEN = ["Dyson sphere", "Kessler syndrome", "Carrington Event", "Fermi paradox", "Tunguska event", "Grey goo", "Great Filter",
-             "Yellowstone Caldera", "Year Without a Summer", "Van Allen radiation belt", "Tardigrade", "Project Orion (nuclear propulsion)",
-             "Voyager 1", "Great Dying", "Toba catastrophe theory", "Cretaceous-Paleogene extinction event", "Mars Climate Orbiter", "Space elevator",
-             "Event Horizon Telescope", "Antikythera mechanism", "Voynich manuscript", "Library of Alexandria", "Krakatoa", "Halley's Comet",
-             "Apollo 13", "Chernobyl exclusion zone", "Mid-Atlantic Ridge", "Marianas Trench", "Oort cloud", "Boltzmann brain",
-             "Roman concrete", "Greenland ice sheet", "Gulf Stream", "Antarctic ozone hole", "Cosmic microwave background", "Neutron star",
-             "Magnetar", "Pale Blue Dot", "Hubble Space Telescope", "International Space Station", "Starlink", "James Webb Space Telescope",
-             "Lagrange point", "Solar sail", "Nuclear winter", "Permafrost", "Coral bleaching", "Bioluminescence", "Mycelium", "Octopus intelligence",
-             "Svalbard Global Seed Vault", "Large Hadron Collider", "Quantum entanglement", "Turing test", "Moore's law", "Y2K problem",
-             "Great Pacific garbage patch", "Atacama Desert", "Tardigrades in space", "Ball lightning", "St. Elmo's fire", "Aurora"]
+# One editorial promise for automatic uploads. Subjects are research keys, not claims.
+HEADPHONES = "Noise-cancelling headphones"
+PITCHES = {
+    HEADPHONES: "Why noise-cancelling headphones quiet plane engines but let voices through",
+    "Microwave oven": "Why you can see through the mesh on a microwave door",
+    "Induction cooking": "Why a magnet can help you choose an induction pan",
+    "Capacitive sensing": "Why wet fingers confuse a phone touchscreen",
+    "Optical image stabilization": "What moves inside your phone when your hands shake?",
+    "Automatic transmission": "What holds your car still in Park?",
+    "Elevator": "How an elevator knows when to reopen its doors",
+    "Wireless charging": "Why shifting your phone can stop wireless charging",
+    "Bicycle freewheel": "Why your bike clicks when you stop pedalling",
+    "Polarized sunglasses": "Why turning your head can darken a screen",
+    "QR code": "How a scratched QR code can still scan",
+    "USB-C": "Why identical looking USB-C cables charge at different speeds",
+    "Vacuum flask": "What is inside the walls of a thermos?",
+    "Wi-Fi": "Why moving your router can change your signal",
+    "Washing machine": "Why a washing machine shakes with one heavy towel",
+    "Heat pump": "How an air conditioner moves heat outdoors",
+    "Automatic door": "How a sliding door notices you approaching",
+    "Infrared remote control": "How a remote sends invisible commands",
+    "Fingerprint scanner": "How a phone reads the ridges on a finger",
+    "Electric kettle": "What makes a kettle switch itself off?",
+    "Ball bearing": "Why the balls in a bearing need a cage",
+    "Mechanical keyboard": "What changes inside a key when you press it?",
+    "Dishwasher": "How dishwasher spray arms spin without their own motor",
+    "Zipper": "How one slider joins two rows of teeth",
+    "Escalator": "How escalator steps flatten at the end",
+    "Electric motor": "Why a fan keeps turning after you switch it off",
+    "Inkjet printing": "How a printer turns droplets into sharp letters",
+    "Optical mouse": "Why a computer mouse struggles on glass",
+    "Thermostat": "What makes a thermostat click?",
+    "Bluetooth": "How wireless earbuds share crowded airwaves",
+    "Camera obscura": "Why the image inside a pinhole camera is upside down",
+    "Electronic paper": "Why an e-reader can hold a page without power",
+    "Regenerative braking": "How slowing down can recharge an electric car",
+    "Coffee filter": "Why paper and metal filters change a cup of coffee",
+    "Door closer": "Why some doors slow down just before closing",
+    "Vacuum cleaner": "Why a clogged filter weakens suction",
+    "Bar code": "How a checkout scanner reads stripes",
+    "Touchpad": "How a laptop tracks two fingers",
+    "Light-emitting diode": "How an LED makes light without a hot wire",
+    "Rice cooker": "How a basic rice cooker knows when to switch to warm",
+}
+EVERGREEN = list(PITCHES)
 TOPICS = Path("data/topics.jsonl")      # every topic ever started: unlike history.jsonl (approved Shorts only) this stops repeats of drafts and parked tries
 
 
@@ -231,69 +266,45 @@ def _format_boost() -> dict[str, float]:
 
 
 def pick_topic(deliver_chat: str | None = None, fmt: str | None = None) -> tuple[str, str, str]:
-    """no-input topic choice: Google Trends + Wikipedia most-read + evergreen ideas -> the LLM picks ONE explainer-friendly topic for the chosen FORMAT
-    that has a real Wikipedia article (the research source), skipping anything similar to past Shorts. Returns (topic framing, wiki_title, format)."""
-    import datetime as dt
-    cands = []
+    """Every automatic slot explains one everyday device with a useful takeaway."""
+    available = [key for key in EVERGREEN if not tracker.repeat_of(key, path=ROOT / TOPICS)]
+    if HEADPHONES in available:
+        return PITCHES[HEADPHONES], HEADPHONES, "how_it_works"
+    data = insights.load()
+    signals = (data.get("news") or []) + (data.get("trending") or [])
+    words = lambda text: set(re.findall(r"[a-z]{4,}", text.lower())) - {"your", "what", "when", "with", "from", "inside", "through"}
     try:
-        cands += trend_topics()[:10]
-    except Exception as e:
-        print("trends unavailable:", type(e).__name__)
-    n_trend_only = len(cands)
-    try:
-        d = dt.date.today() - dt.timedelta(days=2)
-        r = httpx.get(f"https://api.wikimedia.org/feed/v1/wikipedia/en/featured/{d:%Y/%m/%d}", timeout=30,
-                      headers={"User-Agent": "AgentShiftShorts/1.0 (https://youtube.com/@agentshiftai)"})
-        cands += [a["normalizedtitle"] for a in r.json().get("mostread", {}).get("articles", [])[:25] if ":" not in a["normalizedtitle"]]
-    except Exception as e:
-        print("wikipedia most-read unavailable:", type(e).__name__)
-    hist = ROOT / LIMITS["history"]
-    past = [json.loads(x)["title"] for x in hist.read_text().splitlines()[-40:]] if hist.exists() else []
-    import random
-    used = used_topics()
-    items = [(c, "trend" if i < n_trend_only else "wiki") for i, c in enumerate(cands) if _norm_topic(c) not in used and not tracker.repeat_of(c)]
-    news = (insights.load().get("news") or [])[:12]                      # science/tech headlines collected by the weekly job
-    items += [(f"IN THE NEWS: {n}", "news") for n in news]
-    fresh = [e for e in EVERGREEN if _norm_topic(e) not in used and not tracker.repeat_of(e)]
-    items += [(e, "evergreen") for e in random.sample(fresh, min(14, len(fresh)))]
-    from . import refs
-    items += [(f"OWNER'S IDEA: {i}", "owner") for i in refs.ideas() if not tracker.repeat_of(i)]        # planned from the Shorts the owner saved
-    cands = picker.rank(items)                                           # on-niche first: channel results + vidIQ + news, celebrities/sports dropped
-    tried = tracker.covered()                                              # readable subjects already covered (newest first)
-    fmt = fmt or formats.choose(recent_formats(), boost=_format_boost())   # a bandit over the formats, weighted by how each did on the channel
-    out = {}
-    for attempt in range(3):
-        out, _ = ask("You choose the next topic for 'Agent Shift', a YouTube Shorts channel of 25-35 s science/tech/history/nature explainers in rotating formats. "
-                     "Prefer a visible change with a filmable before, mechanism and after. For each pitch identify the exact opening action and reveal in why. From the CANDIDATES pick ONE that is explainable in 30 s with a surprising angle, factual and policy-safe (no tragedies, politics, celebrities, sports results, "
-                     "medical advice). The channel makes curiosity explainers: science, space, nature, the brain, history, tech and engineering (how things work), and big tech news explained (what it is, how it works, why it matters). Never shopping content: product reviews, deals, unboxings or how-to-use tutorials. Items marked OWNER'S IDEA come from Shorts the owner saved as inspiration: prefer one when its subject is real and filmable (the idea is the shape, e.g. taking a machine apart part by part). Prefer timeless science/space/history ideas that connect to something people search for; items marked IN THE NEWS are current science/tech headlines: when one fits, choose the timeless topic that explains it (a news hook gets views) but never a tragedy or politics; use CHANNEL INSIGHTS to favour what has worked "
-                     "and avoid what has scored badly. Prefer subjects that have REAL photographs or footage (actual spacecraft, telescopes, natural phenomena, places, historical events, animals) over purely hypothetical future technology, because real pictures make the better Short. It must have a real English Wikipedia article. "
-                     'The FORMAT below decides the framing of the title (it is NOT always a what-if). Return ONLY JSON {"options":[{"topic":"a title framing that fits the FORMAT","wiki":"exact Wikipedia article title","why":"...","subjects":["3-4 concrete filmable things the Short would show, 1-3 words each, e.g. lava flow, Voyager probe, aurora"]}, ...three different options, best first]}. Never pick or closely resemble anything in PAST TITLES or ALREADY USED.',
-                     f"FORMAT: {fmt} - {formats.FORMATS[fmt]['hook']}. Example framing: {formats.frame(fmt, 'X')}\nCANDIDATES: {cands}\nPAST TITLES: {past}\nALREADY USED (never again): {tried}\nCHANNEL INSIGHTS: {insights.hint() or 'none yet'}\nTOPIC CLASSES: {topicscore.hint(picker.live_shorts()) or 'none yet'}\nBREAKOUT TITLES (angle shapes that went viral for small channels; invent a new topic, never copy): {'; '.join(vidiq.topic_ideas() + ideabank.ideas()) or 'none'}",
-                     prefer=["opencode", "groq", "gemini", "openrouter"])
-        opts = out.get("options") if isinstance(out.get("options"), list) else [out]
-        opts = [o for o in opts if not (isinstance(o, dict) and tracker.repeat_of(str(o.get("wiki", "")), str(o.get("topic", ""))))]      # never a covered subject
-        best = picker.best_option(opts, used, _norm_topic, min_coverage=0.5 if attempt < 2 else 0.25)   # best of three: the one with the most real pictures available wins
-        if best:
-            try:
-                w = wiki_facts(best["wiki"])["title"]   # proves the article exists and is fetchable; use its canonical title
-            except Exception as e:
-                print(f"   wikipedia lookup failed for {best['wiki']!r}: {type(e).__name__}", flush=True)
-                w = None
-            if w and _norm_topic(w) not in used:
-                out = {**best, "wiki": w}
-                break
-        print(f"   picker options unusable ({[o.get('wiki') for o in opts if isinstance(o, dict)]}); asking again", flush=True)
-        cands = [c for c in cands if all(_norm_topic(c) != _norm_topic(str(o.get("wiki", ""))) for o in opts if isinstance(o, dict))]
-    else:                                             # the model keeps repeating itself: take an unused evergreen topic ourselves
-        pick = random.choice(fresh or [e for e in EVERGREEN if not tracker.repeat_of(e)] or EVERGREEN)
-        out = {"topic": formats.frame(fmt, pick), "wiki": pick, "why": "fallback: first unused evergreen topic"}
-    try:
-        from . import refs as _refs
-        _refs.mark_used(out.get("wiki", "") + " " + out.get("topic", ""))       # the owner's saved idea behind this pick is crossed off
-    except Exception:  # noqa: BLE001
+        signals += trend_topics()[:10]
+    except Exception:
         pass
-    print("picked:", out, "format:", fmt)
-    return out["topic"], out["wiki"], fmt
+    signals = [s for s in signals if isinstance(s, str)]
+    live = picker.live_shorts()
+    def merit(key):
+        matches = sum(bool(words(key) & words(title)) for title in signals)
+        return min(matches, 3)*.4 + topicscore.topic_boost(PITCHES[key], live)
+    if available:
+        choices = sorted(available, key=merit, reverse=True)[:4]
+        def visual(key):
+            try:
+                return picker.visual_coverage([key, *[w for w in sorted(words(PITCHES[key]),key=lambda w:(-len(w),w)) if w not in words(key)][:2]])
+            except Exception:
+                return 0
+        key = max(choices, key=lambda k: merit(k) + visual(k))
+        return PITCHES[key], key, "how_it_works"
+    # Expand within the same niche after the initial slate has been covered.
+    for _ in range(3):
+        batch, _ = ask("Pitch five new everyday devices, appliances or transport mechanisms. Each must answer a useful user question with visible cause and effect. No shopping, history, space, trivia, medical advice or politics. Return JSON with options, each containing topic (question), wiki (specific device article), subjects (3 distinct filmable objects).",
+                       f"Already used: {tracker.covered(limit=180)}. Inspiration only: {signals[:8]}")
+        for item in batch.get("options") or []:
+            if not isinstance(item, dict):
+                continue
+            key, title = item.get("wiki"), item.get("topic")
+            if not isinstance(key,str) or not isinstance(title,str) or not key or not title or tracker.repeat_of(key):
+                continue
+            check, _ = ask("Return JSON with everyday_device=true only for a useful explanation of a specific familiar device, appliance or vehicle component. Reject product reviews, general science and trivia.", f"{key}: {title}")
+            if check.get("everyday_device") is True and picker.visual_coverage(item.get("subjects")) >= .5:
+                return title, key, "how_it_works"
+    raise RuntimeError("No new everyday device passed selection. Retry next slot.")
 
 
 # ---------------------------------------------------------------- script -> spec -------------------------------------------
@@ -307,7 +318,7 @@ try:
     MOTION_CLIPS = ", ".join(c["name"] for c in _mb.manifest() if c.get("role", "ambient") != "object")
 except Exception:                                   # the bank is optional
     MOTION_CLIPS = "none"
-SYSTEM = f"""You write 25-35 second YouTube Shorts for the channel Agent Shift (brand AGENT SHIFT: science, tech, history and nature explainers in rotating formats). Output ONLY JSON.
+SYSTEM = f"""You write 25-35 second YouTube Shorts for the channel Agent Shift (brand AGENT SHIFT: how everyday technology works, one useful mechanism per episode). Output ONLY JSON.
 Spec schema (JSON object): id (slug), title, voice "en-US-AndrewNeural", rate "+10%", brand "AGENT SHIFT", series_label (short upper-case tag),
 Beats about something REAL that has been photographed (a named spacecraft, telescope, instrument, rocket, place, event, or an actual phenomenon such as a solar flare or an aurora) should add "photo":"<2-3 word search term for the subject, most specific first>" - a real free-licence photo (NASA / Wikimedia Commons) is used instead of generating one, which is free, credible and preferred; use it on at least 3 beats when the topic allows; keep the prompt as the fallback (the prompt must still describe the same subject with no people). Image prompts: no text/letters/numbers, NO people or faces at all (generated faces look uncanny and real people must never be generated: show an object, instrument, place, diagram-like scene or a silhouette from behind instead), documentary look with natural/practical light and real materials (no golden glow, no glowing orbs, no neon), and every beat a DIFFERENT shot type (macro, aerial, top-down, wide, silhouette). TOP-LEVEL key theme: one of "cool" (space/tech), "warm" (history/people/desert), "mono" (archival/serious), "earth" (nature/climate) - every picture is graded to it so the Short looks like one film. TOP-LEVEL key subscribe {{"title":"SUBSCRIBE","sub":"for more like this"}} (never a hud element), sources {{beat_key: "citation incl. URL"}}, beats[].
 beat: key ("hook","b1".."b6","outro"), img ("s0.jpg"... unique per picture; reuse a name only to show the SAME picture again),
@@ -613,6 +624,10 @@ def _normalise_imgs(spec: dict) -> None:
 def write_spec(topic: str, facts: dict, notes: list[str] | None = None, fmt: str | None = None) -> tuple[dict, str]:
     fmt = fmt if fmt in formats.FORMATS else formats.choose(recent_formats())
     user = f"TOPIC: {topic}\n{formats.prompt_block(fmt)}\nFACTS (source {facts['url']}):\n{facts['text'][:WRITER_FACTS]}\n"
+    if topic in PITCHES.values():
+        user += "Focus on one familiar device, a visible mechanism and one practical implication. Ignore unrelated topic suggestions. No sales pitch.\n"
+    if topic == PITCHES[HEADPHONES]:
+        user += "Show over-ear headphones and an airplane cabin. Contrast steady engine hum and a nearby voice. Explain the microphone and opposing sound, never promise total silence. On the anti-noise beat use footage query 'anti noise waves', no graphic flag, no cuts and minimal HUD.\n"
     nums = allowed_numbers(facts["text"])
     user += ("\nALLOWED NUMBERS (the only numbers FACTS state). Use a number on screen or in narration ONLY if it is in this list AND means the same thing there. "
              "Never compute, round up, convert, count or compare ('52 cars', '23 times more', '5 parts', 'a small town'): if no listed number fits a beat, use none in that beat.\n" + nums + "\n")
@@ -645,6 +660,18 @@ def write_spec(topic: str, facts: dict, notes: list[str] | None = None, fmt: str
             spec.setdefault("sources", {})["wiki"] = facts["url"]
             for i, u in enumerate(facts.get("extra_sources") or [], 1):
                 spec["sources"][f"ref{i}"] = u
+            if topic == PITCHES[HEADPHONES]:
+                matches = [b for b in spec["beats"] if re.search(r"oppos|inverse|anti.noise|opposite|cancel.*wave", b["say"], re.I)]
+                if not matches:
+                    user += "\nExplain the opposing wave in its own beat."
+                    continue
+                beat = matches[0]
+                for other in spec["beats"]:
+                    if other.get("footage") == "anti noise waves":
+                        other.pop("footage")
+                if not beat.get("img"):
+                    beat["img"] = beat["key"] + ".jpg"
+                beat.update(footage="anti noise waves", graphic=False, photo="over ear headphones", prompt="Over ear headphones on a desk", cuts=[], hud=[])
             spec["format"] = fmt
             _normalise_imgs(spec)
             smap = stylemap.choose(spec, fmt, picker.live_shorts())      # topic -> look + colour theme, rotated away from the recent ones, learned from results
@@ -824,6 +851,9 @@ def credits_line(run_dir: Path) -> str:
 
 
 def facts_for(topic: str, wiki: str | None, facts_file: Path | None, deliver: bool, chat: str | None) -> dict:
+    if wiki == HEADPHONES and topic == PITCHES[HEADPHONES] and not facts_file:
+        return {"title": HEADPHONES, "url": "https://www.sony.com/electronics/support/articles/00203389",
+                "text": "Noise-cancelling headphones pick up surrounding noise with a microphone. The headphones generate an opposing sound wave. When the sounds combine at the ear, the unwanted sound is reduced, not completely removed. Active noise cancellation works especially well for steady low-frequency sounds such as airplane engines and train rumble. A nearby voice can remain audible. A proper fit helps noise cancellation."}
     if facts_file:   # hand-supplied FACTS: first line = source URL, rest = text (use when Wikipedia is unreachable / for primary sources)
         url, _, body = facts_file.read_text().partition("\n")
         return {"title": topic, "url": url.strip(), "text": body.strip()}
