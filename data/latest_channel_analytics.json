@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-11-13T11:15:43.070622+00:00",
+  "generated_at": "2026-12-22T10:30:20.704061+00:00",
   "status": "ok",
   "date_basis": "YouTube Analytics reports use Pacific calendar days; current day excluded.",
   "current_period": {
-    "start": "2026-10-14",
-    "end": "2026-11-12",
+    "start": "2026-11-22",
+    "end": "2026-12-21",
     "short_rows": 1,
     "summary": {
-      "views": 10876.0,
-      "engagedViews": 5129.0,
-      "estimatedMinutesWatched": 2721.0,
-      "likes": 239.0,
-      "comments": 1.0,
-      "shares": 9.0,
-      "subscribersGained": 17.0,
+      "views": 1231.0,
+      "engagedViews": 520.0,
+      "estimatedMinutesWatched": 353.0,
+      "likes": 18.0,
+      "comments": 0.0,
+      "shares": 4.0,
+      "subscribersGained": 0.0,
       "subscribersLost": 0.0,
-      "averageViewDuration": 30.0,
-      "averageViewPercentage": 72.24,
-      "netSubscribers": 17.0
+      "averageViewDuration": 38.0,
+      "averageViewPercentage": 56.03,
+      "netSubscribers": 0.0
     }
   },
   "previous_period": {
-    "start": "2026-09-14",
-    "end": "2026-10-13",
+    "start": "2026-10-23",
+    "end": "2026-11-21",
     "short_rows": 1,
     "summary": {
-      "views": 1076.0,
-      "engagedViews": 306.0,
-      "estimatedMinutesWatched": 122.0,
-      "likes": 15.0,
-      "comments": 2.0,
-      "shares": 1.0,
-      "subscribersGained": 2.0,
+      "views": 8554.0,
+      "engagedViews": 4060.0,
+      "estimatedMinutesWatched": 2302.0,
+      "likes": 203.0,
+      "comments": 3.0,
+      "shares": 10.0,
+      "subscribersGained": 12.0,
       "subscribersLost": 0.0,
-      "averageViewDuration": 20.0,
-      "averageViewPercentage": 35.66,
-      "netSubscribers": 2.0
+      "averageViewDuration": 32.0,
+      "averageViewPercentage": 68.11,
+      "netSubscribers": 12.0
     }
   },
   "top_shorts_sample": [],
@@ -46,7 +46,7 @@
   ],
   "topic_guidance": [
     "Use the channel's own strongest Short patterns as a hypothesis, not a rule.",
-    "Average viewed percentage improved; test hook clarity and payoff structure before changing niche.",
+    "Average viewed percentage declined; test hook clarity and payoff structure before changing niche.",
     "No per-video Shorts row is available from this report shape; use the channel-level retention baseline with broad verified trends."
   ]
 }
