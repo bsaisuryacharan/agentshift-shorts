@@ -1,0 +1,225 @@
+{
+ "id": "phone-image-stabilization-mechanism-a1",
+ "title": "What moves inside your phone when your hands shake?",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "theme": "cool",
+ "format": "how_it_works",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Image_stabilization",
+  "b1": "https://en.wikipedia.org/wiki/Image_stabilization",
+  "b2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5677240",
+  "b3": "https://en.wikipedia.org/wiki/Image_stabilization",
+  "b4": "https://en.wikipedia.org/wiki/Image_stabilization",
+  "outro": "https://en.wikipedia.org/wiki/Image_stabilization",
+  "wiki": "https://en.wikipedia.org/wiki/Image_stabilization",
+  "ref1": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5677240",
+  "ref2": "https://arxiv.org/html/1905.01382v1",
+  "ref3": "https://www.scientificamerican.com/article/steady-cam",
+  "ref4": "https://www.livescience.com/canon-10x20-is-binocular-review"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of smartphone internal camera module and tiny metallic spring coils on black circuit board, practical lab light, no text, no faces",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Every time your hands shake, tiny magnets inside your phone instantly fight back to save your photos.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "shake"
+    },
+    {
+     "t": "title",
+     "at": "phone",
+     "fx": "shine",
+     "html": "Camera *Shake*"
+    }
+   ],
+   "sfx": [
+    [
+     "shake",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Without help, even a tiny vibration at speeds like 1⁄125 second turns your video into a blurry mess.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "Motion Blur",
+      "kicker": "Speed Limit"
+     },
+     "at": "vibration",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "speed",
+     "pop",
+     0.2
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s1.jpg",
+   "photo": "smartphone camera sensor macro",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Inside the device, miniature sensors measure every movement in real time.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Sensors track every movement",
+      "keyword": "Sensors",
+      "note": "Gyroscopic"
+     },
+     "at": "device",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "measure",
+     "ding",
+     0.2
+    ]
+   ],
+   "prompt": "documentary photograph of smartphone camera sensor macro, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s2.jpg",
+   "footage": "ball bearing cage",
+   "prompt": "macro studio shot of miniature voice coil actuators moving a metallic camera lens cell, blue engineering backlight, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Tiny electromagnets push the lens or sensor in the exact opposite direction to cancel out the jitter.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 5,
+      "prefix": "Axis",
+      "glow": false
+     },
+     "at": "electromagnets",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "push",
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "b4",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "This clever stabilization can facilitate shutter speeds up to 5.5 stops slower without a tripod.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Stops",
+      "options": "2, 4, 5.5"
+     },
+     "at": "speeds",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "stops",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Physics fights your shaking fingers every time you press record.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "physics",
+     "col": "am",
+     "at": "Physics"
+    }
+   ],
+   "sfx": [
+    [
+     "record",
+     "ding",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "best result so far for this kind of Short (2 Shorts)",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Image stabilization",
+  "url": "https://en.wikipedia.org/wiki/Image_stabilization",
+  "text": "In photography, image stabilization (IS) is a family of techniques that reduce blurring associated with the motion of a camera or other imaging device during exposure. Generally, it compensates for pan and tilt (angular movement, equivalent to yaw and pitch) of the imaging device, though electronic image stabilization can also compensate for rotation about the optical axis (roll). It is mainly used in high-end image-stabilized binoculars, still and video cameras, astronomical telescopes, and also smartphones. With still cameras, camera shake is a particular problem at slow shutter speeds or with long focal length lenses (telephoto or zoom). With video cameras, camera shake causes visible frame-to-frame jitter in the recorded video. In astronomy, the problem of lens shake is added to variation in the atmosphere, which changes the apparent positions of objects over time. == Application in still photography ==\n\nIn photography, image stabilization can facilitate shutter speeds 2 to 5.5 stops slower (exposures 4 to 30 times longer), and even slower effective speeds have been reported. A rule of thumb to determine the slowest shutter speed possible for hand-holding without noticeable blur due to camera shake is to take the reciprocal of the 35 mm equivalent focal length of the lens, also known as the \"1/mm rule\". For example, at a focal length of 125 mm on a 35 mm camera, vibration or camera shake could affect sharpness if the shutter speed is slower than 1⁄125 second. As a result of the 2-to-4.5-stops slower shutter speeds allowed by IS, an image taken at 1⁄125 second speed with an ordinary lens could be taken at 1⁄15 or 1⁄8 second with an IS-equipped lens and produce almost the same quality. The sharpness obtainable at a given speed can increase dramatically. When calculating the effective focal length, it is important to take into account the image format a camera uses. For example, many digital SLR cameras use an image sensor that is 2⁄3, 5⁄8, or 1⁄2 the size of a 35 mm film frame. This means that the 35 mm frame is 1.5, 1.6, or 2 times the size of the digital sensor. The latter values are referred to as the crop factor, field-of-view crop factor, focal-length multiplier, or format factor. On a 2× crop factor camera, for instance, a 50 mm lens produces the same field of view as a 100 mm lens used on a 35 mm film camera, and can typically be handheld at 1⁄100 second. However, image stabilization does not prevent motion blur caused by the movement of the subject or by extreme movements of the camera. Image stabilization is only designed for and capable of reducing blur that results from normal, minute shaking of a lens due to hand-held shooting. Some lenses and camera bodies include a secondary panning mode or a more aggressive 'active mode', both described in greater detail below under optical image stabilization. Astrophotography makes much use of long-exposure photography, which requires the camera to be fixed in place. However, fastening it to the Earth is not enough, since the Earth rotates. The Pentax K-5 and K-r, when equipped with the O-GPS1 GPS accessory for position data, can use their sensor-shift capability to reduce the resulting star trails. Stabilization can be applied in the lens, the camera body or both. Each method has distinctive advantages and disadvantages. == Techniques ==\n\n\n=== Optical image stabilization ===\n\nAn optical image stabilizer (OIS, IS, or OS) is a mechanism used in still or video cameras that stabilizes the recorded image by varying the optical path to the sensor. This technology is implemented in the lens itself, as distinct from in-body image stabilization (IBIS), which operates by moving the sensor as the final element in the optical path. The key element of all optical stabilization systems is that they stabilize the image projected on the sensor before the sensor converts the image into digital information. IBIS can have up to 5 axis of movement: X, Y, Roll, Yaw, and Pitch. IBIS has the added advantage of working with all lenses. ==== Benefits of OIS ====\nOptical image stabilization prolongs the shutter speed possible for handheld photography by reducing the likelihood of blurring the image from shake during the same exposure time. For handheld video recording, regardless of lighting conditions, optical image stabilization compensates for minor shakes whose appearance magnifies when watched on a large display such as a television set or computer monitor. ==== Names by vendors ====\nDifferent companies have different names for the OIS technology, for example:\n\nVibration Reduction (VR) – Nikon (produced the first optical two-axis stabilized lens, a 38–105 mm f/4–7.8 zoom built into the Nikon Zoom 700VR (US: Zoom-Touch 105 VR) camera in 1994)\nImage Stabilizer (IS) – Canon introduced the EF 75–300 mm f/4–5.6 IS USM) in 1995. In 2009, they introduced their first lens (the EF 100mm F2.8 Macro L) to use a four-axis Hybrid IS.)\nAnti-Shake (AS) – Minolta and Konica Minolta (Minolta introduced the first sensor-based two-axis image stabilizer with the DiMAGE A1 in 2003)\nOptical SteadyShot (OSS) – Sony (for Cyber-shot and several α E-mount lenses)\nOptical Image Stabilization (OIS) – Fujifilm\nMegaOIS, PowerOIS – Panasonic and Leica\nSteadyShot (SS), Super SteadyShot (SSS), SteadyShot INSIDE (SSI) – Sony (based on Konica Minolta's Anti-Shake originally, Sony introduced a 2-axis full-frame variant for the DSLR-A900 in 2008 and a 5-axis stabilizer for the full-frame ILCE-7M2 in 2014)\nOptical Stabilization (OS) – Sigma\nVibration Compensation (VC) – Tamron\nShake Reduction (SR) – Pentax\nPureView – Nokia (produced the first cell phone optical stabilised sensor, built into the Lumia 920)\nUltraPixel – HTC (Image Stabilization is only available for the 2013 HTC One & 2016 HTC 10 with UltraPixel. It is not available for the HTC One (M8) or HTC Butterfly S, which also have UltraPixel)\nMost high-end smartphones as of late 2014 use optical image stabilization for photos and videos. ==== Lens-based ====\nIn both Nikon's and Canon's implementations, it works by using a floating lens element that is moved orthogonally to the optical axis of the lens using electromagnets. Vibration is detected using two piezoelectric angular velocity sensors (often called gyroscopic sensors), one to detect horizontal movement and the other to detect vertical movement. As a result, this kind of image stabilizer corrects only for pitch and yaw axis rotations, and cannot correct for rotation around the optical axis. Some lenses have a secondary mode that counteracts vertical-only camera shake. This mode is useful when using a panning technique. Some such lenses activate it automatically; others use a switch on the lens.\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC5677240):\n# Control Design and Digital Implementation of a Fast 2-Degree-of-Freedom Translational Optical Image Stabilizer for Image Sensors in Mobile Camera Phones Jeremy H.-S. Wang, Kang-Fu Qiu, Paul C.-P. Chao Sensors (Basel, Switzerland) · 2017-10-13 · 17(10):2333 · DOI: 10.3390/s17102333 · PMID: 29027950 · PMCID: PMC5677240 ## Abstract This study presents design, digital implementation and performance validation of a lead-lag controller for a 2-degree-of-freedom (DOF) translational optical image stabilizer (OIS) installed with a digital image sensor in mobile camera phones. Nowadays, OIS is an important feature of modern commercial mobile camera phones, which aims to mechanically reduce the image blur caused by hand shaking while shooting photos. The OIS developed in this study is able to move the imaging lens by actuating its voice coil motors (VCMs) at the required speed to the position that significantly compensates for imaging blurs by hand shaking. The compensation proposed is made possible by first establishing the exact, nonlinear equations of motion (EOMs) for the OIS, which is followed by designing a simple lead-lag controller based on established nonlinear EOMs for simple digital computation via a field-programmable gate array (FPGA) board in order to achieve fast response. Finally, experimental validation is conducted to show the favorable performance of the designed OIS; i.e., it is able to stabilize the lens holder to the desired position within 0.02 s, which is much less than previously reported times of around 0.1 s. Also, the resulting residual vibration is less than 2.2–2.5 μm, which is commensurate to the very small pixel size found in most of commercial image sensors; thus, significantly minimizing image blur caused by hand shaking. ## Keywords optical image stabilizer (OIS), image blur, nonlinear equations of motion (EOMs), lead-lag controllers, field-programmable gate array (FPGA), mobile camera phones ## 1. Introduction Image stabilization (IS) technology [1,2,3] has been considered essential for delivering high image quality with minimized image blur in professional cameras. The image blurs are usually caused by the inevitable motion of the cam\n\nSOURCE arxiv.org (https://arxiv.org/html/1905.01382v1):\n# Steadiface: Real-Time Face-Centric Stabilization on Mobile Phones ###### Abstract We present *Steadiface*, a new real-time face-centric video stabilization method that simultaneously removes hand shake and keeps subject’s head stable. We use a CNN to estimate the face landmarks and use them to optimize a stabilized head center. We then formulate an optimization problem to find a virtual camera pose that locates the face to the stabilized head center while retains smooth rotation and translation transitions across frames. We test the proposed method on fieldtest videos and show it stabilizes both the head motion and background. It is robust to large head pose, occlusion, facial appearance variations, and different kinds of camera motions. We show our method advances the state of art in selfie video stabilization by comparing against alternative methods. The whole process runs very efficiently on a modern mobile phone (8.1 ms/frame). ###### Index Terms: video stabilization, real-time processing, mobile platforms, machine learning, CNN † †address: Google Inc. ## 1 Introduction Stable appearance of human faces is crucial for selfie videos, live shows, or vlogging, which all are now popular features on mobile phones. However, unintentional hand shakes and head translations during recording can easily make the face unstable. Unfortunately, most existing video stabilization methods do not stabilize selfie videos well. The face motion, which is usually very different from the background, can reamian unstable after stabilization. We present *Steadiface*, a real-time gyro-based face-centric video stabilization method that simultaneously removes hand shake and keeps head stable. Moreover, it runs real-time on the mobile phone without delaying the video stream, and provides the WYSIWYG user experience. The proposed method uses the gyroscope to obtain the camera motions and an efficient CNN to extract the face landmarks. We then formulate an optimization problem to jointly stabilize the camera and head motion. We also dynamically control the weighting in the optimization process for robustness. *Steadiface* is highly efficient: it takes only 8.1 ms/frame on Google Pixel 3 \n\nSOURCE scientificamerican.com (https://www.scientificamerican.com/article/steady-cam):\nOctober 1, 2006 1 min read # Working Knowledge: Image Stabilization—Steady Cam Working Knowledge: Image Stabilization—Steady Cam \"Hold still while I take your picture.\" By Mark Fischetti Join Our Community of Science Lovers! ## On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism by subscribing. By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today. Photographers who instruct their subjects this way can still end up with a blurry image if they themselves move their hands even slightly when depressing the shutter, shaking the camera. The problem is so common among people who use digital cameras and camcorders, especially in low light when the shutter must stay open longer, that manufacturers are introducing image stabilization systems that automatically correct for human shudder. \"The industry is moving toward cameras with higher megapixels, smaller size and longer zoom lenses that magnify shake,\" says Jay Endsley, manager of digital camera advanced development at Eastman Kodak Company in Rochester, N.Y. \"So we're adding whatever we can to improve picture quality.\" Digital cameras employ two different image stabilization hardware schemes. One system moves a segment of the lens to deflect incoming light, compensating for the direction of shake; the other moves the CCD--the sensor that captures the image. Engineers who favor the lens approach say moving the CCD complicates the recording of sharp images, especially when using a flash. Designers of the CCD method note that it works with every lens a user might attach to the camera, negating the need to buy different lenses. **Mark Fischetti** was a senior editor at *Scientific American* for nearly 20 years and covered sustainability issues, including climate, environment, energy, and more. He assigned and edited feature articles and news by journalists and scientists and also wrote in those formats. He was founding managing editor of two spin-off magazines: *Scientific American Mind* and *Scientific American Earth 3.0*. His 2001 article “Drowning New Orleans” predicted\n\nSOURCE livescience.com (https://www.livescience.com/canon-10x20-is-binocular-review):\n# Canon 10x20 IS binocular review Compact and judder free, the Canon 10x20 IS binoculars are perfect for nature-lovers and hikers. The Canon 10x20 IS binoculars stand out from the crowd by virtue of the battery powered, gyro sensor incorporating image stabilization feature that transforms a slightly wobbly image at full magnification to a buttery smooth one, thus reducing eye strain for the user. Whether that’s worth paying a premium for will depend on how often you’re planning to use them, as the compact build and lack of any means of attaching to a tripod necessitates hand held use. - \\+ Body integral image stabilization - \\+ Anti shake feature - \\+ Compact and lightweight - \\+ Good build quality <!--THE END--> - \\- Limited eyepiece adjustment - \\- Only a 20mm objective lens - \\- Expensive - \\- Not water resistant Why you can trust Live Science Our expert reviewers spend hours testing and comparing products and services so you can choose the best ones for you. Find out more about how we test. Gavin Stoker Reviews These Canon 10x20 IS offer image stabilization in a compact and travel-friendly form, but are the sacrifices worth it? **Magnification:** 10x **Objective lens diameter:** 20mm **Field of view at 1000m:** 93 meters **Closest focusing distance:** 2 meters **Eye relief:** 13.5mm **Weight:** 0.95 lbs / 430g without battery **Dimensions:** 4.7x5.6x2.7 inches / 118x142x69mm When it comes to finding the best binoculars within your budget, it's all about finding the ideal combination of a powerful magnification and a large and bright objective lens. But a high magnification can sometimes make it difficult to achieve a wobble-free image. This is especially important if you're trying to make out tale-tell markings on a particular species of bird for instance – especially when used without the aid of a tripod. These futuristic porro prism type Canon 10x20 IS binoculars helpfully come with a hidden weapon; a built-in lithium battery powered image stabilization, denoted by those ‘IS’ letters, to help achieve a judder free observation when used hand held to view a subject. Such a feature is still a rarity on a small pair of binos – at least, outside of the Canon br",
+  "extra_sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5677240",
+   "https://arxiv.org/html/1905.01382v1",
+   "https://www.scientificamerican.com/article/steady-cam",
+   "https://www.livescience.com/canon-10x20-is-binocular-review"
+  ]
+ },
+ "_writer": "gemini"
+}

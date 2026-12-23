@@ -1,5 +1,5 @@
 {
- "current": "noise-cancelling-headphones-how-it-works-a1",
+ "current": "phone-image-stabilization-mechanism-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2247,6 +2247,25 @@
     "wanted": "public",
     "publish_at": null
    }
+  },
+  "phone-image-stabilization-mechanism-a1": {
+   "title": "What moves inside your phone when your hands shake?",
+   "base": "phone-image-stabilization-mechanism-a1",
+   "status": "draft",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "51290372656"
   }
  }
 }
