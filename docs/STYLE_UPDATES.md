@@ -1,3 +1,38 @@
+## 2026-12-23 — faceless-Short style radar
+
+- **[apply]** Zoom‑pan static map or photo using CSS translate/scale keyframes synced to narration (2‑3 s per region)
+- **[apply]** Make each word pop with a scale‑bounce + opacity fade (0.8 s) and then slide out left/right via translateX
+- **[apply]** Overlay bold, high‑contrast color blocks (e.g., #FFEB3B on dark footage) behind text for instant readability
+- **[apply]** Cut between stills or short clips every 0.4‑0.6 s by toggling opacity with CSS animation‑timing‑function ‘ease‑out’
+- **[apply]** Slide‑in stat cards from left/right using translateX and a subtle drop‑shadow; stagger each card by 0.2 s
+- **[apply]** Sync all text‑animation delays to the beat of the background track using CSS animation‑delay variables
+- **[apply]** Create a 50/50 split‑screen layout with CSS grid; animate each half independently (zoom, slide, fade)
+- **[apply]** Reveal hand‑drawn SVG doodles with stroke‑dashoffset animation to mimic handwritten motion graphics
+
+Dial down (overused right now):
+- Long static title screens >2 s
+- Full‑screen fade‑to‑black transitions between cuts
+- Overloading frames with more than three emojis or icons
+- Using generic pastel palettes that wash out on mobile screens
+
+Styles to watch:
+- Map‑Flythrough + Emoji Tagging – rapid zoom‑pan across a map with emoji labels
+- Bouncy Kinetic Typography – per‑word bounce and quick exit synced to audio beats
+- Stat‑Card Slide‑In – staggered side‑entry cards with icons and numbers
+- Hand‑Drawn SVG Reveal – stroke‑dashoffset doodle lines that draw themselves
+
+Signals watched (views/hour):
+- [THEY CALLED GERMANY WEAK… 🇩🇪💀 #countryballs #shorts](https://www.youtube.com/watch?v=R-NebINCNg8) — 13,689,164 views (map animation shorts)
+- [Anak Petani Jadi Tentara Jalur Mandiri #shorts #viral #kocak  #animasi](https://www.youtube.com/watch?v=DEbL5Pw4fiM) — 3,952,236 views (motion graphics youtube shorts)
+- [Crispy Masala Dosa with Generous Potato Filling ❤️🌿🍃 #shorts ](https://www.youtube.com/watch?v=PlDEvLA_UeI) — 24,693,701 views (map animation shorts)
+- [When People Say… 😤 (Animation Meme) Anim: RedFlowerCrown #shorts](https://www.youtube.com/watch?v=aSSGNdN4EmA) — 2,755,901 views (motion graphics youtube shorts)
+- [Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts](https://www.youtube.com/watch?v=4W_MROLd1pw) — 25,370,813 views (map animation shorts)
+- [Do Not Steal An Egg (Roblox Animation) #shorts](https://www.youtube.com/watch?v=rPr8jNzV_T0) — 20,858,895 views (map animation shorts)
+- [Handwritten Animation](https://www.youtube.com/watch?v=_73TP_Fych8) — 13,214,818 views (kinetic typography shorts)
+- [Divine Journey: Famous Temples Across Indian States 🇮🇳🛕 Map Animation #IndianTemples](https://www.youtube.com/watch?v=v4HYZVCx-SE) — 7,931,436 views (map animation shorts)
+
+---
+
 ## 2026-12-16 — faceless-Short style radar
 
 - **[apply]** Animate map routes with CSS keyframe line‑draw (stroke‑dashoffset) synced to a tick sound for 2‑3 s reveals.
@@ -169,39 +204,4 @@ Signals watched (views/hour):
 - [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 10,879,765 views (map animation shorts)
 - [Slideshow | Blender Animation](https://www.youtube.com/watch?v=p3BVgW0XQls) — 3,371,599 views (motion graphics youtube shorts)
 - [🤦🏻‍♂️ You’re Using CANVA Wrong… Here’s Why! #canvatricks #canvatutorial](https://www.youtube.com/watch?v=Hz9KIPpM4jA) — 9,836,429 views (motion graphics youtube shorts)
-
----
-
-## 2026-11-11 — faceless-Short style radar
-
-- **[apply]** Animate hand‑drawn strokes with CSS stroke‑dasharray to reveal rangoli patterns or map outlines frame‑by‑frame.
-- **[apply]** Create 2D pan‑and‑zoom sequences on a static background using CSS transform keyframes (easing 0.4s cubic‑bezier) for map‑flythroughs.
-- **[apply]** Overlay color‑coded route lines that progress via stroke‑dashoffset animation to illustrate paths or timelines.
-- **[apply]** Sync kinetic typography to audio beats: scale‑up, slide‑in, and rotate text blocks with staggered @keyframes.
-- **[apply]** Use picture‑in‑picture framing: place a small clip or icon in a corner while the main layer shows the animated map or artwork.
-- **[apply]** Deploy pop‑up stat cards that slide from screen edges (translateX/Y) with a brief 0.3s ease‑out transition, using bold headings and simple icons.
-- **[apply]** Adopt bright, saturated palettes for festive shorts and pastel complementary schemes for aesthetic typographic videos; apply consistent color‑theming via CSS variables.
-- **[apply]** Maintain a rapid cut rhythm: change visual focus every 1–2 seconds and use short (0.2–0.4 s) easing for snappy motion.
-
-Dial down (overused right now):
-- Static holds longer than 3 seconds that stall the visual flow.
-- Heavy 3D transforms or perspective shifts that break the 2D HTML/CSS aesthetic.
-- Over‑zooming beyond 2× which reveals pixelation in free‑license assets.
-- Generic lens‑flare overlays that add no informational value.
-
-Styles to watch:
-- Hand‑drawn line reveal – stroke‑dash animations that mimic drawing.
-- Map‑flythrough with animated routes – smooth pan/zoom + progressing lines.
-- Bouncy pastel kinetic typography – rhythmic text motion on soft palettes.
-- UI‑dashboard pop‑up cards – sliding data panels with bold typographic hierarchy.
-
-Signals watched (views/hour):
-- [Diwali Rangoli design 😍🪔 #diwali #rangoli #easyrangoli #shorts #youtubeshorts #festival #youtube](https://www.youtube.com/watch?v=7TtXPwpCjVc) — 4,452,097 views (motion graphics youtube shorts)
-- [Diwali special rangoli design 😍🪔✨ #shorts #youtubeshorts #diwali #rangoli #festival #youtube #art](https://www.youtube.com/watch?v=YzH7MTzjp_0) — 2,413,617 views (motion graphics youtube shorts)
-- [D&D Animated: Where Are We? 😢🤣 #dnd #ttrpg #dnd5e](https://www.youtube.com/watch?v=T24c6-6-sbY) — 11,684,552 views (map animation shorts)
-- [Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts](https://www.youtube.com/watch?v=4W_MROLd1pw) — 23,960,186 views (map animation shorts)
-- [Do Not Steal An Egg (Roblox Animation) #shorts](https://www.youtube.com/watch?v=rPr8jNzV_T0) — 20,768,211 views (map animation shorts)
-- [The Subway Systems of the World! 😂😂](https://www.youtube.com/watch?v=UMcv1Xo947c) — 8,491,487 views (map animation shorts)
-- [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 9,604,670 views (map animation shorts)
-- [Ha Mujhe Parwaah Hai | Tony & Peter | #shorts #youtubeshorts #shortvideo](https://www.youtube.com/watch?v=GyhjuFc2S8g) — 4,427,600 views (motion graphics youtube shorts)
 

@@ -1,32 +1,37 @@
 {
- "generated_at": "2026-12-22T10:30:27+00:00",
+ "generated_at": "2026-12-23T10:28:39+00:00",
  "channel": {
-  "period": "2026-11-22..2026-12-21",
-  "views": 1231.0,
-  "avg_view_seconds": 38.0,
-  "avg_view_pct": 56.03,
+  "period": "2026-11-23..2026-12-22",
+  "views": 827.0,
+  "avg_view_seconds": 45.0,
+  "avg_view_pct": 56.6,
   "net_subscribers": 0.0,
-  "likes": 18.0,
-  "shares": 4.0,
+  "likes": 7.0,
+  "shares": 3.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
   "You Can't Build This Animal",
-  "Most Astonishing Animal Encounters Ever",
+  "SCARIEST ANIMAL VOICES 😱",
   "EXTINCT ANIMALS COMING BACK SOON",
-  "SCARIEST ANIMAL VOICES😱",
   "Is this the world's toughest animal? 🐻",
   "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
   "Class Me Baal Khade kiye | Electrostatics",
-  "How a Wind Turbine Actually Works 🤔",
   "Experience Falling Into A Black Hole🥀",
+  "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-  "Scientists discover a better way to make materials glow in the dark"
+  "This bacteria-powered computer gets more powerful as it grows",
+  "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+  "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
  ],
  "learned": {
   "shorts_scored": 60,
   "best": [
+   {
+    "title": "Why Noise-Cancelling Headphones Quiet Engines But Let Voices Through",
+    "avg": 9.8,
+    "weakest": "originality"
+   },
    {
     "title": "A Star System 28 Light-Years Away Shouldn't Exist",
     "avg": 8.9,
@@ -36,11 +41,6 @@
     "title": "Inside Toba Catastrophe Theory",
     "avg": 8.9,
     "weakest": "hook"
-   },
-   {
-    "title": "El Niño Doesn't Start Where You Think",
-    "avg": 8.8,
-    "weakest": "visual_quality"
    }
   ],
   "worst": [
@@ -67,70 +67,70 @@
   ]
  },
  "stage_averages": {
-  "hook": 8.0,
-  "story": 7.9,
-  "visuals": 7.4,
-  "polish": 7.1,
+  "hook": 8.1,
+  "story": 8.0,
+  "visuals": 7.6,
+  "polish": 7.3,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 51,
+ "trend_signals_on_niche": 50,
  "niche_winners": [
   {
-   "title": "Never Let a Shrike Decorate Your Christmas Tree...",
-   "views": 8326080,
-   "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
-  },
-  {
    "title": "You Can't Build This Animal",
-   "views": 23124351,
+   "views": 23410891,
    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
   },
   {
-   "title": "SCARIEST ANIMAL VOICES😱#animals#animalfacts#shorts",
-   "views": 3847282,
-   "url": "https://www.youtube.com/watch?v=c3ejij650gI"
+   "title": "Never Let a Shrike Decorate Your Christmas Tree...",
+   "views": 9048477,
+   "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
   },
   {
-   "title": "Most Astonishing Animal Encounters Ever",
-   "views": 11501459,
-   "url": "https://www.youtube.com/watch?v=hp6BM0AavjA"
+   "title": "SCARIEST ANIMAL VOICES 😱 #animals #animalfacts #shorts",
+   "views": 16346235,
+   "url": "https://www.youtube.com/watch?v=Tky6QKNlIRU"
   },
   {
    "title": "EXTINCT ANIMALS COMING BACK SOON",
-   "views": 9159173,
+   "views": 9416547,
    "url": "https://www.youtube.com/watch?v=07QjKoy4WNk"
   },
   {
    "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 7080068,
+   "views": 7184580,
    "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
   },
   {
    "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-   "views": 2784730,
+   "views": 3120884,
    "url": "https://www.youtube.com/watch?v=9nO69XrA5Hk"
   },
   {
+   "title": "Is this the world's toughest animal? 🐻 #waterbear #superpower #shorts",
+   "views": 3682635,
+   "url": "https://www.youtube.com/watch?v=5lo9wmP47V8"
+  },
+  {
    "title": "Class Me Baal Khade kiye | Electrostatics | #science #education #physics #learning #experi",
-   "views": 2064762,
+   "views": 2313866,
    "url": "https://www.youtube.com/watch?v=84Gdc_xDpqY"
   }
  ],
  "news": [
+  "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
   "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
   "James Webb’s mysterious Little Red Dots may not be what we thought",
-  "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-  "Scientists discover a better way to make materials glow in the dark",
-  "Scientists discover a hidden weakness in “forever chemicals”",
-  "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+  "This bacteria-powered computer gets more powerful as it grows",
+  "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+  "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+  "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+  "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+  "Space Out in the Large Magellanic Cloud",
   "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-  "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-  "NASA Awards Contracts to Expand Moon Base Development",
-  "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-  "NASA Looks Ahead to Moon Base Mission Control"
+  "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’"
  ]
 }

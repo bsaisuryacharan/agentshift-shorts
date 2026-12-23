@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:30+00:00",
+ "updated": "2026-12-23T10:28+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,135 +8,134 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 15491,
-  "gained": 9710,
-  "pct": 0.97,
-  "pace_per_day": 21,
-  "needed_per_day": 990290,
-  "projected": 9710,
+  "channel_views": 16167,
+  "gained": 10386,
+  "pct": 1.04,
+  "pace_per_day": 253,
+  "needed_per_day": 989614,
+  "projected": 10386,
   "on_track": false,
-  "subs": 18
+  "subs": 19
  },
  "shorts_per_day": 2,
  "topic_classes": {
-  "what_if": {
-   "n": 5,
-   "mean_log_views": 2.18,
-   "boost": 0.08
+  "general": {
+   "n": 14,
+   "mean_log_views": 1.8,
+   "boost": -0.5
   },
   "myth_fact": {
    "n": 5,
-   "mean_log_views": 2.29,
-   "boost": 0.21
+   "mean_log_views": 2.17,
+   "boost": 0.09
+  },
+  "what_if": {
+   "n": 5,
+   "mean_log_views": 2.21,
+   "boost": 0.15
   },
   "history_event": {
    "n": 5,
    "mean_log_views": 2.14,
-   "boost": 0.02
+   "boost": 0.05
   },
   "awe_scale": {
    "n": 7,
    "mean_log_views": 2.31,
-   "boost": 0.27
+   "boost": 0.3
   },
   "jargon_science": {
    "n": 2,
    "mean_log_views": 1.52,
-   "boost": -0.48
-  },
-  "general": {
-   "n": 14,
-   "mean_log_views": 1.84,
    "boost": -0.46
   },
   "inside_machine": {
    "n": 7,
    "mean_log_views": 2.5,
-   "boost": 0.53
+   "boost": 0.56
   },
   "tech_explainer": {
    "n": 1,
    "mean_log_views": 2.14,
-   "boost": 0.01
+   "boost": 0.02
   },
   "earth_hazard": {
    "n": 2,
    "mean_log_views": 2.04,
-   "boost": -0.07
+   "boost": -0.05
   }
  },
  "format_results": {
-  "what_if": {
-   "n": 5,
-   "mean_log_views": 2.18,
-   "boost": 0.08
+  "other": {
+   "n": 24,
+   "mean_log_views": 1.84,
+   "boost": -0.46
   },
   "myth_vs_fact": {
    "n": 4,
-   "mean_log_views": 2.52,
-   "boost": 0.45
+   "mean_log_views": 2.36,
+   "boost": 0.3
   },
-  "other": {
-   "n": 24,
-   "mean_log_views": 1.87,
-   "boost": -0.45
+  "what_if": {
+   "n": 5,
+   "mean_log_views": 2.21,
+   "boost": 0.15
   },
   "scale": {
    "n": 4,
    "mean_log_views": 2.25,
-   "boost": 0.15
+   "boost": 0.18
   },
   "versus": {
    "n": 3,
    "mean_log_views": 2.53,
-   "boost": 0.41
+   "boost": 0.44
   },
   "anatomy": {
    "n": 3,
    "mean_log_views": 2.51,
-   "boost": 0.39
+   "boost": 0.41
   },
   "how_it_works": {
    "n": 2,
    "mean_log_views": 2.57,
-   "boost": 0.36
+   "boost": 0.38
   },
   "timeline": {
    "n": 1,
    "mean_log_views": 2.35,
-   "boost": 0.11
+   "boost": 0.13
   },
   "ranked": {
    "n": 1,
    "mean_log_views": 1.84,
-   "boost": -0.14
+   "boost": -0.13
   },
   "unsolved": {
    "n": 1,
    "mean_log_views": 2.57,
-   "boost": 0.22
+   "boost": 0.23
   }
  },
  "win_classes": [
   "inside_machine",
-  "awe_scale",
-  "myth_fact"
+  "awe_scale"
  ],
  "lose_classes": [
-  "jargon_science",
-  "general"
+  "general",
+  "jargon_science"
  ],
  "cohort": {
-  "n": 46,
-  "median": 107.0,
-  "p75": 358
+  "n": 44,
+  "median": 99.5,
+  "p75": 346
  },
  "ladder": [
   {
    "name": "typical Short",
    "metric": "median views per Short at 7 days",
    "goal": 1000,
-   "now": 107.0
+   "now": 99.5
   },
   {
    "name": "first breakout",
@@ -148,26 +147,26 @@
    "name": "audience",
    "metric": "subscribers",
    "goal": 100,
-   "now": 18
+   "now": 19
   },
   {
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 9710
+   "now": 10386
   }
  ],
  "focus_words": [
   "about",
-  "ancient",
   "animal",
-  "brain",
+  "barred",
   "breathe",
+  "cancelling",
   "could",
-  "humans",
-  "like",
-  "plant",
-  "space"
+  "engines",
+  "galaxies",
+  "headphones",
+  "like"
  ],
  "avoid_words": [
   "clocks",
@@ -184,15 +183,15 @@
  "winners": [
   {
    "title": "What If An Animal Could Breathe Like A Plant",
-   "views": 190
+   "views": 420
   },
   {
-   "title": "The Truth About Ancient Humans",
-   "views": 50
+   "title": "The truth about barred spiral galaxies",
+   "views": 210
   },
   {
-   "title": "Space Is Too Big For Your Brain 🤯 #shorts",
-   "views": 1692
+   "title": "Why Noise-Cancelling Headphones Quiet Engines But Let Voices Through",
+   "views": 46
   }
  ],
  "flops": [
@@ -210,16 +209,16 @@
   }
  ],
  "best_formats": [
-  "myth_vs_fact",
   "versus",
-  "anatomy"
+  "anatomy",
+  "how_it_works"
  ],
  "actions": [
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
-  "Topic classes on the channel's own results: more of inside_machine, awe_scale, myth_fact; less of jargon_science, general.",
-  "Double down on what already wins on this channel: 'What If An Animal Could Breathe Like A Plant' (190 views); 'The Truth About Ancient Humans' (50 views); 'Space Is Too Big For Your Brain 🤯 #shorts' (1,692 views).",
+  "Topic classes on the channel's own results: more of inside_machine, awe_scale; less of general, jargon_science.",
+  "Double down on what already wins on this channel: 'What If An Animal Could Breathe Like A Plant' (420 views); 'The truth about barred spiral galaxies' (210 views); 'Why Noise-Cancelling Headphones Quiet Engines But ' (46 views).",
   "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'GPS Clocks Need Einstein to Keep You on ' (6).",
-  "Prefer the formats the judge scores best: myth_vs_fact, versus.",
+  "Prefer the formats the judge scores best: versus, anatomy.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",
   "When a big science or tech story breaks this week, explain it while it is hot (news hooks get pushed to new viewers)."
  ]
