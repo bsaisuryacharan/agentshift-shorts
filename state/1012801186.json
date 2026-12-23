@@ -1,5 +1,5 @@
 {
- "current": "how-a-phone-reads-finger-ridges-a3",
+ "current": "computer-mouse-glass-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2285,6 +2285,32 @@
     "safe_zone": 10
    },
    "run_id": "51321600219"
+  },
+  "computer-mouse-glass-a2": {
+   "title": "Why a computer mouse struggles on glass",
+   "base": "computer-mouse-glass-a2",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 9,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 10,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "51333977909",
+   "uploaded": {
+    "id": "cJLwwOp9eh0",
+    "url": "https://youtube.com/watch?v=cJLwwOp9eh0",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
   }
  }
 }

@@ -1,0 +1,215 @@
+{
+ "id": "computer-mouse-glass-a2",
+ "title": "Why a computer mouse struggles on glass",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Optical_mouse",
+  "b1": "https://en.wikipedia.org/wiki/Optical_mouse",
+  "b2": "https://en.wikipedia.org/wiki/Optical_mouse",
+  "b3": "https://en.wikipedia.org/wiki/Optical_mouse",
+  "b4": "https://phys.org/news/2009-08-logitech-unveils-mice-glass.html",
+  "outro": "https://phys.org/news/2009-08-logitech-unveils-mice-glass.html",
+  "wiki": "https://en.wikipedia.org/wiki/Optical_mouse",
+  "ref1": "https://phys.org/news/2009-08-logitech-unveils-mice-glass.html",
+  "ref2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459490",
+  "ref3": "https://pubmed.ncbi.nlm.nih.gov/16516259",
+  "ref4": "https://spectrum.ieee.org/review-microsoft-touch-mouse"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of a modern computer mouse resting on a transparent glass desk, dark moody technical lighting, documentary look",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Why does a computer mouse stop moving completely when you put it on glass?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "Why"
+    },
+    {
+     "t": "title",
+     "at": "computer",
+     "fx": "shine",
+     "html": "Glass *Mouse* Puzzle"
+    }
+   ],
+   "sfx": [
+    [
+     "Why",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Inside the casing, an optical sensor acts like a tiny low resolution video camera taking photos rapidly.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Tiny Video Camera"
+     },
+     "at": "tiny",
+     "accent": "blue"
+    }
+   ],
+   "sfx": [
+    [
+     "casing",
+     "pop",
+     0.2
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s1.jpg",
+   "footage": "wood surface macro lighting shadow",
+   "motion": "flowing-gradient",
+   "prompt": "macro shot of wood texture lit at a grazing angle casting deep shadows like hilly terrain",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "On opaque surfaces like wood or paper, angled light casts distinct shadows that resemble a hilly terrain lit at sunset.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Grazing Angle",
+     "at": "angled"
+    }
+   ],
+   "sfx": [
+    [
+     "wood",
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The sensor compares 18 by 18 pixel successive frames to track offset.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 18,
+      "prefix": "Array"
+     },
+     "at": "18",
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    [
+     "frames",
+     "pop",
+     0.2
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s2.jpg",
+   "footage": "clear glass reflection surface",
+   "motion": "lens-flare",
+   "prompt": "macro shot of a polished clear glass surface with clean specular reflections, dark technical background",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Glass fails this tracking because transparent specular surfaces pass light straight through without casting micro shadows.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "NO SHADOW",
+     "col": "am",
+     "at": "transparent"
+    }
+   ],
+   "sfx": [
+    [
+     "glass",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Without texture variations to map, the cursor freezes completely in place.",
+   "hud": [
+    {
+     "t": "big",
+     "text": "CURSOR FREEZE",
+     "col": "ir",
+     "at": "freezes"
+    }
+   ],
+   "sfx": [
+    [
+     "freezes",
+     "impact",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "best result so far for this kind of Short (2 Shorts)",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Optical mouse",
+  "url": "https://en.wikipedia.org/wiki/Optical_mouse",
+  "text": "An optical mouse is a computer mouse which uses a light source, typically a light-emitting diode (LED), and a light detector, such as an array of photodiodes, to detect movement relative to a surface. Variations of the optical mouse have largely replaced the older mechanical mouse design, which uses moving parts to sense motion. The earliest optical mice detected movement on pre-printed mousepad surfaces. Modern optical mice work on most opaque diffusely reflective surfaces like paper, but most of them do not work properly on specularly reflective surfaces like polished stone or transparent surfaces like glass. Optical mice that use dark field illumination can function reliably even on such surfaces. == Mechanical mice ==\n\nThough not commonly referred to as optical mice, nearly all mechanical mice tracked movement using LEDs and photodiodes to detect when beams of infrared light did and didn't pass through holes in a pair of incremental rotary encoder wheels (one for left/right, another for forward/back), driven by a rubberized ball. Thus, the primary distinction of \"optical mice\" is not their use of optics, but their complete lack of moving parts to track mouse movement, instead employing an entirely solid-state system. == Early optical mice ==\n\nThe first two optical mice, first demonstrated by two independent inventors in December 1980, had different basic designs:\nOne of these, invented by Steve Kirsch of MIT and Mouse Systems Corporation, used an infrared LED and a four-quadrant infrared sensor to detect grid lines printed with infrared absorbing ink on a special metallic surface. Predictive algorithms in the CPU of the mouse calculated the speed and direction over the grid. The other type, invented by Richard F. Lyon of Xerox, used a 16-pixel visible-light image sensor with integrated motion detection on the same n‑type (5 μm) MOS integrated circuit chip, and tracked the motion of light dots in a dark field of a printed paper or similar mouse pad. The Kirsch and Lyon mouse types had very different behaviors, as the Kirsch mouse used an x-y coordinate system embedded in the pad, and would not work correctly when the pad was rotated, while the Lyon mouse used the x-y coordinate system of the mouse body, as mechanical mice do. The optical mouse ultimately sold with the Xerox Star office computer used an inverted sensor chip packaging approach patented by Lisa M. Williams and Robert S. Cherry of the Xerox Microelectronics Center. The Mouse Systems (Kirsch) design was commercialised and sold in PC compatible form by the company itself alongside variants rebranded for OEM use with Sun Microsystems workstations and by Data General. == Modern optical mice ==\n\n\n=== Optical sensor ===\n\nModern surface-independent optical mice work by using an optoelectronic sensor (essentially, a tiny low-resolution video camera) to take successive images of the surface on which the mouse operates. As computing power grew cheaper, it became possible to embed more powerful special-purpose image-processing chips in the mouse itself. This advance enabled the mouse to detect relative motion on a wide variety of surfaces, translating the movement of the mouse into the movement of the cursor and eliminating the need for a special mouse-pad. A surface-independent coherent light optical mouse design was patented by Stephen B. Jackson at Xerox in 1988. Xerox's inventions were never massively commercially exploited, however, and optical mice would remain elusive in the personal computer market until Microsoft released the IntelliMouse with IntelliEye and IntelliMouse Explorer in 1999. These mice used technology developed by Hewlett-Packard under their Agilent Technologies subsidiary (see below). These mice worked on almost any surface, and represented a welcome improvement over mechanical mice, which would pick up dirt, track capriciously, invite rough handling, and need to be taken apart and cleaned frequently. Other manufacturers soon followed Microsoft's lead, including Apple for their Pro Mouse, using components manufactured by Agilent (once they spun off from HP), and over the next several years mechanical mice became obsolete. The technology underlying the modern optical computer mouse is known as digital image correlation, a technology pioneered by the defense industry for tracking military targets. A simple binary-image version of digital image correlation was used in the 1980 Lyon optical mouse. Optical mice use image sensors to image naturally occurring texture in materials such as wood, cloth, mouse pads and Formica. These surfaces, when lit at a grazing angle by a light emitting diode, cast distinct shadows that resemble a hilly terrain lit at sunset. Images of these surfaces are captured in continuous succession and compared with each other to determine how far the mouse has moved. === Principle of operation ===\nTo understand how optical flow is used in optical mice, imagine two photographs of the same object except slightly offset from each other. Place both photographs on a light table to make them transparent, and slide one across the other until their images line up. The amount that the edges of one photograph overhang the other represents the offset between the images, and in the case of an optical computer mouse the distance it has moved. Optical mice capture one thousand successive images or more per second. Depending on how fast the mouse is moving, each image will be offset from the previous one by a fraction of a pixel or as many as several pixels. Optical mice mathematically process these images using cross correlation to calculate how much each successive image is offset from the previous one. The output of the optical sensor is usually delta X, Y coordinates. Some optical ICs allow to get image data as well. Mouse sensor designs usually embed some kind of Image Acquisition System and DSP processors for fast data processing. An optical mouse might use an image sensor having an 18 × 18 pixel array of monochromatic pixels.\n\nSOURCE phys.org (https://phys.org/news/2009-08-logitech-unveils-mice-glass.html):\n### Science X Account Sign in with Forget Password? Learn more share this! Share Tweet Share Email August 19, 2009 # Logitech Unveils Mice That Work Where Others Fail -- Glass Surface (w/ Video) Today, Logitech took the computer mouse where no mouse has gone before. With Logitech Darkfield Laser Tracking, you can use your mouse virtually anywhere you want - including clear glass (that's at least 4 mm thick) and high-gloss surfaces. This new technology is available in the Logitech Performance Mouse MX and the Logitech Anywhere Mouse MX, giving you the option of a full-size mouse or a more compact, notebook mouse. Logitech research showed that 40 percent of people have a glass surface in their home. This coupled with the increase in the popularity of laptop computers, means that people are moving around and coming into contact with a multitude of surfaces - like granite and lacquered wood - that challenge the tracking capabilities of standard mice. ## Breaking the Glass Barrier A pioneer in the development of the computer mouse in the 1980s, Logitech has enthusiastically driven nearly every major innovation in mouse technology - persistently refining this ubiquitous interface between people and their digital experiences. From laser tracking to hyper-fast scrolling to the Plug-and-Forget Nano-receiver, Logitech has dedicated itself to creating ways to help you get more out of your computing experience. The latest in this line of innovations, Logitech Darkfield opens up new possibilities for when and where you can use your mouse. Regular laser tracking technology relies on the ability of the mouse’s sensor to detect the textural details of the surface. The more irregularities a surface exhibits, the easier it is for the sensor to identify reference points that it can use to accurately measure motion. However, because high-gloss surfaces such as glass are almost completely flat, there are not enough details for a typical laser mouse’s sensor to detect. To track on glass (that’s at least 4 mm thick), Logitech Darkfield uses dark field microscopy to detect microscopic particles and micro-scratches on these surfaces, rather than tracking the surface itself. Similar to t\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC5459490):\n# Long-Term Optical Access to an Estimated One Million Neurons in the Live Mouse Cortex Tony Hyun Kim, Yanping Zhang, Jérôme Lecoq, Juergen C. Jung, Jane Li, Hongkui Zeng, Cristopher M. Niell, Mark J. Schnitzer Cell reports · 2016-12-20 · 17(12):3385-3394 · DOI: 10.1016/j.celrep.2016.12.004 · PMID: 28009304 · PMCID: PMC5459490 ## SUMMARY A major technological goal in neuroscience is to enable the interrogation of individual cells across the live brain. By creating a curved glass replacement to the dorsal cranium and surgical methods for its installation, we developed a chronic mouse preparation providing optical access to an estimated 800,000–1,100,000 individual neurons across the dorsal surface of neocortex. Post-surgical histological studies revealed comparable glial activation as in control mice. In behaving mice expressing a Ca2+ indicator in cortical pyramidal neurons, we performed Ca2+ imaging across neocortex using an epi-fluorescence macroscope and estimated that 25,000–50,000 individual neurons were accessible per mouse across multiple focal planes. Two-photon microscopy revealed dendritic morphologies throughout neocortex, allowed time-lapse imaging of individual cells, and yielded estimates of >1 million accessible neurons per mouse by serial tiling. This approach supports a variety of optical techniques and enables studies of cells across >30 neocortical areas in behaving mice. ## INTRODUCTION Chronic preparations allowing long-term optical access to the live mammalian brain have greatly expanded our understanding of how the attributes of single neurons and neural ensembles relate to brain function. In mice, common methods for repeated imaging across weeks include glass cranial window (Goldey et al., 2014; Holtmaat et al., 2009), thinned skull, (Drew et al., 2010; Silasi et al., 2013; Yang et al., 2010), chemically induced cranial transparency (Silasi et al., 2016), and implanted microendoscope preparations (Barretto et al., 2011; Ziv et al., 2013). These approaches have allowed in vivo imaging studies of sub-cellular morphology (Attardo et al., 2015; Grutzendler et al., 2002; Trachtenberg et al., 2002), ensemble neural Ca2+ activity (Huber et al., \n\nSOURCE pubmed.ncbi.nlm.nih.gov (https://pubmed.ncbi.nlm.nih.gov/16516259):\n# Optical aberrations in the mouse eye. Elena García de la Cera, Guadalupe Rodríguez, Lourdes Llorente, Frank Schaeffel, Susana Marcos Vision research · 2006-03-03 · 46(16):2546-53 · DOI: 10.1016/j.visres.2006.01.011 · PMID: 16516259 Publication type: Journal Article, Research Support, Non-U.S. Gov't ## Purpose The mouse eye is a widely used model for retinal disease and has potential to become a model for myopia. Studies of retinal disease will benefit from imaging the fundus in vivo. Experimental models of myopia often rely on manipulation of the visual experience. In both cases, knowledge of the optical quality of the eye, and in particular, the retinal image quality degradation imposed by the ocular aberrations is essential. In this study, we measured the ocular aberrations in the wild type mouse. ## Methods Twelve eyes from six four-week old black C57BL/6 wild type mice were studied. Measurements were done on awake animals, one being also measured under anesthesia for comparative purposes. Ocular aberrations were measured using a custom-built Hartmann-Shack system (using 680-nm illumination). Wave aberrations are reported up to fourth order Zernike polynomials. Spherical equivalent and astigmatism were obtained from the 2nd order Zernike terms. Modulation Transfer Functions (MTF) were estimated for the best focus, and through-focus, to estimate depth-of-focus. All reported data were for 1.5-mm pupils. ## Results Hartmann-Shack refractions were consistently hyperopic (10.12+/-1.41 D, mean and standard deviation) and astigmatism was present in many of the eyes (3.64+/-3.70 D, on average). Spherical aberration was positive in all eyes (0.15+/-0.07 microm) and coma terms RMS were significantly high compared to other Zernike terms (0.10+/-0.03 microm). MTFs estimated from wave aberrations show a modulation of 0.4 at 2c/deg, for best focus (and 0.15 without cancelling the measured defocus). For that spatial frequency, depth-of-focus estimated from through-focus modulation data using the Rayleigh criterion was 6D. Aberrations in the eye of one anesthetized mouse were higher than in the same eye of the awake animal. ## Conclusions Hyperopic refractions in the mouse\n\nSOURCE spectrum.ieee.org (https://spectrum.ieee.org/review-microsoft-touch-mouse):\nMicrosoftTouch Mouse, US $80 https://www.microsoft.com/hardware/en-us/p/touch-mouse There's no denying the evolution of electronic Muridae—computer mice, that is. Through the years we've seen third buttons, scroll wheels, Bluetooth wirelessness, foldability, and most recently, mice that have been turned into mobile track pads, with touch-sensitive surfaces. Apple started this latest mutation with the Magic Mouse, a sleek platform that enhances the appearance of any workstation, if not its functionality. With a hearty \"challenge accepted,\" Microsoft created the Touch Mouse. The Touch Mouse emulates the Magic Mouse's ability to capture gestures, not just clicks, while feeling much nicer in the hand. Microsoft, to its credit, never values aesthetics so highly as to impair function or comfort, which distinguishes its products from every mouse ever to emerge from Cupertino. And despite that commitment to function over form, Microsoft has created a graceful black teardrop of a mouse. Gridded on the front half to indicate the location of the tiny sensors that turn multitouch gestures into cursor actions, the Touch Mouse feels solid, and it glides nicely across any surface. Microsoft's BlueTrack technology lets it track more accurately than any other optical mouse I've used. The Touch Mouse's packaging clearly says it's exclusively for Microsoft Windows 7. So the first thing I did was take the 2.4-gigahertz wireless nubbin of a transmitter out from the mouse's underbelly, where it is easily stored, and plugged it into my MacBook Air's USB socket. It worked right away as a simple two-button mouse—although it has no buttons, a subtle ridge down the middle distinguishes left from right. The real test came with my office workstation, a Dell. Inserting the transmitter brought up a driver installation dialogue in Windows 7, which quickly enabled the mouse's full potential. Sweeping a single finger across the Touch Mouse scrolls the active window in the appropriate direction. Moving two fingers up or down maximizes or minimizes the active window, while going left or right snaps the window to the appropriate half of the screen. An upward sweep of three fingers shows all open wi",
+  "extra_sources": [
+   "https://phys.org/news/2009-08-logitech-unveils-mice-glass.html",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5459490",
+   "https://pubmed.ncbi.nlm.nih.gov/16516259",
+   "https://spectrum.ieee.org/review-microsoft-touch-mouse"
+  ]
+ },
+ "_writer": "gemini"
+}
