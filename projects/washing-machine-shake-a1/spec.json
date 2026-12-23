@@ -1,0 +1,212 @@
+{
+ "id": "washing-machine-shake-a1",
+ "title": "Why a washing machine shakes with one heavy towel",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "swiss-kinetic",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Washing_machine",
+  "b1": "https://en.wikipedia.org/wiki/Washing_machine",
+  "b2": "https://en.wikipedia.org/wiki/Washing_machine",
+  "b3": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3267187",
+  "b4": "https://en.wikipedia.org/wiki/Washing_machine",
+  "b5": "https://en.wikipedia.org/wiki/Washing_machine",
+  "outro": "https://en.wikipedia.org/wiki/Washing_machine",
+  "wiki": "https://en.wikipedia.org/wiki/Washing_machine",
+  "ref1": "https://www.sciencedaily.com/releases/2023/02/230206104127.htm",
+  "ref2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3267187",
+  "ref3": "https://www.bbc.com/news/newsbeat-66735226"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 interior of a home washing machine stainless steel drum mechanism, documentary look with natural light",
+   "footage": "washing machine drum",
+   "motion": "lens-flare",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Why does one wet towel make your washing machine violently shake during spin?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "Why"
+    },
+    {
+     "t": "title",
+     "html": "Washing *Machine*",
+     "at": "washing"
+    }
+   ],
+   "sfx": [
+    [
+     "Why",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of industrial laundry drum interior mechanical parts, natural industrial lighting",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The automatic washing machine was introduced in 1937 to automate cleaning.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1937,
+      "prefix": "",
+      "suffix": ""
+     },
+     "at": "1937",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic 9:16 close up of metal springs and mechanical dampening suspension inside a home appliance",
+   "footage": "spring suspension mechanism",
+   "motion": "mesh-gradient",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "During normal loads, clothes spread evenly around the rotating steel drum.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "balanced load"
+     },
+     "at": "evenly",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic 9:16 top down technical view of mechanical displacement sensor components on a metallic chassis",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Sensors and displacement research recorded in 2009 measure unbalance forces accurately.",
+   "hud": []
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of a single heavy textile lump inside a spinning metallic cylinder",
+   "footage": "heavy wet towel tumbling",
+   "motion": "swirl",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "When you wash a single heavy towel, it sticks to one side of the rotating drum.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "mass",
+      "options": "clump,shift,imbalance"
+     },
+     "at": "towel",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 wide view of industrial laboratory testing equipment under mechanical vibration stress",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "This creates severe centrifugal force asymmetry that causes the entire cabinet to shake.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "force asymmetry",
+      "keyword": "asymmetry",
+      "note": "centrifugal unbalance"
+     },
+     "at": "asymmetry",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Adding a few extra items balances the weight and stops the violent shaking.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "solved",
+     "col": "am",
+     "at": "balances"
+    }
+   ],
+   "sfx": [
+    [
+     "shakes",
+     "ding",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "ai_tips",
+  "why": "best result so far for this kind of Short (2 Shorts)",
+  "lemo_style": [
+   "Living Screencast",
+   "Dark Tech Keynote",
+   "Swiss Motion Graphics"
+  ]
+ },
+ "_facts": {
+  "title": "Washing machine",
+  "url": "https://en.wikipedia.org/wiki/Washing_machine",
+  "text": "A washing machine (laundry machine, clothes washer, or washer) is a machine designed to launder clothing. The term is mostly applied to machines that use water. Other ways of doing laundry include dry cleaning (which uses alternative cleaning fluids and is performed by specialist businesses) and ultrasonic cleaning. Modern-day home appliances use electric power to automatically clean clothes. The user adds laundry detergent, which is sold in liquid, powder, or dehydrated sheet form, to the wash water. The machines are also found in commercial laundromats where customers pay-per-use. Before the invention of washing machines and indoor plumbing, clothes had to be washed by hand in a multi-step process that often occupied an entire day of work, plus drying and ironing. The first English patent under the category of washing machines was issued in 1691. Electric washing machines were advertised and discussed in newspapers as early as 1904, and the first automatic washing machine was introduced in 1937. The spread of the washing machine has been seen to be a force behind the improvement of women's position in society, and has been compared to the contraceptive pill, abortion rights, and the refrigerator. Irish feminist Mary Frances McDonald has described washing machines as the single most life-changing invention for women, and Swedish statistician Hans Rosling suggested that its positive impact makes it \"the greatest invention of the Industrial Revolution\". == History ==\n\n\n=== Washing by hand ===\n\nLaundering by hand involves soaking, beating, scrubbing, and rinsing dirty textiles. Before indoor plumbing, it was necessary to carry all the water used for washing, boiling, and rinsing the laundry from a pump, well, or spring. Water for the laundry would be carried, heated on a fire for washing, and then poured into a tub. This meant the amount of warm, soapy water was limited; it would be reused to wash the least soiled clothing, then to wash progressively dirtier laundry. Removal of soap and water from the clothing after washing was a separate process. First, soap would be rinsed out with clear water. After rinsing, the soaking wet clothing would be formed into a roll and twisted by hand to extract water. The entire process often occupied an entire day of work, plus drying and ironing. === Early machines ===\n\nAn early example of washing by machine is the practice of fulling. In a fulling mill, the cloth was beaten with wooden hammers, known as fulling stocks or fulling hammers. The first English patent under the category of washing machines was issued in 1691. A drawing of an early washing machine appeared in the January 1752 issue of The Gentleman's Magazine, a British publication. Jacob Christian Schäffer's washing machine design was published in 1767 in Germany. In 1782, Henry Sidgier was issued a British patent for a rotating drum washer, and in the 1790s, Edward Beetham sold numerous \"patent washing mills\" in England. One of the first innovations in washing machine technology was the use of enclosed containers or basins that had grooves, fingers, or paddles to help with the scrubbing and rubbing of the clothes. The person using the washer would use a stick to press and rotate the clothes along the textured sides of the basin or container, agitating the clothes to remove dirt and mud. This crude agitator technology was hand-powered, but still more effective than actually hand-washing the clothes. More advancements were made to washing machine technology in the form of the rotating drum design. These early design patents consisted of a drum washer that was hand-cranked to make the wooden drums rotate. While the technology was simple enough, it was a milestone in the history of washing machines, as it introduced the idea of \"powered\" washing drums. As metal drums started to replace the traditional wooden drums, it allowed for the drum to turn above an open fire or an enclosed fire chamber, raising the water temperature for more effective washes. It was in the nineteenth century that steam power was first used in washing machine designs, and there was something of race to develop labor-saving washing machines. In 1862, a patented \"compound rotary washing machine, with rollers for wringing or mangling\" by Richard Lansdale of Pendleton, Manchester, was shown at the 1862 London Exhibition. The first United States Patent, titled \"Clothes Washing\", was granted to Nathaniel Briggs of New Hampshire in 1797. Because of the Patent Office fire in 1836, no description of the device survives. The invention of the washing machine is also attributed to Watervliet Shaker Village, as a patent was issued to an Amos Larcom of Watervliet, New York, in 1829. A device that combined a washing machine with a wringer mechanism appeared in 1843 when Canadian John E. Turnbull of Saint John, New Brunswick patented a \"Clothes Washer With Wringer Rolls\". During the 1850s, Nicholas Bennett of the Mount Lebanon Shaker Society at New Lebanon, New York, invented a \"wash mill\", but in 1858 he assigned the patent to David Parker of the Canterbury Shaker Village, where it was registered as the \"Improved Washing Machine\".\n\nSOURCE sciencedaily.com (https://www.sciencedaily.com/releases/2023/02/230206104127.htm):\n# Dirty laundry: How much microfiber do we emit with our washing? ## The UK's laundry releases microfibers weighing the equivalent of up to 1,500 double-decker buses in microfibers every year, according to new research. Date: February 6, 2023 Source: University of Leeds Summary: The UK's laundry releases microfibers weighing the equivalent of up to 1,500 double-decker buses in microfibers every year, according to new research. Share: The UK's laundry releases microfibres weighing the equivalent of up to 1,500 double-decker buses in microfibres every year, according to new research. The discovery was made by academics at the University of Leeds' School of Design, who co-created a test to measure how different materials and washing conditions affect the amount of microfibres released into water. Microfibres are tiny threads that enter the environment when garments are made, worn and washed. Although they are smaller than 5mm and invisible to the naked eye, microfibres have a substantial impact as a major source of water pollution. As part of a project funded by trade body the European Outdoor Group (EOG) and sustainable textiles organisation The Microfibre Consortium (TMC), the researchers estimated that annual microfibre release from the UK's washing was between 6,860 and 17,847 tonnes. That's the equivalent of around 600 to 1,500 double-decker buses. Postgraduate researcher and lead author Alice Hazlehurst said: \"Quantifying microfibre release is an important step in understanding the scale of the problem, as well as the potential impacts of this form of pollution. There are already lots of estimates out there, but these vary dramatically and it's almost impossible to make meaningful comparisons. \"We used a reliable testing method to compare microfibre release from different fabrics and under different washing conditions in the lab. Based on our results we were able to estimate the quantity of microfibre release at a realistic scale.\" Based on their estimate, the researchers argue that microfibre release is a relatively small problem in comparison to the fashion industry's waste problem, with 365,000 tonnes of clothing going to landfill every year from the UK. *\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC3267187):\n# A Capacitive Displacement Sensing Technique for Early Detection of Unbalanced Loads in a Washing Machine Melur K. Ramasubramanian, Karthik Tiruthani Sensors (Basel, Switzerland) · 2009-11-30 · 9(12):9559-9571 · DOI: 10.3390/s91209559 · PMID: 22303139 · PMCID: PMC3267187 ## Abstract Horizontal axis washing machines are water and energy efficient and becoming popular in the USA. Unlike a vertical axis washer, these do not have an agitator and depend solely on tumbling for the agitation of laundry during the wash cycle. However, due to the constant shifting of laundry during washing, the load distribution is often unbalanced during the high speed spin cycle. We present a displacement-based sensing method to detect unbalance early while the spin rate (rpm) is well below the resonance frequency so that corrective actions may be taken prior to the high speed spin cycle. Experimental and analytical characterizations of the sensor configuration are presented. Results show that the displacement sensor is more appropriate than an accelerometer for this application and offer the potential for a simple, reliable, low cost detection of unbalance. ## Keywords capacitive-displacement-sensor, horizontal-axis-washing-machine, vibration-detection ## 1. Introduction By using tumble-action for washing, the horizontal axis washing machine uses about half the water required for the average vertical axis washer. A schematic of both types of machines are shown in Figure 1. Further, high speed spin cycle in a horizontal washer results in an additional 10% moisture removal, which translates to lower energy usage in heated drying. Horizontal axis washing machines also have innate unbalance problems associated with their design which can typically create a force in excess of 20 kN during the spin cycle [1]. Traditionally to counteract these forces a large mass in the form of concrete or cast iron block is added to the system. This added mass can be as much as 60% of the washer's total mass. Furthermore the addition of this large mass to the system results in over-design of structural components. The vertical axis washer can have unbalances of the same order of magnitude as the horizontal\n\nSOURCE bbc.com (https://www.bbc.com/news/newsbeat-66735226):\n# How often should you wash and change your towel? Getty Images **Hot weather presents a unique chance to get as much washing done as possible before you have to turn the heating on again.** And as the UK experiences a late summer heatwave, you might have noticed more laundry drying outdoors than usual. But when the sun fades and you're back to wondering whether you can squeeze your favourite T-shirt on to the clothes horse, there's one item lots of us overlook. Our towels. Just how often should you be washing and changing them? It's a debate which sparked into life after presenter Roman Kemp posted about it earlier this year, and now a new survey of 2,200 UK adults suggests no-one is totally sure. Of those asked, 44% said they would wash their towels after three months or more. So what does Dr Sally Bloomfield, a home hygiene expert and specialist in preventing infectious disease, make of that? \"I am somewhat shocked, because I would have thought that the towels would become encrusted, sweaty and be very uncomfortable to use,\" she tells BBC Newsbeat. Almost one in five surveyed said they washed their towels once a month, a quarter said once a week and one in 20 chose to wash every day after a bath or shower, according to data from a shower company. ## Why do we even need to wash our towels? To cut to the chase for how long you should leave it, Dr Bloomfield says \"a sensible amount would be at least once a week\". \"Despite the fact they may look clean, they'll have picked up millions of germs over time and could be a serious health hazard to whoever you live with.\" She says if you don't wash your towels regularly \"the number of organisms on the towels builds up\", and when it comes to laundry time \"it's very difficult to remove all of them\". That's where things can get problematic. Getty Images When we dry the different areas of our body, they pick up organisms - such as on our feet like the one that causes athlete's foot. Most organisms on our skin may not be infectious, but if they get into cuts and abrasions it can \"cause infections and be serious\", Dr Bloomfield says. ## Does living alone matter? If you're living with others, then you should be extra careful. ",
+  "extra_sources": [
+   "https://www.sciencedaily.com/releases/2023/02/230206104127.htm",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3267187",
+   "https://www.bbc.com/news/newsbeat-66735226"
+  ]
+ },
+ "_writer": "gemini"
+}

@@ -1,5 +1,5 @@
 {
- "current": "computer-mouse-glass-a2",
+ "current": "washing-machine-shake-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2311,6 +2311,25 @@
     "wanted": "public",
     "publish_at": null
    }
+  },
+  "washing-machine-shake-a1": {
+   "title": "Why a washing machine shakes with one heavy towel",
+   "base": "washing-machine-shake-a1",
+   "status": "draft",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 8,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "51375826245"
   }
  }
 }
