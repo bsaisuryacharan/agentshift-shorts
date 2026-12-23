@@ -1,0 +1,221 @@
+{
+ "id": "how-a-phone-reads-finger-ridges-a3",
+ "title": "How A Phone Reads Your Fingerprint",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Fingerprint_scanner",
+  "b1": "https://en.wikipedia.org/wiki/Fingerprint_scanner",
+  "b2": "https://www.smithsonianmag.com/smart-news/fingertips-unique-sounds-could-be-next-security-measure-electronics-180955833",
+  "b3": "https://www.livescience.com/62393-dead-fingerprint-unlock-phone.html",
+  "b4": "https://www.livescience.com/62393-dead-fingerprint-unlock-phone.html",
+  "b5": "https://en.wikipedia.org/wiki/Fingerprint_scanner",
+  "outro": "https://en.wikipedia.org/wiki/Fingerprint_scanner",
+  "wiki": "https://en.wikipedia.org/wiki/Fingerprint_scanner",
+  "ref1": "https://www.smithsonianmag.com/smart-news/fingertips-unique-sounds-could-be-next-security-measure-electronics-180955833",
+  "ref2": "https://www.livescience.com/62393-dead-fingerprint-unlock-phone.html",
+  "ref3": "https://arxiv.org/html/1708.00884v1",
+  "ref4": "https://www.newscientist.com/article/1942926-fat-fingers-can-become-dainty-for-touch-screens",
+  "ref5": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6069013"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal macro cinematic 916 image of fingerprint skin ridges and valleys close up, documentary light, natural skin texture",
+   "footage": "fingerprint macro scan",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ever wonder how your phone reads your fingerprint in milliseconds?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "phone"
+    },
+    {
+     "t": "title",
+     "at": "fingerprint",
+     "html": "how *it* works"
+    }
+   ],
+   "sfx": [
+    [
+     "phone",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "footage": "fingerprint sensor macro",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "People have patterns of friction ridges on their fingers called fingerprints.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "friction ridges",
+     "at": "friction"
+    }
+   ],
+   "motion": "lens-flare",
+   "prompt": "documentary photograph of fingerprint sensor macro, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "When you press your finger to the chip, tiny capacitors store electrical charge.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 2009,
+      "prefix": "YEAR",
+      "accent": "blue"
+     },
+     "at": "chip"
+    }
+   ],
+   "motion": "mesh-gradient",
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "footage": "smartphone screen glowing",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ridges touch the surface while valleys do not, creating distinct patterns of electrical current.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "current patterns",
+      "accent": "green"
+     },
+     "at": "patterns"
+    }
+   ],
+   "prompt": "documentary photograph of smartphone screen glowing, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Tiny capacitors store more charge coming from the finger if they sit under ridges.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Capacitors store charge",
+      "keyword": "charge",
+      "note": "electrical storage",
+      "style": "highlight",
+      "accent": "violet"
+     },
+     "at": "charge"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Sensors use these exact electrical patterns to form a detailed image and unlock the device.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "SYSTEM",
+      "options": "IMAGE, DETAIL, UNLOCK",
+      "accent": "blue"
+     },
+     "at": "detailed"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That is how biology meets circuitry inside your pocket.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "verified",
+     "col": "am",
+     "at": "biology"
+    }
+   ],
+   "sfx": [
+    [
+     "pocket",
+     "ding",
+     0.6
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "tech_explainer",
+  "why": "best result so far for this kind of Short (2 Shorts)",
+  "lemo_style": [
+   "Dark Tech Keynote",
+   "Circuit Board",
+   "Pictogram Motion"
+  ]
+ },
+ "_facts": {
+  "title": "Fingerprint scanner",
+  "url": "https://en.wikipedia.org/wiki/Fingerprint_scanner",
+  "text": "Fingerprint scanners are a type of biometric security device that identifies an individual by identifying their fingerprints. They are used in police stations, security industries, smartphones, and other mobile devices. == Fingerprints ==\n\nPeople have patterns of friction ridges on their fingers called fingerprints. Fingerprints are uniquely detailed, durable over an individual's lifetime, and difficult to alter. Due to the unique combinations, fingerprints have become a means of identification. == Types of fingerprint scanners ==\n\nThere are four types of fingerprint scanners:\n\nOptical scanners take a visual image of the fingerprint using a digital camera. Capacitive or CMOS scanners use capacitors and thus electric current to form an image of the fingerprint. This type of scanner tends to excel in terms of precision. Ultrasonic fingerprint scanners use high frequency sound waves to penetrate the epidermal (outer) layer of the skin. Thermal scanners sense the temperature differences on the contact surface, in between fingerprint ridges and valleys. All fingerprint scanners are susceptible to spoofing through fingerprints replicated using photographs and 3D printing. == Construction forms ==\n\nEach type of fingerprint sensor can take two basic forms: the stagnant and the moving fingerprint scanner. Stagnant: The scanning module is mounted statically, and the user is required to swipe their fingers across it. This is cheaper but also less reliable than the moving form. Imaging can be less than ideal if the finger is not dragged over the scanning area at constant speed. Moving: The scanning module is mounted on a movable surface, while the user's finger can remain static. Because this layout allows the scanning module to pass the fingerprint at a constant speed, this method is generally more reliable. == Form factors ==\n\n\n=== Peripherals ===\nAdd-on fingerprint readers for PCs initially appeared in the late 1990's in the form of PCMCIA modules. Microsoft released a model in its IntelliMouse line with an integrated fingerprint reader in 2005. === Integrated readers ===\nLaptops with built-in readers emerged around the same time as peripheral readers with devices such as NECs MC/R730F. IBM produced laptops with integrated readers starting in 2004. Apple introduced fingerprint scanners to their devices under the name Touch ID in 2013. These were initially released on the iPhone 5S, with the technology remaining exclusive to iPhones until the release of the 2016 MacBook Pro. On both laptops and smartphones, the fingerprint sensor usually uses a USB or I2C interface internally. == See also ==\n\nFingerprint § Capture and detection\nOptical trackpad\n\n\n== References ==\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/smart-news/fingertips-unique-sounds-could-be-next-security-measure-electronics-180955833):\nSections More from Smithsonian magazine Our Partners Subscribe to Smithsonian magazine and get a FREE tote. New Research # Ultrasonic Fingerprint Readers Can Unlock Phones Even When Your Fingers are Gross and Sweaty ## Experts say ultrasound fingerprint sensors are harder to hack Maris Fessenden - Former correspondent /https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/c4/17/c4173044-c3d0-408d-844a-685b0f00e686/2048px-fingerprint_detail_on_male_finger.jpg) Press a fingertip to a smartphone nowadays and the device unlocks when it recognizes the skin's characteristic whorls and loops — either by measuring the pattern of different voltages generated by ridges and valley or by analyzing an image. But both methods can be rendered useless by dirty, sweaty or greasy fingers. Now, researchers are experimenting with a new way of reading human digits: ultrasound fingerprint sensors.Boer Deng reports for *Nature*: When a user puts his or her finger to the print-reading chip, an ultrasonic pulse bounces against it. The chip is coated with a layer of aluminum nitride, which can convert mechanical stress to electric energy or vice versa. When the ultrasonic pulse bounces back off the fingerprint, ridges and valleys return different patterns of stress, which can then be converted into electrical signals. By measuring the bounce from the ultrasound for longer period of time, the scanner can also sense the depth of the ridges and valleys. This additional data gleaned from ultrasound pulses means that the system is also more secure than technology currently in use. “If you can sense deeper characteristics, not just the shape, of a fingerprint, you can better tell the difference between what’s real or not,” Rob Rowe, vice president of development at security-technology firm HID Biometrics told Deng. The UC Davis researchers wrote up their technology in *Applied Physics Letters.* They say that the system is easier to manufacture that previous ultrasound fingerprint systems, so they hope it could eventually end up on many people’s smartphones and computers in the future. Already, at least one company has a different ultrasound sensor ready to go. If they succeed, wet and d\n\nSOURCE livescience.com (https://www.livescience.com/62393-dead-fingerprint-unlock-phone.html):\n# Why Dead Fingers (Usually) Can't Unlock a Phone Yasemin Saplakoglu News Follow us In March, two detectives went to a funeral home and asked to see a body. The reason? They wanted to unlock the man's phone and needed his fingerprints, according to news reports. And though the detectives were granted access to the man's body, they couldn't unlock the phone. The man, Linus Phillip, was shot and killed by a police officer outside a Wawa convenience store in Largo, Florida. Detectives were looking for information to help them investigate Phillip's death as well as information about a separate investigation involving drugs, according to the Tampa Bay Times. What the detectives did is legal, as Forbes reported, but it certainly raises ethical questions. And given that the detectives were unsuccessful, it resurfaces a science question as well: Do you need to be alive for your fingertips to unlock your phone? In fact, it gets more difficult to unlock a phone using fingertips the longer a person has been dead, said Anil Jain, a professor of computer science and engineering who has spent years working on fingerprint recognition at Michigan State University and one of the authors of the \"Handbook of Fingerprint Recognition\" (Springer, 2009). \\[9 Odd Ways Your Tech Devices May Injure You]. This is because, on most smartphones, fingerprint identification works through electrical conductance, Jain told Live Science. We all have a little bit of electricity running through our bodies. When we place our fingertips on a fingerprint scanner, the ridges of our fingerprint touch the surface whereas the valleys don’t. Tiny capacitors — devices that store electrical charge — will store more charge coming from the finger if they sit under ridges than they would under valleys. The sensors will use these patterns to form a detailed image. But when a person dies, that flow of electricity ceases, and with it, any chance of interacting with the scanner. Scientists are unsure how long exactly after a person dies the body loses this conductance. To figure that out, you would \"need a lot of dead bodies, and you \\[would] have to take their fingerprints to unlock the phone every hour or so … so\n\nSOURCE arxiv.org (https://arxiv.org/html/1708.00884v1):\nSkip to main content ##### Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in GitHub ![archive](https://arxiv.org/) Why HTML? Report Issue Back to Abstract Download PDF Contents Reading mode Colour theme 1. Abstract 2. 1 Introduction 3. 2 Related Work 4. 3 Approach 1. 3.1 Image Capturing 1. 3.1.1 Region of Intereset(ROI) 2. 3.1.2 High Dynamic Range(HDR) 2. 3.2 Finger-image Pre-processing 3. 3.3 Finger-image Pattern Extraction 1. 3.3.1 Gabor Filter 2. 3.3.2 Variation in Kernel’s 3. 3.3.3 Convolutions 4. 3.4 Core-point Detection 5. 3.5 Finger-image Alignment 6. 3.6 Feature Extraction and Matching 5. 4 Results 1. 4.0.1 Gabor kernel size 2. 4.0.2 Effective area of interest around the core point 3. 4.0.3 Threading 4. 4.0.4 Accuracy 6. 5 Conclusion and Future Work 7. References License: arXiv.org perpetual non-exclusive license arXiv:1708.00884v1 \\[cs.CV] 02 Aug 2017 # Efficient Fingerprint Extraction and Matching Using Smartphone Camera Saksham Gupta Sukhad Anand1 Atul Rai2 E-mail: sakshamgupta\\_2k14@dtu.ac.in , sukhad.anand@gmail.com E-mail: atual.rai@staqu.com ###### Abstract In the previous decade, there has been a considerable rise in the usage of smartphones.Due to exorbitant advancement in technology, computational speed and quality of image capturing has increased considerably. With an increase in the need for remote fingerprint verification, smartphones can be used as a powerful alternative for fingerprint authentication instead of conventional optical sensors. In this research, we propose a technique to capture finger-images from the smartphones and pre-process them in such a way that it can be easily matched with the optical sensor images.Effective finger-image capturing, image enhancement, fingerprint pattern extraction, core point detection and image alignment techniques have been discussed. The proposed approach has been validated on FVC 2004 DB1 & DB2 dataset and the results show the efficacy of the methodology proposed. The method can be deployed for real-time commercial usage. ###### Keywords: Finger-image, Gabor Filter, Core point, Histogram, Remote Verification, FVC ††institut\n\nSOURCE newscientist.com (https://www.newscientist.com/article/1942926-fat-fingers-can-become-dainty-for-touch-screens):\nWhy are the latest touch-screen devices often larger than the push-button gadgets they replace? It has long been assumed the culprit is the so-called “fat finger” problem – when touch targets are packed too close together, a fingertip may be too wide to hit the right one. But the real reasons for touch-screen mishits are finger orientation and variation between users, suggests a study by Christian Holz and Patrick Baudisch at the Hasso Plattner Institute in Potsdam, Germany. More importantly, they can be corrected. The fat finger problem is the main reason why icons on hand-held touch-screen devices are generally around 10 millimetres across. In recent years numerous ways around the problem have been explored, including the combination of a touch screen with a touch-sensitive pad on the rear of the device. Advertisement To get a handle on the problem, Holz and Baudisch asked 12 volunteers to repeatedly touch a target on a touch screen, but to do so with their finger held at a specific angle – defined by the three-dimensional axes of pitch, roll and yaw. ## Tight spots They found that the touch screen registered distinct clusters of touch points for different finger orientations. In some cases those distinct clusters were just 2 to 3 millimetres across. “Touch input is very precise for a specific roll, pitch and yaw,” says Baudisch. That precision has gone unappreciated because each precise cluster is located at a slightly different region beneath the finger “so those many small distributions together make a big mess.” The pair reasoned that if the touch-screen device “knew” the orientation of the finger as it touched the screen, it should be possible to define much smaller targets on the screen than previously thought possible. ## Print ’em Holz and Baudisch asked another 12 volunteers to conduct a similar experiment, but this time they used an eight-camera rig to accurately capture the precise orientation of the finger on the screen. By enabling their system to take that information into account they tripled the precision of the touch interaction. Fingerprints can reveal finger orientation, so the researchers adapted a type of fingerprint scanner used at intern\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC6069013):\n# CMOS Capacitive Fingerprint Sensor Based on Differential Sensing Circuit with Noise Cancellation Hossam Hassan, Hyung-Won Kim Sensors (Basel, Switzerland) · 2018-07-08 · 18(7):2200 · DOI: 10.3390/s18072200 · PMID: 29986545 · PMCID: PMC6069013 ## Abstract In this paper, we introduce a differential sensing technique for CMOS capacitive fingerprint detection. It employs a new capacitive-sensing cell structure with charge sharing detection and readout circuit. The proposed technique also can eliminate the effect of parasitic capacitances by employing parasitic insensitive switched-capacitor structure and so increases the sensitivity even under severe noisy conditions. It can also overcome the performance degradation caused by various conditions of finger surface by using a differential integrator and adjusting its number of integrations. In addition, the proposed architecture allows parallel detection of all sensing channels. It can, therefore, substantially speed up the detection process compared with conventional architectures. We implemented a prototype fingerprint sensor chip with an array of 20 × 16 sensor cells using a 130 nm CMOS process. Simulation experiments demonstrated that the proposed architecture provided an SNR gain of 54 dB, whereas a conventional single line sensing gives an SNR gain of only 13 dB. ## Keywords charge sharing detection, differential integrator, charge integration, capacitive-sensing, capacitive fingerprint sensor ## 1. Introduction Nowadays, the increasing requirements on tighter security are raising the demand of the accuracy and performance levels of biometric sensing techniques such as fingerprint sensing. User authentication becomes one of the major challenges in the era of mobile banking, FinTech, and the Internet of Things (IoT). By using traditional biometric technologies combined with context-aware authentication techniques, researchers have proposed the Internet of Biometric Things (IoBT) [1,2,3]. Among a variety of biometric techniques, fingerprint recognition is one of the most popular biometric techniques in the current market. For example, recent smartphones commonly adopt fingerprint sensors for a biometric identific",
+  "extra_sources": [
+   "https://www.smithsonianmag.com/smart-news/fingertips-unique-sounds-could-be-next-security-measure-electronics-180955833",
+   "https://www.livescience.com/62393-dead-fingerprint-unlock-phone.html",
+   "https://arxiv.org/html/1708.00884v1",
+   "https://www.newscientist.com/article/1942926-fat-fingers-can-become-dainty-for-touch-screens",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6069013"
+  ]
+ },
+ "_writer": "gemini"
+}

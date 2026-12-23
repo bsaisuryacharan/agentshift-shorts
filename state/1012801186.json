@@ -1,5 +1,5 @@
 {
- "current": "phone-image-stabilization-mechanism-a1",
+ "current": "how-a-phone-reads-finger-ridges-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2266,6 +2266,25 @@
     "safe_zone": 10
    },
    "run_id": "51290372656"
+  },
+  "how-a-phone-reads-finger-ridges-a3": {
+   "title": "How A Phone Reads Your Fingerprint",
+   "base": "how-a-phone-reads-finger",
+   "status": "draft",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 6,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 7,
+    "polish": 7,
+    "hierarchy": 8,
+    "consistency": 8,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "51321600219"
   }
  }
 }
