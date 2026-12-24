@@ -1,0 +1,164 @@
+{
+ "id": "inside-the-walls-of-a-thermos-a2",
+ "title": "Inside the Walls of a Thermos",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "b1": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "b2": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "b3": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "b4": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "outro": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "wiki": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "ref1": "https://www.britannica.com/biography/Why-did-Sir-James-Dewars-invention-become-the-basis-for-the-thermos-bottle",
+  "ref2": "https://kids.britannica.com/students/article/thermos-bottle/338300",
+  "ref3": "https://imagine.gsfc.nasa.gov/observatories/learning/globalastro/multimedia/videos/suzaku_dvd/scripts/DVD_ch3_script.pdf",
+  "ref4": "https://www.nature.com/articles/118408a0",
+  "ref5": "https://www.science.org/content/article/road-scientific-recognition"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 interior cutaway diagram of a double walled metal vessel, no text, no logos, no people, documentary look with natural light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ever wonder what is inside the walls of your thermos flask?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "thermos"
+    },
+    {
+     "t": "title",
+     "at": "walls",
+     "html": "Inside *Thermos*"
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "say": "Invented back in 1892 by James Dewar, it relies on a clever trick.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1892",
+      "kicker": "ORIGIN",
+      "label": "Dewar flask"
+     },
+     "at": "1892"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s1.jpg",
+   "footage": "glass laboratory flask",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The design consists of two vessels placed one within the other.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Two vessels",
+     "at": "vessels"
+    }
+   ],
+   "prompt": "documentary photograph of glass laboratory flask, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "say": "The gap between them is partially evacuated of air to stop heat.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Partial vacuum inside",
+      "keyword": "vacuum",
+      "note": "removes air"
+     },
+     "at": "evacuated"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s2.jpg",
+   "footage": "silver metal surface reflection",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Surfaces facing the gap are silvered to reduce thermal radiation transfer.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Silvered surface",
+     "at": "silvered"
+    }
+   ],
+   "prompt": "documentary photograph of silver metal surface reflection, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "This near vacuum keeps your hot drinks hot and cold drinks cold.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "Adiabatic",
+     "col": "am",
+     "at": "vacuum"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "best result so far for this kind of Short (3 Shorts)",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Vacuum flask",
+  "url": "https://en.wikipedia.org/wiki/Vacuum_flask",
+  "text": "A vacuum flask (also known as a Dewar flask, Dewar bottle or thermos) is an insulating storage vessel that slows the rate at which its contents change in temperature. It greatly lengthens the time over which its contents remain hotter or cooler than the flask's surroundings by trying to be as adiabatic as possible. Invented by James Dewar in 1892, the vacuum flask consists of two flasks, placed one within the other and joined at the neck. The gap between the two flasks is partially evacuated of air, creating a near-vacuum which significantly reduces heat transfer by conduction or convection. When used to hold cold liquids, this also virtually eliminates condensation on the outside of the flask. Vacuum flasks are used domestically to keep contents inside hot or cold for extended periods of time. They are also used for thermal cooking. Vacuum flasks are also used for many purposes in industry. == History ==\n\nThe vacuum flask was designed and invented by Scottish scientist James Dewar in 1892 as a result of his research in the field of cryogenics and is sometimes called a Dewar flask in his honour. While performing experiments in determining the specific heat of the element palladium, Dewar made a brass chamber that he enclosed in another chamber to keep the palladium at its desired temperature. He evacuated the air between the two chambers, creating a partial vacuum to keep the temperature of the contents stable. Dewar refused to patent his invention; this allowed others to develop the flask using new materials such as glass and aluminium, and it became a significant tool for chemical experiments and also a common household item. Dewar's design was quickly transformed into a commercial item in 1904 as two German glassblowers, Reinhold Burger and Albert Aschenbrenner, discovered that it could be used to keep cold drinks cold and warm drinks warm and invented a more robust flask design, which was suited for everyday use. The Dewar flask design had never been patented but the German men who discovered the commercial use for the product named it Thermos, and subsequently claimed both the rights to the commercial product and the trademark to the name. In his subsequent attempt to claim the rights to the invention, Dewar instead lost a court case to the company. The manufacturing and performance of the Thermos bottle was significantly improved and refined by the Viennese inventor and merchant Gustav Robert Paalen, who designed various types for domestic use, which he also patented, and distributed widely, through the Thermos Bottle Companies in the United States, Canada and the UK, which bought licences for respective national markets. The American Thermos Bottle Company built up a mass production in Norwich, CT, which brought prices down and enabled the wide distribution of the product for at-home use. Over time, the company expanded the size, shapes and materials of these consumer products, primarily used for carrying coffee on the go and carrying liquids on camping trips to keep them either hot or cold. Eventually other manufacturers produced similar products for consumer use. The term \"thermos\" became a household name for vacuum flasks in general. As of 2023, Thermos and THERMOS remain a registered trademark in some countries, including the United States, but the lowercase \"thermos\" was declared a genericized trademark by court action in the United States in 1963. == Design ==\n\nThe vacuum flask consists of two vessels, one placed within the other and joined at the neck. The gap between the two vessels is partially evacuated of air, creating a partial-vacuum which reduces heat conduction or convection. Heat transfer by thermal radiation may be minimized by silvering flask surfaces facing the gap but can become problematic if the flask's contents or surroundings are very hot; hence vacuum flasks usually hold contents below the boiling point of water. Most heat transfer occurs through the neck and opening of the flask, where there is no vacuum. Vacuum flasks are usually made of metal, borosilicate glass, foam or plastic and have their opening stoppered with cork or polyethylene plastic. Vacuum flasks are often used as insulated shipping containers. Extremely large or long vacuum flasks sometimes cannot fully support the inner flask from the neck alone, so additional support is provided by spacers between the interior and exterior shell. These spacers act as a thermal bridge and partially reduce the insulating properties of the flask around the area where the spacer contacts the interior surface. Several technological applications, such as NMR and MRI machines, rely on the use of double vacuum flasks. These flasks have two vacuum sections. The inner flask contains liquid helium and the outer flask contains liquid nitrogen, with one vacuum section in between. The loss of precious helium is limited in this way. Other improvements to the vacuum flask include the vapour-cooled radiation shield and the vapour-cooled neck, both of which help to reduce evaporation from the flask. == Research and industry ==\n\nIn laboratories and industry, vacuum flasks are often used to hold liquefied gases (commonly liquid nitrogen with a boiling point of 77 K) for flash freezing, sample preparation and other processes where creating or maintaining an extreme low temperature is desired. Larger vacuum flasks store liquids that become gaseous at well below ambient temperature, such as oxygen and nitrogen; in this case the leakage of heat into the extremely cold interior of the bottle results in a slow boiling-off of the liquid so that a narrow unstoppered opening, or a stoppered opening protected by a pressure relief valve, is necessary to prevent pressure from building up and eventually shattering the flask. The insulation of the vacuum flask results in a very slow \"boil\" and thus the contents remain liquid for long periods without refrigeration equipment. Vacuum flasks have been used to house standard cells and ovenized Zener diodes, along with their printed circuit board, in precision voltage-regulating devices used as electrical standards. The flask helped with controlling the Zener temperature over a long time span and was used to reduce variations of the output voltage of the Zener standard owing to temperature fluctuation to within a few parts per million. One notable use was by Guildline Instruments, of Canada, in their Transvolt, model 9154B, saturated standard cell, which is an electrical voltage standard.\n\nSOURCE britannica.com (https://www.britannica.com/biography/Why-did-Sir-James-Dewars-invention-become-the-basis-for-the-thermos-bottle):\n# Why did Sir James Dewar’s invention become the basis for the thermos bottle? using AI. AI can make mistakes, so verify using Britannica articles. Sir James DewarBritish chemist and physicist James Dewar. Sir James Dewar’s invention became the basis for the thermos bottle because of its exceptional ability to provide thermal isolation. Originally designed in the 1890s to store liquefied gases, the vacuum flask features double walls with an evacuated space between them, which acts as a near-perfect nonconductor of heat.12 To further minimize heat transfer, Dewar utilized silvering on the walls to reduce radiation and minimized the junction at the vessel’s neck to limit heat conduction. This design proved so efficient at preventing the influx of external heat that it allowed contents to maintain their initial temperature for several hours. Because this principle works equally well for keeping liquids hot or cold, it was adopted for the common thermos bottle, which serves as a commercial application of Dewar's scientific vessel.12\n\nSOURCE kids.britannica.com (https://kids.britannica.com/students/article/thermos-bottle/338300):\nDorling Kindersley RF/Thinkstock 2:08Contunico © ZDF Studios GmbH, Mainz The thermos bottle, or vacuum flask, is a double-walled container with vacuum space between the walls. It was invented by James Dewar, a British chemist-physicist, in 1892. It was used at first by scientists to store vaccines and serums at a stable temperature. It was redesigned by Reinhold Burger, a German glassblower, in the early 1900s and given the name “thermos,” with intended home use of keeping liquids at a stable temperature. The thermos bottle was first imported to the United States by William Walker, who founded the American Thermos Bottle Company.\n\nSOURCE imagine.gsfc.nasa.gov (https://imagine.gsfc.nasa.gov/observatories/learning/globalastro/multimedia/videos/suzaku_dvd/scripts/DVD_ch3_script.pdf):\nBuilding the Coolest X-ray Satellite Chapter 3 Script Chapter 3: Building the X-ray Spectrometer and the X-ray Telescopes Chapter 3, part 1: The X-ray Spectrometer Video ANIMATION OF ASTRO-E2 IN SPACE PHOTO OF NASA GSFC SIGN PHOTO OF X-RAY TELESCOPE ASSEMBLY CLIPS OF XRS IN CRIF Audio MUSIC CHANGE KEVIN: Here at Goddard we are building the 5 x-ray telescopes or XRTs. And we are also building the XRS, which is one of the instruments that looks at the x-rays coming through these telescopes. Video CURTIS OC CLIPS OF MIRROR FOIL MANUFACTURING Audio CURTIS: That is the work is simultaneous, but it’s not linked together by schedule, we just all have to be at the spacecraft at the same time. Video CLIP OF WORK IN THE CLEAN TENT TEXT: BUILDING THE XRS: X-RAY SPECTROMETER TEXT: CRIF: CRYOGENICS RESEARCH & INTEGRATION FACILITY, BUILDING 7, NASA GSFC Audio NARRATIVE: Most assembly and testing of the XRS instrument is done here in the Cryogenic Integration Facility or CRIF for short. Video TEXT: THE XRS CALORIMETER CAROLINE OC TEXT: CAROLINE KILBOURNE INFO Audio CAROLINE: At the very heart of the XRS is the microcalorimeter array. This is a very small detector, but it has unique and powerful capabilities. The final steps of its assembly are done in this laboratory right here. So let’s go and see what all the fuss is about. Building the Coolest X-ray Satellite Chapter 3 Script 1 Video CLIP OF CAROLINE IN BUNNY SUIT IN LAB SHOWING THE XRS DETECTOR ARRAY ANIMATION OF PHOTONS HITTING THE ARRAY. Audio CAROLINE: This is the XRS micorcalorimeter array. Essentially it’s an array of very tiny thermometers designed to measure the temperature increase when an individual x-ray photon is absorbed. Chapter 3, part 2: Getting the XRS Cold Video CLIPS OF THE XRS DEWAR WITH FROST Audio NARRATIVE: To detect the minuscule amount of heat given off by a single x-ray, engineers must employ Cryogenics – the science of the super cold. Video TEXT: WHY SO COLD ??? CLIP OF CAROLINE IN BUNNY SUIT Audio CAROLINE: Now, in order to make a good spectrometer, the detector needs to be very cold. Video KEVIN OC Audio KEVIN: An ordinary object does not change much when an x-ray hits it; so making it cold help\n\nSOURCE nature.com (https://www.nature.com/articles/118408a0):\nThank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement ![Nature](/) - View all journals - Saved research - Search - Log in <!--THE END--> - Content Explore content - About the journal - Publish with us - Subscribe <!--THE END--> - Sign up for alerts - RSS feed <!--THE END--> 1. nature 2. letters 3. article <!--THE END--> - Letter - Published: 18 September 1926 # On the Phosphorescence of Nitrogen - J. C. MCLENNAN1, - H. J. C. IRETON1 & - K. THOMPSON2 *Nature* **volume 118**, pages 408–409 (1926) Cite this article Save article View saved research - 59 Accesses - 4 Citations - Metrics details ## Abstract BY the use of a tube of a type recently designed by Dr. Coolidge of Schenectady, and kindly shown in action by him to one of us, we have recently been enabled to extend our knowledge of the spectrum of solid nitrogen made luminescent by bombardment with swiftly moving electrons. The tube we used was provided with a window of thin nickel foil through which electrons under a potential of 125,000 volts were projected into the vacuum space of a german silver thermos flask of special design. The nitrogen was deposited and solidified on the inner wall of the thermos flask within the vacuum space, and the refrigerant used was liquid hydrogen. This is a preview of subscription content, access via your institution ## Access options Access through your institution Subscribe to this journal Receive 51 print issues and online access $199.00 per year only $3.90 per issue Learn more Buy this article - Purchase on SpringerLink - Instant access to the full article PDF. USD 39.95 Prices may be subject to local taxes which are calculated during checkout ### Additional access options: - Log in - Learn about institutional subscriptions - Read our FAQs - Contact customer support ### Similar content being viewed by others ### NiPS3 ultrathin nanosheets as versatile platform advancing highly active \n\nSOURCE science.org (https://www.science.org/content/article/road-scientific-recognition):\n# The Road to Scientific Recognition **W**hile completing her Ph.D. in cellular and molecular genetics at the School of Medicine of the Federico II University in Naples, her hometown, Italian scientist Maria Pia Cosma (pictured left) decided that she could not learn much more by staying in Naples. \"To have more choice, to progress in my career, I needed to move on to experience more,\" Cosma says. Given the difficulties of moving between universities in Italy, Cosma decided it would be easier to go abroad rather than to work in another Italian university. This decision was the turning point on her road to scientific recognition as one of the five winners of the 2005 European Community Marie Curie Excellence Awards. **The early days** Not many scientists can claim to have started in research as early as Cosma. \"My father was always encouraging me to look at nature and to discover and observe simple phenomena,\" says Cosma. When she was 12 years old, she designed her first experiment at school, to demonstrate the physical principle behind the Thermos flask. She broke the inner glass container of one flask, letting the vacuum between the inner and outside containers escape,and by comparing this Thermos \"knock-out,\" as she would now call it, with an unbroken flask, she learned that it is the vacuum that greatly reduces the heat transfer and keeps our tea and coffee hot. #### Advertisement Cosma's enthusiasm for science led to her first degree, in chemistry and pharmaceutical technology, which she earned from the Federico II University of Naples in 1993. Already she was determined to do research. \"My focus was to get into a laboratory as an undergraduate student and to start experiments in basic science,\" Cosma says. It wasn't until her final-year project, working on the parental imprinting of the insulin-like growth factor II gene in rats, that she finally started doing real research, but this early contribution earned her first publication, as second author in the *Journal of Biological Chemistry*. Cosma credits this early break into the recognised scientific community partly to her supervisor's encouragement to work hard. But the most important factor, she says, was",
+  "extra_sources": [
+   "https://www.britannica.com/biography/Why-did-Sir-James-Dewars-invention-become-the-basis-for-the-thermos-bottle",
+   "https://kids.britannica.com/students/article/thermos-bottle/338300",
+   "https://imagine.gsfc.nasa.gov/observatories/learning/globalastro/multimedia/videos/suzaku_dvd/scripts/DVD_ch3_script.pdf",
+   "https://www.nature.com/articles/118408a0",
+   "https://www.science.org/content/article/road-scientific-recognition"
+  ]
+ },
+ "_writer": "gemini"
+}
