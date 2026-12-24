@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T10:28:39+00:00",
+ "generated_at": "2026-12-24T10:42:06+00:00",
  "channel": {
-  "period": "2026-11-23..2026-12-22",
-  "views": 827.0,
-  "avg_view_seconds": 45.0,
-  "avg_view_pct": 56.6,
+  "period": "2026-11-24..2026-12-23",
+  "views": 991.0,
+  "avg_view_seconds": 64.0,
+  "avg_view_pct": 91.44,
   "net_subscribers": 0.0,
   "likes": 7.0,
   "shares": 3.0,
@@ -13,16 +13,16 @@
  "trending": [
   "You Can't Build This Animal",
   "SCARIEST ANIMAL VOICES 😱",
-  "EXTINCT ANIMALS COMING BACK SOON",
   "Is this the world's toughest animal? 🐻",
   "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
   "Class Me Baal Khade kiye | Electrostatics",
-  "Experience Falling Into A Black Hole🥀",
+  "Don't Miss the Last Supermoon of 2026! 🚨❄️",
+  "How a Manual Transmission & Clutch System Works   @Engineering-group15",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "This bacteria-powered computer gets more powerful as it grows",
-  "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-  "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
+  "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+  "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+  "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -33,14 +33,14 @@
     "weakest": "originality"
    },
    {
+    "title": "Why a computer mouse struggles on glass",
+    "avg": 9.1,
+    "weakest": "originality"
+   },
+   {
     "title": "A Star System 28 Light-Years Away Shouldn't Exist",
     "avg": 8.9,
     "weakest": "visual_quality"
-   },
-   {
-    "title": "Inside Toba Catastrophe Theory",
-    "avg": 8.9,
-    "weakest": "hook"
    }
   ],
   "worst": [
@@ -67,56 +67,56 @@
   ]
  },
  "stage_averages": {
-  "hook": 8.1,
-  "story": 8.0,
-  "visuals": 7.6,
-  "polish": 7.3,
+  "hook": 8.2,
+  "story": 8.2,
+  "visuals": 7.8,
+  "polish": 7.5,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 50,
+ "trend_signals_on_niche": 48,
  "niche_winners": [
   {
    "title": "You Can't Build This Animal",
-   "views": 23410891,
+   "views": 23869892,
    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
   },
   {
-   "title": "Never Let a Shrike Decorate Your Christmas Tree...",
-   "views": 9048477,
-   "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
-  },
-  {
    "title": "SCARIEST ANIMAL VOICES 😱 #animals #animalfacts #shorts",
-   "views": 16346235,
+   "views": 16434789,
    "url": "https://www.youtube.com/watch?v=Tky6QKNlIRU"
   },
   {
-   "title": "EXTINCT ANIMALS COMING BACK SOON",
-   "views": 9416547,
-   "url": "https://www.youtube.com/watch?v=07QjKoy4WNk"
+   "title": "🌕 Don't Miss The Rare Supermoon On December 23 😱",
+   "views": 2909258,
+   "url": "https://www.youtube.com/watch?v=bdgux8UwDjw"
+  },
+  {
+   "title": "Parents Design a Smart Luxury Bedroom for Their Two Daughters || 3D Animation || #shorts",
+   "views": 2204881,
+   "url": "https://www.youtube.com/watch?v=uMO2dbTurqg"
   },
   {
    "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 7184580,
+   "views": 7405641,
    "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
   },
   {
+   "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
+   "views": 2358748,
+   "url": "https://www.youtube.com/watch?v=tdVk9o9DYY8"
+  },
+  {
+   "title": "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp",
+   "views": 1268243,
+   "url": "https://www.youtube.com/watch?v=4QER1mvmixs"
+  },
+  {
    "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-   "views": 3120884,
+   "views": 3406452,
    "url": "https://www.youtube.com/watch?v=9nO69XrA5Hk"
-  },
-  {
-   "title": "Is this the world's toughest animal? 🐻 #waterbear #superpower #shorts",
-   "views": 3682635,
-   "url": "https://www.youtube.com/watch?v=5lo9wmP47V8"
-  },
-  {
-   "title": "Class Me Baal Khade kiye | Electrostatics | #science #education #physics #learning #experi",
-   "views": 2313866,
-   "url": "https://www.youtube.com/watch?v=84Gdc_xDpqY"
   }
  ],
  "news": [
@@ -124,13 +124,13 @@
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
   "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
   "James Webb’s mysterious Little Red Dots may not be what we thought",
-  "This bacteria-powered computer gets more powerful as it grows",
+  "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+  "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+  "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+  "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+  "Christmas in Low Earth Orbit",
   "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
   "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-  "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-  "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-  "Space Out in the Large Magellanic Cloud",
-  "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-  "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’"
+  "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
  ]
 }
