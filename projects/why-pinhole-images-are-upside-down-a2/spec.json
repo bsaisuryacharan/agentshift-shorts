@@ -1,0 +1,223 @@
+{
+ "id": "why-pinhole-images-are-upside-down-a2",
+ "title": "Why Pinhole Images Are Upside Down",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "look": "blueprint",
+ "theme": "cool",
+ "format": "how_it_works",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "b5": "https://en.wikipedia.org/wiki/Camera_obscura",
+  "b7": "https://en.wikipedia.org/wiki/Camera_obscura",
+  "wiki": "https://en.wikipedia.org/wiki/Camera_obscura",
+  "ref1": "https://www.newscientist.com/article/1972104-turn-any-room-into-a-camera-obscura-to-help-forensics",
+  "ref2": "https://spaceplace.nasa.gov/review/posters/galex_m83_poster/M83_poster_all_layout.pdf",
+  "ref3": "https://www.britannica.com/topic/12-Key-Dates-in-the-History-of-Photography",
+  "ref4": "https://www.nationalgeographic.com/magazine/article/camera-obscura",
+  "ref5": "https://www.smithsonianmag.com/arts-culture/from-sticks-stones-two-artists-make-pinhole-cameras-180959246"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 wide shot of a dark room interior, dusty light beam passing through a tiny hole in a wall, blueprint architectural style, natural light",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "footage": "dark room light beam",
+   "say": "Your camera works because light travels in straight lines.",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "camera"
+    },
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "CAMERA OBSCURA"
+     },
+     "at": "works"
+    }
+   ],
+   "sfx": [
+    [
+     "camera",
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "graphic": true,
+   "img": "s1.jpg",
+   "say": "Inside a dark box, light from the top of an object can only enter a tiny hole at a downward angle.",
+   "hud": [
+    {
+     "t": "rows",
+     "items": [
+      [
+       "Light Path",
+       "Downward",
+       "",
+       "cy"
+      ]
+     ],
+     "at": "box"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "graphic": true,
+   "img": "s2.jpg",
+   "say": "Rays from the bottom must travel upward to pass through that same point.",
+   "hud": [
+    {
+     "t": "chain",
+     "steps": [
+      [
+       "Top Ray",
+       "Bottom Wall"
+      ],
+      [
+       "Bottom Ray",
+       "Top Wall"
+      ]
+     ],
+     "at": "point"
+    }
+   ],
+   "sfx": [
+    [
+     "point",
+     "pop",
+     0.4
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "img": "s3.jpg",
+   "say": "These rays cross, projecting an inverted image onto the back wall.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "The image is inverted.",
+      "keyword": "inverted",
+      "note": "Upside Down"
+     },
+     "at": "image"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "photo": "camera obscura projection upside down",
+   "focal": [
+    0.5,
+    0.6
+   ],
+   "say": "This effect was named the camera obscura in 1604.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "1604",
+     "col": "cy",
+     "at": "1604"
+    }
+   ],
+   "sfx": [
+    [
+     "1604",
+     "ding",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of camera obscura projection upside down, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "img": "s5.jpg",
+   "say": "The human eye uses this mechanism to project onto your retina.",
+   "hud": [
+    {
+     "t": "ring",
+     "pct": 100,
+     "label": "Retina",
+     "col": "ok",
+     "at": "retina"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s6.jpg",
+   "prompt": "photoreal cinematic 9:16 macro shot of a high-end professional camera lens glass, internal mechanics visible, blueprint style",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "footage": "camera lens shutter",
+   "say": "Modern photography still relies on this principle described in 400 BCE.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 400,
+      "prefix": "Since"
+     },
+     "at": "400"
+    }
+   ],
+   "sfx": [
+    [
+     "photography",
+     "impact",
+     0.7
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "best result so far for this kind of Short (3 Shorts)",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Camera obscura",
+  "url": "https://en.wikipedia.org/wiki/Camera_obscura",
+  "text": "A camera obscura (pl. camerae obscurae or camera obscuras; from Latin  camera obscūra 'dark chamber') is the natural phenomenon in which light passing through the small hole of a dark chamber or box will project an image of a scene outside the chamber (box) onto the surface opposite to the hole, resulting in an inverted (upside down) and reversed (left to right) projection of the view outside. Camera obscura refers to analogous constructions such as a darkened room, box or tent in which an exterior image is projected inside or onto a translucent screen viewed from outside. Camera obscuras with a lens in the opening have been used since the second half of the 16th century and became popular as aids for drawing and painting. The technology was developed further into the photographic camera in the first half of the 19th century, when camera obscura boxes were used to expose light-sensitive materials to the projected image. The image (or the principle of its projection) of a lensless camera obscura is also referred to as a \"pinhole image\". The camera obscura was used to study eclipses without the risk of damaging the eyes by looking directly into the Sun. As a drawing aid, it allowed tracing the projected image to produce a highly accurate representation, and was especially appreciated as an easy way to achieve proper graphical perspective. Before the term camera obscura was first used in 1604, other terms were used to refer to the devices: cubiculum obscurum, cubiculum tenebricosum, conclave obscurum, and locus obscurus. A camera obscura without a lens but with a very small hole is sometimes referred to as a \"pinhole camera\", although this more often refers to simple (homemade) lensless cameras where photographic film or photographic paper is used. == Physical explanation ==\nRays of light travel in straight lines and change when they are reflected and partly absorbed by an object, retaining information about the color and brightness of the surface of that object. Lighted objects reflect rays of light in all directions. A small enough opening in a barrier admits only the rays that travel directly from different points in the scene on the other side, and these rays form an image of that scene where they reach a surface opposite from the opening. The human eye (and that of many other animals) works much like a camera obscura, with rays of light entering an opening (pupil), getting focused through a convex lens and passing a dark chamber before forming an inverted image on a smooth surface (retina). The analogy appeared early in the 16th century and would in the 17th century find common use to illustrate Western theological ideas about God creating the universe as a machine, with a predetermined purpose (just like humans create machines). This had a huge influence on behavioral science, especially on the study of perception and cognition. In this context, it is noteworthy that the projection of inverted images is actually a physical principle of optics that predates the emergence of life (rather than a biological or technological invention) and is not characteristic of all biological vision. == Technology ==\n\nA camera obscura consists of a box, tent, or room with a small hole in one side or the top. Light from an external scene passes through the hole and strikes a surface inside, where the scene is reproduced, inverted (upside-down) and reversed (left to right), but with color and perspective preserved. To produce a reasonably clear projected image, the aperture is typically smaller than 1/100 the distance from the screen. As the pinhole is made smaller, the image gets sharper, but dimmer. With too small of a pinhole, sharpness is lost because of diffraction. Optimum sharpness is attained with an aperture diameter approximately equal to the geometric mean of the wavelength of light and the distance to the screen. In practice, camera obscuras use a lens rather than a pinhole because it makes a larger aperture work which achieves a usable brightness while maintaining focus. If the image is caught on a transparent screen, it can be viewed from the back so that it is no longer reversed (but still upside-down). Using mirrors, it is possible to project a right-side-up image. The projection can also be displayed on a horizontal surface (e.g., a table). The 18th-century overhead version in tents used mirrors inside a kind of periscope on the top of the tent. The box-type camera obscura often has an angled mirror projecting an upright image onto tracing paper placed on its glass top. Although the image is viewed from the back, it is reversed by the mirror. == History ==\n\n\n=== Prehistory to 500 BC: Possible inspiration for prehistoric art and possible use in religious ceremonies, gnomons ===\nThere are theories that occurrences of camera obscura effects (through tiny holes in tents or in screens of animal hide) inspired paleolithic cave paintings. Distortions in the shapes of animals in many paleolithic cave artworks might be inspired by distortions seen when the surface on which an image was projected was not straight or not in the right angle. It is also suggested that camera obscura projections could have played a role in Neolithic structures. Perforated gnomons projecting a pinhole image of the sun were described in the Chinese Zhoubi Suanjing writings (1046 BC–256 BC with material added until c. 220 AD). The location of the bright circle can be measured to tell the time of day and year. In Middle Eastern and European cultures its invention was much later attributed to Egyptian astronomer and mathematician Ibn Yunus around 1000 AD. === 500 BC to 500 AD: Earliest written observations ===\n\nOne of the earliest known written records of a pinhole image is found in the Chinese text called Mozi, dated to the 4th century BC, traditionally ascribed to and named for Mozi (c. 470 BC – c. 391 BC), a Chinese philosopher and the founder of Mohist School of Logic.\n\nSOURCE newscientist.com (https://www.newscientist.com/article/1972104-turn-any-room-into-a-camera-obscura-to-help-forensics):\nZOOM! Enhance! Manipulating blurry digital images in TV programmes like *CSI* often produces unfeasibly clear pictures of a suspect’s face, but it turns out that it is possible to extract important forensic details from shadowy images after all. Light shining through a window often creates what looks like shadows on the wall opposite. These patterns are in fact images of the world outside, with the window acting like a poor-quality aperture on a camera. However, the light rays are too dispersed for the image to be discernible. Now, computer scientists Antonio Torralba and William Freeman at the Massachusetts Institute of Technology have developed a technique that can significantly enhance these images, making it possible to deduce what is outside the window from the light patterns on the wall. Advertisement “It is possible to deduce what is outside the room by enhancing the light patterns cast on the walls” “You want to transform the entire setting into a pinhole camera,” says Torralba. A pinhole camera is just a dark box with a small hole that limits the number of light rays passing through it. The pinhole creates an inverted image on the other side of the box, with the clarity and brightness of the image depending on the relative sizes of the hole and box. Large holes, like an open window, let too much light through, blurring the image as light rays from the top and bottom of the scene outside overlap on the inside wall. A smaller hole ensures this crossover cannot happen. Purpose-built rooms called camera obscuras have operated on that principle since the Middle Ages (see left), but Torralba’s technique works for any room with a window. It requires two images or video stills of the same shadowy scene on a wall, except that one has an extra object in front of the window blocking out some of the light (see diagram). Software that mathematically subtracts the light intensity of one picture from the other leaves you with the light rays the object is blocking. Knowing which light rays were blocked means the system can pretend that this was the light let through by a hole in a pinhole camera and means that the image is far clearer. The image is not as sharp as one \n\nSOURCE spaceplace.nasa.gov (https://spaceplace.nasa.gov/review/posters/galex_m83_poster/M83_poster_all_layout.pdf):\nGALEX This image of the Southern Pinwheel Galaxy, or M83, was taken in ultraviolet light by the Galaxy Evolution Explorer. Ultraviolet light traces populations of young stars. The image shows that new stars are forming at up to 140,000 light-years from the center of the galaxy. Taken at scheduled intervals between March 15 and May 20, 2007, this is one of the longest exposure images ever made of a nearby galaxy (at 15 million light-years away). New stars in the far-flung arms of the pinwheel Galaxy Evolution Explorer National Aeronautics and Space Administration www.nasa.gov Galaxy Evolution Explorer has been orbiting Earth since 2003. GALEX observes galaxies in ultraviolet (UV) light. Because Earth’s atmosphere blocks most UV light, GALEX must be above the atmosphere. GALEX is looking at tens of millions of galaxies spanning much of the universe. A galaxy is a grouping of stars, gas, dust, planets, moons, and various strange objects such as black holes all held together by gravity. All but a few stars in the universe live in galaxies. Our Sun is just one of at least 200 billion stars in our own Milky Way Galaxy. The entire universe probably contains over 100 billion galaxies. Stars, planets, galaxies, clouds of dust and gas, and other matter in space are sending out energy all the time. This energy, called electromagnetic energy, travels in waves. Like waves traveling through the ocean, electromagnetic waves can be very long, very short, or anything in between. GALEX: The Galaxy Evolution Explorer Therefore, the light we see from the Sun and other stars—the visible light—tells only a small part of the story of the stars. To get the complete picture, we must extend our vision to include other wavelengths or energies of light. That is why scientists and engineers have invented different kinds of telescopes. For example, we have special telescopes for the long radio waves; special telescopes for the infrared waves that we cannot see but rather feel as heat; and we have special telescopes such as GALEX for detecting invisible ultraviolet waves. GALEX detects the UV light coming from nearly the farthest parts of the universe. Some of this light is almost two-thirds \n\nSOURCE britannica.com (https://www.britannica.com/topic/12-Key-Dates-in-the-History-of-Photography):\n### Quick Facts **Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. *verified*Cite Kodak Brownie cameraA girl taking a photograph with a Kodak Brownie camera, c. 1935. # 12 Key dates in the history of photography Photography in the 21st century is as effortless as pointing a phone and tapping. A person can take a seemingly infinite number of shots of cats scrunched in boxes, dinners at new restaurants, or views out airplane windows and then immediately share them on social media, flooding the feeds of followers. But at its beginning—before selfies, Instagram filters, and viral memes—photography was much slower and sometimes cumbersome. Here are 12 key dates that got us from the ancient camera obscura to the image-saturated world we live in today. ## About 400 bce: Photography described The concept of photography—or at least the principle of projecting an image, using light—was known in the ancient world. Perhaps the earliest account of the phenomenon was by the Chinese philosopher Mozi about 400 bce. He explained that when light rays from an object that is illuminated by a light source pass through a pinhole into a dark room, they project an inverted image of the object on the opposite wall. This observation became the basis for the camera obscura, the photographic camera’s ancestor. How a key principle of photography worksDiagram showing the working principle of the camera obscura, the precursor to the photographic camera. When the light from an illuminated object passes through a pinhole into a dark room, it projects an inverted image of the object on the opposite wall. ## 10th or 11th century ce: The first camera obscura built The Arab astronomer and mathematician Ibn al-Haythamis thought to have been the first to build a camera obscura. Based on the phenomenon described by Mozi, the camera obscura comprises a dark chamber in which a hole or a lens in one wall admits light rays that project on the opposite wall an inverted image of the exterior view. For centuries the camera obscura was used for viewing eclipses of the Sun without endangering the eyes and, by the 16\n\nSOURCE nationalgeographic.com (https://www.nationalgeographic.com/magazine/article/camera-obscura):\n# Rooms With a View Photographer Abelardo Morell’s camera obscura turns darkened rooms into magical landscapes. May 2011issue of *National Geographic*magazine. Something strange and wonderful happens when light enters a dark space through a tiny opening. Aristotle described the phenomenon back in the fourth century B.C.Leonardo in Renaissance Italy sketched the process. In Coney Island and other 19th-century seaside resorts, tourists lined up to see the magical results. Shift to a Boston classroom, the year 1988. Cuban-born Abelardo Morell, teaching an introductory photography course at an art college, was curious to step back in time. On a sunny day, he covered the classroom windows with black plastic, making the space as dark as a cave, cut a dime-size hole in the material, and told his students to watch. Almost instantly the back wall came alive like a movie screen, its surface covered with a fuzzy image of people and cars moving along Huntington Avenue outside. Then the double take: The image was upside down, sky on floor, ground on ceiling, the laws of gravity seemingly gone haywire. Morell had turned his classroom into a camera obscura, a dark chamber, the Latin name for perhaps the earliest known imaging device and the ancestor of the photographic camera. Explaining the optical principle behind the device is probably the most complicated thing about it. A camera obscura receives images just like the human eye—through a small opening and upside down. Light from outside enters the hole at an angle, the rays reflected from tops of objects, like trees, coursing downward, and those from the lower plane, say flowers, traveling upward, the rays crossing inside the dark space and forming an inverted image. It seems like a miracle, or a hustler's trick, but it's high school physics. The brain automatically rights the eye's image; in a regular camera a mirror flips the image. A portable version of the camera obscura—the chamber was now a box, the hole was fitted with a lens—first became popular in the 17th century and was adapted by painters like Johannes Vermeer and Canaletto as a drawing aid. Scientists used it to observe solar eclipses, just as children do today\n\nSOURCE smithsonianmag.com (https://www.smithsonianmag.com/arts-culture/from-sticks-stones-two-artists-make-pinhole-cameras-180959246):\n# From Sticks and Stones, Two Artists Make Pinhole Cameras ## David Janesko and Adam Donnelly are using materials found in nature to photograph nature The first camera that David Janesko and Adam Donnelly built washed out to sea with the tide before they could take a single picture. A camera they constructed in the desert of Coachella Valley, California, dried so quickly that it cracked, crumbled and required hasty repairs. This is what happens when you forgo the marvels of modern manufacturing and decide to build your own cameras of materials found in nature: earth, stones, leaves, sticks, mud and sand. They are photographing landscapes by using the landscape itself. \"In the beginning, we just dug a hole in the ground and tried to make a chamber for a camera,\" Donnelly says. \"It didn't work at first, but we kept going back and the results were just better and better.\" Janesko and Donnelly make pinhole cameras, an ancient and simple technology that captures and projects an image without the use of a lens. Instead the light flows into the camera through an aperture—perhaps a fissure in a rock, a crack in a piece of bark or a hole in a shell. The two artists, who have earned Masters degrees at the San Francisco Art Institute, have constructed about 30 so-called \"Site Specific Cameras\" in various locations around California. Now, with more than $6,000 raised on Indiegogo, they are on a two-week trip along the Rio Grande, traveling from Texas through New Mexico and into Colorado and building cameras along the way. Assembling a camera can take them all day, and the images they create are far from the crisp, high-definition, color-saturated ones that abound in nature photography. Sand sticks to their film and leaves black speckles scattered across the prints. The crumbling Coachella camera let in light leaks that showed up as ghostly flares of white in the final image. Creating sharply focused images is close to impossible with apertures that are never perfectly round. \"I've had people ask: 'Why would you want to go through all this trouble to make this out-of-focus image?'\" Donnelly says. But questioning what makes a good photograph is part of the point of the projec",
+  "extra_sources": [
+   "https://www.newscientist.com/article/1972104-turn-any-room-into-a-camera-obscura-to-help-forensics",
+   "https://spaceplace.nasa.gov/review/posters/galex_m83_poster/M83_poster_all_layout.pdf",
+   "https://www.britannica.com/topic/12-Key-Dates-in-the-History-of-Photography",
+   "https://www.nationalgeographic.com/magazine/article/camera-obscura",
+   "https://www.smithsonianmag.com/arts-culture/from-sticks-stones-two-artists-make-pinhole-cameras-180959246"
+  ]
+ },
+ "_writer": "gemini"
+}
