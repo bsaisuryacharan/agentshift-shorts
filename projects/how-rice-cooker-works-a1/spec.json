@@ -1,0 +1,217 @@
+{
+ "id": "how-rice-cooker-works-a1",
+ "title": "How a Rice Cooker Knows When to Stop",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "b1": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "b2": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "b3": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "b4": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "b5": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "b6": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "outro": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "wiki": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "ref1": "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-zojirushi-micom-electric-rice-cookerwarmer",
+  "ref2": "https://americanhistory.si.edu/collections/object/nmah_1413221",
+  "ref3": "https://www.nature.com/articles/s41598-021-99129-8",
+  "ref4": "https://www.si.edu/object/national-rice-cooker-steamer%3Anmah_1413221",
+  "ref5": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9689972"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic 9:16 interior of a metal rice cooker bowl with water and raw grains, macro detail, clean laboratory lighting, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "How does a simple rice cooker know the exact moment the meal is done?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "How"
+    },
+    {
+     "t": "title",
+     "at": "cooker",
+     "html": "RICE *COOKER*"
+    }
+   ],
+   "sfx": [
+    [
+     "How",
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "For 12,000 years people cooked grains manually without automation.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 12000,
+      "suffix": "years"
+     },
+     "at": "12,000"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic 9:16 mechanical thermostat switch inside an electric appliance, macro lens, metal spring and contact, studio lighting, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The breakthrough came in 1955 when Toshiba introduced a thermostat mechanism.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "1955",
+      "kicker": "TOSHIBA"
+     },
+     "at": "1955"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "footage": "boiling water bubbles surface",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Inside the pot, water maintains a steady temperature of 100 degrees Celsius.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "BOILING POINT"
+     },
+     "at": "100"
+    }
+   ],
+   "prompt": "documentary photograph of boiling water bubbles surface, natural light, no text, no people"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "As liquid absorbs completely, the vessel temperature rises rapidly past the boiling point.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Temperature Rises",
+      "keyword": "Rises",
+      "note": "Exceeds water limit"
+     },
+     "at": "rises"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal cinematic 9:16 bimetallic strip sensor inside a kitchen appliance, extreme close up, industrial design, neutral light, no text, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "This heat spike trips the internal thermostat, cutting the circuit.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "TRIPPED",
+     "col": "am",
+     "at": "thermostat"
+    }
+   ]
+  },
+  {
+   "key": "b6",
+   "img": "s6.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "By 1960, half of all Japanese households relied on this automated design.",
+   "hud": [],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A simple phase change replaces any timer.",
+   "hud": [
+    {
+     "t": "title",
+     "at": "change",
+     "html": "PHASE *CHANGE*"
+    }
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "inside_machine",
+  "why": "best result so far for this kind of Short (3 Shorts)",
+  "lemo_style": [
+   "Exploded Teardown",
+   "Blueprint",
+   "Engineering Briefing Board"
+  ]
+ },
+ "_facts": {
+  "title": "Rice cooker",
+  "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+  "text": "A rice cooker or rice steamer is an automated kitchen appliance designed to boil or steam rice. It consists of a heat source, a cooking bowl, and a thermostat. The thermostat measures the temperature of the cooking bowl and controls the heat. Complex, high-tech rice cookers may have more sensors and other components, and may be multipurpose. The term rice cooker formerly applied to non-automated dedicated rice-cooking utensils, which have an ancient history (a ceramic rice steamer dated to 1250 BC is on display in the British Museum). It now applies mostly to automated cookers. Electric rice cookers were developed in Japan, where they are known as suihanki (Japanese: 炊飯器, literally, \"boil-rice-device\"). == History ==\n The NJ-N1, developed by Mitsubishi Electric in 1923, was the first electric rice cooker, a direct ancestor of today's automatic electric rice cookers. At that time, electricity was not widely used in ordinary households; it was for use on ships. It was a simple mechanism that heated with an attached heating coil without automation. In the 1940s and early 1950s, Mitsubishi Electric, Matsushita Electric (now Panasonic), and Sony introduced electric rice cookers for home use with built-in heating coils, but they too were not automated and were not well received and sold poorly. The ER-4, introduced by Toshiba on December 10, 1955 (or 1956), was the world's first automatic electric rice cooker for home use. It was developed by Toshiba's Shogo Yamada beginning in 1951 and completed in 1955 thanks to a breakthrough invention by Yoshitada Minami (ja), president of a Toshiba partner company. Research and development was a continuous process of trial and error, including experimentation carried out by Minami's wife Fumiko. Research showed that rice cooks best when cooked at a temperature of 98 °C (208 °F) for 20 minutes, so theoretically rice should cook well if an automatic timer is set to turn off the cooker 20 minutes after the water in the pot has boiled. However, the time it takes for the water to boil varies depending on the temperature, the amount of heat generated by the pot, and the amount of rice and water, so in the prototype stage, sometimes the rice was overcooked and burnt, while at other times it was undercooked and the rice was left with a core. The revolutionary idea to solve this problem was to use a double-layered structure for the pot. The mechanism involved filling the outer pot with a glass of water and heating it. After about 20 minutes, the water would evaporate and the temperature would rise rapidly, which the thermostat would detect and turn off. The initial launch price was 3,200 yen, about one-third of the average college graduate's starting monthly salary. At its launch, 700 units were produced, but they did not sell well. The company then conducted sales promotions using the sales networks of electric power companies, held sales demonstrations, and sold an automatic timer that could turn on the rice cooker at any time, and the product's popularity exploded. By 1960, four years after its introduction, the automatic electric rice cooker was in use in about half of all Japanese households. The success of Toshiba's automatic electric rice cookers sparked a \"manufacturing war\", and Matsushita Electric entered the field as early as 1956 with the EC-36. The EC-36 was a cheaper product that used a single pot, reducing the amount of metal used and making it more competitive in terms of sales. Later, the automatic electric rice cooker was well received in Asian countries and around the world under the name \"Automatic Rice Cooker\". It also had a great impact on society, giving housewives more time and accelerating the women's liberation movement. On the other hand, Helen Macnaughtan argued that the invention of the automatic electric rice cooker, which freed women from menial tasks in the kitchen and allowed some women to work part-time, was not a great victory for women's liberation because it gave them more time to devote to other household tasks. Rice cookers made their way to the American market via Hawaii and California's Asian demographics in the 1950s, and especially Louisiana with the sale of Hitachi models since in the 1970s befitting the prevalence of rice dishes in its Cajun cuisine. In 1972, a rice cooker with a heat-retention function was introduced, and in 1979, an electronic rice cooker equipped with a microcomputer that could also manage the soaking of rice after washing and the heat level. In 1988, rice cookers with electromagnetic induction heating were introduced, which provided higher heating. == Principle of operation ==\n\nA basic rice cooker has a main body (pot), an inner cooking container which holds the rice, an electric heating element, and a thermostat. The bowl is filled with rice and water and heated at full power; the water reaches and stays at boiling point (100 °C, 212 °F). When the water has all been absorbed, the temperature can rise above boiling point, which trips the thermostat. Some cookers switch to low-power \"warming\" mode, keeping the rice at a safe temperature of approximately 65 °C (150 °F); simpler models switch off; the rice has entered the resting phase. Rice cookers are usually sold with a rice paddle and a measuring cup included. The measuring cup is typically 180 ml or roughly one gō, a traditional Japanese unit of volume. More advanced cookers may use fuzzy logic for more detailed temperature control, induction rather than resistive heating, a steaming tray for other foods, and even the ability to rinse the rice. === Rice types and rice cookers ===\nBrown rice generally needs longer cooking times than white rice, unless it is broken, or flourblasted (which perforates the bran). Many models feature an ability to cook sticky rice or porridge as an added value.\n\nSOURCE spectrum.ieee.org (https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-zojirushi-micom-electric-rice-cookerwarmer):\n# The Consumer Electronics Hall of Fame: Zojirushi Micom Electric Rice Cooker/Warmer ## The Zojirushi was among the first appliances to use fuzzy logic, and made it almost impossible to ruin a pot of rice People have been cooking rice for at least 12,000 years. And yet it was only 35 years ago that Zojirushi figured out how to make the process foolproof. Of course, there were some notable milestones leading up to that achievement. The first consumer-oriented rice cooker was introduced by Mitsubishi in 1945. It was the first of a slew of electric cookers that used heating coils to steam rice; with these, operators had to monitor the device and turn it off when the rice was done. Toshiba introduced the first automated rice cooker in 1956. It relied on a relatively simple bimetallic switch—when all the water had been absorbed, the temperature of the metal cooking vessel would quickly rise, triggering the switch, which turned the unit off. Zojirushi claims to have been the first to include a feature that would keep cooked rice warm for hours. Introduced in 1965, that model relied on semiconductors to accomplish the trick. Prior to that, Zojirushi was best known for making vacuum bottles. Then, 18 years later, came the big breakthrough. In 1983 Zojirushi introduced a rice cooker that was among the first consumer-oriented products to rely on fuzzy logic. Oddly, the company doesn’t use the term in its marketing, preferring instead to refer to the microcomputer (which it calls a “Micom”) that implements the fuzzy logic. Three and a half decades later, Zojirushi still considers everything having to do with the development of this rice cooker a trade secret and refuses to discuss any of it. Why did the world need to apply a form of multivalued logic to the cooking of rice? Because it solved the two big remaining problems with rice cookers: 1) different varietals of rice have different cook times, and 2) cooks. Some rice cookers have different settings for white rice and for brown rice, for example. The Zojirushi fuzzy-logic product takes into account what type of rice it is cooking, and cooks it perfectly. As for cooks? A pot of rice requires only rice and water, and yet \n\nSOURCE americanhistory.si.edu (https://americanhistory.si.edu/collections/object/nmah_1413221):\n**Explore Topics** * Latino History * Food History National Museum of American History * Visit * Explore * Collections * Education * Events * Support * About * Search # National Rice Cooker & Steamer There are restrictions for re-using this image. For more information, visit the Smithsonian's Terms of Use page . International media Interoperability Framework IIIF provides researchers rich metadata and media viewing options for comparison of works across cultural heritage collections. Visit the IIIF page to learn more. View manifest View in Mirador Viewer **Description:** This rice cooker was used for 35 years by a Smithsonian curator, an avid cook, whose father and his Chinese wife brought the cooker to her from Singapore in the early 1970’s. In the United States, such cookers came to be introduced in the mid-1970’s, and were quickly adopted by older rice-centric communities in South Carolina and Louisiana and by newer countercultural Americans who were increasingly interested in alternate cuisines and culinary practices. Increased interest in Asian foods, accompanied by interest in alternative foods and health practice, brought both new cooking tools and methods to American cooks interested in food that went beyond their conventional boundaries. Electric rice cookers were developed in Japan after World War I, and by the late 1950’s, such cookers were a standard appliance in Japanese homes. Their manufacture and use spread throughout the rest of Asia where rice was the dietary mainstay, and then to the rest of the world where rice-eating continued to grow over the next years of global contact, trade, and culinary exchange. The rice cookers, which, unlike cooking over a flame or electric coil, guarantee perfectly cooked, non-burnt rice every time. The early rice cookers operated via a double chamber with a thermostat-controlled cooking temperature that shut off the heat when the rice was done. Later cookers like this one incorporated increasingly user-friendly technologies, such as a non-stick inner chamber and a stay-warm function. Later cooking processes were governed by microprocessors. **Object Name:** rice cooker **Credit Line:** Gift of Rayna Green **Date M\n\nSOURCE nature.com (https://www.nature.com/articles/s41598-021-99129-8):\n## Abstract N95 filtering facepiece respirators (FFRs) are essential for the protection of healthcare professionals and other high-risk groups against Coronavirus Disease of 2019 (COVID-19). In response to shortages in FFRs during the ongoing COVID-19 pandemic, the Food and Drug Administration issued an Emergency Use Authorization permitting FFR decontamination and reuse. However, although industrial decontamination services are available at some large institutions, FFR decontamination is not widely accessible. To be effective, FFR decontamination must (1) inactivate the virus; (2) preserve FFR integrity, specifically fit and filtering capability; and (3) be non-toxic and safe. Here we identify and test at-home heat-based methods for FFR decontamination that meet these requirements using common household appliances. Our results identify potential protocols for simple and accessible FFR decontamination, while also highlighting unsuitable methods that may jeopardize FFR integrity. ### Similar content being viewed by others ## Introduction Coronavirus Disease of 2019 (COVID-19), caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), is predominantly transmitted through exposure to short-range droplets and aerosols1. To protect against infectious airborne particles2, filtering facepiece respirators (FFRs) such as N95 respirators3 are recommended by the United States Center for Disease Control and Prevention (CDC) for healthcare professionals4. With appropriate donning and doffing procedures, combined with proper fit, N95 FFRs can effectively limit cross-contamination and the transmission of COVID-195. The global increase in demand for personal protective equipment (PPE) during the COVID-19 pandemic has resulted in FFR shortages3. This led the Food and Drug Administration (FDA) to issue an emergency use authorization for N95 FFR reuse and decontamination during the pandemic6. To decontaminate FFRs, a minimum 3-log (99.9%) reduction in SARS-CoV-2 viral activity7 needs to be achieved. In addition to inactivating the virus, decontamination strategies must maintain overall FFR integrity, as measured by fit (ability to form a tight seal) and filtratio\n\nSOURCE si.edu (https://www.si.edu/object/national-rice-cooker-steamer%3Anmah_1413221):\n# National Rice Cooker & Steamer There are restrictions for re-using this image. For more information, visit the Smithsonian's Terms of Usepage . International media Interoperability Framework IIIF provides researchers rich metadata and media viewing options for comparison of works across cultural heritage collections. Visit the IIIF page to learn more. ## Object Details ### Description This rice cooker was used for 35 years by a Smithsonian curator, an avid cook, whose father and his Chinese wife brought the cooker to her from Singapore in the early 1970’s. In the United States, such cookers came to be introduced in the mid-1970’s, and were quickly adopted by older rice-centric communities in South Carolina and Louisiana and by newer countercultural Americans who were increasingly interested in alternate cuisines and culinary practices. Increased interest in Asian foods, accompanied by interest in alternative foods and health practice, brought both new cooking tools and methods to American cooks interested in food that went beyond their conventional boundaries. Electric rice cookers were developed in Japan after World War I, and by the late 1950’s, such cookers were a standard appliance in Japanese homes. Their manufacture and use spread throughout the rest of Asia where rice was the dietary mainstay, and then to the rest of the world where rice-eating continued to grow over the next years of global contact, trade, and culinary exchange. The rice cookers, which, unlike cooking over a flame or electric coil, guarantee perfectly cooked, non-burnt rice every time. The early rice cookers operated via a double chamber with a thermostat-controlled cooking temperature that shut off the heat when the rice was done. Later cookers like this one incorporated increasingly user-friendly technologies, such as a non-stick inner chamber and a stay-warm function. Later cooking processes were governed by microprocessors. ### Credit Line Gift of Rayna Green ### date made ca 1970 ### Object Name rice cooker ### Exhibition Food: Transforming the American Table ### Exhibition Location National Museum of American History ### Subject kitchen Eating ### Data Source National Museum of A\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC9689972):\n# Effects of Soaking on the Volatile Compounds, Textural Property, Phytochemical Contents, and Antioxidant Capacity of Brown Rice Ling Zhu, Chengtao Yu, Xianting Yin, Gangcheng Wu, Hui Zhang Foods · 2022-11-18 · 11(22):3699 · DOI: 10.3390/foods11223699 · PMID: 36429291 · PMCID: PMC9689972 ## Abstract Brown rice is a staple whole grain worldwide. Hence, the effects of cooking on the nutritional properties of brown rice are important considerations in the field of public health. Soaking is a key stage during rice cooking; however, different rice cookers use different soaking conditions and the effects of this on the physiochemical properties and nutritional composition of cooked brown rice remain unknown. In this study, the setting of varied soaking conditions was realized by a power-adjustable rice cooker, and the effects of soaking temperature (40, 50, 60 and 70 °C) and time (30 and 60 min) on cooked brown rice were thoroughly analyzed. Textural results revealed that cooked brown rice was softer and stickier after soaking. Grain hardness decreased by increasing the soaking temperature and time. Furthermore, stickiness after soaking for 60 min was higher than that after 30 min, and this decreased with the soaking temperature. There was no significant unpleasant flavor after soaking, and the volatile compound profile between soaked and unsoaked brown rice was similar. Neither soaking temperature nor time had any significant effect on the phytochemical contents (phenolic compounds, α-tocopherol and γ-oryzanol) or antioxidant capacity of cooked brown rice, whereas γ-aminobutyric acid content was effectively preserved within a certain soaking temperature range. Textural properties can be effectively controlled by soaking temperature and time, and nutritional properties remain stable when soaking at 40–70 °C for 30–60 min. ## Keywords brown rice, soaking, physiochemical properties, nutritional property ## 1. Introduction Whole cereal grains have health benefits, especially because of the lower risk of chronic diseases associated with their consumption [1]. For many years, white or polished rice has been the predominant form of rice consumed. However, with increasing p",
+  "extra_sources": [
+   "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-zojirushi-micom-electric-rice-cookerwarmer",
+   "https://americanhistory.si.edu/collections/object/nmah_1413221",
+   "https://www.nature.com/articles/s41598-021-99129-8",
+   "https://www.si.edu/object/national-rice-cooker-steamer%3Anmah_1413221",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9689972"
+  ]
+ },
+ "_writer": "gemini"
+}

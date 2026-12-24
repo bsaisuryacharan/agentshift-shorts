@@ -1,5 +1,5 @@
 {
- "current": "why-pinhole-images-are-upside-down-a2",
+ "current": "how-rice-cooker-works-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2368,6 +2368,32 @@
     "safe_zone": 10
    },
    "run_id": "51548903933"
+  },
+  "how-rice-cooker-works-a1": {
+   "title": "How a Rice Cooker Knows When to Stop",
+   "base": "how",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 9,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "51586510801",
+   "uploaded": {
+    "id": "9oo73ZEcni0",
+    "url": "https://youtube.com/watch?v=9oo73ZEcni0",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
   }
  }
 }
