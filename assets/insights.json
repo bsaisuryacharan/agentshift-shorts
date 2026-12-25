@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-24T10:42:06+00:00",
+ "generated_at": "2026-12-25T10:49:18+00:00",
  "channel": {
-  "period": "2026-11-24..2026-12-23",
-  "views": 991.0,
-  "avg_view_seconds": 64.0,
-  "avg_view_pct": 91.44,
-  "net_subscribers": 0.0,
-  "likes": 7.0,
+  "period": "2026-11-25..2026-12-24",
+  "views": 1217.0,
+  "avg_view_seconds": 46.0,
+  "avg_view_pct": 78.77,
+  "net_subscribers": 1.0,
+  "likes": 10.0,
   "shares": 3.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
   "You Can't Build This Animal",
   "SCARIEST ANIMAL VOICES 😱",
+  "Why He Nailed Firewood To The Bottom Of A Space Capsule",
   "Is this the world's toughest animal? 🐻",
   "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-  "Class Me Baal Khade kiye | Electrostatics",
-  "Don't Miss the Last Supermoon of 2026! 🚨❄️",
-  "How a Manual Transmission & Clutch System Works   @Engineering-group15",
+  "He Jumped from Space 🤯 (True story)",
+  "From Trench to Lazy River: How It Works",
+  "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "Scientists discover a surprisingly human trait in baboons",
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-  "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-  "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+  "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -38,9 +38,9 @@
     "weakest": "originality"
    },
    {
-    "title": "A Star System 28 Light-Years Away Shouldn't Exist",
-    "avg": 8.9,
-    "weakest": "visual_quality"
+    "title": "How a Rice Cooker Knows When to Stop",
+    "avg": 9.1,
+    "weakest": "originality"
    }
   ],
   "worst": [
@@ -67,70 +67,70 @@
   ]
  },
  "stage_averages": {
-  "hook": 8.2,
+  "hook": 8.3,
   "story": 8.2,
-  "visuals": 7.8,
+  "visuals": 7.7,
   "polish": 7.5,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 48,
+ "trend_signals_on_niche": 50,
  "niche_winners": [
   {
    "title": "You Can't Build This Animal",
-   "views": 23869892,
+   "views": 24274842,
    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
   },
   {
+   "title": "Never Let a Shrike Decorate Your Christmas Tree...",
+   "views": 9855336,
+   "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
+  },
+  {
    "title": "SCARIEST ANIMAL VOICES 😱 #animals #animalfacts #shorts",
-   "views": 16434789,
+   "views": 16483387,
    "url": "https://www.youtube.com/watch?v=Tky6QKNlIRU"
   },
   {
-   "title": "🌕 Don't Miss The Rare Supermoon On December 23 😱",
-   "views": 2909258,
-   "url": "https://www.youtube.com/watch?v=bdgux8UwDjw"
-  },
-  {
-   "title": "Parents Design a Smart Luxury Bedroom for Their Two Daughters || 3D Animation || #shorts",
-   "views": 2204881,
-   "url": "https://www.youtube.com/watch?v=uMO2dbTurqg"
+   "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
+   "views": 4642686,
+   "url": "https://www.youtube.com/watch?v=amxodqKaMUs"
   },
   {
    "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 7405641,
+   "views": 7795670,
    "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
   },
   {
    "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
-   "views": 2358748,
+   "views": 2506144,
    "url": "https://www.youtube.com/watch?v=tdVk9o9DYY8"
   },
   {
-   "title": "Don't Miss the Last Supermoon of 2026! 🚨❄️ #shorts #space #astronomy #moon #voicekabi #fyp",
-   "views": 1268243,
-   "url": "https://www.youtube.com/watch?v=4QER1mvmixs"
+   "title": "He Jumped from Space 🤯 (True story)",
+   "views": 1890277,
+   "url": "https://www.youtube.com/watch?v=e7tAw03W5jg"
   },
   {
    "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-   "views": 3406452,
+   "views": 3609195,
    "url": "https://www.youtube.com/watch?v=9nO69XrA5Hk"
   }
  ],
  "news": [
+  "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "Scientists discover a surprisingly human trait in baboons",
+  "UNESCO warns that a Mediterranean tsunami is inevitable",
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-  "James Webb’s mysterious Little Red Dots may not be what we thought",
+  "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+  "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
   "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
   "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
   "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
   "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-  "Christmas in Low Earth Orbit",
-  "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-  "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-  "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
+  "Christmas in Low Earth Orbit"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:42+00:00",
+ "updated": "2026-12-25T10:49+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,125 +8,125 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 16323,
-  "gained": 10542,
-  "pct": 1.05,
-  "pace_per_day": 329,
-  "needed_per_day": 989458,
-  "projected": 10542,
+  "channel_views": 17615,
+  "gained": 11834,
+  "pct": 1.18,
+  "pace_per_day": 685,
+  "needed_per_day": 988166,
+  "projected": 11834,
   "on_track": false,
   "subs": 19
  },
  "shorts_per_day": 2,
  "topic_classes": {
+  "general": {
+   "n": 15,
+   "mean_log_views": 1.89,
+   "boost": -0.33
+  },
   "tech_explainer": {
    "n": 2,
-   "mean_log_views": 2.16,
-   "boost": 0.07
-  },
-  "general": {
-   "n": 14,
-   "mean_log_views": 1.79,
-   "boost": -0.46
+   "mean_log_views": 2.1,
+   "boost": 0.02
   },
   "myth_fact": {
    "n": 5,
-   "mean_log_views": 2.12,
-   "boost": 0.07
+   "mean_log_views": 2.1,
+   "boost": 0.01
   },
   "what_if": {
    "n": 5,
-   "mean_log_views": 2.2,
-   "boost": 0.17
+   "mean_log_views": 2.18,
+   "boost": 0.12
   },
   "history_event": {
    "n": 5,
    "mean_log_views": 2.14,
-   "boost": 0.09
+   "boost": 0.07
   },
   "awe_scale": {
    "n": 6,
    "mean_log_views": 2.16,
-   "boost": 0.12
+   "boost": 0.1
   },
   "jargon_science": {
    "n": 2,
    "mean_log_views": 1.52,
-   "boost": -0.44
+   "boost": -0.45
   },
   "inside_machine": {
    "n": 7,
    "mean_log_views": 2.5,
-   "boost": 0.6
+   "boost": 0.58
   },
   "earth_hazard": {
    "n": 2,
    "mean_log_views": 2.04,
-   "boost": -0.02
+   "boost": -0.04
   }
  },
  "format_results": {
   "other": {
-   "n": 25,
-   "mean_log_views": 1.85,
-   "boost": -0.39
+   "n": 26,
+   "mean_log_views": 1.9,
+   "boost": -0.34
   },
   "myth_vs_fact": {
    "n": 4,
-   "mean_log_views": 2.3,
-   "boost": 0.27
+   "mean_log_views": 2.28,
+   "boost": 0.22
   },
   "what_if": {
    "n": 5,
-   "mean_log_views": 2.2,
-   "boost": 0.17
+   "mean_log_views": 2.18,
+   "boost": 0.12
   },
   "scale": {
    "n": 3,
    "mean_log_views": 1.93,
-   "boost": -0.14
+   "boost": -0.16
   },
   "versus": {
    "n": 3,
    "mean_log_views": 2.53,
-   "boost": 0.47
+   "boost": 0.45
   },
   "anatomy": {
    "n": 3,
    "mean_log_views": 2.51,
-   "boost": 0.44
+   "boost": 0.42
   },
   "how_it_works": {
    "n": 2,
    "mean_log_views": 2.57,
-   "boost": 0.4
+   "boost": 0.39
   },
   "timeline": {
    "n": 1,
    "mean_log_views": 2.35,
-   "boost": 0.14
+   "boost": 0.13
   },
   "ranked": {
    "n": 1,
    "mean_log_views": 1.84,
-   "boost": -0.11
+   "boost": -0.12
   },
   "unsolved": {
    "n": 1,
    "mean_log_views": 2.57,
-   "boost": 0.25
+   "boost": 0.24
   }
  },
  "win_classes": [
   "inside_machine"
  ],
  "lose_classes": [
-  "general",
-  "jargon_science"
+  "jargon_science",
+  "general"
  ],
  "cohort": {
-  "n": 43,
-  "median": 96,
+  "n": 46,
+  "median": 99.5,
   "p75": 303
  },
  "ladder": [
@@ -134,13 +134,13 @@
    "name": "typical Short",
    "metric": "median views per Short at 7 days",
    "goal": 1000,
-   "now": 96
+   "now": 99.5
   },
   {
    "name": "first breakout",
    "metric": "one Short above 25,000 views",
    "goal": 25000,
-   "now": 1125
+   "now": 1283
   },
   {
    "name": "audience",
@@ -152,7 +152,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 10542
+   "now": 11834
   }
  ],
  "focus_words": [
@@ -160,12 +160,12 @@
   "animal",
   "barred",
   "breathe",
-  "computer",
+  "cooker",
   "could",
   "galaxies",
-  "glass",
+  "knows",
   "like",
-  "mouse"
+  "plant"
  ],
  "avoid_words": [
   "clocks",
@@ -181,16 +181,16 @@
  ],
  "winners": [
   {
+   "title": "How a Rice Cooker Knows When to Stop",
+   "views": 1283
+  },
+  {
    "title": "What If An Animal Could Breathe Like A Plant",
-   "views": 484
+   "views": 486
   },
   {
    "title": "The truth about barred spiral galaxies",
-   "views": 214
-  },
-  {
-   "title": "Why a computer mouse struggles on glass",
-   "views": 76
+   "views": 215
   }
  ],
  "flops": [
@@ -214,8 +214,8 @@
  ],
  "actions": [
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
-  "Topic classes on the channel's own results: more of inside_machine; less of general, jargon_science.",
-  "Double down on what already wins on this channel: 'What If An Animal Could Breathe Like A Plant' (484 views); 'The truth about barred spiral galaxies' (214 views); 'Why a computer mouse struggles on glass' (76 views).",
+  "Topic classes on the channel's own results: more of inside_machine; less of jargon_science, general.",
+  "Double down on what already wins on this channel: 'How a Rice Cooker Knows When to Stop' (1,283 views); 'What If An Animal Could Breathe Like A Plant' (486 views); 'The truth about barred spiral galaxies' (215 views).",
   "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'GPS Clocks Need Einstein to Keep You on ' (6).",
   "Prefer the formats the judge scores best: versus, anatomy.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",
