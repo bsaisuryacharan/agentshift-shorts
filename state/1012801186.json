@@ -1,5 +1,5 @@
 {
- "current": "how-rice-cooker-works-a1",
+ "current": "kettle-switch-mechanism-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2394,6 +2394,25 @@
     "wanted": "public",
     "publish_at": null
    }
+  },
+  "kettle-switch-mechanism-a2": {
+   "title": "What Makes a Kettle Switch Itself Off",
+   "base": "kettle-switch-mechanism-a2",
+   "status": "draft",
+   "scores": {
+    "hook": 7,
+    "visual_quality": 5,
+    "accuracy": 10,
+    "originality": 7,
+    "policy": 10,
+    "visual_variety": 7,
+    "polish": 8,
+    "hierarchy": 8,
+    "consistency": 7,
+    "payoff": 8,
+    "safe_zone": 10
+   },
+   "run_id": "51723293423"
   }
  }
 }

@@ -1,0 +1,203 @@
+{
+ "id": "kettle-switch-mechanism-a2",
+ "title": "What Makes a Kettle Switch Itself Off",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Kettle",
+  "b1": "https://en.wikipedia.org/wiki/Kettle",
+  "b2": "https://en.wikipedia.org/wiki/Kettle",
+  "b3": "https://en.wikipedia.org/wiki/Kettle",
+  "b4": "https://en.wikipedia.org/wiki/Kettle",
+  "b5": "https://en.wikipedia.org/wiki/Kettle",
+  "outro": "https://en.wikipedia.org/wiki/Kettle",
+  "wiki": "https://en.wikipedia.org/wiki/Kettle",
+  "ref1": "https://arxiv.org/pdf/2304.01012",
+  "ref2": "https://ar5iv.labs.arxiv.org/html/2505.01255",
+  "ref3": "https://www.newscientist.com/article/1833491-kettle-hums",
+  "ref4": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9385712",
+  "ref5": "https://phys.org/news/2013-10-kettle.html"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic macro view of a metal kettle base interior with heating element, documentary style, natural practical light",
+   "footage": "boiling water kettle steam",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "How does an electric kettle know when to stop boiling?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "How"
+    },
+    {
+     "t": "title",
+     "html": "*Boiling* Point",
+     "at": "boiling"
+    }
+   ],
+   "sfx": [
+    [
+     "boiling",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "prompt": "photoreal cinematic wide shot of a modern kitchen electric kettle on a counter, no people, natural light",
+   "footage": "electric kettle kitchen counter",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Modern designs use an internal element with a power rating up to 3 kW.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "3 kW",
+      "kicker": "POWER"
+     },
+     "at": "kW"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic close up of a metallic heating element base, technical documentary, no people",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That creates a current draw of up to 13 A in the home.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 13,
+      "suffix": "A"
+     },
+     "at": "13"
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Once water reaches the boiling point, it automatically deactivates to prevent damage.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Automatic shutoff protects the element"
+     },
+     "at": "automatically"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s3.jpg",
+   "prompt": "photoreal cinematic macro view of a bimetallic thermostat switch mechanism inside an appliance, metal parts, practical light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A bimetallic strip heated through a pipe by steam flexes and cuts off the current.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Steam heats the strip",
+      "keyword": "Steam",
+      "note": "flexes metal"
+     },
+     "at": "steam"
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Because little steam is produced before boiling, it activates well below 100 degrees Celsius.",
+   "hud": [],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That simple metal strip prevents the kettle from boiling dry every single time.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "SAFE",
+     "col": "am",
+     "at": "strip"
+    }
+   ],
+   "sfx": [
+    [
+     "dry",
+     "ding",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "general",
+  "why": "best result so far for this kind of Short (4 Shorts)",
+  "lemo_style": [
+   "Data Storytelling",
+   "Swiss Motion Graphics"
+  ]
+ },
+ "_facts": {
+  "title": "Kettle",
+  "url": "https://en.wikipedia.org/wiki/Kettle",
+  "text": "A kettle, sometimes called a tea kettle or teakettle, is a device specialized for boiling water, commonly with a lid, spout, and handle. There are two main types: the stovetop kettle, which uses heat from a hob, and the electric kettle, which is a small kitchen appliance with an internal heating element. Kettles are used mainly in the preparation of hot beverages, but also in food preparation. == Etymology ==\nThe word kettle originates from Old Norse ketill, \"cauldron\". The Old English spelling was cetel with initial che- [tʃ] like 'cherry', Middle English (and dialectal) was chetel, both come (together with German Kessel \"cauldron\") ultimately from Germanic *katilaz, that was borrowed from Latin catillus, diminutive form of catinus \"deep vessel for serving or cooking food\", which in various contexts is translated as \"bowl\", \"deep dish\", or \"funnel\". == Stovetop kettles ==\n\nA modern stovetop kettle is a metal vessel with a flat bottom used to heat water on a stovetop. They usually have a handle on top, a spout, and a lid. Some also have a steam whistle that indicates when the water has reached its boiling point. Stovetop kettles are typically made with stainless steel but can also be made from copper or other metals. == Electric kettles ==\n\nElectric kettles may also be used to boil water without the necessity of a stovetop. The heating element is typically fully enclosed, with a power rating of 2–3 kW. This means that the current draw for an electric kettle is up to 13 A, which is a significant proportion of the current available for many homes: the main fuse of most homes varies between 20 and 100 amps. In modern designs, once the water has reached its boiling point, the kettle automatically deactivates, preventing the water from boiling away and damaging the heating element. === Development ===\n\nElectric kettles were introduced as an alternative to stovetop kettles in the latter part of the 19th century. General Electric sold electric kettles in London in 1890, In 1891 American company, Carpet Electric & Co., sold electric kettles, exhibited in London at Crystal Palace Exhibition in 1892 and    in Chicago at the World's Columbian Exposition in 1893. In 1892, Crompton & Co. also exhibited a working electric kettle and started featuring it in their catalogue in 1894. These kettles were quite primitive as the heating element could not be immersed in the water. Instead, a separate compartment underneath the water storage area in the kettle was used to house the electric heating element. The design was inefficient even relative to the conventional stovetop kettles of the time. In 1902, the 'Archer' electric kettle made by Premier Electric Heaters in Birmingham, England, was marketed as a luxury item. It had an element sealed in the base of the kettle (not exposed to water), and was one of the first kettles with a boil-safe device. In 1922, Leslie Large, an engineer working at Bulpitt & Sons of Birmingham, designed an element of wire wound around a core and sheathed in a metal tube. The element could be immersed directly into water which made the kettle much more efficient than stovetop kettles. In 1955, the newly founded British company Russell Hobbs brought out its stainless steel K1 model as the first fully automatic kettle. A bimetallic strip, heated through a pipe by the steam produced as the water comes to the boil, flexes, and cuts off the current. As little steam is produced before boiling occurs, the bimetallic thermostat is set to activate well below 100 °C (212 °F; 373 K), thus this design works even at higher altitudes where the boiling point is significantly lower. The design has since been widely adopted by other manufacturers. == Whistling kettles ==\n\nA whistling kettle is a kettle fitted with a device that emits an audible whistle when the water in the kettle starts to boil. The action of steam passing through the device causes vibration, in turn creating the sound, known in physics as a tone hole. The exact mechanism by which this occurs was not fully understood until a paper, The Aeroacoustics of a Steam Kettle, was published by R. H. Henrywood, a fourth-year engineering undergraduate at the University of Cambridge, and A. Agarwal, his supervisor, in the journal Physics of Fluids in 2013. Harry Bramson is the inventor of the whistling tea kettle. == Automatic tea kettles ==\nAutomatic tea kettles are meant to make tea brewing easier, built with the capability to make different kinds of tea without much input from the user. Once set, the automatic tea kettle brings the water to the specific temperature for preparing a given kind of tea, adds the tea to the water, and steeps the tea for the appropriate amount of time. This is because different types of teas must be brewed at different temperatures in order to create a full, balanced flavor. Often they will make a beeping sound to alert the user when the tea is ready, and maintain the temperature of the beverage after preparation. == Kettle gallery ==\n\n\n== Similar devices ==\nA cauldron is a large kettle hung over an open fire, usually on an arc-shaped hanger called a bail.\n\nSOURCE arxiv.org (https://arxiv.org/pdf/2304.01012):\n## Is This Computing Accelerator Evaluation Full of Hot Air? ### James T. Meech jtm45@cam.ac.uk ### University of Cambridge ### Abstract *Computing accelerators must significantly improve at least* *one metric such as: cost, speed, or efficiency for customers to* *find them useful. They must do this for at least one application* *that large numbers of users care about to become a commercial success. Furthermore, accelerators must improve the* *metric that customers care most about for a given application.* *We show that it is trivial to build an embedded sensor system* *that improves temperature sampling speed by* 38*,*142*× and* *energy efficiency by* 2*× compared to the state of the art in an* *application where these metrics do not matter. We then explain* *that this computing accelerator is not likely to displace the* *bimetallic kettle switch in the market because consumers are* *optimizing for cost, not temperature measurement sampling* *speed and efficiency when they buy a kettle.* ### 1. Introduction We need new computing accelerator designs as they often accelerate research progress in the applications that run over them [10]. Researchers have built computing accelerators that achieved huge improvements over the state of the art by throwing out the traditional silicon transistor based digital computing stack. Examples include the Google quantum supremacy experiment (1*.*6 *×*10<sup>9</sup> *×* speedup), analog processing in memory (2360*×* simulated performance improvement), and optical transformers (8000*×* predicted energy efficiency improvement) [4, 5, 2]. It follows that other similar opportu- nities to use physics to perform analog sensing, computation, and actuation for free are waiting to be discovered by computer systems researchers. To illustrate this point we discuss the bimetallic kettle switch, an invention that performs a simple analog computing application without using a single silicon transistor. Figure 1a shows the bimetallic kettle switch that John C. Taylor invented in 1968 [18]. A bimetallic switch is a transducer that can convert low-grade heat energy into mechan- # arXiv:2304.01012v1 [cs.AR] 29 Mar 2023 ical switch movement. This m\n\nSOURCE ar5iv.labs.arxiv.org (https://ar5iv.labs.arxiv.org/html/2505.01255):\n# PREMISE: Matching-based Prediction for Accurate Review Recommendation Wei Han Affiliation: Singapore University of Technology and Design, Singapore Hui Chen\\*\\*thanks: Corresponding to hui.chen@nus.edu.sg Affiliation: National University of Singapore, Singapore Soujanya Poria Affiliation: Singapore University of Technology and Design, Singapore ###### Abstract We present PREMISE (PREdict with MatchIng ScorEs), a new architecture for the matching-based learning in the multimodal fields for the Multimodal Review Helpfulness Prediction (MRHP) task. Distinct to previous fusion-based methods which obtains multimodal representations via cross-modal attention for downstream tasks, PREMISE computes the multi-scale and multi-field representations, filters duplicated semantics, and then obtained a set of matching scores as feature vectors for the downstream recommendation task. This new architecture significantly boosts the performance for such multimodal tasks whose context matching content are highly correlated to the targets of that task, compared to the state-of-the-art fusion-based methods. Experimental results on two publicly available datasets show that PREMISE achieves promising performance with less computational cost. ## 1 Introduction The e-commerce industry has experienced an unprecedented boom in the past decade. Powered by an instant trading system, online shopping platforms successfully endow buyers who seek their favorite goods and sellers who advertise their products with convenience for transaction (Boysen et al., 2019; Vulkan, 2020; Alfonso et al., 2021). However, when wandering through these shops, customers easily fall into the dilemma of deciding whether to buy a product displayed on the screen. At that time, the comments left by past customers are often considered as the most valuable reference. Therefore, how to automatically evaluate review’s quality and accurately recommend these reviews becomes a challenge yet an opportunity for online shopping platforms to attract and hold customers. Formally, researchers formulate this problem as the Review Helpfulness Prediction (RHP) task (Tang et al., 2013; Ngo-Ye and Sinha, 2014), which aims to quantify \n\nSOURCE newscientist.com (https://www.newscientist.com/article/1833491-kettle-hums):\n**Q: Why does a kettle sing? Why does the note rise at first, then fade for a while and then return with a falling frequency?** A: If you leave the lid off your electric kettle and switch on, you can see what is happening. The heating element quickly becomes covered with small silvery bubbles, each about 1 millimetre in diameter. These are air bubbles, forced out of solution by heat from the element. Rough parts of the element’s metal surface provide nuclei for their growth and they eventually detach from the hot element and rise to the surface. These bubbles form and burst silently, and are clearly not the cause of the kettle singing. After about a minute, the air-bubbles are replaced by innumerable smaller bubbles of superheated steam that cling to the growth nuclei on the heating element. Advertisement A few seconds later, these primary steam bubbles become unstable. As each bubble forms, its buoyancy tends to pull it away from the hot surface. Being surrounded by water which is still far below boiling point, the primary steam bubble suddenly condenses, collapsing implosively. Curiously, the bubble does not vanish completely, but leaves behind a minute secondary bubble, presumably of water vapour, that does not immediately condense but is whirled away by the convection currents. Soon there is such a cloud of these secondary bubbles that the water becomes turbid for half a minute or so. Meanwhile, the shock waves transmitted through the water by the imploding primary bubbles produce a sizzling sound. You can give this sound a more definite pitch by temporarily replacing the kettle lid. This defines a volume of air above the water surface that resonates to some of the frequencies present in the shock waves. Soon, the cloud of secondary bubbles clears, and there is a general increase in the size of the primary steam bubbles that are still forming on the element. These are no longer forced to collapse immediately and implosively, since the surrounding water is now practically at boiling point, so the noise fades away. As they grow, streams of buoyant primary bubbles detach themselves from the surface of the element, condensing in the cooler water a centimetre or \n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC9385712):\n# Designing water vapor fuelled brine-silk cocoon protein bio-battery for a self-lighting kettle and water-vapor panels Himanshi Jangir, Mainak Das Scientific Reports · 2022-08-17 · 12:13999 · DOI: 10.1038/s41598-022-18211-x · PMID: 35978100 · PMCID: PMC9385712 ## Abstract Water vapor increases the electrical conductivity of silk cocoons, human hair, jute, and corn silk. This phenomenon is unclear. In the present study, XPS analysis of cocoons showed that water vapor reduces the surface presence of low-energy carbon species (C–C, C–H). In contrast, electron-dense, high-energy carbon species (C–N, C=C, C=O) remained unchanged, possibly enhancing surface charge hopping. While water vapor improves the conduction, the deficiency of charge carrier diminishes the effect. We increase the charge carrier by soaking the cocoon in an aqueous solution of common salt (NaCl) to amplify the current. Salt treatment followed by 2-min exposure to water vapor results in a sharp upward spike in the current (3.6 ± 1.07 mA, n = 12; mean ± SE) from the baseline (0.06 ± 0.02 mA, n = 12). After 1 h, it maintains an average value of 0.39 ± 0.12 mA; n = 12, indicating an upward shift in the baseline. Every time the cocoon charges with water vapor, the next charging cycle initiates after the cocoon dries up. Inspired by the cocoon ecology, we demonstrate an alternating 'water vapor–dry air' cycle for rapid charging and discharging of the cocoon battery. Finally, we designed a prototype of a self-lighting kettle and water–vapor panels for futuristic homes using a 'brine-silk cocoon protein bio-battery,' where moist waste heat generates electricity. ## Keywords Chemical engineering, Biological techniques, Biomaterials, Materials for devices, Soft materials ## Introduction Membrane proteins present in the cells are bio-inspiration for the bio fabrication of futuristic energy harvesting and storage devices1,2. The inherent challenges to designing and fabricating such devices are the complexity of isolation of such proteins and their short shelf life. We approached the problem with a naturally occurring robust protein-membrane silk cocoon to anticipate these challenges3. A silk cocoon is a prot\n\nSOURCE phys.org (https://phys.org/news/2013-10-kettle.html):\n# How the kettle got its whistle (Phys.org) —Researchers have finally worked out where the noise that makes kettles whistle actually comes from – a problem which has puzzled scientists for more than 100 years. *\"Once we know where the whistle is coming from, and what's making it happen, we can potentially get rid of it\" —Ross Henrywood* It may come as a surprise to some, but in all the years that people have been brewing tea, no-one has ever quite been able to work out why kettles whistle. In a basic sense, of course, the reasons are pretty clear, but the physical source of the noise and the specific reason for the whistling sound have both remained elusive. Elusive, that is, until now. Writing in the October issue of the academic journal, The *Physics Of Fluids*, two Cambridge University researchers claim to have solved the conundrum, and in the process developed the first accurate model for the whistling mechanism inside a classic stove kettle. Perhaps reassuringly for those who never felt that this was a significant problem, the ramifications reach far beyond kettles themselves. Using the knowledge gained from the study, researchers could potentially isolate and stop similar, but far more irritating whistles - such as the noise made when air gets into household plumbing, or damaged car exhausts. \"The effect we have identified can actually happen in all sorts of situations - anything where the structure containing a flow of air is similar to that of a kettle whistle,\" Ross Henrywood, from the University of Cambridge Department of Engineering, and the study's lead author, explained. \"Pipes inside a building are one classic example and similar effects are seen inside damaged vehicle exhaust systems. Once we know where the whistle is coming from, and what's making it happen, we can potentially get rid of it.\" Henrywood carried out the research for his fourth-year project as part of his engineering degree, under the guidance of his supervisor, Dr Anurag Agarwal, a lecturer in aeroacoustics. Drawing on previous research by Agarwal, which identified the source of noise in jet engines, the pair were able to show how sound is created inside a kettle as the \"flow\" of s",
+  "extra_sources": [
+   "https://arxiv.org/pdf/2304.01012",
+   "https://ar5iv.labs.arxiv.org/html/2505.01255",
+   "https://www.newscientist.com/article/1833491-kettle-hums",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9385712",
+   "https://phys.org/news/2013-10-kettle.html"
+  ]
+ },
+ "_writer": "gemini"
+}

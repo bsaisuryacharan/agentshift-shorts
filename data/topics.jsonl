@@ -472,3 +472,5 @@
 {"date": "2026-12-24", "topic": "What holds your car still in Park?", "wiki": "Automatic transmission", "outcome": "parked", "score": null, "format": null}
 {"date": "2026-12-24", "topic": "Why a magnet can help you choose an induction pan", "wiki": "Induction cooking", "outcome": "started", "score": null, "format": "how_it_works"}
 {"date": "2026-12-24", "topic": "Why a magnet can help you choose an induction pan", "wiki": "Induction cooking", "outcome": "parked", "score": null, "format": null}
+{"date": "2026-12-25", "topic": "What makes a kettle switch itself off?", "wiki": "Kettle", "outcome": "started", "score": null, "format": "how_it_works"}
+{"date": "2026-12-25", "topic": "What makes a kettle switch itself off?", "wiki": "Kettle", "outcome": "draft", "score": 7.7, "format": null}
