@@ -1,5 +1,5 @@
 {
- "current": "kettle-switch-mechanism-a2",
+ "current": "door-closer-speed-a1",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2413,6 +2413,32 @@
     "safe_zone": 10
    },
    "run_id": "51723293423"
+  },
+  "door-closer-speed-a1": {
+   "title": "Why heavy doors slow down right before closing",
+   "base": "door-closer-speed-a1",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 9,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 8,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "51938078590",
+   "uploaded": {
+    "id": "ecZ08e-cg34",
+    "url": "https://youtube.com/watch?v=ecZ08e-cg34",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
   }
  }
 }

@@ -1,0 +1,211 @@
+{
+ "id": "door-closer-speed-a1",
+ "title": "Why heavy doors slow down right before closing",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+20%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "blueprint",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Door_closer",
+  "b1": "https://en.wikipedia.org/wiki/Door_closer",
+  "b2": "https://en.wikipedia.org/wiki/Door_closer",
+  "b3": "https://en.wikipedia.org/wiki/Door_closer",
+  "b4": "https://en.wikipedia.org/wiki/Door_closer",
+  "b5": "https://en.wikipedia.org/wiki/Door_closer",
+  "outro": "https://en.wikipedia.org/wiki/Door_closer",
+  "wiki": "https://en.wikipedia.org/wiki/Door_closer",
+  "ref1": "https://www.newscientist.com/article/2222962-cold-feat-why-is-a-freezer-door-hard-to-open-just-after-you-shut-it",
+  "ref2": "https://ar5iv.labs.arxiv.org/html/1607.07379",
+  "ref3": "https://www.nasa.gov/missions/space-shuttle/atlantis-payload-bay-doors-closed-for-final-time",
+  "ref4": "https://www.britannica.com/technology/What-safety-features-stop-elevator-doors-from-closing-on-passengers",
+  "ref5": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867667"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "footage": "hydraulic door closer arm",
+   "prompt": "photoreal cinematic 9:16 interior door closer mechanism mounted on metal frame, documentary light, macro shot",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ever notice how heavy doors automatically slow down in the last 10 to 15 degrees of closing?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "Ever"
+    },
+    {
+     "t": "title",
+     "html": "Door *Closer*",
+     "at": "how"
+    }
+   ],
+   "sfx": [
+    [
+     "door",
+     "whoosh",
+     0.3
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A door closer is a mechanical device that regulates the speed and action of a door swing.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "REGULATION",
+      "kicker": "MECHANICAL"
+     },
+     "at": "device"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "footage": "spring mechanism metal coil",
+   "focal": [
+    0.5,
+    0.4
+   ],
+   "say": "Manual closers store the force used to open the door in some type of spring and reuse it.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "stored force",
+     "at": "store"
+    }
+   ],
+   "prompt": "documentary photograph of spring mechanism metal coil, natural light, no text, no people"
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Most door closers use oil filled hydraulic dampers to limit closing speed.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1864,
+      "prefix": "PATENT"
+     },
+     "at": "hydraulic"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "footage": "hydraulic valve detail macro",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Controlled closers use adjustable hydraulic valves to regulate latch speed.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "VALVE CONTROL",
+     "col": "am",
+     "at": "valves"
+    }
+   ],
+   "prompt": "documentary photograph of hydraulic valve detail macro, natural light, no text, no people"
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The latch speed is the rate in the last 10 to 15 degrees of closing arc.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "closing arc regulation",
+      "keyword": "arc",
+      "note": "precise check"
+     },
+     "at": "arc"
+    }
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That adjustable hydraulic valve is what prevents sudden slamming every time.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "NO SLAM",
+     "col": "ok",
+     "at": "prevents"
+    }
+   ],
+   "sfx": [
+    [
+     "click",
+     "pop",
+     0.2
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "general",
+  "why": "best result so far for this kind of Short (4 Shorts)",
+  "lemo_style": [
+   "Data Storytelling",
+   "Swiss Motion Graphics"
+  ]
+ },
+ "_facts": {
+  "title": "Door closer",
+  "url": "https://en.wikipedia.org/wiki/Door_closer",
+  "text": "A door closer is a mechanical device that regulates the speed and action of a door's swing. Manual closers store the force used to open the door in some type of spring and reuse it to close the door. Automatic types use electricity to regulate door swing behavior. Door closers can be linked to a building's fire and security alarm systems. == History ==\n\n\n=== Early days ===\nOne of the first references concerning a device to close a door can be found in the writings of Hero of Alexandria who describes his \"automata\" which controlled the doors of temples, both opening and closing them automatically. Weights and levers have also been used to close doors. Another device for smaller domestic doors used a loop of rope or skein fixed to the door frame, that was twisted, with a piece of wood placed in between the twists to push the door. The opening of the door twists the skein further, when the door is released the rope's torsional force pushes the arm back against the door, thereby closing it. In more modern times the clock manufacturers Thwaites and Reed in 1850 claimed to be the original inventors of the spiral door spring. The earliest English patent for a door closing device consisting of weights and pulleys was issued in 1786 to Francis Moore. The first English patent issued that mentions a spring can be traced to a few years later to that of Henry Downer. (Ironmonger) of Fleet Street, London recognised for the invention of a \"spring to shut a door\" (1790). There were even earlier devices invented to close a door, for instance, Mr Delevitz's model of a door with spiral spring hinges (1768). Earlier still is reference by way of a letter between Sir Edward Filmer (3rd Bart.) and his brother, Beversham Filmer dated 1748, in which they discuss a door spring. A mechanical statue reportedly displayed by a Monsieur Delanois at the White Swan in Stamford on December 21, 1736, was said to open and close its own door. === Closer development ===\nThe first door closers consisted of just a spring mechanism only, as time went on the rate at which the door closed was arrested or checked by adding an additional checking device. Door closers at this time were known as a door spring and check. Later these two devices were combined into one unit that both closed the door and slowed the speed at which this was done. These early \"door closers\" used a pneumatic piston to check the speed, later models used a hydraulic or oil filled device for the same effect. The first patent for a pneumatic device to prevent the sudden slamming of a door was given to William Bullock and James Boaz, on May 13, 1813 (Patent Number 3695). An improved hydraulic device to prevent the \"clapping\" (slamming) of doors was patented by William Overden Snr and William Overden Jnr in 1864. Door closers that utilize the properties of vulcanised Indian rubber have also been patented and used. The use of door closers expanded during the Victorian era. Companies such as William Tonks and Son, James Cartland and Sons, and William Newman and Son were based in and around Birmingham. It has been claimed that one of these firms received an award in 1974 for producing their one millionth door closer, although a reliable source for this has not been identified. In 1907 the Briton B was first placed on the market. In the United States, Lewis. C. Norton started his business in 1877, entering the door closer market in 1880 with a door check for the Trinity Church, Boston. Eugene Blount, Francis Richards and Joseph Bardsley also played important parts in the development, improvement and commercialization of door closers along with other companies, including Yale, Norton, Rixson and The Shelby Spring Hinge Company. == Types ==\n\n\n=== Manual ===\n\nA spring, hydraulic pressure, or a combination of both, is found in manual door closers. The energy used in opening the door is stored in a spring (compression, torsion, tension, volute or leaf), and released to close the door. Spring tension is typically adjustable, altering both opening and closing force. Most door closers use oil-filled hydraulic dampers to limit closing speed, and allow for soft closing. Other types use a friction-based mechanical speed control mechanism. \"Controlled closers\" use adjustable hydraulic valves to variously regulate the door's opening and closing speed, latch speed, and delayed action return. These allow setting of the \"sweep speed\" (the rate which the door travels along the majority of its closure, the sole closing setting on basic closers); the \"latch speed\" (the rate in the last 10 to 15 degrees of closing arc, allowing it to be set faster than the \"sweep\" to ensure proper latch closure); \"delayed action\" (which slows sweep speed dramatically for roughly the first half of its range, allowing more time for passage), and opening speed (preventing a door from being opened too fast, a useful feature in crowded environments, and those where the young, old, or infirm may be present). It is also particularly well-suited to exterior doors where there is a danger of wind catching and blowing them open, potentially harming the door, nearby objects, people, or pets. === Automatic ===\nAn automatic door closer, more often called a \"door opener\", opens the door itself, typically under the control of a push button, motion detector or other device, and then uses a motion sensor or proximity detector to determine when it is safe to close it. Automatic mechanisms are also used for security purposes, being controlled by a keypad, swipe card, or biometrically controlled \nelectromagnetic device.\n\nSOURCE newscientist.com (https://www.newscientist.com/article/2222962-cold-feat-why-is-a-freezer-door-hard-to-open-just-after-you-shut-it):\n**Why is a freezer door difficult to open just after you shut it?** *Frank Mulholland, Woodbury Salterton, Devon, UK* When a freezer is opened and then closed, some of the cold air is replaced with air at room temperature. This warm air then cools. Gay-Lussac’s law states that the pressure of a given mass of gas varies directly with the absolute temperature of the gas, when the volume is kept constant. Advertisement The cooling of the gas causes a reduction in pressure inside the freezer, resulting in a partial vacuum that makes the door more difficult to open. However, a domestic freezer isn’t perfectly sealed and air will slowly leak in from outside and equalise the pressure. So, after a few minutes, the door becomes easier to open. **Christina Hart** *Melbourne, Australia* Air is a mixture of fast-moving molecules, mostly nitrogen and oxygen. The spaces between the molecules are huge compared with the size of the molecules, so they move freely in mostly empty space and exert pressure on anything they strike. In the freezer, the molecules move slightly slower than those in the warmer air outside, so each molecule hits the door with less force than the molecules on the outside do. But the slower molecules are also slightly closer together than the faster ones, so relatively more molecules strike the door, which helps balance the air pressure from the outside. When you open the freezer door, you replace some of the slow molecules inside the appliance with faster moving and more spread out molecules from the warmer air outside. These slow down after you shut the door as they cool. Now, there are relatively fewer molecules in the freezer compared with before, so they exert less pressure than before. This, for a short while, makes it a bit harder to open the door. **Raymond Poland** *Farnborough, Hampshire, UK* Consider air outside the freezer at 15°C and standard atmospheric pressure. This fills the freezer when the door is opened. Let the area of the freezer door be 1 square metre. On closing the door, the temperature of the air inside drops by1°C before you try to reopen it. The ideal gas equation says that, under these conditions, the net force holding the free\n\nSOURCE ar5iv.labs.arxiv.org (https://ar5iv.labs.arxiv.org/html/1607.07379):\n# Room evacuation through two contiguous exits ###### Abstract Current regulations demand that at least two exits should be available for a safe evacuation during a panic situation. Although the “faster is slower” effect is expected to take place near the exits, the evacuation time will improve because of the additional exits. However, rooms having contiguous doors not always reduce the leaving time as expected. We investigated the relation between the doors separation and the evacuation performance. We found that there exists a separation distance range that does not really improve the evacuation time, or it can even worsen the process performance. To our knowledge, no attention has been given to this issue in the literature. This work reports how the pedestrians dynamics differ when the separation distance between two exit doors changes and how this affects the overall performance. ###### pacs 45.70.Vn, 89.65.Lm ## I. Introduction The practice of providing two doors for emergency evacuation can be traced back to the last Qing dynasty in China (1644-1911 AD). A mandatory regulation established that large buildings had to provide two fire exits \\[1]. This kind of regulations upgraded to current standard codes with detailed specifications on the exits position, widths and separations \\[2, 3]. Current regulations claim that the minimum door width should be 0.813 m while the maximum door-leaf should not exceed 1.219 m \\[3, 4]. If more than two doors are required, the distance between two of then must be at least one-half or one-third of the room diagonal distance. But, no special requirements apply to the rest of the doors, regardless the fact that they should not be simultaneously blocked \\[3, 4]. The rulings leave some space for placing the extra openings (*i.e.* those above two exits) at an arbitrary separation distance. Thus, it is possible to place a couple of doors on the same side of the room. The special case of two contiguous doors has been examined throughout the literature \\[5–8]. Kirchner and Schadschneider studied the pedestrians evacuation process through two contiguous door using a cellular automaton model \\[5]. The agents were able to leave the room\n\nSOURCE nasa.gov (https://www.nasa.gov/missions/space-shuttle/atlantis-payload-bay-doors-closed-for-final-time):\nInside Orbiter Processing Facility-2 at NASA’s Kennedy Space Center in Florida, Tim Keyser, the midbody mechanical lead with United Space Alliance (USA), and Ray Propst, USA Atlantis flow manager, watched as space shuttle Atlantis’ two 60-foot-long payload bay doors were closed for the final time Sept. 20. “It’s a proud moment for me helping to prepare this orbiter for display,” Keyser said. “It doesn’t get any better than this.” Propst said, “It’s an honor to work with these folks, who continue to skillfully perform these complex tasks in spite of the obvious distractions.” During shuttle missions, the payload bay doors were controlled from the flight deck. But since the final power down of Atlantis occurred on Dec. 22, 2011, the operation to close the doors would have to be accomplished a different way. In his role as move director for the Atlantis payload bay door closure operation, Keyser carefully monitored all of the activities and gave the “go” to close the doors. Bob Emerson, a USA mechanical engineer, used the payload retention latch control box, which was connected to Atlantis’ door drive motors, to begin the process of slowly closing the left, or portside door, and then the right, or starboard door. “It’s sad that this is the end of the shuttle program, but I’m looking forward to seeing how Atlantis is going to look on display,” Emerson said. “I hope to finish out the shuttle program here and move on to be part of NASA’s next space exploration program.” The entire process took only about an hour, with the actual closing of both doors taking under two minutes, a stark contrast to the launch vehicle’s 307 days spent in space on 33 missions during its 27-year career. Technicians on platforms at both ends of the payload bay doors used speed wrenches in gear boxes located on Atlantis to lock the doors in place. Another technician slowly was moved along in a bridge bucket above Atlantis to lock the centerline latches in place. Closing the payload bay doors is part of NASA’s Transition and Retirement work on the remaining space shuttle at Kennedy. NASA Flow Director for Orbiter Transition and Retirement Stephanie Stilson said preparations have been going ext\n\nSOURCE britannica.com (https://www.britannica.com/technology/What-safety-features-stop-elevator-doors-from-closing-on-passengers):\nBritannica Sources used in this answer # What safety features stop elevator doors from closing on passengers? Created from Britannica articles using AI. AI can make mistakes, so verify using Britannica articles. ElevatorDiagram of an elevator. Modern elevator systems incorporate several safety features to prevent doors from closing on passengers. The speed at which doors close is regulated to minimize the risk of injury. Furthermore, elevators are equipped with sensors that automatically reverse the door's motion if it strikes an object while closing.1 In addition to these contact-based mechanisms, modern systems utilize photoelectric controls and electronic proximity devices to detect the presence of passengers or objects, triggering a reversal before physical contact occurs. These features ensure that the doors remain open as long as the path is obstructed.1\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC8867667):\nThe durability, functionality and acceptability of novel screened doors and windows after 4 years of use in a Gambian village: a cross-sectional survey - PMC =============== Skip to main content An official website of the United States government Here's how you know Here's how you know **Official websites use .gov** A **.gov** website belongs to an official government organization in the United States. **Secure .gov websites use HTTPS** A **lock** ( ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. ![Image 4: NCBI home page ](https://www.ncbi.nlm.nih.gov/) Search Log in * Dashboard * Publications * Account settings * Log out Search… Search NCBI Primary site navigation Search Logged in as: * Dashboard * Publications * Account settings Log in Search PMC Full-Text Archive Search in PMC * Advanced Search * Journal List * User Guide New Try this search in PMC Beta Search * View on publisher site * Download PDF * Add to Collections * Cite * Permalink PERMALINK --------- Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Malar J . 2022 Feb 23;21:64. doi: 10.1186/s12936-022-04087-9 * Search in PMC * Search in PubMed * View in NLM Catalog * Add to search The durability, functionality and acceptability of novel screened doors and windows after 4 years of use in a Gambian village: a cross-sectional survey ======================================================================================================================================================= Fiona C Shenton ### Fiona C Shenton 1 Department of Biosciences, Durham University, Durham, UK Find articles by Fiona C Shenton 1,✉, Musa Jawara ### Musa Jawara 2 Medical Research Council Unit, The Gambia, London School of Hygiene and Tropical Medicine, Fajara, The Gambia Find articles by Musa Jawara 2, Majo Carrasco-Tenezaca ### Majo Carrasco-Tenezaca 1 Department of Biosciences, Durham University, Durham, UK Find articles by Majo Carrasco-Tene",
+  "extra_sources": [
+   "https://www.newscientist.com/article/2222962-cold-feat-why-is-a-freezer-door-hard-to-open-just-after-you-shut-it",
+   "https://ar5iv.labs.arxiv.org/html/1607.07379",
+   "https://www.nasa.gov/missions/space-shuttle/atlantis-payload-bay-doors-closed-for-final-time",
+   "https://www.britannica.com/technology/What-safety-features-stop-elevator-doors-from-closing-on-passengers",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867667"
+  ]
+ },
+ "_writer": "gemini"
+}
