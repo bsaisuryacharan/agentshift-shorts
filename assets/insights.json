@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-25T10:49:18+00:00",
+ "generated_at": "2026-12-26T10:20:25+00:00",
  "channel": {
-  "period": "2026-11-25..2026-12-24",
-  "views": 1217.0,
-  "avg_view_seconds": 46.0,
-  "avg_view_pct": 78.77,
+  "period": "2026-11-26..2026-12-25",
+  "views": 1247.0,
+  "avg_view_seconds": 42.0,
+  "avg_view_pct": 80.63,
   "net_subscribers": 1.0,
-  "likes": 10.0,
+  "likes": 12.0,
   "shares": 3.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
   "You Can't Build This Animal",
-  "SCARIEST ANIMAL VOICES 😱",
   "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-  "Is this the world's toughest animal? 🐻",
   "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
   "He Jumped from Space 🤯 (True story)",
+  "What if the December Moon kept coming closer?",
   "From Trench to Lazy River: How It Works",
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Scientists discover a surprisingly human trait in baboons",
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel"
+  "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+  "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -76,47 +76,47 @@
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 50,
+ "trend_signals_on_niche": 46,
  "niche_winners": [
   {
    "title": "You Can't Build This Animal",
-   "views": 24274842,
+   "views": 24525489,
    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
   },
   {
-   "title": "Never Let a Shrike Decorate Your Christmas Tree...",
-   "views": 9855336,
-   "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
-  },
-  {
-   "title": "SCARIEST ANIMAL VOICES 😱 #animals #animalfacts #shorts",
-   "views": 16483387,
-   "url": "https://www.youtube.com/watch?v=Tky6QKNlIRU"
-  },
-  {
    "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-   "views": 4642686,
+   "views": 4920941,
    "url": "https://www.youtube.com/watch?v=amxodqKaMUs"
   },
   {
    "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 7795670,
+   "views": 8363085,
    "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
   },
   {
-   "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
-   "views": 2506144,
-   "url": "https://www.youtube.com/watch?v=tdVk9o9DYY8"
-  },
-  {
    "title": "He Jumped from Space 🤯 (True story)",
-   "views": 1890277,
+   "views": 3540879,
    "url": "https://www.youtube.com/watch?v=e7tAw03W5jg"
   },
   {
-   "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-   "views": 3609195,
-   "url": "https://www.youtube.com/watch?v=9nO69XrA5Hk"
+   "title": "What if the December Moon kept coming closer? #supermoon #fullmoon #astronomy #space #chri",
+   "views": 2009515,
+   "url": "https://www.youtube.com/watch?v=USn-1XLiZq8"
+  },
+  {
+   "title": "🌕 Don't Miss The Rare Supermoon On December 23 😱",
+   "views": 2911506,
+   "url": "https://www.youtube.com/watch?v=bdgux8UwDjw"
+  },
+  {
+   "title": "Why Does This Bear Only Eat Salmon Skin?",
+   "views": 4357194,
+   "url": "https://www.youtube.com/watch?v=yzqE8uapw_U"
+  },
+  {
+   "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
+   "views": 2522092,
+   "url": "https://www.youtube.com/watch?v=tdVk9o9DYY8"
   }
  ],
  "news": [
@@ -125,12 +125,12 @@
   "Scientists discover a surprisingly human trait in baboons",
   "UNESCO warns that a Mediterranean tsunami is inevitable",
   "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+  "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
   "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
   "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
   "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
   "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
   "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-  "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-  "Christmas in Low Earth Orbit"
+  "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
  ]
 }

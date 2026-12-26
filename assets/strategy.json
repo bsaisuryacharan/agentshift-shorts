@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:49+00:00",
+ "updated": "2026-12-26T10:20+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 17615,
-  "gained": 11834,
-  "pct": 1.18,
-  "pace_per_day": 685,
-  "needed_per_day": 988166,
-  "projected": 11834,
+  "channel_views": 17640,
+  "gained": 11859,
+  "pct": 1.19,
+  "pace_per_day": 491,
+  "needed_per_day": 988141,
+  "projected": 11859,
   "on_track": false,
   "subs": 19
  },
@@ -21,23 +21,23 @@
  "topic_classes": {
   "general": {
    "n": 15,
-   "mean_log_views": 1.89,
-   "boost": -0.33
+   "mean_log_views": 1.88,
+   "boost": -0.34
   },
   "tech_explainer": {
    "n": 2,
-   "mean_log_views": 2.1,
-   "boost": 0.02
+   "mean_log_views": 2.07,
+   "boost": -0.01
   },
   "myth_fact": {
    "n": 5,
    "mean_log_views": 2.1,
-   "boost": 0.01
+   "boost": 0.02
   },
   "what_if": {
    "n": 5,
    "mean_log_views": 2.18,
-   "boost": 0.12
+   "boost": 0.13
   },
   "history_event": {
    "n": 5,
@@ -47,7 +47,7 @@
   "awe_scale": {
    "n": 6,
    "mean_log_views": 2.16,
-   "boost": 0.1
+   "boost": 0.11
   },
   "jargon_science": {
    "n": 2,
@@ -68,7 +68,7 @@
  "format_results": {
   "other": {
    "n": 26,
-   "mean_log_views": 1.9,
+   "mean_log_views": 1.89,
    "boost": -0.34
   },
   "myth_vs_fact": {
@@ -79,12 +79,12 @@
   "what_if": {
    "n": 5,
    "mean_log_views": 2.18,
-   "boost": 0.12
+   "boost": 0.13
   },
   "scale": {
    "n": 3,
    "mean_log_views": 1.93,
-   "boost": -0.16
+   "boost": -0.15
   },
   "versus": {
    "n": 3,
@@ -94,7 +94,7 @@
   "anatomy": {
    "n": 3,
    "mean_log_views": 2.51,
-   "boost": 0.42
+   "boost": 0.43
   },
   "how_it_works": {
    "n": 2,
@@ -125,8 +125,8 @@
   "general"
  ],
  "cohort": {
-  "n": 46,
-  "median": 99.5,
+  "n": 47,
+  "median": 96,
   "p75": 303
  },
  "ladder": [
@@ -134,13 +134,13 @@
    "name": "typical Short",
    "metric": "median views per Short at 7 days",
    "goal": 1000,
-   "now": 99.5
+   "now": 96
   },
   {
    "name": "first breakout",
    "metric": "one Short above 25,000 views",
    "goal": 25000,
-   "now": 1283
+   "now": 1282
   },
   {
    "name": "audience",
@@ -152,7 +152,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 11834
+   "now": 11859
   }
  ],
  "focus_words": [
@@ -182,7 +182,7 @@
  "winners": [
   {
    "title": "How a Rice Cooker Knows When to Stop",
-   "views": 1283
+   "views": 1282
   },
   {
    "title": "What If An Animal Could Breathe Like A Plant",
@@ -215,7 +215,7 @@
  "actions": [
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
   "Topic classes on the channel's own results: more of inside_machine; less of jargon_science, general.",
-  "Double down on what already wins on this channel: 'How a Rice Cooker Knows When to Stop' (1,283 views); 'What If An Animal Could Breathe Like A Plant' (486 views); 'The truth about barred spiral galaxies' (215 views).",
+  "Double down on what already wins on this channel: 'How a Rice Cooker Knows When to Stop' (1,282 views); 'What If An Animal Could Breathe Like A Plant' (486 views); 'The truth about barred spiral galaxies' (215 views).",
   "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'GPS Clocks Need Einstein to Keep You on ' (6).",
   "Prefer the formats the judge scores best: versus, anatomy.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",
