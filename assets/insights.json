@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-26T10:20:25+00:00",
+ "generated_at": "2026-12-27T10:31:04+00:00",
  "channel": {
-  "period": "2026-11-26..2026-12-25",
-  "views": 1247.0,
-  "avg_view_seconds": 42.0,
-  "avg_view_pct": 80.63,
+  "period": "2026-11-27..2026-12-26",
+  "views": 2459.0,
+  "avg_view_seconds": 29.0,
+  "avg_view_pct": 69.0,
   "net_subscribers": 1.0,
-  "likes": 12.0,
+  "likes": 20.0,
   "shares": 3.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
   "You Can't Build This Animal",
-  "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-  "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
+  "3 rare things the Moon does on December 24",
+  "Building a Typewriter From One Backwards Letter",
   "He Jumped from Space 🤯 (True story)",
+  "Why He Nailed Firewood To The Bottom Of A Space Capsule",
+  "Black Hole Science 🧪 🔥",
+  "What Happens If The Space Station Gets A Hole? 🕳️",
   "What if the December Moon kept coming closer?",
-  "From Trench to Lazy River: How It Works",
+  "How a Mechanical Watch Works Without a Battery | 3D Animation",
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-  "Scientists discover a surprisingly human trait in baboons",
-  "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-  "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-  "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere"
+  "Scientists discover a surprisingly human trait in baboons"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -45,11 +45,6 @@
   ],
   "worst": [
    {
-    "title": "A Black Hole That Shouldn't Exist Yet",
-    "avg": 7.0,
-    "weakest": "visual_variety"
-   },
-   {
     "title": "5 Extreme Facts About the Solar Wind",
     "avg": 7.1,
     "weakest": "visual_variety"
@@ -58,65 +53,70 @@
     "title": "The 'Dragon Ball' Inside a Deep-Sea Worm",
     "avg": 7.3,
     "weakest": "visual_variety"
+   },
+   {
+    "title": "The Truth About Satellites And Biodiversity",
+    "avg": 7.4,
+    "weakest": "visual_variety"
    }
   ],
   "weakest_dimensions": [
    "visual_quality",
-   "visual_variety",
-   "originality"
+   "originality",
+   "visual_variety"
   ]
  },
  "stage_averages": {
   "hook": 8.3,
-  "story": 8.2,
-  "visuals": 7.7,
-  "polish": 7.5,
+  "story": 8.3,
+  "visuals": 7.8,
+  "polish": 7.6,
   "policy": 10.0
  },
  "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 46,
+ "trend_signals_on_niche": 47,
  "niche_winners": [
   {
+   "title": "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christm",
+   "views": 14088938,
+   "url": "https://www.youtube.com/watch?v=xVSavWmglXI"
+  },
+  {
+   "title": "This Bird Has a SECRET Door to Fool Snakes! Liya decoding Tamil",
+   "views": 3929848,
+   "url": "https://www.youtube.com/watch?v=hVszvLxf7E0"
+  },
+  {
    "title": "You Can't Build This Animal",
-   "views": 24525489,
+   "views": 24694004,
    "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
   },
   {
-   "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-   "views": 4920941,
-   "url": "https://www.youtube.com/watch?v=amxodqKaMUs"
-  },
-  {
-   "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 8363085,
-   "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
+   "title": "Building a Typewriter From One Backwards Letter  #science #mechanical  #engineering",
+   "views": 7583006,
+   "url": "https://www.youtube.com/watch?v=MCWBt5Cng1g"
   },
   {
    "title": "He Jumped from Space 🤯 (True story)",
-   "views": 3540879,
+   "views": 5401173,
    "url": "https://www.youtube.com/watch?v=e7tAw03W5jg"
   },
   {
-   "title": "What if the December Moon kept coming closer? #supermoon #fullmoon #astronomy #space #chri",
-   "views": 2009515,
-   "url": "https://www.youtube.com/watch?v=USn-1XLiZq8"
+   "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
+   "views": 8932827,
+   "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
   },
   {
-   "title": "🌕 Don't Miss The Rare Supermoon On December 23 😱",
-   "views": 2911506,
-   "url": "https://www.youtube.com/watch?v=bdgux8UwDjw"
+   "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
+   "views": 5249321,
+   "url": "https://www.youtube.com/watch?v=amxodqKaMUs"
   },
   {
-   "title": "Why Does This Bear Only Eat Salmon Skin?",
-   "views": 4357194,
-   "url": "https://www.youtube.com/watch?v=yzqE8uapw_U"
-  },
-  {
-   "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
-   "views": 2522092,
-   "url": "https://www.youtube.com/watch?v=tdVk9o9DYY8"
+   "title": "What Happens If The Space Station Gets A Hole? 🕳️ #shorts",
+   "views": 2466745,
+   "url": "https://www.youtube.com/watch?v=BD1OX3cnqg0"
   }
  ],
  "news": [
@@ -124,13 +124,13 @@
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Scientists discover a surprisingly human trait in baboons",
   "UNESCO warns that a Mediterranean tsunami is inevitable",
-  "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+  "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+  "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
   "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
   "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
   "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
   "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
   "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-  "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-  "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
+  "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
  ]
 }
