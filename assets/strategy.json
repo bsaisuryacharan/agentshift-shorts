@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:31+00:00",
+ "updated": "2026-12-28T11:54+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 17848,
-  "gained": 12067,
+  "channel_views": 17855,
+  "gained": 12074,
   "pct": 1.21,
-  "pace_per_day": 533,
-  "needed_per_day": 987933,
-  "projected": 12067,
+  "pace_per_day": 84,
+  "needed_per_day": 987926,
+  "projected": 12074,
   "on_track": false,
   "subs": 19
  },
@@ -21,8 +21,8 @@
  "topic_classes": {
   "general": {
    "n": 16,
-   "mean_log_views": 1.91,
-   "boost": -0.3
+   "mean_log_views": 1.9,
+   "boost": -0.31
   },
   "tech_explainer": {
    "n": 2,
@@ -32,7 +32,7 @@
   "myth_fact": {
    "n": 4,
    "mean_log_views": 2.13,
-   "boost": 0.04
+   "boost": 0.05
   },
   "what_if": {
    "n": 5,
@@ -47,7 +47,7 @@
   "awe_scale": {
    "n": 6,
    "mean_log_views": 2.16,
-   "boost": 0.09
+   "boost": 0.1
   },
   "jargon_science": {
    "n": 2,
@@ -68,7 +68,7 @@
  "format_results": {
   "other": {
    "n": 27,
-   "mean_log_views": 1.91,
+   "mean_log_views": 1.9,
    "boost": -0.33
   },
   "myth_vs_fact": {
@@ -89,7 +89,7 @@
   "versus": {
    "n": 3,
    "mean_log_views": 2.53,
-   "boost": 0.44
+   "boost": 0.45
   },
   "anatomy": {
    "n": 3,
@@ -109,7 +109,7 @@
   "ranked": {
    "n": 1,
    "mean_log_views": 1.84,
-   "boost": -0.13
+   "boost": -0.12
   },
   "unsolved": {
    "n": 1,
@@ -125,16 +125,16 @@
   "general"
  ],
  "cohort": {
-  "n": 47,
-  "median": 96,
-  "p75": 303
+  "n": 48,
+  "median": 99.5,
+  "p75": 346
  },
  "ladder": [
   {
    "name": "typical Short",
    "metric": "median views per Short at 7 days",
    "goal": 1000,
-   "now": 96
+   "now": 99.5
   },
   {
    "name": "first breakout",
@@ -152,7 +152,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 12067
+   "now": 12074
   }
  ],
  "focus_words": [

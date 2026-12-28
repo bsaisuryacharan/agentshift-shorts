@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-27T10:30:57.334281+00:00",
+  "generated_at": "2026-12-28T11:54:44.178403+00:00",
   "status": "ok",
   "date_basis": "YouTube Analytics reports use Pacific calendar days; current day excluded.",
   "current_period": {
-    "start": "2026-11-27",
-    "end": "2026-12-26",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
     "short_rows": 1,
     "summary": {
-      "views": 2459.0,
-      "engagedViews": 1237.0,
-      "estimatedMinutesWatched": 822.0,
+      "views": 2463.0,
+      "engagedViews": 1239.0,
+      "estimatedMinutesWatched": 828.0,
       "likes": 20.0,
       "comments": 1.0,
       "shares": 3.0,
       "subscribersGained": 1.0,
       "subscribersLost": 0.0,
       "averageViewDuration": 29.0,
-      "averageViewPercentage": 69.0,
+      "averageViewPercentage": 69.66,
       "netSubscribers": 1.0
     }
   },
   "previous_period": {
-    "start": "2026-10-28",
-    "end": "2026-11-26",
+    "start": "2026-10-29",
+    "end": "2026-11-27",
     "short_rows": 1,
     "summary": {
-      "views": 9388.0,
-      "engagedViews": 4422.0,
-      "estimatedMinutesWatched": 2547.0,
+      "views": 9375.0,
+      "engagedViews": 4420.0,
+      "estimatedMinutesWatched": 2543.0,
       "likes": 216.0,
       "comments": 3.0,
       "shares": 8.0,
       "subscribersGained": 12.0,
       "subscribersLost": 0.0,
       "averageViewDuration": 32.0,
-      "averageViewPercentage": 68.98,
+      "averageViewPercentage": 68.99,
       "netSubscribers": 12.0
     }
   },
