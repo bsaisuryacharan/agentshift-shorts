@@ -1,0 +1,209 @@
+{
+ "id": "how-an-led-makes-light-a2",
+ "title": "How an LED Makes Light Without a Hot Wire",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "b1": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "b2": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "b3": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "b4": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "b5": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "outro": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "wiki": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "ref1": "https://www.britannica.com/technology/How-do-LEDs-convert-electrical-energy-into-light",
+  "ref2": "https://kids.britannica.com/scholars/article/LED/2311?cmpscreen=",
+  "ref3": "https://spectrum.ieee.org/the-subtle-circuitry-behind-led-lighting",
+  "ref4": "https://www.nature.com/articles/s41467-023-43335-7",
+  "ref5": "https://ar5iv.labs.arxiv.org/html/2008.10826"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal macro cinematic 9:16 image of a tiny electronic semiconductor chip on a dark circuit board",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Have you ever wondered how a modern LED makes light without a hot wire?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "wondered"
+    },
+    {
+     "t": "title",
+     "at": "LED",
+     "html": "Solid-State *Light*"
+    },
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "AGENT SHIFT",
+      "label": "HOW IT WORKS",
+      "kicker": "SEMICONDUCTOR PHYSICS"
+     },
+     "at": "light",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "footage": "circuit board macro",
+   "prompt": "photoreal macro cinematic 9:16 image of electronic circuitry and silicon wafer tracks",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Unlike older incandescent bulbs, an LED is an electronic component that uses a semiconductor.",
+   "hud": [
+    {
+     "t": "label",
+     "text": "Semiconductor",
+     "at": "semiconductor"
+    }
+   ]
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "footage": "glowing microchip",
+   "prompt": "photoreal macro cinematic 9:16 image of microscopic diode layers in a laboratory setting",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "When current flows through it, electrons in the semiconductor recombine with electron holes.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Electrons and holes recombine"
+     },
+     "at": "current",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "motion": "plasma",
+   "prompt": "photoreal macro cinematic 9:16 image of energy release and photon emission abstract visualization",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "This process releases energy directly in the form of photons.",
+   "hud": [
+    {
+     "t": "chip",
+     "text": "Photons",
+     "col": "am",
+     "at": "energy"
+    }
+   ]
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "footage": "laser diode optics",
+   "prompt": "photoreal macro cinematic 9:16 image of precision optical components and color filters",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "The color of the light is determined by the energy required for electrons to cross the band gap.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "kinetic-type-swap",
+     "vars": {
+      "prefix": "Band gap",
+      "options": "Energy, Voltage, Color"
+     },
+     "at": "color",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "b5",
+   "img": "s5.jpg",
+   "prompt": "photoreal macro cinematic 9:16 image of a clean semiconductor wafer under inspection light",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "In 1962, the earliest practical LEDs emerged, leading directly to modern illumination.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 1962,
+      "prefix": "Year"
+     },
+     "at": "1962",
+     "dur": 2.5
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "prompt": "photoreal macro cinematic 9:16 image of a tiny electronic semiconductor chip on a dark circuit board",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That is how simple semiconductor physics produces light without any filament.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "VERIFIED",
+     "col": "ok",
+     "at": "physics"
+    }
+   ]
+  }
+ ],
+ "format": "how_it_works",
+ "style_map": {
+  "class": "tech_explainer",
+  "why": "best result so far for this kind of Short (2 Shorts)",
+  "lemo_style": [
+   "Dark Tech Keynote",
+   "Circuit Board",
+   "Pictogram Motion"
+  ]
+ },
+ "_facts": {
+  "title": "Light-emitting diode",
+  "url": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "text": "A light-emitting diode (LED) is an electronic component that uses a semiconductor to emit light when current flows through it. LEDs are transducers of electricity into light. Electrons in the semiconductor recombine with electron holes, thereby releasing energy in the form of photons. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor. White light can be obtained by using multiple, single color LEDs or a single color LED combined with or without a layer of light-converting phosphor. In 1962, the earliest practical LEDs emitted low-intensity infrared (IR) light used in remote-control circuits, such as those used with a wide variety of consumer electronics. The first visible-light LEDs were of low intensity and limited to red, gradually transitioning to other colors. In the 1970s, LEDs were low light output; often used as monochromatic indicator lamps, replaced small incandescent bulbs, and used in seven-segment displays. In the 1980s, technical developments produced LEDs available in visible, ultraviolet (UV), and infrared wavelengths with high, low, or intermediate light output; allowing, when combined in enough quantity, white LEDs to be suitable for room, street, and outdoor lighting. LEDs have also given rise to new types of display backlights and sensors, while their high switching rates have uses in advanced communications technology. LEDs have been used in diverse applications such as aviation lighting, fairy lights, strip lights, automotive headlamps, billboards, stage lighting, general lighting, traffic signals, camera flashes, lighted wallpaper, horticultural grow lights, and medical devices. == Advantages and Disadvantages over incandescent light sources ==\n\n\n=== Advantages ===\nlower power consumption,\nreduced waste heat,\nlonger lifetime,\nimproved physical robustness\nsmaller sizes\nfaster switching. === Disadvantages ===\nelectrical limitations to low voltage and generally to DC (not AC) power,\ninability to provide steady illumination from a pulsing DC or an AC electrical supply source,\nlower maximum operating (< 300 °C) and storage temperatures. In 2026, phosphor-free nano-wire LEDs operate in temperatures up to 1,000 °C with degradation of only 17% of the original intensity. susceptibility to electrostatic discharge\n\n\n== History ==\n\nIn 1906, electroluminescence from a solid-state diode was discovered, later published in February 1907 in Electrical World, by Henry Joseph Round of Marconi Labs by observing various carborundum (silicon carbide) crystals that would emit yellow, light green, orange, or blue light when a voltage was passed between the poles. In 1927, an indirect bandgap, green silicon carbide LED was created by Soviet inventor Oleg Losev. In 1962, commercially viable LEDs became available after Texas Instruments engineers patented efficient near-infrared emission from a diode based on gallium arsenides (GaAs). In the 1970s, LEDs costing less than 5 cents were developed by Monsanto and Hewlett-Packard for widespread use. In the early 1990s, Shuji Nakamura, Hiroshi Amano and Isamu Akasaki developed bright and efficient blue light-emitting diodes, that along with phosphors brought white lighting and full-color LED backlit displays into practical use; leading to the 2014 Nobel Prize in Physics. == Physics of light production and emission ==\n\nIn a light-emitting diode, the recombination of electrons and electron holes in a semiconductor produces light (infrared, visible or UV), a process called electroluminescence. The wavelength of the light depends on the energy band gap of the semiconductors used. Since these materials have a high index of refraction, design features of the devices, such as special optical coatings and die shape, are required to efficiently emit light. Unlike a laser, light emitted from an LED is not spectrally or spatially coherent, highly monochromatic (<2 nm bandwidth), of very high intensity (>10 W peak).[1] LEDs’ spectrum are sufficiently narrow (50 - 100 nm) that it appears monochromatic to the human eye as a pure (saturated) color. == Single-color LEDs ==\n\nBy selection of different semiconductor materials, single-color LEDs can be made that emit light in a narrow band (50-100 nm) of wavelengths, from the near-infrared through the visible spectrum and into the ultraviolet (UV) range. LED operating voltage increases as the emitted wavelengths shorten (red to violet), due to the increasing band gap of the semiconductor needed to create such wavelengths. === Blue ===\nBlue LEDs have an active region primarily consisting of one or more InGaN quantum wells sandwiched between thicker layers of GaN, called cladding layers. By varying the relative In/Ga fraction in the InGaN quantum wells, light emission can in theory be varied from violet to amber. === Green ===\nGreen LEDs manufactured from the InGaN/GaN system are far more efficient and brighter than green LEDs produced with non-nitride material systems, but direct-emitting practical devices still exhibit efficiency (<35% EQE) too low for high-brightness applications. === Ultra-violet ===\nAluminium gallium nitride (AlGaN) of varying Al/Ga fraction can be used to manufacture the cladding and quantum well layers for ultraviolet LEDs, but the efficiency (10% - 15% EQE) has not yet reached the level of efficiency and technological maturity of InGaN/GaN blue/green LEDs. ==== Long (>320 nm) ====\nAlGaN cladding and unalloyed GaN is used to form the active quantum well layers of an LED emitting near-ultraviolet light with a peak wavelength centered around 365 nm. Near/Long-UV emitters at wavelengths around 360–395 nm are inexpensive and common; used in black light lamp replacements for inspection of anti-counterfeiting UV watermarks in documents and bank notes, and UV curing. 2007 research shows that commercially available UVA LEDs (365 nm) are effective for disinfection and sterilization. ==== Medium (280 to 320 nm) and short (200 to 280 nm) ====\nIn 2026, substantially more expensive, shorter-wavelength UV diodes are commercially available for wavelengths down to 240 nm; many of which are fabricated at scale with an AlGaInN quantum well layer. The photosensitivity of microorganisms approximately matches the absorption spectrum of DNA, with a peak at about 260 nm, allows UV emitting at 250–270 nm to be effective disinfection and sterilization devices for various applications: air ducting, water, surfaces. UV-C (deep UV < 280 nm) wavelengths were obtained in laboratories using aluminium nitride (210 nm), boron nitride (215 nm) and diamond (235 nm) quantum well layers. == Colors and materials ==\nThe following table of conventional LEDs shows the available colors with wavelength range, voltage drop and variety of inorganic semiconductor materials:\n\n\n== White LEDs ==\nWhite light-emitting diodes (WLED) are created by two primary ways:\n\nRGB system or package using individual, monochromatic LEDs (phosphor converting or phosphor-less) that emit three primary colors—red, green and blue. Single LEDs\nPhosphor converting a single monochromatic LED — blue or UV with a phosphor material that converts output into broad-spectrum white light, similar to how a fluorescent lamp produces white light. Phosphor-free LED using multiple layers of InGaN/GaN cladding and multiple, monochromatic quantum wells, each well with its own emission spectra, being explored since the 2020s and product releases in 2026. Each way in application needs to consider optimal color stability, color rendering capability, and luminous efficacy. LED's emission power decays exponentially with rising temperature,\nresulting in a substantial change in color stability, that may hinder high-temperature industrial use.\n\nSOURCE britannica.com (https://www.britannica.com/technology/How-do-LEDs-convert-electrical-energy-into-light):\n# How do LEDs convert electrical energy into light? using AI. AI can make mistakes, so verify using Britannica articles. Semiconductor deviceTypical range of conductivities for insulators, semiconductors, and conductors. Light-emitting diodes (LEDs) convert electrical energy into light through a process called electroluminescence. This process occurs at the junction of two semiconductor materials with different electronic properties: an *n*-type material, which has an excess of electrons, and a *p*-type material, which contains \"holes\" (the absence of electrons). When the LED is forward-biased by an electric current, electrons are injected from the *n*-type material into the conduction band of the *p*-type material.12 As these electrons drop into holes in the valence band, they release energy equal to the energy gap () of the material. In specific semiconductor compounds—such as gallium arsenide or gallium phosphide—a significant portion of this released energy is emitted as photons, or light. The frequency of the emitted light is determined by the relation , meaning the specific composition of the semiconductor can be tuned to produce different colors of light.21\n\nSOURCE kids.britannica.com (https://kids.britannica.com/scholars/article/LED/2311?cmpscreen=):\nAnimals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology Images & Video Animals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology Biographies Dictionary Compare Countries World Atlas Podcast Switch Level Kids Students Scholars About Us * Kids * Students * Scholars * Fundamentals NEW 7-day free trial ![Britannica Kids logo ](/) * Articles Featured Article ![archaeology archaeology](/scholars/article/archaeology/108623) All Categories Animals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology * Images & Videos Featured Media ![ honey mushroom](/scholars/assembly/view/6675) All Categories Animals Arts and Literature Earth and Geography History Life Processes Living Things (Other) Philosophy and Religion Plants Science and Mathematics Society Sports and Recreation Technology * Biographies * Dictionary * Compare Countries * World Atlas * Podcast # LED View article for: * Kids * Students * Scholars Subscriber features *Print (Subscriber Feature)* *Email (Subscriber Feature)* *Cite (Subscriber Feature)* *Translate (Subscriber Feature)* *Listen (Subscriber Feature)* ###### **Related resources for this article** * Articles * Primary Sources & E-Books * Websites View search results for: ![](/scholars/article/LED/2311/media?assemblyId=166018) © Gussisaurio LED, in full light-emitting diode, in electronics, a semiconductor device that emits infrared or visible light when charged with an electric current. LED displays began to be used for consumer electronic devices starting in 1968, when Hewlett-Packard (HP) introduced the first LED display. Visible LED lights are used in many electronic devices as indicator lamps, car brake lights, and as alphanumeric displays or even full-color posters on billboards and signs. Infrared LEDs are employed in autofocus cameras and television remote control\n\nSOURCE spectrum.ieee.org (https://spectrum.ieee.org/the-subtle-circuitry-behind-led-lighting):\n# The Subtle Circuitry Behind LED Lighting ## The circuitry behind LED lighting poses tricky challenges https://spectrumqa.ieee.org/ns/slideshows/03SS\\_P\\_LED\\_01b2/fullscreen/new.bulb1.jpg **Last August,** the U.S. Department of Energy announced the first winner in its ongoing competition to encourage lighting that’s more efficient—the Bright Tomorrow Lighting Prize, or L Prize. The DOE awarded Philips Lighting North America US $10 million for coming up with a lamp that’s equivalent to a standard 60-watt incandescent bulb in size and brightness but lasts at least 25 times as long and runs on less than 10 W. Although lamps that are almost as efficient have been available for more than a year, the prizewinning design is just now going on sale. Like the backlights in modern cellphones and computer monitors, these lamps use light-emitting diodes to generate white light. They offer long lifetimes, pleasing colors, and most important, phenomenal energy efficiency. Is it now time to throw away the incandescent bulbs still lurking in your light fixtures—and even the compact fluorescent lamps (CFLs) you’ve been switching to—and replace them all with LED superlights? With costs often hovering around $25 a pop, few home­owners are rushing to take that plunge. But prices are dropping, and performance is improving fast. So it’s clear that the day when LED lamps will dominate lighting in both residences and businesses is not far off. Why are LED-based lamps superior, and what makes them so tricky to engineer, anyway? You might imagine that the answers would hinge on the subtleties of solid-state semiconductor physics that govern high-brightness LEDs. They do, but only up to a point. The practicality of these new lights also depends on a more mundane part of the package that’s often overlooked: the circuitry required to drive them. Here I’ll explain what the requirements are for that circuitry and why designing the appropriate electronics can be a challenge, although not one that should slow the adoption of this fantastic new form of lighting. **Like it or not,** incandescent bulbs are a dying breed. Australia and the European Union started phasing out traditional incandescen\n\nSOURCE nature.com (https://www.nature.com/articles/s41467-023-43335-7):\n## Abstract Gallium nitride-based light-emitting diodes have revolutionized the lighting market by becoming the most energy-efficient light sources. However, the power grid, in example electricity delivery system, is built based on alternating current, which raises problems for directly driving light emitting diodes that require direct current to operate effectively. In this paper, we demonstrate a proof-of-concept device that addresses this fundamental issue – a gallium nitride-based bidirectional light-emitting diode. Its structure is symmetrical with respect to the active region, which, depending on the positive or negative bias, allows for the injection of either electrons or holes from each side. It is composed of two tunnel junctions that surround the active region. In this work, the optical and electrical properties of bidirectional light emitting diodes are investigated under direct and alternating current conditions. We find that the light is emitted in both directions of the supplied current, contrary to conventional light emitting diodes; hence, bidirectional light-emitting diodes can be considered a semiconductor light source powered directly with alternating current. In addition, we show that bidirectional light-emitting diodes can be stacked vertically to multiply the optical power achieved from a single device. ### Similar content being viewed by others ## Introduction The III-nitride light-emitting diodes (III-N LEDs) coated with phosphors are currently the most efficient white light sources for general lighting1,2,3,4. The most efficient violet III-N LEDs reach approximately 80% of both external quantum efficiency and wall plug efficiency5,6,7,8. However, there is one crucial disadvantage of using LEDs for general lighting. The electric power in the electrical grid is distributed as alternating current (AC), whereas LEDs emit light only when the junction is forward biased. The AC is therefore converted into direct current (DC) to power LEDs. High-quality AC/DC converters are bulky, complex in design and always lead to inevitable power loss9,10. It was shown that the absence of an AC/DC converter saves up to 20% of electrical power under specific\n\nSOURCE ar5iv.labs.arxiv.org (https://ar5iv.labs.arxiv.org/html/2008.10826):\n# Photochemical Upconversion Light Emitting Diode (LED): Theory of Triplet Annihilation Enhanced by a Cavity Laszlo Frazer Affiliation: ARC Centre of Excellence in Exciton Science, School of Chemistry, Monash University, Victoria, Australia August 25, 2020 ###### Abstract Artificial lighting is a widespread technology which consumes large amounts of energy. Triplet-triplet annihilation photochemical upconversion is a method of converting light to a higher frequency. Here, we show theoretically that photochemical upconversion can be applied to Watt-scale lighting, with performance closely approaching the 50% quantum yield upper limit. We describe the dynamic equilibrium of an efficient device consisting of an LED, an upconverting material, and an optical cavity from optical and thermal perspectives. ## I. Potential Advantages of a Photochemical Upconversion Light Emitting Diode Triplet-triplet annihilation photochemical upconversion is a technique for converting light to a higher frequency. It can be relatively efficient at low intensities because it can be exothermic.\\[1–5] Photochemical upconversion has been demonstrated using abundant chemical elements and solution-phase synthesis.\\[6, 7] Therefore it has the potential to be a cheap, widespread technology. Red light emitting diodes (LEDs) are cheaper, more efficient, and longer lasting than blue LEDs.\\[8, 9] Therefore, it may be cheaper to combine red LEDs and upconversion technology to make blue, ultraviolet, or white LEDs. While there are many reports discussing the application of upconversion to solar energy capture,\\[10–12] the first report of a lighting application only appeared recently.\\[13] Lighting is important for safety\\[14, 15] and consumes 31 GW in the United States alone.\\[16] Here, we quantitatively describe feasible conditions under which the upconversion light source will operate near its theoretical quantum yield upper limit, which is 50%. The long-term reliability of photochemical upconversion\\[17] is an open question which is beyond the scope of this work. We argue that if future work demonstrates reliability against the degradation mechanisms, which are oxygen permeation and photochemical ",
+  "extra_sources": [
+   "https://www.britannica.com/technology/How-do-LEDs-convert-electrical-energy-into-light",
+   "https://kids.britannica.com/scholars/article/LED/2311?cmpscreen=",
+   "https://spectrum.ieee.org/the-subtle-circuitry-behind-led-lighting",
+   "https://www.nature.com/articles/s41467-023-43335-7",
+   "https://ar5iv.labs.arxiv.org/html/2008.10826"
+  ]
+ },
+ "_writer": "gemini"
+}
