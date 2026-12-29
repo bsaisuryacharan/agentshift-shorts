@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-28T11:54:44.178403+00:00",
+  "generated_at": "2026-12-29T11:20:50.423726+00:00",
   "status": "ok",
   "date_basis": "YouTube Analytics reports use Pacific calendar days; current day excluded.",
   "current_period": {
-    "start": "2026-11-28",
-    "end": "2026-12-27",
+    "start": "2026-11-29",
+    "end": "2026-12-28",
     "short_rows": 1,
     "summary": {
-      "views": 2463.0,
-      "engagedViews": 1239.0,
-      "estimatedMinutesWatched": 828.0,
-      "likes": 20.0,
+      "views": 2637.0,
+      "engagedViews": 1326.0,
+      "estimatedMinutesWatched": 841.0,
+      "likes": 22.0,
       "comments": 1.0,
       "shares": 3.0,
       "subscribersGained": 1.0,
       "subscribersLost": 0.0,
-      "averageViewDuration": 29.0,
-      "averageViewPercentage": 69.66,
+      "averageViewDuration": 28.0,
+      "averageViewPercentage": 67.67,
       "netSubscribers": 1.0
     }
   },
   "previous_period": {
-    "start": "2026-10-29",
-    "end": "2026-11-27",
+    "start": "2026-10-30",
+    "end": "2026-11-28",
     "short_rows": 1,
     "summary": {
-      "views": 9375.0,
-      "engagedViews": 4420.0,
-      "estimatedMinutesWatched": 2543.0,
-      "likes": 216.0,
+      "views": 9124.0,
+      "engagedViews": 4295.0,
+      "estimatedMinutesWatched": 2463.0,
+      "likes": 210.0,
       "comments": 3.0,
       "shares": 8.0,
       "subscribersGained": 12.0,
       "subscribersLost": 0.0,
       "averageViewDuration": 32.0,
-      "averageViewPercentage": 68.99,
+      "averageViewPercentage": 68.25,
       "netSubscribers": 12.0
     }
   },
@@ -46,7 +46,7 @@
   ],
   "topic_guidance": [
     "Use the channel's own strongest Short patterns as a hypothesis, not a rule.",
-    "Average viewed percentage improved; test hook clarity and payoff structure before changing niche.",
+    "Average viewed percentage declined; test hook clarity and payoff structure before changing niche.",
     "No per-video Shorts row is available from this report shape; use the channel-level retention baseline with broad verified trends."
   ]
 }

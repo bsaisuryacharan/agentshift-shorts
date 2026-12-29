@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-28T11:54:49+00:00",
+ "generated_at": "2026-12-29T11:20:56+00:00",
  "channel": {
-  "period": "2026-11-28..2026-12-27",
-  "views": 2463.0,
-  "avg_view_seconds": 29.0,
-  "avg_view_pct": 69.66,
+  "period": "2026-11-29..2026-12-28",
+  "views": 2637.0,
+  "avg_view_seconds": 28.0,
+  "avg_view_pct": 67.67,
   "net_subscribers": 1.0,
-  "likes": 20.0,
+  "likes": 22.0,
   "shares": 3.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
-  "You Can't Build This Animal",
   "3 rare things the Moon does on December 24",
   "Building a Typewriter From One Backwards Letter",
   "He Jumped from Space 🤯 (True story)",
+  "Why Do Road Lines Glow When Your Headlights Hit Them ✨",
   "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-  "Black Hole Science 🧪 🔥",
   "What Happens If The Space Station Gets A Hole? 🕳️",
-  "How a Mechanical Watch Works Without a Battery | 3D Animation",
+  "A Hidden Door in the Great Pyramid! Egypt Great Pyramid of Giza Secret Door Mystery! 😱",
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Scientists discover a surprisingly human trait in baboons",
-  "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba"
+  "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+  "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -70,67 +70,67 @@
   "hook": 8.3,
   "story": 8.3,
   "visuals": 7.8,
-  "polish": 7.6,
+  "polish": 7.8,
   "policy": 10.0
  },
- "weakest_stage": "polish",
+ "weakest_stage": "visuals",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 44,
+ "trend_signals_on_niche": 41,
  "niche_winners": [
   {
    "title": "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christm",
-   "views": 14098654,
+   "views": 14106243,
    "url": "https://www.youtube.com/watch?v=xVSavWmglXI"
   },
   {
-   "title": "You Can't Build This Animal",
-   "views": 24796937,
-   "url": "https://www.youtube.com/watch?v=YL7qMlHJgoc"
+   "title": "Why Do Road Lines Glow When Your Headlights Hit Them ✨ #roadmarkings #howitworks #engineer",
+   "views": 5749002,
+   "url": "https://www.youtube.com/watch?v=3huiq8tZUAY"
   },
   {
    "title": "Building a Typewriter From One Backwards Letter  #science #mechanical  #engineering",
-   "views": 8328717,
+   "views": 8767961,
    "url": "https://www.youtube.com/watch?v=MCWBt5Cng1g"
   },
   {
    "title": "This Bird Has a SECRET Door to Fool Snakes! Liya decoding Tamil",
-   "views": 3938768,
+   "views": 4003645,
    "url": "https://www.youtube.com/watch?v=hVszvLxf7E0"
   },
   {
-   "title": "Never Let a Shrike Decorate Your Christmas Tree...",
-   "views": 10824450,
-   "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
-  },
-  {
    "title": "He Jumped from Space 🤯 (True story)",
-   "views": 6495383,
+   "views": 6947601,
    "url": "https://www.youtube.com/watch?v=e7tAw03W5jg"
   },
   {
    "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 9369940,
+   "views": 9611675,
    "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
   },
   {
+   "title": "A Hidden Door in the Great Pyramid! Egypt Great Pyramid of Giza Secret Door Mystery! 😱",
+   "views": 1144980,
+   "url": "https://www.youtube.com/watch?v=D4piDkDib8k"
+  },
+  {
    "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-   "views": 5373371,
+   "views": 5413748,
    "url": "https://www.youtube.com/watch?v=amxodqKaMUs"
   }
  ],
  "news": [
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+  "Strange distortions in cosmic light could unmask dark matter",
   "Scientists discover a surprisingly human trait in baboons",
   "Hardly anyone uses this surprisingly simple way to lower blood pressure",
   "UNESCO warns that a Mediterranean tsunami is inevitable",
-  "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-  "Counting Down to 2027: Four",
-  "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-  "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-  "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-  "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-  "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays"
+  "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+  "Counting Down to 2027: Three",
+  "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+  "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+  "Webb Telescope Brings Hidden Stars to Light",
+  "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba"
  ]
 }
