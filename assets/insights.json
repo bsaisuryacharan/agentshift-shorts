@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-29T11:20:56+00:00",
+ "generated_at": "2026-12-30T10:57:17+00:00",
  "channel": {
-  "period": "2026-11-29..2026-12-28",
-  "views": 2637.0,
-  "avg_view_seconds": 28.0,
-  "avg_view_pct": 67.67,
+  "period": "2026-11-30..2026-12-29",
+  "views": 2629.0,
+  "avg_view_seconds": 27.0,
+  "avg_view_pct": 67.69,
   "net_subscribers": 1.0,
-  "likes": 22.0,
-  "shares": 3.0,
+  "likes": 23.0,
+  "shares": 2.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
   "3 rare things the Moon does on December 24",
   "Building a Typewriter From One Backwards Letter",
-  "He Jumped from Space 🤯 (True story)",
   "Why Do Road Lines Glow When Your Headlights Hit Them ✨",
+  "He Jumped from Space 🤯 (True story)",
   "Why He Nailed Firewood To The Bottom Of A Space Capsule",
   "What Happens If The Space Station Gets A Hole? 🕳️",
+  "How a Mechanical Watch Works Without a Battery | 3D Animation",
+  "Newton vs Einstein 🤯 | The Biggest Difference in Physics! 🍎",
   "A Hidden Door in the Great Pyramid! Egypt Great Pyramid of Giza Secret Door Mystery! 😱",
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-  "Scientists discover a surprisingly human trait in baboons",
-  "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-  "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
+  "Scientists discover a surprisingly human trait in baboons"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -67,70 +67,70 @@
   ]
  },
  "stage_averages": {
-  "hook": 8.3,
-  "story": 8.3,
-  "visuals": 7.8,
+  "hook": 8.4,
+  "story": 8.4,
+  "visuals": 7.9,
   "polish": 7.8,
   "policy": 10.0
  },
- "weakest_stage": "visuals",
+ "weakest_stage": "polish",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 41,
+ "trend_signals_on_niche": 43,
  "niche_winners": [
   {
    "title": "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christm",
-   "views": 14106243,
+   "views": 14112384,
    "url": "https://www.youtube.com/watch?v=xVSavWmglXI"
   },
   {
    "title": "Why Do Road Lines Glow When Your Headlights Hit Them ✨ #roadmarkings #howitworks #engineer",
-   "views": 5749002,
+   "views": 7532773,
    "url": "https://www.youtube.com/watch?v=3huiq8tZUAY"
   },
   {
    "title": "Building a Typewriter From One Backwards Letter  #science #mechanical  #engineering",
-   "views": 8767961,
+   "views": 8945253,
    "url": "https://www.youtube.com/watch?v=MCWBt5Cng1g"
   },
   {
+   "title": "Never Let a Shrike Decorate Your Christmas Tree...",
+   "views": 11284640,
+   "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
+  },
+  {
    "title": "This Bird Has a SECRET Door to Fool Snakes! Liya decoding Tamil",
-   "views": 4003645,
+   "views": 4166396,
    "url": "https://www.youtube.com/watch?v=hVszvLxf7E0"
   },
   {
    "title": "He Jumped from Space 🤯 (True story)",
-   "views": 6947601,
+   "views": 7247171,
    "url": "https://www.youtube.com/watch?v=e7tAw03W5jg"
   },
   {
-   "title": "Male Tiger Treats His Partner Like a Queen...🐅❤️",
-   "views": 9611675,
-   "url": "https://www.youtube.com/watch?v=2x-M8IymtcI"
-  },
-  {
-   "title": "A Hidden Door in the Great Pyramid! Egypt Great Pyramid of Giza Secret Door Mystery! 😱",
-   "views": 1144980,
-   "url": "https://www.youtube.com/watch?v=D4piDkDib8k"
+   "title": "Newton vs Einstein 🤯 | The Biggest Difference in Physics! 🍎 #Shorts#viral#1million#youtube",
+   "views": 1742378,
+   "url": "https://www.youtube.com/watch?v=VAHRZKm5pnc"
   },
   {
    "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-   "views": 5413748,
+   "views": 5476959,
    "url": "https://www.youtube.com/watch?v=amxodqKaMUs"
   }
  ],
  "news": [
+  "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Strange distortions in cosmic light could unmask dark matter",
   "Scientists discover a surprisingly human trait in baboons",
-  "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-  "UNESCO warns that a Mediterranean tsunami is inevitable",
+  "The Earth didn’t just crack, it curved. And it was caught on camera",
+  "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+  "Counting Down to 2027: Two",
+  "NASA Awards Program Analysis, Support Services Contract",
+  "Dramatic, Colorful Scene in Orion A",
   "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-  "Counting Down to 2027: Three",
-  "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-  "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-  "Webb Telescope Brings Hidden Stars to Light",
-  "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba"
+  "Counting Down to 2027: Three"
  ]
 }

@@ -1,3 +1,38 @@
+## 2026-12-30 — faceless-Short style radar
+
+- **[apply]** Zoom‑pan map reveal: use CSS transform (scale + translate) on a static map image with keyframe timing synced to audio beats for a fast‑moving travel feel.
+- **[apply]** Layered kinetic typography: slide each line in/out with CSS @keyframes (e.g., translateX 100% → 0% → -100%) and vary easing per line to keep visual rhythm.
+- **[apply]** Split‑screen clip mask: apply CSS clip‑path or grid to show two related clips side‑by‑side, animating the mask edge for a dynamic comparison.
+- **[apply]** Stutter‑cut clips: cut 0.3‑0.5s video snippets and toggle visibility via CSS animation‑delay to create high‑energy jump cuts without extra editing software.
+- **[apply]** Desaturated background + color pop: add filter: grayscale(80%) to the base footage, then highlight key objects with filter: hue‑rotate or saturate on overlay elements.
+- **[apply]** Animated stat cards: slide cards up from the bottom with a bounce (cubic‑bezier) and use CSS counter‑step animation to count numbers in place.
+- **[apply]** Hand‑drawn stroke reveal: embed SVG paths of icons or text and animate stroke-dashoffset to mimic handwriting drawing in real time.
+- **[apply]** Pulse CTA overlay: create a pseudo‑element with radial‑gradient, animate opacity and scale (0 → 1.2 → 1) to draw attention to the call‑to‑action.
+
+Dial down (overused right now):
+- Glitch‑static transitions that mask poor pacing.
+- Holding any frame longer than 2 seconds in a 45‑second short.
+- Heavy text‑shadow stacks that reduce legibility on mobile.
+- Over‑zoomed stock footage that looks like a camera shake.
+
+Styles to watch:
+- Map Fly‑through – 3D‑like perspective sweeps across illustrated maps using CSS perspective and transform.
+- Neon Kinetic Type – bold sans fonts with neon glow, fast slide‑in beats, and synchronized color shifts.
+- Retro VHS Glitch – grain, scan‑line overlay, and subtle color‑shift glitches for nostalgic vibe.
+- Minimalist Stat Card – clean monochrome cards with animated number counters and subtle micro‑interactions.
+
+Signals watched (views/hour):
+- [Map Bola Shortcut... Par Aage Pul Hi Toota Tha 😰 #shorts](https://www.youtube.com/watch?v=6qPMo9SGNNY) — 15,651,402 views (map animation shorts)
+- [Crispy Masala Dosa with Generous Potato Filling ❤️🌿🍃 #shorts ](https://www.youtube.com/watch?v=PlDEvLA_UeI) — 25,843,324 views (map animation shorts)
+- [||Let’s recreate an edit!||Roblox||Recreation||](https://www.youtube.com/watch?v=3wn4bTrIZwI) — 1,489,702 views (motion graphics youtube shorts)
+- [vfx video capcut.edit-👀 #youtubeshorts #vairalvideo #capcutedit #vfx #edit #vairalshort#India#video](https://www.youtube.com/watch?v=NkIIl2HeIW0) — 1,647,149 views (motion graphics youtube shorts)
+- [Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts](https://www.youtube.com/watch?v=4W_MROLd1pw) — 25,378,464 views (map animation shorts)
+- [Handwritten Animation](https://www.youtube.com/watch?v=_73TP_Fych8) — 13,517,754 views (kinetic typography shorts)
+- [Divine Journey: Famous Temples Across Indian States 🇮🇳🛕 Map Animation #IndianTemples](https://www.youtube.com/watch?v=v4HYZVCx-SE) — 8,923,409 views (map animation shorts)
+- [BACKBENCHER kise kehte hain 😂 #funny #typography #backbenchers #shorts](https://www.youtube.com/watch?v=mJk1_BxCoDQ) — 343,716 views (kinetic typography shorts)
+
+---
+
 ## 2026-12-23 — faceless-Short style radar
 
 - **[apply]** Zoom‑pan static map or photo using CSS translate/scale keyframes synced to narration (2‑3 s per region)
@@ -170,38 +205,4 @@ Signals watched (views/hour):
 - [🤦🏻‍♂️ You’re Using CANVA Wrong… Here’s Why! #canvatricks #canvatutorial](https://www.youtube.com/watch?v=Hz9KIPpM4jA) — 10,337,626 views (motion graphics youtube shorts)
 - [Slideshow | Blender Animation](https://www.youtube.com/watch?v=p3BVgW0XQls) — 3,595,240 views (motion graphics youtube shorts)
 - [नेपाल में ऐसी तबाही क्यों आई? 😱 Glacier टूटते ही आया खतरनाक Flash Flood! #shorts #fyp #ai](https://www.youtube.com/watch?v=ig4Xtg96hUA) — 5,967,178 views (map animation shorts)
-
----
-
-## 2026-11-18 — faceless-Short style radar
-
-- **[apply]** Use rapid vertical zoom‑pan over a static 9:16 map image, easing the motion and adding sliding pin icons that appear with a 0.2s slide‑in.
-- **[apply]** Sync kinetic typography to the audio beat: each word scales from 0.8→1.2 and rotates ±5° on the downbeat, then fades out in 0.6s.
-- **[apply]** Introduce stat‑cards as floating rectangles that pop up from the bottom, use CSS transform: translateY(100%) → translateY(0) with a 0.3s ease‑out.
-- **[apply]** Layer a high‑contrast color accent (e.g., neon orange) on key elements; animate the accent with a pulsing CSS animation (0.8s infinite).
-- **[apply]** Split‑screen two‑clip comparison: left clip plays at 0.8× speed, right clip at 1.2×, both masked by a thin CSS border that slides in from the center.
-- **[apply]** Apply a quick 0.4s “flash cut” (background color flash) before each major scene change to boost visual rhythm.
-- **[apply]** Loop seamless pattern reveals (e.g., rangoli) by animating a CSS mask‑gradient that sweeps across the image in 2‑second cycles.
-
-Dial down (overused right now):
-- Long fades longer than 0.8 s that stall the pacing.
-- Static text blocks that never move or change size.
-- Over‑used stock footage with generic bokeh overlays.
-- Heavy filter stacks that mute the original colors.
-
-Styles to watch:
-- Map Flythrough – smooth zoom‑pan across static maps with pin‑pop overlays.
-- Kinetic Type Pulse – beat‑synced scaling/rotating text bursts.
-- Stat Card Pop – animated info cards that slide up from the bottom with icon accents.
-- Rangoli Loop – seamless pattern‑reveal loops using CSS mask gradients.
-
-Signals watched (views/hour):
-- [D&D Animated: Where Are We? 😢🤣 #dnd #ttrpg #dnd5e](https://www.youtube.com/watch?v=T24c6-6-sbY) — 12,528,280 views (map animation shorts)
-- [Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts](https://www.youtube.com/watch?v=4W_MROLd1pw) — 24,241,172 views (map animation shorts)
-- [Do Not Steal An Egg (Roblox Animation) #shorts](https://www.youtube.com/watch?v=rPr8jNzV_T0) — 20,793,554 views (map animation shorts)
-- [Diwali special rangoli design 😍🪔✨ #shorts #youtubeshorts #diwali #rangoli #festival #youtube #art](https://www.youtube.com/watch?v=YzH7MTzjp_0) — 2,496,338 views (motion graphics youtube shorts)
-- [Every part of this chicken is a real country 🐔](https://www.youtube.com/watch?v=3ZUCGEAptFI) — 6,738,905 views (map animation shorts)
-- [Russian Civil War! #shorts #history #russia #edit](https://www.youtube.com/watch?v=pYiJspOt6As) — 10,879,765 views (map animation shorts)
-- [Slideshow | Blender Animation](https://www.youtube.com/watch?v=p3BVgW0XQls) — 3,371,599 views (motion graphics youtube shorts)
-- [🤦🏻‍♂️ You’re Using CANVA Wrong… Here’s Why! #canvatricks #canvatutorial](https://www.youtube.com/watch?v=Hz9KIPpM4jA) — 9,836,429 views (motion graphics youtube shorts)
 

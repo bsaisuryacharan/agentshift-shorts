@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-23T10:28:39.391139+00:00",
+ "generated_at": "2026-12-30T10:57:17.893166+00:00",
  "status": "ok",
  "takeaways": [
-  "Zoom‑pan static map or photo using CSS translate/scale keyframes synced to narration (2‑3 s per region)",
-  "Make each word pop with a scale‑bounce + opacity fade (0.8 s) and then slide out left/right via translateX",
-  "Overlay bold, high‑contrast color blocks (e.g., #FFEB3B on dark footage) behind text for instant readability",
-  "Cut between stills or short clips every 0.4‑0.6 s by toggling opacity with CSS animation‑timing‑function ‘ease‑out’",
-  "Slide‑in stat cards from left/right using translateX and a subtle drop‑shadow; stagger each card by 0.2 s",
-  "Sync all text‑animation delays to the beat of the background track using CSS animation‑delay variables",
-  "Create a 50/50 split‑screen layout with CSS grid; animate each half independently (zoom, slide, fade)",
-  "Reveal hand‑drawn SVG doodles with stroke‑dashoffset animation to mimic handwritten motion graphics"
+  "Zoom‑pan map reveal: use CSS transform (scale + translate) on a static map image with keyframe timing synced to audio beats for a fast‑moving travel feel.",
+  "Layered kinetic typography: slide each line in/out with CSS @keyframes (e.g., translateX 100% → 0% → -100%) and vary easing per line to keep visual rhythm.",
+  "Split‑screen clip mask: apply CSS clip‑path or grid to show two related clips side‑by‑side, animating the mask edge for a dynamic comparison.",
+  "Stutter‑cut clips: cut 0.3‑0.5s video snippets and toggle visibility via CSS animation‑delay to create high‑energy jump cuts without extra editing software.",
+  "Desaturated background + color pop: add filter: grayscale(80%) to the base footage, then highlight key objects with filter: hue‑rotate or saturate on overlay elements.",
+  "Animated stat cards: slide cards up from the bottom with a bounce (cubic‑bezier) and use CSS counter‑step animation to count numbers in place.",
+  "Hand‑drawn stroke reveal: embed SVG paths of icons or text and animate stroke-dashoffset to mimic handwriting drawing in real time.",
+  "Pulse CTA overlay: create a pseudo‑element with radial‑gradient, animate opacity and scale (0 → 1.2 → 1) to draw attention to the call‑to‑action."
  ],
  "avoid": [
-  "Long static title screens >2 s",
-  "Full‑screen fade‑to‑black transitions between cuts",
-  "Overloading frames with more than three emojis or icons",
-  "Using generic pastel palettes that wash out on mobile screens"
+  "Glitch‑static transitions that mask poor pacing.",
+  "Holding any frame longer than 2 seconds in a 45‑second short.",
+  "Heavy text‑shadow stacks that reduce legibility on mobile.",
+  "Over‑zoomed stock footage that looks like a camera shake."
  ],
  "styles_to_watch": [
-  "Map‑Flythrough + Emoji Tagging – rapid zoom‑pan across a map with emoji labels",
-  "Bouncy Kinetic Typography – per‑word bounce and quick exit synced to audio beats",
-  "Stat‑Card Slide‑In – staggered side‑entry cards with icons and numbers",
-  "Hand‑Drawn SVG Reveal – stroke‑dashoffset doodle lines that draw themselves"
+  "Map Fly‑through – 3D‑like perspective sweeps across illustrated maps using CSS perspective and transform.",
+  "Neon Kinetic Type – bold sans fonts with neon glow, fast slide‑in beats, and synchronized color shifts.",
+  "Retro VHS Glitch – grain, scan‑line overlay, and subtle color‑shift glitches for nostalgic vibe.",
+  "Minimalist Stat Card – clean monochrome cards with animated number counters and subtle micro‑interactions."
  ],
  "signals": [
   {
-   "title": "THEY CALLED GERMANY WEAK… 🇩🇪💀 #countryballs #shorts",
-   "url": "https://www.youtube.com/watch?v=R-NebINCNg8",
-   "views": 13689164,
-   "views_hour": 63403,
+   "title": "Map Bola Shortcut... Par Aage Pul Hi Toota Tha 😰 #shorts",
+   "url": "https://www.youtube.com/watch?v=6qPMo9SGNNY",
+   "views": 15651402,
+   "views_hour": 111161,
    "query": "map animation shorts"
-  },
-  {
-   "title": "Anak Petani Jadi Tentara Jalur Mandiri #shorts #viral #kocak  #animasi",
-   "url": "https://www.youtube.com/watch?v=DEbL5Pw4fiM",
-   "views": 3952236,
-   "views_hour": 27546,
-   "query": "motion graphics youtube shorts"
   },
   {
    "title": "Crispy Masala Dosa with Generous Potato Filling ❤️🌿🍃 #shorts ",
    "url": "https://www.youtube.com/watch?v=PlDEvLA_UeI",
-   "views": 24693701,
-   "views_hour": 21814,
+   "views": 25843324,
+   "views_hour": 19872,
    "query": "map animation shorts"
   },
   {
-   "title": "When People Say… 😤 (Animation Meme) Anim: RedFlowerCrown #shorts",
-   "url": "https://www.youtube.com/watch?v=aSSGNdN4EmA",
-   "views": 2755901,
-   "views_hour": 10872,
+   "title": "||Let’s recreate an edit!||Roblox||Recreation||",
+   "url": "https://www.youtube.com/watch?v=3wn4bTrIZwI",
+   "views": 1489702,
+   "views_hour": 14199,
+   "query": "motion graphics youtube shorts"
+  },
+  {
+   "title": "vfx video capcut.edit-👀 #youtubeshorts #vairalvideo #capcutedit #vfx #edit #vairalshort#India#video",
+   "url": "https://www.youtube.com/watch?v=NkIIl2HeIW0",
+   "views": 1647149,
+   "views_hour": 10838,
    "query": "motion graphics youtube shorts"
   },
   {
    "title": "Verity vs. Meccha Chameleon (Minecraft Stickman Animation Challenge) #shorts",
    "url": "https://www.youtube.com/watch?v=4W_MROLd1pw",
-   "views": 25370813,
-   "views_hour": 9707,
-   "query": "map animation shorts"
-  },
-  {
-   "title": "Do Not Steal An Egg (Roblox Animation) #shorts",
-   "url": "https://www.youtube.com/watch?v=rPr8jNzV_T0",
-   "views": 20858895,
-   "views_hour": 8395,
+   "views": 25378464,
+   "views_hour": 9122,
    "query": "map animation shorts"
   },
   {
    "title": "Handwritten Animation",
    "url": "https://www.youtube.com/watch?v=_73TP_Fych8",
-   "views": 13214818,
-   "views_hour": 7249,
+   "views": 13517754,
+   "views_hour": 6788,
    "query": "kinetic typography shorts"
   },
   {
    "title": "Divine Journey: Famous Temples Across Indian States 🇮🇳🛕 Map Animation #IndianTemples",
    "url": "https://www.youtube.com/watch?v=v4HYZVCx-SE",
-   "views": 7931436,
-   "views_hour": 6023,
+   "views": 8923409,
+   "views_hour": 6007,
    "query": "map animation shorts"
   },
   {
-   "title": "Boom Clap #officialcharlixcx #shorts #art #musiclyrics #viral",
-   "url": "https://www.youtube.com/watch?v=zsfsOp2bXjc",
-   "views": 132503,
-   "views_hour": 2900,
+   "title": "BACKBENCHER kise kehte hain 😂 #funny #typography #backbenchers #shorts",
+   "url": "https://www.youtube.com/watch?v=mJk1_BxCoDQ",
+   "views": 343716,
+   "views_hour": 4616,
    "query": "kinetic typography shorts"
+  },
+  {
+   "title": "fruit fly simulator for @coldones #shorts #comedy #gaming #funny #memes #animation",
+   "url": "https://www.youtube.com/watch?v=HF6WQ7A5PCM",
+   "views": 8164783,
+   "views_hour": 3341,
+   "query": "map animation shorts"
   },
   {
    "title": "Diwali special rangoli design 😍🪔✨ #shorts #youtubeshorts #diwali #rangoli #festival #youtube #art",
    "url": "https://www.youtube.com/watch?v=YzH7MTzjp_0",
-   "views": 2551662,
-   "views_hour": 2346,
-   "query": "motion graphics youtube shorts"
-  },
-  {
-   "title": "Astra - Recreating Craig Federighi as a 3D Character in Blender! #shorts #blender #apple",
-   "url": "https://www.youtube.com/watch?v=DRkoNLDzLhc",
-   "views": 3652416,
-   "views_hour": 1400,
+   "views": 2553985,
+   "views_hour": 2033,
    "query": "motion graphics youtube shorts"
   },
   {
    "title": "Jay Maa Kali ।। Mahakali ।। #youtube  #kali #mahakali #youtubeshorts #animation #shorts #ytshorts",
    "url": "https://www.youtube.com/watch?v=2ga2Z8JEb5U",
-   "views": 1626286,
-   "views_hour": 1387,
+   "views": 1918633,
+   "views_hour": 1431,
    "query": "motion graphics youtube shorts"
+  },
+  {
+   "title": "How to start a faceless YouTube channel with AI in 4 steps 🤖 #faceless #youtubeautomation #ai",
+   "url": "https://www.youtube.com/watch?v=kLKOJQ994p4",
+   "views": 662727,
+   "views_hour": 926,
+   "query": "faceless youtube shorts editing style"
   }
  ]
 }
