@@ -1,5 +1,5 @@
 {
- "current": "screen-polarization-darkening-a3",
+ "current": "polarizing-screen-darkening-a2",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2551,6 +2551,32 @@
    "uploaded": {
     "id": "j0l40zbin_k",
     "url": "https://youtube.com/watch?v=j0l40zbin_k",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
+  },
+  "polarizing-screen-darkening-a2": {
+   "title": "Why turning your head can darken a screen",
+   "base": "polarizing-screen-darkening-a2",
+   "status": "approved",
+   "scores": {
+    "hook": 9,
+    "visual_quality": 9,
+    "accuracy": 10,
+    "originality": 8,
+    "policy": 10,
+    "visual_variety": 9,
+    "polish": 9,
+    "hierarchy": 9,
+    "consistency": 9,
+    "payoff": 9,
+    "safe_zone": 10
+   },
+   "run_id": "52900184928",
+   "uploaded": {
+    "id": "Qr266F33b10",
+    "url": "https://youtube.com/watch?v=Qr266F33b10",
     "privacy": "public",
     "wanted": "public",
     "publish_at": null
