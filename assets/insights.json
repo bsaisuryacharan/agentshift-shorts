@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-30T10:57:17+00:00",
+ "generated_at": "2026-12-31T11:17:32+00:00",
  "channel": {
-  "period": "2026-11-30..2026-12-29",
+  "period": "2026-12-01..2026-12-30",
   "views": 2629.0,
-  "avg_view_seconds": 27.0,
-  "avg_view_pct": 67.69,
+  "avg_view_seconds": 28.0,
+  "avg_view_pct": 67.96,
   "net_subscribers": 1.0,
   "likes": 23.0,
   "shares": 2.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
  "trending": [
+  "How a Car Works: Built Step by Step from a Bed 🚗",
   "3 rare things the Moon does on December 24",
   "Building a Typewriter From One Backwards Letter",
   "Why Do Road Lines Glow When Your Headlights Hit Them ✨",
   "He Jumped from Space 🤯 (True story)",
-  "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-  "What Happens If The Space Station Gets A Hole? 🕳️",
-  "How a Mechanical Watch Works Without a Battery | 3D Animation",
+  "What happened on December 29",
+  "The Sun Goes Black for 6 Minutes in 2027 (5 Space Events)",
+  "How to build a private beach",
   "Newton vs Einstein 🤯 | The Biggest Difference in Physics! 🍎",
-  "A Hidden Door in the Great Pyramid! Egypt Great Pyramid of Giza Secret Door Mystery! 😱",
-  "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
-  "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-  "Scientists discover a surprisingly human trait in baboons"
+  "🌑 5 Rare Space Events in 2027  Day Turns to Night",
+  "Do New Year’s resolutions really work? Scientists have a surprising answer",
+  "Life on Mars could be hiding just millimeters beneath the surface"
  ],
  "learned": {
   "shorts_scored": 60,
@@ -70,67 +70,67 @@
   "hook": 8.4,
   "story": 8.4,
   "visuals": 7.9,
-  "polish": 7.8,
+  "polish": 7.9,
   "policy": 10.0
  },
- "weakest_stage": "polish",
+ "weakest_stage": "visuals",
  "region": "IN",
  "trend_signals_total": 70,
- "trend_signals_on_niche": 43,
+ "trend_signals_on_niche": 40,
  "niche_winners": [
   {
+   "title": "How a Car Works: Built Step by Step from a Bed 🚗",
+   "views": 20363059,
+   "url": "https://www.youtube.com/watch?v=570BnRL9Rkw"
+  },
+  {
    "title": "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christm",
-   "views": 14112384,
+   "views": 14117773,
    "url": "https://www.youtube.com/watch?v=xVSavWmglXI"
   },
   {
    "title": "Why Do Road Lines Glow When Your Headlights Hit Them ✨ #roadmarkings #howitworks #engineer",
-   "views": 7532773,
+   "views": 8339897,
    "url": "https://www.youtube.com/watch?v=3huiq8tZUAY"
   },
   {
+   "title": "What happened on December 29 #december29 #mystery",
+   "views": 3343327,
+   "url": "https://www.youtube.com/watch?v=h9kk-m-WTcA"
+  },
+  {
    "title": "Building a Typewriter From One Backwards Letter  #science #mechanical  #engineering",
-   "views": 8945253,
+   "views": 9129406,
    "url": "https://www.youtube.com/watch?v=MCWBt5Cng1g"
   },
   {
    "title": "Never Let a Shrike Decorate Your Christmas Tree...",
-   "views": 11284640,
+   "views": 11636106,
    "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
   },
   {
-   "title": "This Bird Has a SECRET Door to Fool Snakes! Liya decoding Tamil",
-   "views": 4166396,
-   "url": "https://www.youtube.com/watch?v=hVszvLxf7E0"
+   "title": "The Sun Goes Black for 6 Minutes in 2027 (5 Space Events) #shorts #events #space #facts",
+   "views": 3198201,
+   "url": "https://www.youtube.com/watch?v=zyncq2yzcD4"
   },
   {
    "title": "He Jumped from Space 🤯 (True story)",
-   "views": 7247171,
+   "views": 7387860,
    "url": "https://www.youtube.com/watch?v=e7tAw03W5jg"
-  },
-  {
-   "title": "Newton vs Einstein 🤯 | The Biggest Difference in Physics! 🍎 #Shorts#viral#1million#youtube",
-   "views": 1742378,
-   "url": "https://www.youtube.com/watch?v=VAHRZKm5pnc"
-  },
-  {
-   "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-   "views": 5476959,
-   "url": "https://www.youtube.com/watch?v=amxodqKaMUs"
   }
  ],
  "news": [
+  "Do New Year’s resolutions really work? Scientists have a surprising answer",
+  "Life on Mars could be hiding just millimeters beneath the surface",
+  "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
   "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Strange distortions in cosmic light could unmask dark matter",
-  "Scientists discover a surprisingly human trait in baboons",
-  "The Earth didn’t just crack, it curved. And it was caught on camera",
-  "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-  "Counting Down to 2027: Two",
-  "NASA Awards Program Analysis, Support Services Contract",
-  "Dramatic, Colorful Scene in Orion A",
-  "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-  "Counting Down to 2027: Three"
+  "APOD: 2026 December 31 – A Year of Launches",
+  "Counting Down to 2027: One",
+  "2026 NASA Engineering & Safety Center Honor Awards",
+  "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+  "TB 26-11: Woven Fabric for Use in a High Oxygen Environment"
  ]
 }
