@@ -1,5 +1,5 @@
 {
- "current": "screen-polarization-mechanics-a3",
+ "current": "screen-polarization-puzzle-a3",
  "projects": {
   "ball-lightning-energy-a1": {
    "title": "What if we harnessed Ball Lightning?",
@@ -2462,21 +2462,28 @@
   "screen-polarization-puzzle-a3": {
    "title": "Why turning your head can darken a screen",
    "base": "screen-polarization-puzzle-a3",
-   "status": "draft",
+   "status": "approved",
    "scores": {
     "hook": 9,
-    "visual_quality": 8,
+    "visual_quality": 9,
     "accuracy": 10,
     "originality": 8,
     "policy": 10,
-    "visual_variety": 5,
-    "polish": 8,
+    "visual_variety": 9,
+    "polish": 9,
     "hierarchy": 9,
     "consistency": 9,
-    "payoff": 8,
+    "payoff": 9,
     "safe_zone": 10
    },
-   "run_id": "52447594742"
+   "run_id": "53291357182",
+   "uploaded": {
+    "id": "gcOohGvbdno",
+    "url": "https://youtube.com/watch?v=gcOohGvbdno",
+    "privacy": "public",
+    "wanted": "public",
+    "publish_at": null
+   }
   },
   "how-an-led-makes-light-a2": {
    "title": "How an LED Makes Light Without a Hot Wire",
