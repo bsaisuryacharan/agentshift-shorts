@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T11:28:26+00:00",
+ "generated_at": "2027-01-02T10:37:19+00:00",
  "channel": {
-  "period": "2026-12-02..2026-12-31",
-  "views": 2840.0,
-  "avg_view_seconds": 27.0,
-  "avg_view_pct": 67.15,
+  "period": "2026-12-03..2027-01-01",
+  "views": 3727.0,
+  "avg_view_seconds": 23.0,
+  "avg_view_pct": 60.67,
   "net_subscribers": 2.0,
-  "likes": 30.0,
+  "likes": 35.0,
   "shares": 2.0,
   "caveat": "all Shorts on the channel, last 30 days"
  },
@@ -15,13 +15,13 @@
   "Building a Typewriter From One Backwards Letter",
   "Why Do Road Lines Glow When Your Headlights Hit Them ✨",
   "He Jumped from Space 🤯 (True story)",
+  "4 Animal Facts That Almost Nobody Knows! 🤯",
   "How to build a wave pool",
   "The Sun Goes Black for 6 Minutes in 2027 (5 Space Events)",
-  "What happened on December 29",
-  "How to build a private beach",
-  "POV: How BIG Is The Universe REALLY? ☠️ Edit || Fact Sultanate",
-  "Newton vs Einstein 🤯 | The Biggest Difference in Physics! 🍎",
   "stunning Animal Encounters Caught on Camera",
+  "What happened on December 29",
+  "How Does A Lightsaber Work?",
+  "How a Plane Works: Built Step by Step from a Plank ✈️",
   "Do New Year’s resolutions really work? Scientists have a surprising answer"
  ],
  "learned": {
@@ -68,55 +68,55 @@
  },
  "stage_averages": {
   "hook": 8.4,
-  "story": 8.4,
-  "visuals": 7.9,
-  "polish": 7.9,
+  "story": 8.5,
+  "visuals": 8.0,
+  "polish": 8.0,
   "policy": 10.0
  },
  "weakest_stage": "visuals",
  "region": "IN",
  "trend_signals_total": 62,
- "trend_signals_on_niche": 37,
+ "trend_signals_on_niche": 36,
  "niche_winners": [
   {
+   "title": "4 Animal Facts That Almost Nobody Knows! 🤯#animalfacts #wildlife #facts",
+   "views": 6183221,
+   "url": "https://www.youtube.com/watch?v=4FzqaYFUMnE"
+  },
+  {
    "title": "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christm",
-   "views": 14122736,
+   "views": 14126381,
    "url": "https://www.youtube.com/watch?v=xVSavWmglXI"
   },
   {
    "title": "Why Do Road Lines Glow When Your Headlights Hit Them ✨ #roadmarkings #howitworks #engineer",
-   "views": 8755573,
+   "views": 9124773,
    "url": "https://www.youtube.com/watch?v=3huiq8tZUAY"
   },
   {
-   "title": "What happened on December 29 #december29 #mystery",
-   "views": 3609516,
-   "url": "https://www.youtube.com/watch?v=h9kk-m-WTcA"
-  },
-  {
-   "title": "Building a Typewriter From One Backwards Letter  #science #mechanical  #engineering",
-   "views": 9340067,
-   "url": "https://www.youtube.com/watch?v=MCWBt5Cng1g"
+   "title": "stunning Animal Encounters Caught on Camera",
+   "views": 3635578,
+   "url": "https://www.youtube.com/watch?v=7k5EtBuvV3Y"
   },
   {
    "title": "Never Let a Shrike Decorate Your Christmas Tree...",
-   "views": 11926231,
+   "views": 12177708,
    "url": "https://www.youtube.com/watch?v=hUmmK8X7cR0"
   },
   {
+   "title": "Building a Typewriter From One Backwards Letter  #science #mechanical  #engineering",
+   "views": 9437161,
+   "url": "https://www.youtube.com/watch?v=MCWBt5Cng1g"
+  },
+  {
+   "title": "What happened on December 29 #december29 #mystery",
+   "views": 3614406,
+   "url": "https://www.youtube.com/watch?v=h9kk-m-WTcA"
+  },
+  {
    "title": "The Sun Goes Black for 6 Minutes in 2027 (5 Space Events) #shorts #events #space #facts",
-   "views": 4012963,
+   "views": 4416835,
    "url": "https://www.youtube.com/watch?v=zyncq2yzcD4"
-  },
-  {
-   "title": "How to build a wave pool #engineering #construction #learning #howitworks #pool #wavepool",
-   "views": 5588457,
-   "url": "https://www.youtube.com/watch?v=tfPhCCDoZm4"
-  },
-  {
-   "title": "He Jumped from Space 🤯 (True story)",
-   "views": 7641563,
-   "url": "https://www.youtube.com/watch?v=e7tAw03W5jg"
   }
  ],
  "news": [
@@ -127,10 +127,10 @@
   "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
   "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
   "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+  "APOD: 2027 January 2 – Galaxies in Space",
   "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
   "2027 and Still Counting",
   "What’s Up: January 2027 Skywatching Tips from NASA",
-  "Artemis III SLS Short Stack Rolls Out",
-  "APOD: 2026 December 31 – A Year of Launches"
+  "Artemis III SLS Short Stack Rolls Out"
  ]
 }

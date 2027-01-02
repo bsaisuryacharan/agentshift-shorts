@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:28+00:00",
+ "updated": "2027-01-02T10:37+00:00",
  "progress": {
   "goal": 1000000,
   "start": "2026-10-30",
@@ -8,12 +8,12 @@
   "days_left": 0,
   "measured": true,
   "baseline_views": 5781,
-  "channel_views": 19002,
-  "gained": 13221,
-  "pct": 1.32,
-  "pace_per_day": 386,
-  "needed_per_day": 986779,
-  "projected": 13221,
+  "channel_views": 19189,
+  "gained": 13408,
+  "pct": 1.34,
+  "pace_per_day": 369,
+  "needed_per_day": 986592,
+  "projected": 13408,
   "on_track": false,
   "subs": 20
  },
@@ -21,23 +21,23 @@
  "topic_classes": {
   "general": {
    "n": 18,
-   "mean_log_views": 1.93,
-   "boost": -0.24
+   "mean_log_views": 1.92,
+   "boost": -0.26
   },
   "jargon_science": {
    "n": 3,
    "mean_log_views": 1.8,
-   "boost": -0.28
+   "boost": -0.27
   },
   "tech_explainer": {
    "n": 2,
    "mean_log_views": 2.07,
-   "boost": -0.01
+   "boost": -0.0
   },
   "myth_fact": {
    "n": 4,
    "mean_log_views": 2.13,
-   "boost": 0.06
+   "boost": 0.07
   },
   "what_if": {
    "n": 5,
@@ -57,7 +57,7 @@
   "inside_machine": {
    "n": 7,
    "mean_log_views": 2.5,
-   "boost": 0.59
+   "boost": 0.6
   },
   "earth_hazard": {
    "n": 2,
@@ -68,13 +68,13 @@
  "format_results": {
   "other": {
    "n": 30,
-   "mean_log_views": 1.94,
-   "boost": -0.25
+   "mean_log_views": 1.93,
+   "boost": -0.26
   },
   "myth_vs_fact": {
    "n": 3,
    "mean_log_views": 2.38,
-   "boost": 0.3
+   "boost": 0.31
   },
   "what_if": {
    "n": 5,
@@ -84,7 +84,7 @@
   "scale": {
    "n": 2,
    "mean_log_views": 1.69,
-   "boost": -0.31
+   "boost": -0.3
   },
   "versus": {
    "n": 2,
@@ -94,7 +94,7 @@
   "anatomy": {
    "n": 3,
    "mean_log_views": 2.51,
-   "boost": 0.43
+   "boost": 0.44
   },
   "how_it_works": {
    "n": 2,
@@ -125,8 +125,8 @@
   "general"
  ],
  "cohort": {
-  "n": 46,
-  "median": 92.0,
+  "n": 47,
+  "median": 96,
   "p75": 303
  },
  "ladder": [
@@ -134,7 +134,7 @@
    "name": "typical Short",
    "metric": "median views per Short at 7 days",
    "goal": 1000,
-   "now": 92.0
+   "now": 96
   },
   {
    "name": "first breakout",
@@ -152,7 +152,7 @@
    "name": "volume",
    "metric": "channel views in 30 days",
    "goal": 100000,
-   "now": 13221
+   "now": 13408
   }
  ],
  "focus_words": [
@@ -182,7 +182,7 @@
  "winners": [
   {
    "title": "Why turning your head can darken a screen",
-   "views": 1008
+   "views": 1010
   },
   {
    "title": "How a Rice Cooker Knows When to Stop",
@@ -215,7 +215,7 @@
  "actions": [
   "Make 2 Shorts a day (behind the pace: more good Shorts = more chances of a breakout).",
   "Topic classes on the channel's own results: more of inside_machine; less of jargon_science, general.",
-  "Double down on what already wins on this channel: 'Why turning your head can darken a screen' (1,008 views); 'How a Rice Cooker Knows When to Stop' (1,283 views); 'How an LED Makes Light Without a Hot Wire' (210 views).",
+  "Double down on what already wins on this channel: 'Why turning your head can darken a screen' (1,010 views); 'How a Rice Cooker Knows When to Stop' (1,283 views); 'How an LED Makes Light Without a Hot Wire' (210 views).",
   "Drop what flopped: 'Earth Stops. The Air Keeps Moving. #shor' (0); 'How Submarines Make Air From Seawater #s' (4); 'GPS Clocks Need Einstein to Keep You on ' (6).",
   "Prefer the formats the judge scores best: anatomy, how_it_works.",
   "Every Short: 25-35 s; a concrete, surprising claim with a number in the first 2 s; real footage; one twist per beat; end on a one-word question.",
