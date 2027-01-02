@@ -1,0 +1,228 @@
+{
+ "id": "screen-polarization-mechanics-a3",
+ "title": "Why turning your head can darken a screen",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+10%",
+ "brand": "AGENT SHIFT",
+ "series_label": "HOW IT WORKS",
+ "format": "how_it_works",
+ "theme": "cool",
+ "look": "midnight-grid",
+ "subscribe": {
+  "title": "SUBSCRIBE",
+  "sub": "for more like this"
+ },
+ "sources": {
+  "hook": "https://en.wikipedia.org/wiki/Polarization_%28waves%29",
+  "b1": "https://en.wikipedia.org/wiki/Polarization_%28waves%29",
+  "b2": "https://arxiv.org/html/0808.2993v1",
+  "b3": "https://en.wikipedia.org/wiki/Polarization_%28waves%29",
+  "b4": "https://en.wikipedia.org/wiki/Polarization_%28waves%29",
+  "outro": "https://en.wikipedia.org/wiki/Polarization_%28waves%29",
+  "wiki": "https://en.wikipedia.org/wiki/Polarization_%28waves%29",
+  "ref1": "https://arxiv.org/html/0808.2993v1",
+  "ref2": "https://www.britannica.com/technology/How-do-polarizing-filters-control-light-in-a-twisted-nematic-LCD",
+  "ref3": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528539",
+  "ref4": "https://www.nature.com/articles/s41598-017-16873-6",
+  "ref5": "https://ixpe.msfc.nasa.gov/creation.html"
+ },
+ "beats": [
+  {
+   "key": "hook",
+   "img": "s0.jpg",
+   "prompt": "photoreal cinematic vertical macro of a dark LCD screen surface viewed closely with a dark geometric grid, natural light, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Ever notice your phone screen goes completely dark when you tilt your polarized sunglasses?",
+   "hud": [
+    {
+     "t": "bubble",
+     "text": "how?",
+     "at": "tilt"
+    },
+    {
+     "t": "title",
+     "html": "*Screen* Block",
+     "at": "dark"
+    }
+   ],
+   "sfx": [
+    [
+     "tilt",
+     "whoosh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "b1",
+   "img": "s1.jpg",
+   "footage": "light waves oscillation",
+   "motion": "lens-flare",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Light travels as transverse waves, oscillating in vertical and horizontal directions through space.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "per-word-rise",
+     "vars": {
+      "text": "Transverse Waves"
+     },
+     "at": "transverse",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "oscillating",
+     "pop",
+     0.3
+    ]
+   ],
+   "prompt": "documentary photograph of light waves oscillation, natural light, no text, no people"
+  },
+  {
+   "key": "b2",
+   "img": "s2.jpg",
+   "prompt": "photoreal cinematic top down view of a transparent optical filter grid on a dark studio table, no people, no text",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "A polarizing filter acts like a narrow fence, allowing only one single orientation of wave to pass.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "vox-annotate",
+     "vars": {
+      "text": "Filter block",
+      "keyword": "filter",
+      "note": "one orientation"
+     },
+     "at": "filter",
+     "style": "highlight",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "fence",
+     "ding",
+     0.4
+    ]
+   ]
+  },
+  {
+   "key": "b3",
+   "img": "s3.jpg",
+   "graphic": true,
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "Your display emits light already polarized in one precise plane by internal manufacturing layers.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "titlecard-lockup",
+     "vars": {
+      "wordmark": "DISPLAY LAYER",
+      "kicker": "POLARIZED"
+     },
+     "at": "polarized",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "plane",
+     "whoosh",
+     0.3
+    ]
+   ],
+   "prompt": "graphic ground"
+  },
+  {
+   "key": "b4",
+   "img": "s4.jpg",
+   "footage": "rotating optical filter",
+   "motion": "swirl",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "When your glasses rotate to 90 degrees, the second filter blocks every remaining light wave.",
+   "hud": [
+    {
+     "t": "hf",
+     "name": "count-up",
+     "vars": {
+      "end": 90,
+      "suffix": "DEG"
+     },
+     "at": "90",
+     "dur": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "degrees",
+     "impact",
+     0.5
+    ]
+   ],
+   "prompt": "documentary photograph of rotating optical filter, natural light, no text, no people"
+  },
+  {
+   "key": "outro",
+   "img": "s0.jpg",
+   "focal": [
+    0.5,
+    0.5
+   ],
+   "say": "That is why turning your head turns your bright display into solid black.",
+   "hud": [
+    {
+     "t": "stamp",
+     "text": "SOLVED",
+     "col": "ok",
+     "at": "turning"
+    }
+   ],
+   "sfx": [
+    [
+     "black",
+     "ding",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "style_map": {
+  "class": "tech_explainer",
+  "why": "best result so far for this kind of Short (5 Shorts)",
+  "lemo_style": [
+   "Dark Tech Keynote",
+   "Circuit Board",
+   "Pictogram Motion"
+  ]
+ },
+ "_facts": {
+  "title": "Polarization (waves)",
+  "url": "https://en.wikipedia.org/wiki/Polarization_%28waves%29",
+  "text": "Polarization, or polarisation, is a property of transverse waves which specifies the geometrical orientation of the oscillations. In a transverse wave, the direction of the oscillation is perpendicular to the direction of motion of the wave. One example of a polarized transverse wave is vibrations traveling along a taut string, for example, in a musical instrument like a guitar string. Depending on how the string is plucked, the vibrations can be in a vertical direction, in a horizontal direction, or any direction in between. In contrast, in longitudinal waves, such as sound waves in a liquid or gas, the displacement of the particles in the oscillation is always in the direction of propagation, so these waves do not exhibit polarization. Transverse waves that exhibit polarization include electromagnetic waves such as light and radio waves, gravitational waves, and transverse sound waves (shear waves) in solids. An electromagnetic wave such as light consists of a coupled oscillating electric field and magnetic field that are always perpendicular to each other. Different states of polarization correspond to different relationships between the directions of the fields and the direction of propagation. In linear polarization, the electric and magnetic fields each oscillate in a single direction, perpendicular to one another. In circular or elliptical polarization, the fields rotate around the beam's direction of travel at a constant rate. The rotation can be either in the right-hand or in the left-hand direction. Light or other electromagnetic radiation from many sources, such as the sun, flames, and incandescent lamps, consists of short wave trains with an equal mixture of polarizations; this is called unpolarized light. Passing unpolarized light through a polarizer, which allows waves of only one polarization to pass through, yields polarized light. The most common optical materials do not affect the polarization of light, but some materials—those that exhibit birefringence, dichroism, or optical activity—affect light differently depending on its polarization. Some of these are used to make polarizing filters. Light also becomes partially polarized when it reflects at an angle from a surface. According to quantum mechanics, electromagnetic waves can also be viewed as streams of particles called photons. When viewed in this way, the polarization of an electromagnetic wave is determined by a quantum mechanical property of photons called their spin. A photon has one of two possible spins: it can either spin in a right hand sense or a left hand sense about its direction of travel. Circularly polarized electromagnetic waves are composed of photons with only one type of spin, either right- or left-hand. Linearly polarized waves consist of photons that are in a superposition of right and left circularly polarized states, with equal amplitude and phases synchronized to give oscillation in a plane. Polarization is an important parameter in areas of science dealing with transverse waves, such as optics, seismology, radio, and microwaves. Especially impacted are technologies such as lasers, wireless and optical fiber telecommunications, and radar. == Principles ==\n\n\n=== Wave propagation and polarization ===\n\nMost sources of light are classified as incoherent and unpolarized (or only \"partially polarized\") because they consist of a random mixture of waves having different spatial characteristics, frequencies (wavelengths), phases, and polarization states. However, for understanding electromagnetic waves and polarization in particular, it is easier to just consider coherent plane waves; these are sinusoidal waves of one particular direction (or wavevector), frequency, phase, and polarization state. Characterizing an optical system in relation to a plane wave with those given parameters can then be used to predict its response to a more general case, since a wave with any specified spatial structure can be decomposed into a combination of plane waves (its so-called angular spectrum). Incoherent states can be modeled stochastically as a weighted combination of such uncorrelated waves with some distribution of frequencies (its spectrum), phases, and polarizations. ==== Transverse electromagnetic waves ====\n\nElectromagnetic waves (such as light), traveling in free space or another homogeneous isotropic non-attenuating medium, are properly described as transverse waves, meaning that a plane wave's electric field vector E and magnetic field H are each in some direction perpendicular to (or \"transverse\" to) the direction of wave propagation; E and H are also perpendicular to each other. By convention, the \"polarization\" direction of an electromagnetic wave is given by its electric field vector. Considering a monochromatic plane wave of optical frequency f (light of vacuum wavelength λ has a frequency of f = c/λ where c is the speed of light), let us take the direction of propagation as the z axis. Being a transverse wave the E and H fields must then contain components only in the x and y directions whereas Ez = Hz = 0. Using complex (or phasor) notation, the instantaneous physical electric and magnetic fields are given by the real parts of the complex quantities occurring in the following equations. As a function of time t and spatial position z (since for a plane wave in the +z direction the fields have no dependence on x or y) these complex fields can be written as:\nE→(z,t)=[exey0]ei2π(zλ−tT)=[exey0]ei(kz−ωt)\nand\nH→(z,t)=[hxhy0]ei2π(zλ−tT)=[hxhy0]ei(kz−ωt),\nwhere λ = λ0/n is the wavelength in the medium (whose refractive index is n) and T = 1/f is the period of the wave. Here ex, ey, hx, and hy are complex numbers. In the second more compact form, as these equations are customarily expressed, these factors are described using the wavenumber k = 2πn/λ0 and angular frequency (or \"radian frequency\") ω = 2πf. In a more general formulation with propagation not restricted to the +z direction, then the spatial dependence kz is replaced by k→ ∙ r→ where k→ is called the wave vector, the magnitude of which is the wavenumber. Thus the leading vectors e and h each contain up to two nonzero (complex) components describing the amplitude and phase of the wave's x and y polarization components (again, there can be no z polarization component for a transverse wave in the +z direction). For a given medium with a characteristic impedance η, h is related to e by:\nhy=exηhx=−eyη. In a dielectric, η is real and has the value η0/n, where n is the refractive index and η0 is the impedance of free space. The impedance will be complex in a conducting medium.\n\nSOURCE arxiv.org (https://arxiv.org/html/0808.2993v1):\n# Transversality of Electromagnetic Waves in the Calculus–Based Introductory Physics Course ###### Abstract Introductory calculus–based physics textbooks state that electromagnetic waves are transverse and list many of their properties, but most such textbooks do not bring forth arguments why this is so. Both physical and theoretical arguments are at a level appropriate for students of courses based on such books, and could be readily used by instructors of such courses. Here, we discuss two physical arguments (based on polarization experiments and on lack of monopole electromagnetic radiation), and the full argument for the transversality of (plane) electromagnetic waves based on the integral Maxwell equations. We also show, at a level appropriate for the introductory course, why the electric and magnetic fields in a wave are in phase and the relation of their magnitudes. ###### pacs 41.20.Jb ## I Introduction Electromagnetic waves in free space constitute an important part of the calculus–based introductory physics course. In addition to other properties, all the textbooks we have surveyed include a discussion of the transverse nature of the waves. Specifically, that (plane) electromagnetic waves have the electric field strength and the magnetic induction perpendicular to the propagation direction of the wave and to each other so that is an even permutation of , where is the Poynting vector. The extent of the coverage and the arguments brought in the textbooks vary widely. While we have not checked all textbooks, none of the ones we have surveyed include a full and detailed theoretical argument for these important properties, even though all textbooks include the infrastructure needed for that purpose, i.e., the (integral) Maxwell equations. Most textbooks derive the wave equations for the transverse components of the and fields, but do not show that these wave equations are unique, i.e., that a longitudinal component violates the Maxwell equations. That is, they show that transverse waves are consistent with the Maxwell equations, but not that they are required. We make the case here that the theoretical argument is important for students of the calculus–base\n\nSOURCE britannica.com (https://www.britannica.com/technology/How-do-polarizing-filters-control-light-in-a-twisted-nematic-LCD):\n# How do polarizing filters control light in a twisted-nematic LCD? using AI. AI can make mistakes, so verify using Britannica articles. Liquid crystal displayLiquid crystal arrangements In nematic arrangements the crystals are randomly positioned with all their long axes pointing in essentially the same direction, given by a vector known as the director. In smectic arrangements the crystals are further constrained to parallel planes; in smectic A the director is perpendicular to these planes, while in smectic C the director is at some other angle to the planes. In a twisted-nematic (TN) liquid crystal display, light control is achieved by sandwiching a layer of liquid crystal between two perpendicular polarizing filters.12 When no voltage is applied, the liquid crystal molecules adopt a 90° twisted configuration, matching the orientation of the crossed polarizers. As light passes through the first polarizer, the twisted liquid crystal layer rotates the light's polarization by 90°. This rotation aligns the light with the axis of the second polarizer, allowing it to pass through and making the cell appear transparent.132 When an electric field is applied, the liquid crystal molecules reorient to align with the field, effectively destroying the twisted state. In this state, the liquid crystal no longer rotates the polarization of the incoming light. Consequently, the light remains blocked by the second, perpendicular polarizer, causing the cell to appear dark. By selectively applying this voltage to specific pixels, the display creates images through a pattern of light and dark areas.132\n\nSOURCE pmc.ncbi.nlm.nih.gov (https://pmc.ncbi.nlm.nih.gov/articles/PMC4528539):\n# Perceiving polarization with the naked eye: characterization of human polarization sensitivity Shelby E. Temple, Juliette E. McGregor, Camilla Miles, Laura Graham, Josie Miller, Jordan Buck, Nicholas E. Scott-Samuel, Nicholas W. Roberts Proceedings of the Royal Society B: Biological Sciences · 2015-07-22 · 282(1811):20150338 · DOI: 10.1098/rspb.2015.0338 · PMID: 26136441 · PMCID: PMC4528539 ## Abstract Like many animals, humans are sensitive to the polarization of light. We can detect the angle of polarization using an entoptic phenomenon called Haidinger's brushes, which is mediated by dichroic carotenoids in the macula lutea. While previous studies have characterized the spectral sensitivity of Haidinger's brushes, other aspects remain unexplored. We developed a novel methodology for presenting gratings in polarization-only contrast at varying degrees of polarization in order to measure the lower limits of human polarized light detection. Participants were, on average, able to perform the task down to a threshold of 56%, with some able to go as low as 23%. This makes humans the most sensitive vertebrate tested to date. Additionally, we quantified a nonlinear relationship between presented and perceived polarization angle when an observer is presented with a rotatable polarized light field. This result confirms a previous theoretical prediction of how uniaxial corneal birefringence impacts the perception of Haidinger's brushes. The rotational dynamics of Haidinger's brushes were then used to calculate corneal retardance. We suggest that psychophysical experiments, based upon the perception of polarized light, are amenable to the production of affordable technologies for self-assessment and longitudinal monitoring of visual dysfunctions such as age-related macular degeneration. ## Keywords retina, Viking navigation, Henle fibre layer, carotenoid, zeaxanthin, lutein ## 1. Introduction Polarization is another dimension of light, just like colour and intensity, which can provide distinct and useful information about a visual scene. Many animals, particularly invertebrates, are sensitive to the polarization of light and use this information for navigation, finding\n\nSOURCE nature.com (https://www.nature.com/articles/s41598-017-16873-6):\n## Abstract It is generally believed that humans perceive linear polarized light following its conversion into a luminance signal by diattenuating macular structures. Measures of polarization sensitivity may therefore allow a targeted assessment of macular function. Our aim here was to quantify psychophysical characteristics of human polarization perception using grating and optotype stimuli defined solely by their state of linear polarization. We show: (i) sensitivity to polarization patterns follows the spectral sensitivity of macular pigment; (ii) the change in sensitivity across the central field follows macular pigment density; (iii) polarization patterns are identifiable across a range of contrasts and scales, and can be resolved with an acuity of 15.4 cycles/degree (0.29 logMAR); and (iv) the human eye can discriminate between areas of linear polarization differing in electric field vector orientation by as little as 4.4°. These findings, which support the macular diattenuator model of polarization sensitivity, are unique for vertebrates and approach those of some invertebrates with a well-developed polarization sense. We conclude that this sensory modality extends beyond Haidinger’s brushes to the recognition of quantifiable spatial polarization-modulated patterns. Furthermore, the macular origin and sensitivity of human polarization pattern perception makes it potentially suitable for the detection and quantification of macular dysfunction. ## Introduction Many animal species are sensitive not only to light intensity and wavelength but also to the polarization information contained within light1. Linearly polarized light consists of electromagnetic waves with parallel electric field vectors (**e**-vector), and the ability of some animals to discriminate between different **e**-vector orientations is thought to aid their vision, navigation, camouflage, predation and social communication (reviewed in Horvath2). The biophysical basis by which this is achieved varies between species and is not fully understood, although it is generally agreed that polarization vision has its origin in front-end photoreceptors that exhibit a differential polarization respons\n\nSOURCE ixpe.msfc.nasa.gov (https://ixpe.msfc.nasa.gov/creation.html):\n## How is Light Polarized? Polarization of light has to do with the direction that the electromagnetic field is vibrating. We use polarizing sunglasses to reduce the intensity of sunlight that becomes polarized when reflected off surfaces, *e.g.*, the surface of a car. The electromagnetic field that makes up the light then vibrates mostly in one direction and sunglasses are designed to filter out that type of light. If you take off your sunglasses, you can rotate them one way and the intensity of the light will increase, rotate them the other (hopefully the way that you wear them), the intensity of the light will decrease. Using the example of scattered light from the car, move the car very far away so that all you see is a bright dot. Is it possible to tell if the dot is from light scattered off the car or is it from a very bright light seen in the distance? The polarized sun glasses will give us the answer. Again, if we rotate the glasses and the intensity varies, then we would know that the light has been scattered, but if the light does not vary, then the bright spot is likely coming from a very bright light that is not polarized. ## X-ray Polarization Interestingly, X rays can also be polarized by scattering. As X-ray light passes through a material, the electric part of the electromagnetic wave causes electrons to emit a photon, giving the appearance that the original photon has changed direction, or has been scattered. This new photon will be polarized perpendicular to the plane formed by the original photon and the scattered one. How can we put this esoteric knowledge to use? There are clouds near the Galactic center that are bright in X rays, but scientists do not totally understand why these clouds are bright at this point in time. One theory is that the clouds scatter X rays from the Galactic center. Due to the finite speed of light, the implication is that the Galactic Center was much brighter in the past. Determining whether these clouds are polarized with a particular direction, will confirm (disprove) this theory. Another way that X rays can be polarized is when the paths of electrons moving close to the speed of light (relativistic electrons) are",
+  "extra_sources": [
+   "https://arxiv.org/html/0808.2993v1",
+   "https://www.britannica.com/technology/How-do-polarizing-filters-control-light-in-a-twisted-nematic-LCD",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4528539",
+   "https://www.nature.com/articles/s41598-017-16873-6",
+   "https://ixpe.msfc.nasa.gov/creation.html"
+  ]
+ },
+ "_writer": "gemini"
+}
